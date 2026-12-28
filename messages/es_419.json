@@ -1,0 +1,1912 @@
+{
+  "metadata": {
+    "title": "LocalePack - Localización con IA para extensiones de Chrome",
+    "description": "Sube tu messages.json de origen, elige idiomas, paga una sola vez y descarga un ZIP de _locales listo para publicar. Diseñado específicamente para extensiones de Chrome."
+  },
+  "common": {
+    "cookieConsent": {
+      "links": {
+        "privacyPolicy": "Política de privacidad",
+        "cookiePolicy": "Política de cookies"
+      },
+      "consentModal": {
+        "title": "Usamos cookies",
+        "description": "Usamos cookies para mejorar tu experiencia de navegación y analizar el tráfico del sitio. Al hacer clic en \"Aceptar todo\", aceptas nuestro uso de cookies.",
+        "acceptAllBtn": "Aceptar todo",
+        "acceptNecessaryBtn": "Rechazar todo",
+        "showPreferencesBtn": "Administrar preferencias"
+      },
+      "preferencesModal": {
+        "title": "Preferencias de cookies",
+        "acceptAllBtn": "Aceptar todo",
+        "acceptNecessaryBtn": "Rechazar todo",
+        "savePreferencesBtn": "Guardar preferencias",
+        "closeIconLabel": "Cerrar",
+        "sections": {
+          "usage": {
+            "title": "Uso de cookies",
+            "description": "Usamos cookies para garantizar las funcionalidades básicas del sitio web y mejorar tu experiencia en línea. Puedes elegir aceptar o rechazar cada categoría cuando quieras."
+          },
+          "necessary": {
+            "title": "Cookies estrictamente necesarias",
+            "description": "Estas cookies son esenciales para el correcto funcionamiento de nuestro sitio web. Sin estas cookies, el sitio web no funcionaría correctamente."
+          },
+          "analytics": {
+            "title": "Cookies de analítica",
+            "description": "Estas cookies nos ayudan a entender cómo los visitantes interactúan con nuestro sitio web al recopilar y reportar información de forma anónima a través de Google Analytics."
+          }
+        }
+      }
+    },
+    "brandName": "LocalePack",
+    "tryItNow": "Pruébalo ahora",
+    "seeExample": "Ver ejemplo",
+    "continueToCheckout": "Continuar al pago",
+    "tryLocalePack": "Probar LocalePack",
+    "learnMore": "Más información",
+    "all": "Todos",
+    "clear": "Borrar",
+    "searchLanguages": "Buscar idiomas...",
+    "localesCount": "{count} configuraciones regionales",
+    "privacyLink": "Privacidad",
+    "termsLink": "Términos",
+    "supportLink": "Soporte",
+    "blogLink": "Guías",
+    "devGuidesLink": "Guías para desarrolladores",
+    "successCasesLink": "Casos de éxito",
+    "browserDropdown": "Extensión del navegador",
+    "chromeLink": "Chrome",
+    "firefoxLink": "Firefox",
+    "edgeLink": "Edge",
+    "operaLink": "Opera",
+    "safariLink": "Safari",
+    "nextjsLink": "Next.js",
+    "i18nextLink": "i18next",
+    "vueLink": "Vue.js",
+    "reactLink": "React",
+    "reactNativeLink": "React Native",
+    "frontEndDropdown": "Front-end",
+    "cwsListingLink": "Listado de CWS",
+    "menuOpen": "Abrir menú",
+    "menuClose": "Cerrar menú",
+    "mainNavLabel": "Navegación principal",
+    "mobileNavLabel": "Navegación móvil",
+    "toggleTheme": "Cambiar tema",
+    "noLanguageFound": "No se encontró ningún idioma.",
+    "statusLink": "Estado",
+    "copyright": "© {year} LocalePack. Todos los derechos reservados.",
+    "translatedWith": "Este proyecto se tradujo con",
+    "selectLanguage": "Seleccionar idioma",
+    "localeLabels": {
+      "en": "Inglés"
+    }
+  },
+  "hero": {
+    "badge": "Diseñado específicamente para extensiones de Chrome",
+    "title": "Localización con IA para",
+    "titleHighlight": "Extensiones de Chrome",
+    "description": "Sube tu messages.json de origen, elige los idiomas de destino, paga una sola vez y descarga un ZIP de _locales listo para publicar.",
+    "trustBullets": {
+      "placeholderSafe": "Traducciones seguras para placeholders",
+      "browserCompliant": "Compatible con messages.json de {browserName}",
+      "transparentPricing": "Precios transparentes"
+    },
+    "codePreview": {
+      "source": "Idioma de origen (ejemplo)",
+      "output": "Alemán (salida)"
+    }
+  },
+  "howItWorks": {
+    "title": "Cómo funciona",
+    "description": "Tres pasos simples para localizar tu {extensionTermSingular}. Las traducciones se ejecutan después del pago: ponemos los trabajos en cola y generamos el ZIP en minutos.",
+    "steps": {
+      "upload": {
+        "title": "Subir",
+        "description": "Arrastra tu archivo messages.json de origen. Lo analizamos al instante y validamos el formato de {extensionTermSingular}."
+      },
+      "selectLanguages": {
+        "title": "Selecciona idiomas y ve el precio",
+        "description": "Elige entre 52 idiomas. Consulta precios transparentes según el tamaño de tu archivo antes de pagar."
+      },
+      "downloadZip": {
+        "title": "Descargar ZIP",
+        "description": "Paga una sola vez con Stripe. Generamos todos los archivos _locales/'{lang}'/messages.json y los empaquetamos en un ZIP."
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Demo de precios en vivo",
+    "title": "Estimador de precios transparente",
+    "description": "Mira exactamente cuánto pagarás antes de subirlo. La cotización final se calcula después de la carga según la longitud de las cadenas y los idiomas seleccionados.",
+    "uploadStep": {
+      "title": "1. Subir archivo",
+      "dropzone": "Suelta messages.json aquí",
+      "clickToBrowse": "o haz clic para buscar",
+      "formatNote": "Solo formato de extensión de Chrome. Máx. 500 KB."
+    },
+    "languageStep": {
+      "title": "2. Selecciona idiomas",
+      "selectedCount": "{selected} de {total} idiomas seleccionados"
+    },
+    "estimateStep": {
+      "title": "3. Tu estimación",
+      "languagesSelected": "Idiomas seleccionados",
+      "finalPriceNote": "El precio final se calcula después de subir el archivo en la página de pago",
+      "oneTimePayment": "Pago único",
+      "noSubscription": "Sin suscripción"
+    }
+  },
+  "features": {
+    "title": "Hecho para desarrolladores",
+    "description": "Diseñado específicamente para el formato de locales de {extensionTermSingular}. No es una herramienta de traducción genérica.",
+    "items": {
+      "chromeFormat": {
+        "title": "Compatible con el formato de {browserName}",
+        "description": "Creado específicamente para la estructura messages.json de {extensionTermSingular}, con soporte para message, description y placeholders."
+      },
+      "placeholderProtection": {
+        "title": "Protección de placeholders",
+        "description": "Conserva la sintaxis $PLACEHOLDER$ exactamente tal cual. Tus variables se mantienen intactas en todos los idiomas."
+      },
+      "descriptionContext": {
+        "title": "Contexto de descripción",
+        "description": "Leemos tus campos de descripción y los usamos como pistas de contexto para traducciones con IA más precisas."
+      },
+      "zipExport": {
+        "title": "Exportación ZIP lista",
+        "description": "Descarga un ZIP con la estructura correcta de carpetas _locales/'{'lang'}'/messages.json. Arrástralo a tu extensión."
+      },
+      "parallelProcessing": {
+        "title": "Procesamiento en paralelo",
+        "description": "Todos los idiomas se traducen simultáneamente. La mayoría de los trabajos se completan en menos de 5 minutos."
+      },
+      "oneTimePayment": {
+        "title": "Pago único",
+        "description": "Sin suscripciones, sin cargos mensuales. Paga una vez por trabajo y descarga para siempre."
+      }
+    }
+  },
+  "comparison": {
+    "title": "¿Por qué no usar herramientas genéricas?",
+    "description": "Las herramientas de traducción de propósito general no entienden el formato de {extensionTermSingular}.",
+    "columns": {
+      "localePack": "LocalePack",
+      "manualTranslation": "Traducción manual",
+      "genericTms": "TMS genérico"
+    },
+    "rows": {
+      "setupTime": "Tiempo de configuración",
+      "costTransparency": "Transparencia de costos",
+      "formatSafety": "Seguridad del formato de {browserName}",
+      "placeholderProtection": "Protección de placeholders",
+      "speed": "Velocidad (52 idiomas)",
+      "bestFor": "Ideal para"
+    },
+    "values": {
+      "twoMinutes": "2 minutos",
+      "hoursPerLanguage": "Horas por idioma",
+      "thirtyMinutes": "Más de 30 minutos",
+      "lessThanFiveMin": "< 5 min",
+      "weeks": "Semanas",
+      "hours": "Horas",
+      "chromeExtensions": "Extensiones de Chrome",
+      "smallProjects": "Proyectos pequeños",
+      "enterpriseWebApps": "Aplicaciones web empresariales"
+    }
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "description": "Es posible que la página que estás buscando haya sido eliminada, que se le haya cambiado el nombre o que no esté disponible temporalmente.",
+    "backHome": "Volver al inicio"
+  },
+  "successCasesSection": {
+    "title": "Casos de éxito",
+    "subtitle": "Proyectos reales que usaron LocalePack para llegar a una audiencia global en hasta 52 idiomas.",
+    "viewAll": "Ver todos los casos de éxito"
+  },
+  "testimonials": {
+    "title": "Con la confianza de desarrolladores de extensiones",
+    "quotes": {
+      "quote1": {
+        "text": "Me ahorró horas de trabajo tedioso. Subí mi messages.json y recibí traducciones perfectas en el formato exacto que necesitaba.",
+        "author": "Sarah K.",
+        "role": "Dev independiente, extensión AdBlock"
+      },
+      "quote2": {
+        "text": "Por fin una herramienta que entiende el formato de extensiones de Chrome. Se acabó tener que arreglar placeholders rotos después de traducir.",
+        "author": "Marcus T.",
+        "role": "Mantenedor de extensiones"
+      },
+      "quote3": {
+        "text": "Los precios transparentes fueron lo que me convenció. Sabía exactamente cuánto pagaría antes de subir nada.",
+        "author": "Dev J.",
+        "role": "Colaborador de código abierto"
+      }
+    },
+    "stats": {
+      "localesSupported": "Locales compatibles",
+      "placeholderSafe": "Salida segura para placeholders",
+      "readyToShip": "Listo para publicar"
+    }
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "description": "Todo lo que necesitas saber sobre LocalePack.",
+    "items": {
+      "fileFormat": {
+        "question": "¿Qué formato de archivo admiten?",
+        "answer": "Admitimos el formato messages.json de {extensionTermSingular}. Puedes subirlo en cualquier idioma de origen: nuestra IA lo detecta automáticamente. Cada archivo debe contener claves de mensajes con el campo 'message', y opcionalmente los campos 'description' y 'placeholders'. Validamos el formato al subirlo y rechazamos archivos no válidos."
+      },
+      "placeholders": {
+        "question": "¿Traducen placeholders como $PLACEHOLDER$?",
+        "answer": "No: los conservamos exactamente tal cual. Nuestra IA está entrenada para reconocer la sintaxis de placeholders de Chrome ($PLACEHOLDER$) y mantenerla intacta en todas las traducciones. El texto alrededor se traduce mientras que los placeholders permanecen intactos."
+      },
+      "pricing": {
+        "question": "¿Cómo se calcula el precio?",
+        "answer": "El precio se basa en una tarifa mínima de $9.99 más un costo por idioma que escala según el conteo de tokens de tu archivo. Archivos más grandes = precios más altos. También ofrecemos Procesamiento prioritario opcional (+$5) para saltarte la fila y completar en 1 hora. Ves el precio exacto después de subir tu archivo."
+      },
+      "translationTime": {
+        "question": "¿Cuánto tarda la traducción?",
+        "answer": "La mayoría de los trabajos se completan en menos de 5 minutos. Procesamos todos los idiomas en paralelo usando GPT-5. Los trabajos prioritarios se procesan antes en la fila y normalmente terminan en 1-2 minutos."
+      },
+      "fileStorage": {
+        "question": "¿Guardan mis archivos?",
+        "answer": "Guardamos tu archivo de origen y las traducciones generadas durante 7 días para que puedas volver a descargarlas. Después de 7 días, todos los archivos se eliminan de forma permanente. Nunca compartimos tu contenido con terceros más allá de la API de OpenAI (que es necesaria para la traducción)."
+      },
+      "supportedLanguages": {
+        "question": "¿Qué idiomas son compatibles?",
+        "answer": "Admitimos 52 locales que cubren todos los principales idiomas de {storeName}: alemán, francés, español, italiano, portugués (Brasil y Portugal), japonés, coreano, chino (simplificado y tradicional), árabe, hindi, ruso y muchos más. Cada locale usa el código de locale correcto (p. ej., pt_BR, zh_CN)."
+      },
+      "otherBrowsers": {
+        "question": "¿Admiten otros navegadores además de {browserName}?",
+        "answer": "¡Sí! LocalePack admite la localización de extensiones para todos los principales navegadores. El formato messages.json se comparte entre las plataformas de extensiones de navegadores."
+      }
+    },
+    "comingSoon": "Próximamente"
+  },
+  "finalCta": {
+    "title": "¿Listo para publicar tu {extensionTermSingular} a nivel global?",
+    "description": "Paga una vez - Descarga el ZIP - Publica a nivel global"
+  },
+  "exampleModal": {
+    "title": "Salida de ejemplo",
+    "description": "Mira cómo LocalePack transforma tu messages.json de origen en un ZIP listo para publicar.",
+    "input": "Entrada",
+    "output": "Salida",
+    "inputFile": "messages.json (origen)",
+    "outputFile": "de/messages.json (alemán)",
+    "zipStructure": "Estructura del archivo ZIP",
+    "zipInstruction": "Extrae el contenido del ZIP directamente en la raíz de tu extensión. La carpeta _locales está lista para usarse.",
+    "moreFolders": "... ({count} carpetas más)"
+  },
+  "checkout": {
+    "title": "Finalizar compra",
+    "description": "Elige lo que te gustaría traducir",
+    "tabExtension": "Extensión de navegador",
+    "tabStoreListing": "Ficha de la tienda",
+    "backToHome": "Volver al inicio",
+    "orderType": {
+      "label": "Tipo de pedido",
+      "browser": "Extensión de navegador",
+      "nextjs": "Next.js (next-intl)",
+      "i18next": "i18next / React Native",
+      "vue": "Vue (vue-i18n)"
+    },
+    "fileUpload": {
+      "dragAndDrop": "Arrastra y suelta tu messages.json aquí o haz clic para buscar",
+      "dragAndDropMultiple": "Arrastra y suelta tus archivos .json de namespace aquí o haz clic para buscar",
+      "dragAndDropVue": "Arrastra y suelta tu archivo de locale (.json o .yaml) aquí o haz clic para buscar",
+      "dropHere": "Suelta tu archivo aquí...",
+      "accepted": "Aceptado: archivos .json de hasta 50MB",
+      "acceptedMultiple": "Aceptado: múltiples archivos .json de namespace (p. ej., common.json, auth.json)",
+      "acceptedVue": "Aceptado: archivos de locale .json o .yaml de hasta 50MB",
+      "uploading": "Subiendo...",
+      "processing": "Procesando archivo...",
+      "success": "{fileName} - {tokenCount} tokens detectados",
+      "clickToReupload": "Haz clic o arrastra para subir un archivo diferente",
+      "clickToRetry": "Haz clic o arrastra para intentarlo de nuevo",
+      "retry": "Reintentar subida",
+      "errorInvalidJson": "Por favor, sube un archivo .json",
+      "errorFileTooLarge": "El tamaño del archivo debe ser menor a 50MB",
+      "errorInvalidFormat": "Formato JSON no válido",
+      "errorUploadFailed": "No se pudo subir el archivo. Por favor, inténtalo de nuevo.",
+      "errorValidationFailed": "Tu archivo tiene errores de validación:",
+      "restoring": "Restaurando tu pedido...",
+      "restorationFailed": "No se pudo restaurar tu pedido anterior. Por favor, vuelve a subir tu archivo.",
+      "sessionError": "No se pudo conectar con el servidor. Por favor, reintenta o actualiza la página."
+    },
+    "sourceLanguage": {
+      "label": "Idioma de origen",
+      "placeholder": "Selecciona el idioma de origen",
+      "autoDetected": "(Detectado automáticamente por IA)"
+    },
+    "extensionName": {
+      "label": "Nombre de la extensión (opcional)",
+      "projectLabel": "Nombre del proyecto (opcional)",
+      "placeholder": "Mi extensión",
+      "projectPlaceholder": "Mi nombre de proyecto",
+      "translateCheckbox": "Traducir nombre de la extensión",
+      "projectTranslateCheckbox": "Traducir nombre del proyecto"
+    },
+    "targetLanguages": {
+      "title": "Idiomas de destino",
+      "selectedCount": "Seleccionados: {selected}/{total}",
+      "selectAll": "Seleccionar todo",
+      "deselectAll": "Deseleccionar todo",
+      "minRequired": "Por favor, selecciona al menos un idioma de destino"
+    },
+    "priority": {
+      "label": "Procesamiento prioritario +$5.00",
+      "description": "Tus traducciones se procesarán más rápido (en 1 hora)"
+    },
+    "priceSummary": {
+      "title": "Resumen de precios",
+      "tokensDetected": "Tokens detectados",
+      "languagesSelected": "Idiomas seleccionados",
+      "pricePerLanguage": "Precio por idioma",
+      "priorityProcessing": "Procesamiento prioritario",
+      "total": "Total"
+    },
+    "payment": {
+      "emailLabel": "Correo electrónico para la confirmación del pedido",
+      "emailPlaceholder": "you@example.com",
+      "emailHelp": "Enviaremos tu enlace de descarga y las actualizaciones del pedido a este correo",
+      "emailError": "Por favor, ingresa una dirección de correo válida",
+      "payButton": "Pagar con Stripe",
+      "payButtonWithPrice": "Pagar con Stripe - ${price}",
+      "uploadFirst": "Sube un archivo para continuar",
+      "redirecting": "Redirigiendo a Stripe...",
+      "errorPriceMismatch": "El precio ha cambiado. Por favor, actualiza e inténtalo de nuevo.",
+      "errorNoOrder": "No se encontró ningún pedido. Por favor, primero sube un archivo.",
+      "errorInvalidOrder": "Pedido inválido. Por favor, inténtalo de nuevo.",
+      "errorAlreadyPaid": "Este pedido ya fue pagado.",
+      "errorCheckoutFailed": "No se pudo procesar el pago. Por favor, inténtalo de nuevo.",
+      "retry": "Reintentar pago"
+    },
+    "detectedFormat": {
+      "label": "Formato detectado",
+      "chrome": "Extensión de Chrome",
+      "next-intl": "next-intl",
+      "react-i18next": "react-i18next",
+      "i18next": "i18next",
+      "simple-json": "JSON simple",
+      "vue-i18n": "Vue i18n"
+    },
+    "icuWarning": {
+      "title": "Se detectaron mensajes plurales ICU",
+      "description": "Incluye una tarifa de complejidad de $5 — la sintaxis ICU se conserva en todas las traducciones."
+    },
+    "outputStructure": {
+      "title": "Estructura de salida",
+      "singleFile": "Un solo archivo por configuración regional",
+      "singleFileDesc": "{locale}.json — colócalo en la carpeta messages/",
+      "localeFolders": "Carpetas por configuración regional",
+      "localeFoldersDesc": "{locale}/messages.json"
+    },
+    "reuploadDialog": {
+      "title": "¿Reemplazar el archivo actual?",
+      "description": "Ya tienes un archivo cargado. Cargar un archivo nuevo reemplazará el actual y reiniciará tu pedido.",
+      "cancel": "Cancelar",
+      "replace": "Reemplazar archivo"
+    },
+    "storeListing": {
+      "extensionNameLabel": "Nombre de la extensión",
+      "extensionNamePlaceholder": "p. ej., Modo oscuro para Chrome",
+      "extensionNameHelper": "Se muestra en Chrome Web Store y en la barra de herramientas del navegador",
+      "shortDescLabel": "Descripción corta",
+      "shortDescPlaceholder": "p. ej., Activa el modo oscuro en el navegador Chrome con un solo clic.",
+      "shortDescHelper": "Se muestra debajo del nombre de la extensión en los resultados de búsqueda",
+      "storeDescLabel": "Descripción en la tienda",
+      "storeDescPlaceholder": "Descripción completa de tu extensión tal como se muestra en la página de la ficha de Chrome Web Store...",
+      "storeDescHelper": "La descripción completa de la ficha visible en la página de la tienda de tu extensión",
+      "estimatingPrice": "Calculando el precio...",
+      "downloadScriptText": "Descarga aquí el script de automatización.",
+      "readHowToUsePrefix": "Lee cómo usarlo",
+      "readHowToUseLinkText": "abajo"
+    }
+  },
+  "checkoutSuccess": {
+    "title": "Pago exitoso",
+    "heading": "¡Pago exitoso!",
+    "description": "Tu pago se procesó correctamente. Redirigiéndote a tu pedido...",
+    "redirectingTo": "Redirigiendo a la página del pedido...",
+    "manualRedirect": "Si no se te redirige automáticamente, haz clic aquí"
+  },
+  "checkoutCancel": {
+    "title": "Pago cancelado",
+    "heading": "Pago cancelado",
+    "description": "Tu pago fue cancelado. No se realizaron cargos a tu cuenta.",
+    "returnToCheckout": "Volver al checkout",
+    "settingsPreserved": "Se conservaron tu archivo y tus selecciones de idioma."
+  },
+  "order": {
+    "title": "Estado del pedido",
+    "description": "Sigue el progreso de tu traducción y descarga tu localepack",
+    "backToHome": "Volver al inicio",
+    "status": {
+      "loading": "Cargando el estado del pedido...",
+      "inProgress": {
+        "title": "Traducción en progreso",
+        "subtitle": "Estamos traduciendo tu extensión a varios idiomas"
+      },
+      "preparingZip": {
+        "title": "Preparando tu ZIP...",
+        "subtitle": "¡Ya casi! Empaquetando tus traducciones"
+      },
+      "complete": {
+        "title": "¡Traducción completada!",
+        "subtitle": "Tu localepack está listo para descargar"
+      },
+      "failed": {
+        "title": "La traducción falló",
+        "subtitle": "Algo salió mal con tu pedido",
+        "message": "Algo salió mal con tu pedido de traducción. Puedes reintentar la traducción a continuación.",
+        "retry": "Reintentar traducción",
+        "retrying": "Reintentando...",
+        "retryError": "No se pudo reintentar. Por favor, inténtalo de nuevo más tarde."
+      },
+      "canceled": {
+        "title": "Pedido cancelado",
+        "subtitle": "Este pedido ha sido cancelado",
+        "message": "Este pedido de traducción ha sido cancelado. Si crees que esto es un error, por favor contacta a soporte."
+      }
+    },
+    "progress": {
+      "count": "{completed} de {total} idiomas completados"
+    },
+    "languages": {
+      "title": "Progreso por idioma"
+    },
+    "download": {
+      "preparing": "Preparando tu ZIP...",
+      "button": "Descargar localepack.zip",
+      "downloading": "Descargando...",
+      "error": "No se pudo descargar. Por favor, inténtalo de nuevo.",
+      "zipContains": {
+        "title": "Tu ZIP contiene:",
+        "files": "• {count} archivos de idioma en la estructura _locales/",
+        "ready": "• Listo para enviar a Chrome Web Store"
+      }
+    },
+    "info": {
+      "canClose": {
+        "title": "Puedes cerrar esta página y volver más tarde",
+        "description": "También te enviaremos un correo cuando tus traducciones estén listas."
+      }
+    },
+    "orderUrl": {
+      "label": "URL de tu pedido:"
+    },
+    "error": {
+      "title": "Error de conexión",
+      "retry": "Reintentar"
+    }
+  },
+  "nextjs": {
+    "hero": {
+      "badge": "Diseñado específicamente para i18n de Next.js",
+      "title": "Localización con IA para",
+      "titleHighlight": "Apps de Next.js",
+      "description": "Sube tu archivo de traducción JSON, elige los idiomas de destino, paga una sola vez y descarga archivos de locale listos para usar.",
+      "trustBullets": {
+        "icuSafe": "Seguro para ICU y placeholders",
+        "formats": "next-intl / react-i18next",
+        "pricing": "Precios transparentes"
+      },
+      "codePreview": {
+        "source": "Origen (inglés)",
+        "output": "Alemán (salida)"
+      }
+    },
+    "howItWorks": {
+      "title": "Cómo funciona",
+      "description": "Tres pasos simples para localizar tu app de Next.js. Las traducciones se ejecutan después del pago: ponemos los trabajos en cola y generamos los archivos en minutos.",
+      "steps": {
+        "upload": {
+          "title": "Subir",
+          "description": "Arrastra y suelta tu archivo JSON de traducción (next-intl, react-i18next o JSON simple). Detectamos el formato automáticamente."
+        },
+        "selectLanguages": {
+          "title": "Selecciona idiomas y ve el precio",
+          "description": "Elige entre 52 idiomas. Ve precios transparentes basados en el tamaño y la complejidad de tu archivo antes de pagar."
+        },
+        "downloadTranslations": {
+          "title": "Descargar traducciones",
+          "description": "Paga una sola vez con Stripe. Generamos archivos de locale preservando tu estructura anidada, mensajes ICU y placeholders."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo de precios en vivo",
+      "title": "Estimador de precios transparente",
+      "description": "Ve exactamente cuánto pagarás antes de subirlo. La cotización final se calcula después de la carga según la complejidad del archivo y los idiomas seleccionados.",
+      "uploadStep": {
+        "title": "1. Subir archivo",
+        "dropzone": "Suelta el archivo JSON aquí",
+        "clickToBrowse": "o haz clic para buscar",
+        "formatNote": "next-intl, react-i18next o JSON plano. Máx. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Selecciona idiomas",
+        "selectedCount": "{selected} de {total} idiomas seleccionados"
+      },
+      "estimateStep": {
+        "title": "3. Tu estimación",
+        "languagesSelected": "Idiomas seleccionados",
+        "finalPriceNote": "El precio final se calcula después de subir el archivo en la página de pago",
+        "oneTimePayment": "Pago único",
+        "noSubscription": "Sin suscripción"
+      }
+    },
+    "features": {
+      "title": "Hecho para desarrolladores de Next.js",
+      "description": "Diseñado específicamente para archivos de traducción i18n de Next.js. No es una herramienta de traducción genérica.",
+      "items": {
+        "multiFormat": {
+          "title": "Compatibilidad con múltiples formatos",
+          "description": "Compatible con next-intl, react-i18next, i18next y JSON plano simple. Detectamos tu formato automáticamente al subirlo."
+        },
+        "icuSafety": {
+          "title": "Seguridad de mensajes ICU",
+          "description": "Preserva la sintaxis ICU de plural/select como '{count, plural, one {# item} other {# items}}' en todas las traducciones."
+        },
+        "nestedJson": {
+          "title": "Compatible con JSON anidado",
+          "description": "Maneja estructuras JSON profundamente anidadas. Tu jerarquía de namespaces se conserva exactamente en los archivos de salida."
+        },
+        "readyOutput": {
+          "title": "Salida lista para usar",
+          "description": "Descarga archivos JSON traducidos por locale. Colócalos en tu carpeta messages/ o locales/ y publica."
+        },
+        "parallel": {
+          "title": "Procesamiento en paralelo",
+          "description": "Todos los idiomas se traducen simultáneamente. La mayoría de los trabajos se completan en menos de 5 minutos."
+        },
+        "oneTimePayment": {
+          "title": "Pago único",
+          "description": "Sin suscripciones, sin cargos mensuales. Paga una vez por trabajo y descarga para siempre."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Cómo funciona i18n en Next.js",
+      "description": "Las apps de Next.js que usan next-intl o react-i18next guardan las traducciones en archivos JSON por locale. LocalePack genera todos a partir de tu archivo fuente.",
+      "folderTitle": "Estructura de carpetas de messages/",
+      "usageTitle": "Uso de next-intl",
+      "infoCards": {
+        "runtime": "API en tiempo de ejecución",
+        "config": "Archivo de configuración",
+        "placeholders": "Marcadores de posición",
+        "plurals": "Plurales"
+      }
+    },
+    "comparison": {
+      "title": "¿Por qué no usar herramientas genéricas?",
+      "description": "Las herramientas de traducción de propósito general no entienden el formato de i18n de Next.js, los mensajes ICU ni las estructuras JSON anidadas.",
+      "rows": {
+        "setupTime": "Tiempo de configuración",
+        "costTransparency": "Transparencia de costos",
+        "nestedJson": "Compatibilidad con JSON anidado",
+        "icuSafety": "Seguridad de mensajes ICU",
+        "speed": "Velocidad (52 idiomas)",
+        "bestFor": "Ideal para"
+      },
+      "values": {
+        "twoMinutes": "2 minutos",
+        "hoursPerLanguage": "Horas por idioma",
+        "thirtyMinutes": "Más de 30 minutos",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Semanas",
+        "hours": "Horas",
+        "nextjsApps": "Apps de Next.js",
+        "smallProjects": "Proyectos pequeños",
+        "enterpriseCms": "CMS empresarial"
+      }
+    },
+    "testimonials": {
+      "title": "Con la confianza de desarrolladores de Next.js",
+      "quotes": {
+        "quote1": {
+          "text": "Me ahorró días de trabajo. Subí mi JSON de next-intl y recibí traducciones perfectamente estructuradas, con los plurales ICU intactos.",
+          "author": "Alex R.",
+          "role": "Desarrollador full-stack, app SaaS"
+        },
+        "quote2": {
+          "text": "Por fin una herramienta que entiende JSON anidado y no rompe mis mensajes ICU. El resultado se integra directo en mi carpeta messages/.",
+          "author": "Lisa M.",
+          "role": "Desarrolladora de Next.js"
+        },
+        "quote3": {
+          "text": "Los precios transparentes fueron lo que me convenció. Sabía exactamente cuánto pagaría antes de subir nada.",
+          "author": "Dev J.",
+          "role": "Colaborador de código abierto"
+        }
+      },
+      "stats": {
+        "localesSupported": "Locales compatibles",
+        "icuSafe": "Salida segura para ICU",
+        "readyToShip": "Listo para publicar"
+      }
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "description": "Todo lo que necesitas saber sobre LocalePack para Next.js.",
+      "browserLinksTitle": "También disponible para extensiones del navegador:",
+      "items": {
+        "formats": {
+          "question": "¿Qué formatos de i18n admiten?",
+          "answer": "Soportamos next-intl, react-i18next, i18next y archivos JSON planos simples de clave-valor. Sube en cualquier idioma de origen: nuestra IA detecta el formato y el idioma de origen automáticamente. Validamos la estructura del archivo al subirlo y rechazamos archivos inválidos."
+        },
+        "icuPlurals": {
+          "question": "¿Manejan mensajes ICU de plural y select?",
+          "answer": "Sí: soportamos completamente el formato de mensajes ICU. Reglas de plural como '{count, plural, one {# item} other {# items}}' se traducen correctamente manteniendo la sintaxis ICU. Validamos la estructura después de la traducción para asegurar que nada se rompa."
+        },
+        "nestedJson": {
+          "question": "¿Qué pasa con las estructuras JSON anidadas?",
+          "answer": "Manejamos objetos JSON profundamente anidados de cualquier profundidad. Tu jerarquía de espacios de nombres se conserva exactamente en la salida. Las claves nunca se traducen: solo los valores de cadena hoja."
+        },
+        "placeholders": {
+          "question": "¿Conservan placeholders como '{name}' y '{{variable}}'?",
+          "answer": "Por supuesto. Detectamos la sintaxis de placeholders de tu formato (\"'{name}'\" para next-intl, \"'{{name}}'\" para react-i18next) y los conservamos exactamente tal cual en todas las traducciones."
+        },
+        "pricing": {
+          "question": "¿Cómo se calcula el precio?",
+          "answer": "El precio se basa en una tarifa mínima de $9.99 más un costo por idioma que escala según el conteo de tokens de tu archivo. Archivos más grandes o más complejos (mensajes ICU, anidación profunda) pueden costar un poco más. Ves el precio exacto después de subir tu archivo."
+        },
+        "translationTime": {
+          "question": "¿Cuánto tarda la traducción?",
+          "answer": "La mayoría de los trabajos se completan en menos de 5 minutos. Procesamos todos los idiomas en paralelo usando GPT-5. Los trabajos prioritarios se procesan antes en la fila y normalmente terminan en 1-2 minutos."
+        },
+        "outputFormat": {
+          "question": "¿Cuál es el formato de salida?",
+          "answer": "Obtienes un archivo JSON por locale (p. ej., de.json, fr.json, ja.json) con exactamente la misma estructura anidada que tu archivo de origen. Colócalos en tu carpeta messages/ o locales/ y estarán listos para usar."
+        },
+        "browserExtensions": {
+          "question": "¿También soportan extensiones de navegador?",
+          "answer": "¡Sí! LocalePack también soporta el formato messages.json de extensiones de Chrome, Firefox, Edge, Opera y Safari, con protección completa de placeholders y salida ZIP de _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "¿Listo para lanzar tu app de Next.js a nivel global?",
+      "description": "Paga una vez • Descarga archivos de locale • Lanza a nivel global"
+    },
+    "exampleModal": {
+      "title": "Salida de ejemplo",
+      "description": "Mira cómo LocalePack transforma tu JSON de i18n de Next.js en archivos de locale listos para usar.",
+      "inputLabel": "Entrada",
+      "outputLabel": "Salida",
+      "inputFile": "messages/en.json",
+      "outputFile": "messages/de.json",
+      "outputStructure": "Estructura de archivos de salida",
+      "outputNote": "Coloca los archivos JSON en tu carpeta messages/. Cada archivo conserva tu estructura anidada exacta."
+    }
+  },
+  "i18next": {
+    "hero": {
+      "badge": "Diseñado específicamente para i18next",
+      "title": "Localización con IA para",
+      "titleHighlight": "apps de i18next",
+      "description": "Sube tus archivos JSON de namespaces, elige idiomas de destino, paga una vez y descarga un ZIP de locales listo para usar.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' y seguro para plurales",
+        "formats": "Múltiples namespaces",
+        "pricing": "Precios transparentes"
+      },
+      "codePreview": {
+        "source": "Origen (inglés)",
+        "output": "Alemán (salida)"
+      }
+    },
+    "howItWorks": {
+      "title": "Cómo funciona",
+      "description": "Tres pasos simples para localizar tu proyecto i18next. Las traducciones se ejecutan después del pago: ponemos los trabajos en cola y generamos archivos de namespaces en minutos.",
+      "steps": {
+        "upload": {
+          "title": "Sube archivos de namespaces",
+          "description": "Arrastra tus namespaces JSON (p. ej. locales/en/common.json). Detectamos automáticamente la estructura de i18next y las claves de plural."
+        },
+        "selectLanguages": {
+          "title": "Selecciona idiomas",
+          "description": "Elige entre 52 idiomas. Ve precios transparentes basados en el tamaño y la complejidad de tu archivo antes de pagar."
+        },
+        "downloadTranslations": {
+          "title": "Descargar",
+          "description": "Paga una sola vez con Stripe. Te devolvemos un ZIP que refleja locales/'{lang}'/ con los placeholders de doble llave y las claves _one/_other preservadas."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo de precios en vivo",
+      "title": "Estimador de precios transparente",
+      "description": "Ve exactamente cuánto pagarás antes de subirlo. La cotización final se calcula después de la carga según la complejidad del archivo y los idiomas seleccionados.",
+      "uploadStep": {
+        "title": "1. Subir archivo",
+        "dropzone": "Suelta el archivo JSON aquí",
+        "clickToBrowse": "o haz clic para buscar",
+        "formatNote": "JSON de namespace de i18next (locales/**). Máx. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Selecciona idiomas",
+        "selectedCount": "{selected} de {total} idiomas seleccionados"
+      },
+      "estimateStep": {
+        "title": "3. Tu estimación",
+        "languagesSelected": "Idiomas seleccionados",
+        "finalPriceNote": "El precio final se calcula después de subir el archivo en la página de pago",
+        "oneTimePayment": "Pago único",
+        "noSubscription": "Sin suscripción"
+      }
+    },
+    "features": {
+      "title": "Hecho para desarrolladores de i18next",
+      "description": "Diseñado específicamente para namespaces JSON de i18next, placeholders de doble llave y claves plurales, no una herramienta de traducción genérica.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Soporte de namespaces",
+          "description": "Mantiene common.json, auth.json y namespaces anidados alineados en cada locale de destino dentro de tu ZIP."
+        },
+        "placeholderSafety": {
+          "title": "Seguridad de '{{placeholder}}'",
+          "description": "Preserva exactamente los tokens de interpolación de i18next como '{{name}}' y '{{count}}'—sin cadenas rotas después de la traducción."
+        },
+        "pluralKeys": {
+          "title": "Manejo de claves plurales (_one/_other)",
+          "description": "Maneja divisiones plurales al estilo i18next como key_one y key_other para que la gramática se mantenga correcta según el idioma."
+        },
+        "readyOutput": {
+          "title": "Salida lista (ZIP de namespaces)",
+          "description": "Descarga un árbol de locales/ listo para i18next.init() o react-i18next: mismas rutas, valores traducidos."
+        },
+        "parallel": {
+          "title": "Traducción en paralelo",
+          "description": "Todos los idiomas se traducen simultáneamente. La mayoría de los trabajos se completan en menos de 5 minutos."
+        },
+        "oneTimePayment": {
+          "title": "Pago único",
+          "description": "Sin suscripciones, sin cargos mensuales. Paga una vez por trabajo y descarga para siempre."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Cómo encaja el JSON de i18next",
+      "description": "Los proyectos con i18next suelen dividir las cadenas por namespace bajo locales/'{lang}'/. LocalePack genera la misma estructura para cada idioma que elijas.",
+      "folderTitle": "Estructura de carpetas de locales/",
+      "usageTitle": "Uso de i18next.t()",
+      "infoCards": {
+        "runtime": "API en tiempo de ejecución",
+        "config": "Archivo de configuración",
+        "placeholders": "Marcadores de posición",
+        "plurals": "Plurales"
+      }
+    },
+    "comparison": {
+      "title": "¿Por qué no usar herramientas genéricas?",
+      "description": "Las herramientas de traducción de propósito general suelen romper los namespaces de i18next, los placeholders de doble llave y las convenciones de plural _one/_other.",
+      "rows": {
+        "setupTime": "Tiempo de configuración",
+        "costTransparency": "Transparencia de costos",
+        "nestedJson": "Soporte de JSON de namespaces",
+        "icuSafety": "Seguridad de '{{placeholder}}' y plurales",
+        "speed": "Velocidad (52 idiomas)",
+        "bestFor": "Ideal para"
+      },
+      "values": {
+        "twoMinutes": "2 minutos",
+        "hoursPerLanguage": "Horas por idioma",
+        "thirtyMinutes": "Más de 30 minutos",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Semanas",
+        "hours": "Horas",
+        "i18nextApps": "Apps con i18next y React",
+        "smallProjects": "Proyectos pequeños",
+        "enterpriseCms": "CMS empresarial"
+      }
+    },
+    "testimonials": {
+      "title": "Con la confianza de desarrolladores de i18next",
+      "quotes": {
+        "quote1": {
+          "text": "Nuestra carpeta locales/en pasó a 12 idiomas en una tarde. '{{variables}}' y las claves de plural regresaron intactas.",
+          "author": "Alex R.",
+          "role": "Desarrollador full-stack, app SaaS"
+        },
+        "quote2": {
+          "text": "Por fin un pipeline que respeta los namespaces. El ZIP cae directo en nuestro repo—sin merges manuales.",
+          "author": "Lisa M.",
+          "role": "Ingeniera frontend"
+        },
+        "quote3": {
+          "text": "Los precios transparentes me convencieron. Vi el estimado antes de subir un solo common.json.",
+          "author": "Dev J.",
+          "role": "Colaborador de código abierto"
+        }
+      },
+      "stats": {
+        "localesSupported": "Locales compatibles",
+        "placeholderPluralSafe": "Estilo mustache y seguro para plurales",
+        "namespaceZip": "ZIP de namespaces"
+      }
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "description": "Todo lo que necesitas saber sobre LocalePack para i18next.",
+      "browserLinksTitle": "También disponible para extensiones del navegador:",
+      "items": {
+        "namespaces": {
+          "question": "¿Cómo manejan los namespaces de i18next?",
+          "answer": "Sube JSON que coincida con tu estructura de locales/'{lang}'/—un archivo por namespace (p. ej., common.json, auth.json) o una exportación agrupada. Conservamos los nombres de archivo y la estructura de carpetas en el ZIP de salida para que i18next pueda cargarlos igual que hoy."
+        },
+        "plurals": {
+          "question": "¿Soportan las claves de plural de i18next (_one / _other)?",
+          "answer": "Sí. Traducimos key_one, key_other y sufijos relacionados como unidades emparejadas para que la gramática siga siendo válida. Las reglas de plural complejas por idioma se manejan en el pase del modelo, y validamos que los conjuntos de sufijos sigan alineados después de la traducción."
+        },
+        "placeholders": {
+          "question": "¿Se conservan los placeholders de doble llave?",
+          "answer": "Por supuesto. Los tokens de interpolación como '{{name}}', '{{count}}' y los envoltorios tipo HTML que incrustes en las cadenas se mantienen byte por byte donde deben aparecer en el texto traducido."
+        },
+        "pricing": {
+          "question": "¿Cómo se calcula el precio?",
+          "answer": "El precio se basa en una tarifa mínima de $9.99 más un costo por idioma que escala según el conteo de tokens de tu archivo. Los archivos más grandes o más complejos (muchos namespaces, cadenas largas) pueden costar un poco más. Ves el precio exacto después de subir tu archivo."
+        },
+        "translationTime": {
+          "question": "¿Cuánto tarda la traducción?",
+          "answer": "La mayoría de los trabajos se completan en menos de 5 minutos. Procesamos todos los idiomas en paralelo usando GPT-5. Los trabajos prioritarios se procesan antes en la fila y normalmente terminan en 1-2 minutos."
+        },
+        "outputFormat": {
+          "question": "¿Cuál es el formato de salida?",
+          "answer": "Recibes un ZIP con locales/'{lang}'/** que refleja tus namespaces; por ejemplo, locales/de/common.json junto a locales/en/common.json. Coloca la carpeta en tu proyecto o en tu almacén de artefactos de CI."
+        },
+        "reactI18next": {
+          "question": "¿Esto funciona con react-i18next?",
+          "answer": "Sí. react-i18next consume los mismos recursos JSON. Mientras tus archivos fuente sigan los namespaces que pasas a useTranslation('ns'), nuestra salida se mantiene compatible con I18nextProvider y los plugins de backend."
+        },
+        "browserExtensions": {
+          "question": "¿También soportan extensiones de navegador?",
+          "answer": "¡Sí! LocalePack también soporta el formato messages.json de extensiones de Chrome, Firefox, Edge, Opera y Safari, con protección completa de placeholders y salida ZIP de _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "¿Listo para lanzar tu app i18next a nivel global?",
+      "description": "Paga una vez • Descarga el ZIP del namespace • Publica globalmente"
+    },
+    "exampleModal": {
+      "title": "Salida de ejemplo",
+      "description": "Mira cómo LocalePack transforma el JSON de namespaces de i18next en archivos de locales listos para usar.",
+      "inputLabel": "Entrada",
+      "outputLabel": "Salida",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Estructura de archivos de salida",
+      "outputNote": "Descomprime en la raíz de tu proyecto. Cada ruta locales/'{lang}'/ coincide con el diseño de tu carga."
+    }
+  },
+  "reactI18next": {
+    "hero": {
+      "badge": "Creado específicamente para react-i18next",
+      "title": "Localización con IA para",
+      "titleHighlight": "apps de react-i18next",
+      "description": "Sube tus archivos JSON de namespaces, elige los idiomas de destino, paga una vez y descarga archivos de locales listos para useTranslation().",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' y seguro para plurales",
+        "formats": "Compatible con useTranslation()",
+        "pricing": "Precios transparentes"
+      },
+      "codePreview": {
+        "source": "Origen (inglés)",
+        "output": "Alemán (salida)"
+      }
+    },
+    "howItWorks": {
+      "title": "Cómo funciona",
+      "description": "Tres pasos simples para localizar tu proyecto de react-i18next. Sube el JSON de namespaces, paga una vez y descarga archivos listos para I18nextProvider.",
+      "steps": {
+        "upload": {
+          "title": "Sube el JSON de namespaces",
+          "description": "Arrastra tus archivos de namespaces en locales/ (p. ej., locales/en/common.json). Detectamos '{{placeholders}}' y las claves de plural _one/_other automáticamente."
+        },
+        "selectLanguages": {
+          "title": "Selecciona idiomas",
+          "description": "Elige entre 52 idiomas. Ve precios transparentes basados en el tamaño y la complejidad de tu archivo antes de pagar."
+        },
+        "downloadTranslations": {
+          "title": "Descargar",
+          "description": "Paga una vez con Stripe. Obtén un ZIP de locales/ listo para pasar a I18nextProvider: misma estructura de namespaces, valores traducidos."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo de precios en vivo",
+      "title": "Estimador de precios transparente",
+      "description": "Ve exactamente cuánto pagarás antes de subirlo. La cotización final se calcula después de la carga según la complejidad del archivo y los idiomas seleccionados.",
+      "uploadStep": {
+        "title": "1. Subir archivo",
+        "dropzone": "Suelta el archivo JSON aquí",
+        "clickToBrowse": "o haz clic para buscar",
+        "formatNote": "JSON de namespaces de react-i18next (locales/**). Máx. 500 KB."
+      },
+      "languageStep": {
+        "title": "2. Selecciona idiomas",
+        "selectedCount": "{selected} de {total} idiomas seleccionados"
+      },
+      "estimateStep": {
+        "title": "3. Tu estimación",
+        "languagesSelected": "Idiomas seleccionados",
+        "finalPriceNote": "El precio final se calcula después de subir el archivo en la página de pago",
+        "oneTimePayment": "Pago único",
+        "noSubscription": "Sin suscripción"
+      }
+    },
+    "features": {
+      "title": "Creado para desarrolladores de react-i18next",
+      "description": "Diseñado específicamente para useTranslation(), I18nextProvider y JSON de namespaces—no es una herramienta de traducción genérica.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Soporte de namespaces para useTranslation()",
+          "description": "Mantiene common.json, auth.json y todos los namespaces alineados en todos los locales para que useTranslation('ns') funcione sin cambios."
+        },
+        "placeholderSafety": {
+          "title": "Seguridad de '{{placeholder}}'",
+          "description": "Conserva tokens de interpolación como '{{name}}' y '{{count}}' byte por byte—sin cadenas rotas en tus componentes de React."
+        },
+        "pluralKeys": {
+          "title": "Manejo de claves plurales (_one/_other)",
+          "description": "Maneja divisiones de plural de react-i18next como key_one y key_other para que la gramática se mantenga correcta en todos los idiomas de destino."
+        },
+        "readyOutput": {
+          "title": "Listo para I18nextProvider",
+          "description": "Descarga un ZIP de locales/ con la misma estructura de carpetas—agrégalo a tu repo y pásalo directamente a I18nextProvider."
+        },
+        "parallel": {
+          "title": "Traducción en paralelo",
+          "description": "Todos los idiomas se traducen simultáneamente. La mayoría de los trabajos se completan en menos de 5 minutos."
+        },
+        "oneTimePayment": {
+          "title": "Pago único",
+          "description": "Sin suscripciones, sin cargos mensuales. Paga una vez por trabajo y descarga para siempre."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Cómo encaja el JSON de react-i18next",
+      "description": "react-i18next carga archivos de locale mediante I18nextProvider. LocalePack genera todos los archivos de namespaces con la misma estructura que tu app ya espera.",
+      "folderTitle": "Estructura de carpetas de locales/",
+      "usageTitle": "Uso del hook useTranslation()",
+      "infoCards": {
+        "runtime": "API de hooks",
+        "config": "I18nextProvider",
+        "placeholders": "Marcadores de posición",
+        "plurals": "Plurales"
+      }
+    },
+    "comparison": {
+      "title": "¿Por qué no usar herramientas genéricas?",
+      "description": "Las herramientas de traducción genéricas rompen el JSON de namespaces de useTranslation(), los placeholders con doble llave y las convenciones de plural _one/_other.",
+      "rows": {
+        "setupTime": "Tiempo de configuración",
+        "costTransparency": "Transparencia de costos",
+        "nestedJson": "Soporte de JSON de namespaces",
+        "icuSafety": "Seguridad de '{{placeholder}}' y plurales",
+        "speed": "Velocidad (52 idiomas)",
+        "bestFor": "Ideal para"
+      },
+      "values": {
+        "twoMinutes": "2 minutos",
+        "hoursPerLanguage": "Horas por idioma",
+        "thirtyMinutes": "Más de 30 minutos",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Semanas",
+        "hours": "Horas",
+        "i18nextApps": "apps de react-i18next",
+        "smallProjects": "Proyectos pequeños",
+        "enterpriseCms": "CMS empresarial"
+      }
+    },
+    "testimonials": {
+      "title": "Con la confianza de desarrolladores de react-i18next",
+      "quotes": {
+        "quote1": {
+          "text": "Nuestra app de React pasó de estar solo en inglés a 12 idiomas en una tarde. Los namespaces de useTranslation() se mantuvieron intactos.",
+          "author": "Sam K.",
+          "role": "Desarrollador de React, startup SaaS"
+        },
+        "quote2": {
+          "text": "I18nextProvider funcionó sin problemas después de agregar el ZIP. Sin combinación manual, sin '{{variables}}' rotas.",
+          "author": "Priya M.",
+          "role": "Ingeniera frontend"
+        },
+        "quote3": {
+          "text": "Vi el estimado de precio antes de subir un solo archivo. Exactamente lo que necesitaba para un trabajo de localización puntual.",
+          "author": "Chris D.",
+          "role": "Desarrollador freelance de React"
+        }
+      },
+      "stats": {
+        "localesSupported": "Locales compatibles",
+        "placeholderPluralSafe": "'{{placeholder}}' y seguro para plurales",
+        "namespaceZip": "ZIP de namespaces"
+      }
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "description": "Todo lo que necesitas saber sobre LocalePack para react-i18next.",
+      "browserLinksTitle": "También disponible para extensiones del navegador:",
+      "items": {
+        "namespaces": {
+          "question": "¿Cómo manejan los namespaces de react-i18next?",
+          "answer": "Sube JSON que coincida con tu estructura de locales/'{lang}'/—un archivo por namespace (p. ej., common.json, auth.json). Conservamos los nombres de archivo y la estructura de carpetas en el ZIP de salida para que useTranslation('common') y useTranslation('auth') funcionen sin ningún cambio."
+        },
+        "plurals": {
+          "question": "¿Soportan claves de plural de react-i18next (_one / _other)?",
+          "answer": "Sí. Traducimos key_one, key_other y sufijos relacionados como unidades emparejadas para que la gramática se mantenga válida por idioma. Los conjuntos de sufijos se validan después de la traducción."
+        },
+        "placeholders": {
+          "question": "¿Se conservan los '{{placeholders}}' de doble llave?",
+          "answer": "Por supuesto. Los tokens de interpolación como '{{name}}', '{{count}}' y cualquier wrapper que incrustes se mantienen byte por byte en la salida traducida—sin JSX roto después de la traducción."
+        },
+        "pricing": {
+          "question": "¿Cómo se calcula el precio?",
+          "answer": "El precio se basa en una tarifa mínima de $9.99 más un costo por idioma que escala según el conteo de tokens de tu archivo. Ves el precio exacto después de subir tu archivo."
+        },
+        "translationTime": {
+          "question": "¿Cuánto tarda la traducción?",
+          "answer": "La mayoría de los trabajos se completan en menos de 5 minutos. Procesamos todos los idiomas en paralelo usando GPT-5. Los trabajos prioritarios suelen terminar en 1-2 minutos."
+        },
+        "outputFormat": {
+          "question": "¿Cuál es el formato de salida?",
+          "answer": "Recibes un ZIP con locales/'{lang}'/** que refleja tus namespaces—por ejemplo, locales/de/common.json junto a locales/en/common.json. Agrégalo a la raíz de tu proyecto y pásalo a I18nextProvider."
+        },
+        "reactI18next": {
+          "question": "¿Esto funciona con el hook useTranslation?",
+          "answer": "Sí. El ZIP de salida conserva la estructura exacta de namespaces que esperan tus llamadas a useTranslation(). Solo actualiza la configuración de recursos de i18next para incluir las nuevas carpetas de locale."
+        },
+        "browserExtensions": {
+          "question": "¿También soportan extensiones de navegador?",
+          "answer": "¡Sí! LocalePack también soporta el formato messages.json de extensiones de Chrome, Firefox, Edge, Opera y Safari, con protección completa de placeholders y salida ZIP de _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "¿Listo para lanzar tu app de react-i18next a nivel global?",
+      "description": "Paga una vez • Descarga el ZIP del namespace • Publica globalmente"
+    },
+    "exampleModal": {
+      "title": "Salida de ejemplo",
+      "description": "Mira cómo LocalePack transforma el JSON de namespaces de react-i18next en archivos de idioma listos para usar.",
+      "inputLabel": "Entrada",
+      "outputLabel": "Salida",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Estructura de archivos de salida",
+      "outputNote": "Descomprime en la raíz de tu proyecto. Cada ruta locales/'{lang}'/ coincide con el diseño de tu carga—listo para I18nextProvider."
+    }
+  },
+  "reactNative": {
+    "hero": {
+      "badge": "Diseñado específicamente para i18next en React Native",
+      "title": "Localización con IA para",
+      "titleHighlight": "Apps de React Native",
+      "description": "Sube tus archivos JSON de idioma de i18next, elige los idiomas de destino, paga una vez y descarga traducciones listas para móvil para tu app de React Native.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' y seguro para plurales",
+        "formats": "Paquete de idiomas listo para móvil",
+        "pricing": "Precios transparentes"
+      },
+      "codePreview": {
+        "source": "Origen (inglés)",
+        "output": "Español (salida)"
+      }
+    },
+    "howItWorks": {
+      "title": "Cómo funciona",
+      "description": "Tres pasos simples para localizar tu app de React Native. Sube el JSON de idioma de i18next, paga una vez y descarga traducciones listas para react-native-localize.",
+      "steps": {
+        "upload": {
+          "title": "Sube el JSON de idioma",
+          "description": "Arrastra tus archivos de idioma de i18next (p. ej., locales/en.json o locales/en/translation.json). Detectamos '{{placeholders}}' y claves de plural automáticamente."
+        },
+        "selectLanguages": {
+          "title": "Selecciona idiomas",
+          "description": "Elige entre 52 idiomas. Ve precios transparentes basados en el tamaño y la complejidad de tu archivo antes de pagar."
+        },
+        "downloadTranslations": {
+          "title": "Descargar",
+          "description": "Paga una vez con Stripe. Obtén un ZIP de idiomas listo para react-native-localize o expo-localization—misma estructura, valores traducidos."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo de precios en vivo",
+      "title": "Estimador de precios transparente",
+      "description": "Ve exactamente cuánto pagarás antes de subirlo. La cotización final se calcula después de la carga según la complejidad del archivo y los idiomas seleccionados.",
+      "uploadStep": {
+        "title": "1. Subir archivo",
+        "dropzone": "Suelta el archivo JSON aquí",
+        "clickToBrowse": "o haz clic para buscar",
+        "formatNote": "JSON de idioma de i18next para React Native. Máx. 500 KB."
+      },
+      "languageStep": {
+        "title": "2. Selecciona idiomas",
+        "selectedCount": "{selected} de {total} idiomas seleccionados"
+      },
+      "estimateStep": {
+        "title": "3. Tu estimación",
+        "languagesSelected": "Idiomas seleccionados",
+        "finalPriceNote": "El precio final se calcula después de subir el archivo en la página de pago",
+        "oneTimePayment": "Pago único",
+        "noSubscription": "Sin suscripción"
+      }
+    },
+    "features": {
+      "title": "Hecho para desarrolladores de React Native",
+      "description": "Diseñado específicamente para JSON de locales de i18next en móvil: maneja '{{placeholders}}', claves de plural y genera archivos listos para react-native-localize y Expo.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Compatibilidad con namespaces y archivo único",
+          "description": "Funciona tanto con configuraciones de un namespace por archivo como con paquetes únicos translation.json. La salida refleja exactamente lo que tu app carga en tiempo de ejecución."
+        },
+        "placeholderSafety": {
+          "title": "Seguridad de '{{placeholder}}'",
+          "description": "Conserva tokens de interpolación como '{{name}}' y '{{count}}' byte por byte, sin cadenas rotas en tus componentes de React Native."
+        },
+        "pluralKeys": {
+          "title": "Manejo de claves plurales (_one/_other)",
+          "description": "Maneja divisiones de plural al estilo i18next para que la gramática se mantenga correcta en todos los idiomas de destino en tu app móvil."
+        },
+        "readyOutput": {
+          "title": "Listo para react-native-localize",
+          "description": "Descarga un ZIP de locales compatible con react-native-localize, expo-localization e i18next: misma estructura de archivos, valores traducidos."
+        },
+        "parallel": {
+          "title": "Traducción en paralelo",
+          "description": "Todos los idiomas se traducen simultáneamente. La mayoría de los trabajos se completan en menos de 5 minutos: publica tu versión móvil a tiempo."
+        },
+        "oneTimePayment": {
+          "title": "Pago único",
+          "description": "Sin suscripciones, sin cargos mensuales. Paga una vez por trabajo y descarga para siempre."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Cómo encaja i18next en React Native",
+      "description": "Los proyectos de i18next en React Native cargan el JSON de locales al iniciar mediante i18next.init(). LocalePack genera todos los archivos de locales con la misma estructura que tu app ya espera.",
+      "folderTitle": "Estructura de carpetas de locales/",
+      "usageTitle": "i18next.t() en React Native",
+      "infoCards": {
+        "runtime": "API de hooks",
+        "config": "i18next.init()",
+        "placeholders": "Marcadores de posición",
+        "plurals": "Plurales"
+      }
+    },
+    "comparison": {
+      "title": "¿Por qué no usar herramientas genéricas?",
+      "description": "Las herramientas de traducción genéricas rompen el JSON de namespaces de i18next, los placeholders con doble llave y las convenciones de plural _one/_other que esperan las apps de React Native.",
+      "rows": {
+        "setupTime": "Tiempo de configuración",
+        "costTransparency": "Transparencia de costos",
+        "nestedJson": "Soporte de JSON de namespaces",
+        "icuSafety": "Seguridad de '{{placeholder}}' y plurales",
+        "speed": "Velocidad (52 idiomas)",
+        "bestFor": "Ideal para"
+      },
+      "values": {
+        "twoMinutes": "2 minutos",
+        "hoursPerLanguage": "Horas por idioma",
+        "thirtyMinutes": "Más de 30 minutos",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Semanas",
+        "hours": "Horas",
+        "i18nextApps": "Apps de React Native",
+        "smallProjects": "Proyectos pequeños",
+        "enterpriseCms": "CMS empresarial"
+      }
+    },
+    "testimonials": {
+      "title": "Con la confianza de desarrolladores de React Native",
+      "quotes": {
+        "quote1": {
+          "text": "Nuestra app de React Native se lanzó en 10 idiomas en una sola tarde. El ZIP de locales se integró directo en nuestro proyecto de Expo.",
+          "author": "Jordan T.",
+          "role": "Desarrollador de React Native"
+        },
+        "quote2": {
+          "text": "react-native-localize detectó los archivos traducidos sin ningún cambio de configuración. '{{variables}}' y las claves de plural regresaron intactas.",
+          "author": "Mei L.",
+          "role": "Ingeniera mobile"
+        },
+        "quote3": {
+          "text": "El precio de pago único es perfecto para lanzamientos de apps indie. No hace falta una suscripción a un TMS para un trabajo de localización puntual.",
+          "author": "Alex R.",
+          "role": "Desarrollador mobile indie"
+        }
+      },
+      "stats": {
+        "localesSupported": "Locales compatibles",
+        "placeholderPluralSafe": "'{{placeholder}}' y seguro para plurales",
+        "namespaceZip": "ZIP listo para mobile"
+      }
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "description": "Todo lo que necesitas saber sobre LocalePack para React Native i18next.",
+      "browserLinksTitle": "También disponible para extensiones del navegador:",
+      "items": {
+        "namespaces": {
+          "question": "¿Qué estructuras de archivos de React Native i18next soportan?",
+          "answer": "Soportamos tanto el formato de un solo archivo (locales/en.json) como el de un namespace por archivo (locales/en/translation.json, locales/en/common.json). La salida refleja exactamente la estructura de tu fuente."
+        },
+        "plurals": {
+          "question": "¿Soportan claves de plural de i18next (_one / _other) para mobile?",
+          "answer": "Sí. Traducimos key_one, key_other y sufijos relacionados como unidades emparejadas para que la gramática se mantenga válida en cada idioma de destino al que se lance tu app."
+        },
+        "placeholders": {
+          "question": "¿Se conservan los '{{placeholders}}' en las cadenas de React Native?",
+          "answer": "Totalmente. Los tokens de interpolación como '{{name}}', '{{count}}' y cualquier token personalizado se mantienen byte por byte en todos los archivos traducidos—sin cadenas rotas en tiempo de ejecución."
+        },
+        "pricing": {
+          "question": "¿Cómo se calcula el precio?",
+          "answer": "El precio se basa en una tarifa mínima de $9.99 más un costo por idioma que escala según el conteo de tokens de tu archivo. Ves el precio exacto después de subir tu archivo."
+        },
+        "translationTime": {
+          "question": "¿Cuánto tarda la traducción?",
+          "answer": "La mayoría de los trabajos se completan en menos de 5 minutos. Procesamos todos los idiomas en paralelo con GPT-5—lo suficientemente rápido como para encajar en tu pipeline de lanzamiento."
+        },
+        "outputFormat": {
+          "question": "¿Cuál es el formato de salida?",
+          "answer": "Recibes un ZIP con archivos de locales en la misma estructura que tu fuente. Agrégalo a tu proyecto y cárgalo mediante i18next.init() con react-native-localize o expo-localization."
+        },
+        "reactI18next": {
+          "question": "¿Esto funciona con Expo?",
+          "answer": "Sí. Los archivos de locales de salida son JSON plano compatible con expo-localization e i18next. No se requieren módulos nativos—funciona tanto con Expo Go como con el flujo bare."
+        },
+        "browserExtensions": {
+          "question": "¿También soportan extensiones de navegador?",
+          "answer": "¡Sí! LocalePack también soporta el formato messages.json de extensiones de Chrome, Firefox, Edge, Opera y Safari, con protección completa de placeholders y salida ZIP de _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "¿Listo para lanzar tu app de React Native a nivel global?",
+      "description": "Paga una vez • Descarga el ZIP de locales • Lanza en iOS y Android"
+    },
+    "exampleModal": {
+      "title": "Salida de ejemplo",
+      "description": "Mira cómo LocalePack transforma el JSON de locales de React Native i18next en archivos de traducción listos para usar.",
+      "inputLabel": "Entrada",
+      "outputLabel": "Salida",
+      "inputFile": "locales/en/translation.json",
+      "outputFile": "locales/es/translation.json",
+      "outputStructure": "Estructura de archivos de salida",
+      "outputNote": "Descomprime en la raíz de tu proyecto. Cada ruta locales/'{lang}'/ está lista para i18next.init() con react-native-localize."
+    }
+  },
+  "vue": {
+    "hero": {
+      "badge": "Diseñado específicamente para vue-i18n",
+      "title": "Localización con IA para",
+      "titleHighlight": "Apps de Vue.js",
+      "description": "Sube tu JSON o YAML de vue-i18n, elige los idiomas de destino, paga una sola vez y descarga archivos de locales listos para usar.",
+      "trustBullets": {
+        "icuSafe": "Plurales con pipe y marcadores de posición '{name}'",
+        "formats": "JSON y YAML de vue-i18n",
+        "pricing": "Precios transparentes"
+      },
+      "codePreview": {
+        "source": "Origen (inglés)",
+        "output": "Alemán (salida)"
+      }
+    },
+    "howItWorks": {
+      "title": "Cómo funciona",
+      "description": "Tres pasos simples para localizar tu proyecto de Vue.js. Las traducciones se ejecutan después del pago: ponemos los trabajos en cola y generamos archivos de locales en minutos.",
+      "steps": {
+        "upload": {
+          "title": "Sube el archivo de locales",
+          "description": "Arrastra tu archivo JSON o YAML de vue-i18n (p. ej., locales/en.json). Detectamos automáticamente los plurales con pipe y los tokens '{placeholder}'."
+        },
+        "selectLanguages": {
+          "title": "Selecciona idiomas",
+          "description": "Elige entre 52 idiomas. Ve precios transparentes basados en el tamaño y la complejidad de tu archivo antes de pagar."
+        },
+        "downloadTranslations": {
+          "title": "Descargar",
+          "description": "Paga una sola vez con Stripe. Te devolvemos archivos de locales con plurales separados por pipe y marcadores de posición '{variable}' preservados."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo de precios en vivo",
+      "title": "Estimador de precios transparente",
+      "description": "Ve exactamente cuánto pagarás antes de subirlo. La cotización final se calcula después de la carga según la complejidad del archivo y los idiomas seleccionados.",
+      "uploadStep": {
+        "title": "1. Subir archivo",
+        "dropzone": "Suelta JSON o YAML aquí",
+        "clickToBrowse": "o haz clic para buscar",
+        "formatNote": "Archivos de locales de vue-i18n (JSON o YAML). Máx. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Selecciona idiomas",
+        "selectedCount": "{selected} de {total} idiomas seleccionados"
+      },
+      "estimateStep": {
+        "title": "3. Tu estimación",
+        "languagesSelected": "Idiomas seleccionados",
+        "finalPriceNote": "El precio final se calcula después de subir el archivo en la página de pago",
+        "oneTimePayment": "Pago único",
+        "noSubscription": "Sin suscripción"
+      }
+    },
+    "features": {
+      "title": "Hecho para desarrolladores de vue-i18n",
+      "description": "Diseñado específicamente para plurales con pipe de vue-i18n, tokens '{placeholder}' y objetos de mensajes anidados; no es una herramienta de traducción genérica.",
+      "items": {
+        "pluralPipes": {
+          "title": "Manejo de plurales con pipe",
+          "description": "Maneja correctamente los plurales separados por pipe de vue-i18n como \"car | cars\" y \"no items | one item | '{n}' items\" según el idioma de destino."
+        },
+        "placeholderSafety": {
+          "title": "Seguridad de '{placeholder}'",
+          "description": "Preserva exactamente los tokens de interpolación de vue-i18n como '{name}', '{count}' y el formateo con nombre, sin cadenas rotas después de la traducción."
+        },
+        "jsonYaml": {
+          "title": "Compatibilidad con JSON y YAML",
+          "description": "Sube archivos de locales en JSON o YAML. Detectamos el formato y devolvemos las traducciones en el mismo formato que subiste."
+        },
+        "readyOutput": {
+          "title": "Salida lista",
+          "description": "Descarga archivos de locale listos para createI18n() de vue-i18n: misma estructura, valores traducidos, y listos para integrarlos en tu proyecto."
+        },
+        "parallel": {
+          "title": "Traducción en paralelo",
+          "description": "Todos los idiomas se traducen simultáneamente. La mayoría de los trabajos se completan en menos de 5 minutos."
+        },
+        "oneTimePayment": {
+          "title": "Pago único",
+          "description": "Sin suscripciones, sin cargos mensuales. Paga una vez por trabajo y descarga para siempre."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Cómo encajan los archivos de locale de vue-i18n",
+      "description": "Los proyectos con vue-i18n guardan los mensajes de locale en archivos JSON o YAML dentro de locales/. LocalePack genera la misma estructura para cada idioma que elijas.",
+      "folderTitle": "Estructura de carpetas de locales/",
+      "usageTitle": "Uso de $t() en plantillas",
+      "infoCards": {
+        "runtime": "API de plantillas",
+        "config": "Configuración",
+        "placeholders": "Marcadores de posición",
+        "plurals": "Plurales"
+      }
+    },
+    "comparison": {
+      "title": "¿Por qué no usar herramientas genéricas?",
+      "description": "Las herramientas de traducción de propósito general suelen romper los plurales con pipe de vue-i18n, los tokens '{placeholder}' y las estructuras de mensajes anidadas.",
+      "rows": {
+        "setupTime": "Tiempo de configuración",
+        "costTransparency": "Transparencia de costos",
+        "nestedJson": "Soporte para JSON/YAML anidado",
+        "pluralSafety": "Seguridad de '{placeholder}' y plurales",
+        "speed": "Velocidad (52 idiomas)",
+        "bestFor": "Ideal para"
+      },
+      "values": {
+        "twoMinutes": "2 minutos",
+        "hoursPerLanguage": "Horas por idioma",
+        "thirtyMinutes": "Más de 30 minutos",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Semanas",
+        "hours": "Horas",
+        "vueApps": "Apps de Vue.js y Nuxt",
+        "smallProjects": "Proyectos pequeños",
+        "enterpriseCms": "CMS empresarial"
+      }
+    },
+    "testimonials": {
+      "title": "Con la confianza de desarrolladores de Vue.js",
+      "quotes": {
+        "quote1": {
+          "text": "Nuestra app de Vue pasó de estar solo en inglés a 12 idiomas en una tarde. Los plurales con pipe y los placeholders '{name}' volvieron intactos.",
+          "author": "Marco S.",
+          "role": "Desarrollador full-stack, SPA de Vue"
+        },
+        "quote2": {
+          "text": "Por fin una herramienta que entiende el formato de vue-i18n. La salida se integró directo en nuestra carpeta locales/: sin correcciones manuales.",
+          "author": "Claire D.",
+          "role": "Ingeniera frontend, app de Nuxt"
+        },
+        "quote3": {
+          "text": "La transparencia de precios me convenció. Vi la estimación antes de subir un solo archivo de locale.",
+          "author": "Jin K.",
+          "role": "Colaborador de código abierto"
+        }
+      },
+      "stats": {
+        "localesSupported": "Locales compatibles",
+        "placeholderPluralSafe": "Marcadores de posición y plurales seguros",
+        "readyOutput": "Salida lista"
+      }
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "description": "Todo lo que necesitas saber sobre LocalePack para vue-i18n.",
+      "browserLinksTitle": "También disponible para extensiones del navegador:",
+      "items": {
+        "plurals": {
+          "question": "¿Cómo manejan los plurales con tubería de vue-i18n?",
+          "answer": "Analizamos y traducimos cada forma plural separada por tuberías (p. ej., \"car | cars\" o \"no items | one item | '{n}' items\") como unidades emparejadas para que la gramática siga siendo válida. Las reglas de plural complejas por idioma se manejan en la pasada del modelo."
+        },
+        "placeholders": {
+          "question": "¿Se conservan los tokens '{placeholder}'?",
+          "answer": "Por supuesto. Los tokens de interpolación como '{name}', '{count}' y los mensajes de locale enlazados (@:key) se mantienen byte por byte donde deben aparecer en el texto traducido."
+        },
+        "yaml": {
+          "question": "¿Admiten archivos de locale en YAML?",
+          "answer": "Sí. Sube JSON o YAML; detectamos el formato automáticamente. La salida se devuelve en el mismo formato que subiste para que puedas integrarla directamente en tu proyecto."
+        },
+        "pricing": {
+          "question": "¿Cómo se calcula el precio?",
+          "answer": "El precio se basa en una tarifa mínima de $9.99 más un costo por idioma que escala según el conteo de tokens de tu archivo. Los archivos más grandes o más complejos pueden costar un poco más. Verás el precio exacto después de subir tu archivo."
+        },
+        "translationTime": {
+          "question": "¿Cuánto tarda la traducción?",
+          "answer": "La mayoría de los trabajos se completan en menos de 5 minutos. Procesamos todos los idiomas en paralelo usando GPT-5. Los trabajos prioritarios se procesan antes en la fila y normalmente terminan en 1-2 minutos."
+        },
+        "outputFormat": {
+          "question": "¿Cuál es el formato de salida?",
+          "answer": "Recibes archivos de locale que coinciden con el formato de tu carga (JSON o YAML). Cada archivo es una traducción completa lista para la configuración de createI18n() de vue-i18n."
+        },
+        "nuxt": {
+          "question": "¿Esto funciona con Nuxt i18n?",
+          "answer": "Sí. Nuxt i18n usa vue-i18n por debajo. Mientras tus archivos fuente sigan el formato de mensajes de vue-i18n, nuestra salida es totalmente compatible con la configuración del módulo @nuxtjs/i18n."
+        },
+        "browserExtensions": {
+          "question": "¿También soportan extensiones de navegador?",
+          "answer": "¡Sí! LocalePack también soporta el formato messages.json de extensiones de Chrome, Firefox, Edge, Opera y Safari, con protección completa de placeholders y salida ZIP de _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "¿Listo para lanzar tu app de Vue.js a nivel global?",
+      "description": "Paga una vez • Descarga archivos de locale • Lanza a nivel global"
+    },
+    "exampleModal": {
+      "title": "Salida de ejemplo",
+      "description": "Mira cómo LocalePack transforma archivos de locale de vue-i18n en traducciones listas para usar.",
+      "inputLabel": "Entrada",
+      "outputLabel": "Salida",
+      "inputFile": "locales/en.json",
+      "outputFile": "locales/de.json",
+      "outputStructure": "Estructura de archivos de salida",
+      "outputNote": "Coloca los archivos de locale en el directorio locales/ de tu proyecto. Cada archivo coincide con la estructura de tu carga."
+    }
+  },
+  "browserTech": {
+    "title": "Cómo funciona la i18n de la extensión de {browserName}",
+    "folderStructureLabel": "Estructura de la carpeta _locales/",
+    "runtimeApiLabel": "API en tiempo de ejecución",
+    "exampleCallLabel": "Llamada de ejemplo",
+    "requiredInManifestLabel": "Requerido en el manifiesto"
+  },
+  "browserConfig": {
+    "chrome": {
+      "extensionTerm": "Extensiones de Chrome",
+      "extensionTermSingular": "Extensión de Chrome",
+      "storeName": "Chrome Web Store",
+      "badge": "Diseñado específicamente para extensiones de Chrome",
+      "heroHighlight": "Extensiones de Chrome",
+      "bestFor": "Extensiones de Chrome",
+      "formatNote": "Solo formato de extensión de Chrome. Máx. 500 KB.",
+      "testimonialQuote": "Por fin una herramienta que entiende el formato de extensiones de Chrome. Se acabó tener que arreglar placeholders rotos después de traducir.",
+      "techSection": {
+        "formatNote": "Las extensiones de Chrome declaran \"default_locale\" en manifest.json para habilitar i18n. Luego, el navegador lee las cadenas de idioma desde _locales/{locale}/messages.json en tiempo de ejecución. Cada clave tiene un campo \"message\", un \"description\" opcional para contexto y \"placeholders\" opcionales para valores dinámicos — todo lo cual LocalePack entiende de forma nativa.",
+        "storeNote": "Chrome Web Store muestra automáticamente el nombre y la descripción de tu extensión en el idioma del visitante cuando _locales/ contiene la carpeta de su idioma.",
+        "blogLink": {
+          "label": "Aprende el formato de _locales →"
+        }
+      }
+    },
+    "firefox": {
+      "extensionTerm": "complementos de Firefox",
+      "extensionTermSingular": "complemento de Firefox",
+      "storeName": "Complementos de Firefox (AMO)",
+      "badge": "Diseñado específicamente para complementos de Firefox",
+      "heroHighlight": "complementos de Firefox",
+      "bestFor": "complementos de Firefox",
+      "formatNote": "Solo formato Firefox WebExtension. Máx. 500KB.",
+      "testimonialQuote": "Por fin una herramienta que entiende el formato de los complementos de Firefox. Ya no hay que arreglar placeholders rotos después de traducir.",
+      "techSection": {
+        "formatNote": "Las WebExtensions de Firefox usan el mismo formato messages.json en _locales/. El campo \"default_locale\" en manifest.json es obligatorio siempre que exista el directorio _locales/ — omitirlo hace que el complemento sea rechazado. La API browser.i18n lee las cadenas de idioma en tiempo de ejecución, con soporte completo para la sustitución de $PLACEHOLDER$.",
+        "storeNote": "AMO (addons.mozilla.org) muestra el nombre y la descripción de tu complemento en el idioma del revisor cuando _locales/ está presente. Traducciones consistentes en todos los idiomas mejoran las tasas de aprobación en la tienda.",
+        "blogLink": {
+          "label": "Análisis profundo de i18n en Firefox →"
+        }
+      }
+    },
+    "edge": {
+      "extensionTerm": "extensiones de Edge",
+      "extensionTermSingular": "extensión de Edge",
+      "storeName": "Complementos de Microsoft Edge",
+      "badge": "Diseñado específicamente para extensiones de Edge",
+      "heroHighlight": "extensiones de Edge",
+      "bestFor": "extensiones de Edge",
+      "formatNote": "Solo formato de extensión de Edge. Máx. 500KB.",
+      "testimonialQuote": "Por fin una herramienta que entiende el formato de las extensiones de Edge. Ya no hay que arreglar placeholders rotos después de traducir.",
+      "techSection": {
+        "formatNote": "Las extensiones de Microsoft Edge usan el formato i18n idéntico de Chromium — la misma estructura _locales/{locale}/messages.json que Chrome. Si tu extensión ya está orientada a Chrome, la salida de LocalePack funciona para Edge sin ninguna modificación.",
+        "chromiumCompatNote": "Edge está basado en Chromium. Cualquier ZIP de _locales que funcione para Chrome funcionará para Edge tal cual.",
+        "storeNote": "La tienda Microsoft Edge Add-ons lee _locales/ para mostrar nombres y descripciones de extensiones localizados a los usuarios que navegan la tienda en su idioma.",
+        "blogLink": {
+          "label": "Aprende el formato i18n de Chromium →"
+        }
+      }
+    },
+    "opera": {
+      "extensionTerm": "extensiones de Opera",
+      "extensionTermSingular": "extensión de Opera",
+      "storeName": "Complementos de Opera",
+      "badge": "Diseñado específicamente para extensiones de Opera",
+      "heroHighlight": "extensiones de Opera",
+      "bestFor": "extensiones de Opera",
+      "formatNote": "Solo formato de extensión de Opera. Máx. 500KB.",
+      "testimonialQuote": "Por fin una herramienta que entiende el formato de las extensiones de Opera. Ya no hay que arreglar placeholders rotos después de traducir.",
+      "techSection": {
+        "formatNote": "Las extensiones de Opera se basan en la plataforma WebExtension de Chromium — la misma estructura _locales/{locale}/messages.json que Chrome. La API chrome.i18n está disponible en Opera sin modificaciones, y la salida ZIP de LocalePack es compatible de forma directa.",
+        "chromiumCompatNote": "Opera está basado en Chromium. Cualquier ZIP de _locales que funcione para Chrome funcionará para Opera tal cual.",
+        "storeNote": "La tienda de Opera Addons atiende a usuarios en muchos idiomas. Una carpeta _locales/ completa mejora significativamente la visibilidad para usuarios que no hablan inglés.",
+        "blogLink": {
+          "label": "Aprende el formato i18n de Chromium →"
+        }
+      }
+    },
+    "safari": {
+      "extensionTerm": "Extensiones de Safari",
+      "extensionTermSingular": "Extensión de Safari",
+      "storeName": "App Store (Extensiones de Safari)",
+      "badge": "Diseñado específicamente para extensiones de Safari",
+      "heroHighlight": "Extensiones de Safari",
+      "bestFor": "Extensiones de Safari",
+      "formatNote": "Solo formato Safari WebExtension. Máx. 500KB.",
+      "testimonialQuote": "Por fin una herramienta que entiende el formato de extensiones de Safari. Se acabó arreglar placeholders rotos después de la traducción.",
+      "techSection": {
+        "formatNote": "Safari Web Extensions usan el mismo formato WebExtension que Chrome y Firefox — estructura _locales/{locale}/messages.json idéntica. Apple adoptó el formato estándar para facilitar la migración de extensiones existentes. La API browser.i18n está disponible en Safari Web Extensions, y la salida de LocalePack es totalmente compatible.",
+        "storeNote": "La Mac App Store y la iOS App Store muestran el nombre y la descripción localizados de tu extensión cuando _locales/ contiene el idioma del usuario. App Store Connect respeta los códigos de idioma en tu carpeta _locales/.",
+        "blogLink": {
+          "label": "Notas de i18n para Safari Web Extensions →"
+        }
+      }
+    },
+    "nextjs": {
+      "extensionTerm": "Apps de Next.js",
+      "extensionTermSingular": "App de Next.js",
+      "storeName": "Vercel / autoalojado",
+      "badge": "Diseñado específicamente para next-intl y react-i18next",
+      "heroHighlight": "Apps de Next.js",
+      "bestFor": "i18n para Next.js / React",
+      "formatNote": "next-intl, react-i18next, i18next, JSON simple. Máx. 500KB.",
+      "testimonialQuote": "Subimos nuestro messages.json de next-intl y en minutos recibimos archivos de idioma perfectamente estructurados.",
+      "techSection": {
+        "formatNote": "El i18n de Next.js usa archivos JSON anidados en messages/ o locales/. LocalePack detecta automáticamente los formatos next-intl, react-i18next e i18next, preserva los placeholders '{variable}' y '{{variable}}', y maneja mensajes ICU de plural.",
+        "storeNote": "Despliega los archivos de idioma en tu directorio messages/ o public/locales/. next-intl lee desde messages/{locale}.json de forma predeterminada.",
+        "blogLink": {
+          "label": "Entiende el formato messages.json →"
+        }
+      }
+    }
+  },
+  "breadcrumbs": {
+    "home": "Inicio",
+    "guides": "Guías",
+    "successCases": "Casos de éxito",
+    "browserLabels": {
+      "chrome": "Extensiones de Chrome",
+      "firefox": "Complementos de Firefox",
+      "edge": "Extensiones de Edge",
+      "safari": "Extensiones de Safari",
+      "opera": "Extensiones de Opera",
+      "nextjs": "Apps de Next.js",
+      "i18next": "Localización JSON de i18next",
+      "vue": "Apps de Vue.js",
+      "react-i18next": "Localización de react-i18next",
+      "react-native": "Localización de React Native"
+    }
+  },
+  "privacy": {
+    "title": "Política de privacidad"
+  },
+  "terms": {
+    "title": "Términos de servicio"
+  },
+  "support": {
+    "title": "Contactar a soporte",
+    "backToHome": "Volver al inicio",
+    "messageSent": "¡Mensaje enviado!",
+    "messageSentDesc": "Te responderemos lo antes posible.",
+    "sendAnother": "Enviar otro mensaje",
+    "cardDesc": "¿Tienes una pregunta o un problema? Estamos aquí para ayudarte.",
+    "nameLabel": "Nombre",
+    "nameOptional": "(opcional)",
+    "namePlaceholder": "Tu nombre",
+    "emailLabel": "Correo electrónico",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "Por favor, ingresa una dirección de correo válida",
+    "orderIdLabel": "ID del pedido",
+    "orderIdPlaceholder": "p. ej., abc123-def456",
+    "orderIdHelp": "Si tu consulta es sobre un pedido específico, incluye el ID del pedido",
+    "messageLabel": "Mensaje",
+    "messagePlaceholder": "Describe tu problema o pregunta...",
+    "recaptchaRequired": "Completa la verificación de reCAPTCHA.",
+    "sending": "Enviando...",
+    "sendButton": "Enviar mensaje",
+    "directEmailText": "También puedes escribirnos directamente a"
+  },
+  "auth": {
+    "signInTitle": "Inicia sesión en tu cuenta",
+    "signUpTitle": "Crea tu cuenta",
+    "emailLabel": "Correo electrónico",
+    "emailPlaceholder": "Ingresa tu correo electrónico",
+    "passwordLabel": "Contraseña",
+    "passwordPlaceholder": "Ingresa tu contraseña",
+    "loading": "Cargando...",
+    "signInButton": "Iniciar sesión",
+    "signUpButton": "Registrarse",
+    "orContinueWith": "O continúa con",
+    "newToPlatform": "¿Eres nuevo en nuestra plataforma?",
+    "alreadyHaveAccount": "¿Ya tienes una cuenta?",
+    "createAccount": "Crear una cuenta",
+    "signInToExisting": "Inicia sesión en una cuenta existente",
+    "errors": {
+      "authRequired": "Se requiere autenticación",
+      "invalidCredentials": "Correo electrónico o contraseña inválidos. Inténtalo de nuevo.",
+      "signUpFailed": "No se pudo crear la cuenta. Inténtalo de nuevo.",
+      "googleSignInFailed": "Falló el inicio de sesión con Google. Inténtalo de nuevo.",
+      "generic": "Ocurrió un error. Inténtalo de nuevo.",
+      "passwordSameAsCurrent": "La nueva contraseña debe ser diferente de la contraseña actual.",
+      "passwordMismatch": "La nueva contraseña y la contraseña de confirmación no coinciden.",
+      "updatePasswordFailed": "No se pudo actualizar la contraseña.",
+      "incorrectPasswordDelete": "Contraseña incorrecta. No se pudo eliminar la cuenta.",
+      "deleteAccountFailed": "No se pudo eliminar la cuenta. Inténtalo de nuevo.",
+      "updateAccountFailed": "No se pudo actualizar la cuenta."
+    },
+    "success": {
+      "passwordUpdated": "Contraseña actualizada correctamente.",
+      "accountUpdated": "Cuenta actualizada correctamente."
+    }
+  },
+  "dashboard": {
+    "copyToClipboard": "Copiar al portapapeles",
+    "loading": "Cargando...",
+    "getStarted": "Comenzar"
+  },
+  "storeListing": {
+    "hero": {
+      "badge": "Traducción de ficha de Chrome Web Store",
+      "title": "Traduce tu",
+      "titleHighlight": "ficha de Chrome Web Store",
+      "description": "Ingresa el nombre de tu extensión, la descripción corta y la descripción de la tienda. Obtén traducciones para 52 configuraciones regionales en un ZIP listo para subir.",
+      "tryItNow": "Pruébalo ahora",
+      "trustBullets": {
+        "cwsReady": "Salida lista para CWS",
+        "charLimits": "Límites de caracteres aplicados",
+        "transparentPricing": "Precios transparentes"
+      },
+      "codePreview": {
+        "source": "Origen (inglés)",
+        "output": "Alemán (salida)"
+      },
+      "localesBadge": "52 configuraciones regionales"
+    },
+    "howItWorks": {
+      "title": "Cómo funciona",
+      "description": "Tres pasos simples para localizar tu ficha de Chrome Web Store. No necesitas subir archivos: solo escribe el texto de tu ficha.",
+      "steps": {
+        "enterListing": {
+          "title": "Ingresa tu ficha",
+          "description": "Completa 3 campos: Nombre de la extensión (75 caracteres), Descripción corta (132 caracteres) y Descripción de la tienda (16,000 caracteres). Validamos los límites de caracteres en tiempo real."
+        },
+        "selectLanguages": {
+          "title": "Selecciona idiomas y ve el precio",
+          "description": "Elige entre 52 idiomas. Consulta precios transparentes según la longitud de tu texto antes de pagar."
+        },
+        "downloadZip": {
+          "title": "Descargar ZIP",
+          "description": "Paga una sola vez con Stripe. Generamos archivos _locales/'{lang}'/messages.json con las claves appName, shortDesc y storeDesc, incluidos en un ZIP."
+        }
+      }
+    },
+    "features": {
+      "title": "Hecho para publicadores de CWS",
+      "description": "Diseñado específicamente para la traducción de fichas de Chrome Web Store. No es una herramienta de traducción genérica.",
+      "items": {
+        "cwsFormatAware": {
+          "title": "Compatible con el formato de CWS",
+          "description": "Creado específicamente para los campos de la ficha de Chrome Web Store: Nombre de la extensión (75 caracteres), Descripción corta (132 caracteres) y Descripción de la tienda (16,000 caracteres)."
+        },
+        "charLimitEnforcement": {
+          "title": "Aplicación de límites de caracteres",
+          "description": "Cada traducción se valida contra los límites de caracteres de CWS por campo y por idioma. No se requiere verificación manual."
+        },
+        "marketingQuality": {
+          "title": "Traducciones con calidad de marketing",
+          "description": "La IA está ajustada para textos de marketing: traducciones naturales y persuasivas que conservan emojis, formato y nombres de marca."
+        },
+        "zipExport": {
+          "title": "Exportación ZIP + script de automatización",
+          "description": "Descarga un ZIP con la estructura _locales/'{lang}'/messages.json más un script de automatización para subir en lote al panel de CWS."
+        },
+        "parallelProcessing": {
+          "title": "Procesamiento en paralelo",
+          "description": "Los 52 idiomas se traducen simultáneamente. La mayoría de los trabajos se completan en menos de 5 minutos."
+        },
+        "oneTimePayment": {
+          "title": "Pago único",
+          "description": "Sin suscripciones, sin cargos mensuales. Paga una vez por trabajo y descarga para siempre."
+        }
+      }
+    },
+    "comparison": {
+      "title": "¿Por qué no traducir manualmente?",
+      "description": "52 idiomas × 3 campos = 156 traducciones individuales. LocalePack lo hace en minutos.",
+      "rows": {
+        "setupTime": "Tiempo de configuración",
+        "charLimitEnforcement": "Aplicación de límites de caracteres",
+        "cwsFormatOutput": "Salida en formato CWS",
+        "automationScript": "Script de automatización incluido",
+        "speed": "Velocidad (52 idiomas)",
+        "bestFor": "Ideal para"
+      },
+      "values": {
+        "twoMinutes": "2 minutos",
+        "hoursPerLanguage": "Horas por idioma",
+        "thirtyMinutes": "Más de 30 minutos",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Semanas",
+        "hours": "Horas",
+        "cwsListings": "Listados de CWS",
+        "oneToTwoLanguages": "1-2 idiomas",
+        "enterpriseWebApps": "Aplicaciones web empresariales"
+      }
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "description": "Todo lo que necesitas saber sobre la traducción del listado de CWS.",
+      "crossLinksTitle": "También disponible:",
+      "crossLinks": {
+        "chromeExtension": "Extensión de Chrome",
+        "nextjs": "Next.js"
+      },
+      "items": {
+        "differenceVsExtension": {
+          "question": "¿Cuál es la diferencia entre esto y la traducción de la extensión de Chrome?",
+          "answer": "El módulo de la extensión de Chrome traduce tu archivo messages.json dentro de la extensión (cadenas de la UI). Este módulo traduce el listado de tu Chrome Web Store: el nombre, la descripción corta y la descripción completa de la tienda que los usuarios ven en la página de la tienda. Ambos generan el mismo formato ZIP de _locales/."
+        },
+        "charLimits": {
+          "question": "¿Cuáles son los límites de caracteres?",
+          "answer": "Nombre de la extensión: máximo 75 caracteres; Descripción corta: máximo 132 caracteres; Descripción de la tienda: máximo 16,000 caracteres. Estos límites se aplican por idioma: nos aseguramos de que cada traducción se mantenga dentro de los límites de CWS."
+        },
+        "uploadTranslations": {
+          "question": "¿Cómo subo las traducciones a Chrome Web Store?",
+          "answer": "Tu ZIP incluye un script de automatización (automate.js). Abre el Panel de Desarrolladores de CWS → pestaña Store Listing, pega el script en la consola de DevTools, selecciona la carpeta _locales y completa todos los idiomas automáticamente. Incluye una guía paso a paso."
+        },
+        "storeDescManifest": {
+          "question": "¿Qué pasa con storeDesc en manifest.json?",
+          "answer": "La clave storeDesc NO se usa en manifest.json: es solo para el panel de CWS. Tu manifest.json hace referencia a appName y shortDesc mediante los marcadores __MSG_appName__ y __MSG_shortDesc__. La descripción de la tienda se sube por separado a través de la UI de CWS."
+        },
+        "pricing": {
+          "question": "¿Cómo se calcula el precio?",
+          "answer": "El precio se basa en una tarifa mínima de $9.99 más un costo por idioma que escala según el conteo de tokens de tu texto. Descripciones de tienda más largas = precios más altos. Ves el precio exacto antes de pagar."
+        },
+        "emojiFormatting": {
+          "question": "¿Se conservan los emojis y el formato?",
+          "answer": "Sí. Nuestra IA conserva los caracteres de emoji (🔥, ⭐, etc.), los saltos de línea, las viñetas, las listas numeradas y los nombres de marca exactamente como los escribiste. Solo se convierte el texto traducible."
+        },
+        "supportedLanguages": {
+          "question": "¿Qué idiomas son compatibles?",
+          "answer": "Admitimos los 52 idiomas de Chrome Web Store: alemán, francés, español, japonés, coreano, chino (simplificado y tradicional), árabe, hindi, ruso y muchos más. Cada idioma usa el código de idioma correcto de CWS."
+        },
+        "inExtensionStrings": {
+          "question": "¿También puedo traducir las cadenas dentro de mi extensión?",
+          "answer": "¡Sí! Usa nuestro módulo de extensión de Chrome para traducir tu archivo messages.json para las cadenas de la interfaz dentro de la extensión. Ambos módulos generan el mismo formato ZIP de _locales/, así que puedes combinar los resultados."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "Con la confianza de publicadores de CWS",
+      "quotes": {
+        "quote1": {
+          "text": "Traducir manualmente mi ficha de CWS a 20 idiomas me tomó un día completo. LocalePack hizo los 52 en menos de 5 minutos.",
+          "author": "Alex R.",
+          "role": "Dev indie, extensión Tab Manager"
+        },
+        "quote2": {
+          "text": "Solo el script de automatización me ahorró horas de estar haciendo clic en el selector de idiomas del panel de CWS. Un cambio total.",
+          "author": "Priya M.",
+          "role": "Publicador de extensiones"
+        },
+        "quote3": {
+          "text": "Los límites de caracteres en el texto traducido siempre fueron un dolor de cabeza. LocalePack lo maneja automáticamente — no más descripciones de la tienda recortadas.",
+          "author": "Jonas K.",
+          "role": "Agencia de extensiones de Chrome"
+        }
+      },
+      "stats": {
+        "localesSupported": "Locales compatibles",
+        "fieldsPerLocale": "Campos por idioma",
+        "readyToUpload": "Listo para subir"
+      }
+    },
+    "finalCta": {
+      "title": "¿Listo para localizar tu ficha de Chrome Web Store?",
+      "description": "Paga una vez • Descarga el ZIP • Sube a CWS en segundos",
+      "tryLocalePack": "Probar LocalePack"
+    },
+    "codeExample": {
+      "title": "Cómo funciona la i18n de la ficha de CWS",
+      "descriptionPart1": "Chrome Web Store usa la misma",
+      "descriptionPart2": "estructura de carpetas que la i18n dentro de la extensión. El nombre y la descripción corta de tu ficha se referencian en",
+      "descriptionPart3": "mediante",
+      "descriptionPart4": "marcadores de posición, mientras que la descripción completa de la tienda se sube directamente al panel de CWS.",
+      "folderStructureLabel": "Estructura de la carpeta _locales/",
+      "messagesJsonLabel": "messages.json (por idioma)",
+      "manifestJsonLabel": "manifest.json",
+      "charLimits": {
+        "appName": "appName",
+        "shortDesc": "shortDesc",
+        "storeDesc": "storeDesc",
+        "appNameLimit": "máx. 75 caracteres",
+        "shortDescLimit": "máx. 132 caracteres",
+        "storeDescLimit": "máx. 16,000 caracteres"
+      },
+      "footerNote": "Chrome Web Store muestra automáticamente el nombre de tu extensión y la descripción corta en el idioma del visitante. La descripción de la tienda debe subirse por idioma mediante el panel de CWS — LocalePack incluye un script de automatización para hacerlo en segundos."
+    }
+  },
+  "storeListingEstimator": {
+    "badge": "Demo de precios en vivo",
+    "title": "Estimador de precios transparente",
+    "description": "Ingresa el texto de tu ficha, elige idiomas y ve el precio antes de pagar.",
+    "enterListingTitle": "1. Ingresa tu ficha",
+    "selectLanguagesTitle": "2. Selecciona idiomas",
+    "estimateTitle": "3. Tu estimación",
+    "extensionNameLabel": "Nombre de la extensión",
+    "shortDescLabel": "Descripción corta",
+    "storeDescLabel": "Descripción en la tienda",
+    "extensionNamePlaceholder": "p. ej., Modo oscuro",
+    "shortDescPlaceholder": "p. ej., Activa el modo oscuro con un solo clic.",
+    "storeDescPlaceholder": "Descripción completa de la tienda...",
+    "fieldsNote": "3 campos → traducidos a todos los idiomas seleccionados",
+    "fields": "Campos",
+    "fieldsValue": "3 (nombre, corto, completo)",
+    "finalPriceNote": "El precio final se calcula después de enviar en la página de pago",
+    "selectedCount": "{selected} de {total} idiomas seleccionados",
+    "languagesSelected": "Idiomas seleccionados",
+    "oneTimePaymentNote": "Pago único • Sin suscripción"
+  },
+  "server": {
+    "error": {
+      "ORDER_NOT_FOUND": "Pedido no encontrado",
+      "FILE_REQUIRED": "Se requiere un archivo",
+      "FILE_NOT_UPLOADED": "Primero sube un archivo",
+      "FILE_UPLOAD_FAILED": "No se pudo subir el archivo. Por favor, inténtalo de nuevo.",
+      "INVALID_LANGUAGES": "Por favor, selecciona al menos un idioma de destino",
+      "PRICE_MISMATCH": "El precio ha cambiado. Por favor, actualiza e inténtalo de nuevo.",
+      "ZIP_NOT_READY": "Tu ZIP aún no está listo. Por favor, espera.",
+      "ORDER_RETRY_AFTER_DOWNLOAD": "No se puede reintentar el pedido después de la descarga",
+      "ORDER_ALREADY_PAID": "Este pedido ya fue pagado",
+      "ORDER_ALREADY_REFUNDED": "Este pedido ya fue reembolsado",
+      "NO_PAYMENT_RECORD": "El pedido no tiene registro de pago",
+      "INVALID_ORDER_STATUS": "El pedido no está en el estado requerido para esta acción",
+      "STRIPE_SESSION_NOT_FOUND": "No se encontró una sesión de pago pagada para este pedido",
+      "RECAPTCHA_REQUIRED": "Se requiere la verificación de reCAPTCHA",
+      "RECAPTCHA_FAILED": "La verificación de reCAPTCHA falló",
+      "TOKEN_NOT_AUTHORIZED": "No estás autorizado para acceder a este pedido",
+      "INVALID_TOKEN": "Token de sesión inválido o vencido",
+      "ADMIN_KEY_NOT_CONFIGURED": "El acceso de administrador no está configurado",
+      "INVALID_ADMIN_KEY": "Credenciales de administrador inválidas",
+      "MISSING_STRIPE_SIGNATURE": "Falta la firma de pago",
+      "MISSING_RAW_BODY": "Solicitud de pago inválida",
+      "WEBHOOK_PROCESSING_FAILED": "Falló el procesamiento del pago",
+      "UNKNOWN": "Ocurrió un error inesperado. Por favor, inténtalo de nuevo."
+    }
+  }
+}

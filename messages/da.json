@@ -1,0 +1,1912 @@
+{
+  "metadata": {
+    "title": "LocalePack - AI-lokalisering til Chrome-udvidelser",
+    "description": "Upload din kilde-messages.json, vælg sprog, betal én gang, og download en _locales ZIP klar til udgivelse. Bygget specifikt til Chrome-udvidelser."
+  },
+  "common": {
+    "cookieConsent": {
+      "links": {
+        "privacyPolicy": "Privatlivspolitik",
+        "cookiePolicy": "Cookiepolitik"
+      },
+      "consentModal": {
+        "title": "Vi bruger cookies",
+        "description": "Vi bruger cookies til at forbedre din browsingoplevelse og analysere trafikken på siden. Ved at klikke på \"Accepter alle\" giver du samtykke til vores brug af cookies.",
+        "acceptAllBtn": "Accepter alle",
+        "acceptNecessaryBtn": "Afvis alle",
+        "showPreferencesBtn": "Administrer præferencer"
+      },
+      "preferencesModal": {
+        "title": "Cookiepræferencer",
+        "acceptAllBtn": "Accepter alle",
+        "acceptNecessaryBtn": "Afvis alle",
+        "savePreferencesBtn": "Gem præferencer",
+        "closeIconLabel": "Luk",
+        "sections": {
+          "usage": {
+            "title": "Brug af cookies",
+            "description": "Vi bruger cookies for at sikre webstedets grundlæggende funktioner og for at forbedre din onlineoplevelse. Du kan til- eller fravælge hver kategori, når du vil."
+          },
+          "necessary": {
+            "title": "Strengt nødvendige cookies",
+            "description": "Disse cookies er nødvendige for, at vores websted fungerer korrekt. Uden disse cookies ville webstedet ikke fungere korrekt."
+          },
+          "analytics": {
+            "title": "Analyse-cookies",
+            "description": "Disse cookies hjælper os med at forstå, hvordan besøgende interagerer med vores website, ved at indsamle og rapportere oplysninger anonymt via Google Analytics."
+          }
+        }
+      }
+    },
+    "brandName": "LocalePack",
+    "tryItNow": "Prøv det nu",
+    "seeExample": "Se eksempel",
+    "continueToCheckout": "Fortsæt til betaling",
+    "tryLocalePack": "Prøv LocalePack",
+    "learnMore": "Læs mere",
+    "all": "Alle",
+    "clear": "Ryd",
+    "searchLanguages": "Søg efter sprog...",
+    "localesCount": "{count} locales",
+    "privacyLink": "Privatliv",
+    "termsLink": "Vilkår",
+    "supportLink": "Support",
+    "blogLink": "Vejledninger",
+    "devGuidesLink": "Udviklerguides",
+    "successCasesLink": "Succeshistorier",
+    "browserDropdown": "Browserudvidelse",
+    "chromeLink": "Chrome",
+    "firefoxLink": "Firefox",
+    "edgeLink": "Edge",
+    "operaLink": "Opera",
+    "safariLink": "Safari",
+    "nextjsLink": "Next.js",
+    "i18nextLink": "i18next",
+    "vueLink": "Vue.js",
+    "reactLink": "React",
+    "reactNativeLink": "React Native",
+    "frontEndDropdown": "Front-end",
+    "cwsListingLink": "CWS-liste",
+    "menuOpen": "Åbn menu",
+    "menuClose": "Luk menu",
+    "mainNavLabel": "Hovednavigation",
+    "mobileNavLabel": "Mobilnavigation",
+    "toggleTheme": "Skift tema",
+    "noLanguageFound": "Intet sprog fundet.",
+    "statusLink": "Status",
+    "copyright": "© {year} LocalePack. Alle rettigheder forbeholdes.",
+    "translatedWith": "Dette projekt blev oversat med",
+    "selectLanguage": "Vælg sprog",
+    "localeLabels": {
+      "en": "Engelsk"
+    }
+  },
+  "hero": {
+    "badge": "Specialbygget til Chrome-udvidelser",
+    "title": "AI-lokalisering til",
+    "titleHighlight": "Chrome-udvidelser",
+    "description": "Upload din kilde-messages.json, vælg målsprog, betal én gang, og download en _locales ZIP klar til udgivelse.",
+    "trustBullets": {
+      "placeholderSafe": "Pladsholder-sikre oversættelser",
+      "browserCompliant": "Kompatibel med {browserName} messages.json",
+      "transparentPricing": "Gennemsigtige priser"
+    },
+    "codePreview": {
+      "source": "Kildesprog (eksempel)",
+      "output": "Tysk (output)"
+    }
+  },
+  "howItWorks": {
+    "title": "Sådan fungerer det",
+    "description": "Tre enkle trin til at lokalisere din {extensionTermSingular}. Oversættelser kører efter betaling—vi sætter opgaver i kø og genererer ZIP'en på få minutter.",
+    "steps": {
+      "upload": {
+        "title": "Upload",
+        "description": "Slip din kilde-messages.json-fil. Vi parser den med det samme og validerer {extensionTermSingular}-formatet."
+      },
+      "selectLanguages": {
+        "title": "Vælg sprog og se prisen",
+        "description": "Vælg blandt 52 sprog. Se gennemsigtige priser baseret på din filstørrelse, før du betaler."
+      },
+      "downloadZip": {
+        "title": "Download ZIP",
+        "description": "Betal én gang via Stripe. Vi genererer alle _locales/'{'lang'}'/messages.json-filer og samler dem i en ZIP."
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Live prisdemo",
+    "title": "Gennemsigtig prisberegner",
+    "description": "Se præcis, hvad du betaler, før du uploader. Den endelige pris beregnes efter upload baseret på strenglængde og de valgte sprog.",
+    "uploadStep": {
+      "title": "1. Upload fil",
+      "dropzone": "Slip messages.json her",
+      "clickToBrowse": "eller klik for at gennemse",
+      "formatNote": "Kun Chrome-udvidelsesformat. Maks. 500 KB."
+    },
+    "languageStep": {
+      "title": "2. Vælg sprog",
+      "selectedCount": "{selected} af {total} sprog valgt"
+    },
+    "estimateStep": {
+      "title": "3. Dit estimat",
+      "languagesSelected": "Valgte sprog",
+      "finalPriceNote": "Endelig pris beregnes efter filupload på betalingssiden",
+      "oneTimePayment": "Engangsbetaling",
+      "noSubscription": "Intet abonnement"
+    }
+  },
+  "features": {
+    "title": "Bygget til udviklere",
+    "description": "Specialbygget til {extensionTermSingular}-lokaleformat. Ikke et generisk oversættelsesværktøj.",
+    "items": {
+      "chromeFormat": {
+        "title": "Kender {browserName}-formatet",
+        "description": "Bygget specifikt til {extensionTermSingular} messages.json-strukturen med understøttelse af message, description og placeholders."
+      },
+      "placeholderProtection": {
+        "title": "Beskyttelse af pladsholdere",
+        "description": "Bevarer $PLACEHOLDER$-syntaksen præcis som den er. Dine variabler forbliver intakte på tværs af alle sprog."
+      },
+      "descriptionContext": {
+        "title": "Kontekst fra beskrivelser",
+        "description": "Vi læser dine description-felter og bruger dem som konteksthint til mere præcise AI-oversættelser."
+      },
+      "zipExport": {
+        "title": "ZIP-eksport klar",
+        "description": "Download en ZIP med korrekt _locales/'{'lang'}'/messages.json-mappestruktur. Læg den ind i din udvidelse."
+      },
+      "parallelProcessing": {
+        "title": "Parallel behandling",
+        "description": "Alle sprog oversættes samtidig. De fleste jobs er færdige på under 5 minutter."
+      },
+      "oneTimePayment": {
+        "title": "Engangsbetaling",
+        "description": "Ingen abonnementer, ingen månedlige gebyrer. Betal én gang pr. job, download for evigt."
+      }
+    }
+  },
+  "comparison": {
+    "title": "Hvorfor ikke bare bruge generiske værktøjer?",
+    "description": "Generelle oversættelsesværktøjer forstår ikke {extensionTermSingular}-formatet.",
+    "columns": {
+      "localePack": "LocalePack",
+      "manualTranslation": "Manuel oversættelse",
+      "genericTms": "Generisk TMS"
+    },
+    "rows": {
+      "setupTime": "Opsætningstid",
+      "costTransparency": "Prisgennemsigtighed",
+      "formatSafety": "Sikkerhed for {browserName}-format",
+      "placeholderProtection": "Beskyttelse af pladsholdere",
+      "speed": "Hastighed (52 sprog)",
+      "bestFor": "Bedst til"
+    },
+    "values": {
+      "twoMinutes": "2 minutter",
+      "hoursPerLanguage": "Timer pr. sprog",
+      "thirtyMinutes": "30+ minutter",
+      "lessThanFiveMin": "< 5 min",
+      "weeks": "Uger",
+      "hours": "Timer",
+      "chromeExtensions": "Chrome-udvidelser",
+      "smallProjects": "Små projekter",
+      "enterpriseWebApps": "Enterprise-webapps"
+    }
+  },
+  "notFound": {
+    "title": "Siden blev ikke fundet",
+    "description": "Siden, du leder efter, kan være blevet fjernet, have fået ændret navn eller være midlertidigt utilgængelig.",
+    "backHome": "Tilbage til forsiden"
+  },
+  "successCasesSection": {
+    "title": "Succeshistorier",
+    "subtitle": "Rigtige projekter, der brugte LocalePack til at nå et globalt publikum på op til 52 sprog.",
+    "viewAll": "Se alle succeshistorier"
+  },
+  "testimonials": {
+    "title": "Betroet af udvidelsesudviklere",
+    "quotes": {
+      "quote1": {
+        "text": "Sparede mig for timevis af kedeligt arbejde. Uploadede min messages.json og fik perfekte oversættelser tilbage i præcis det format, jeg havde brug for.",
+        "author": "Sarah K.",
+        "role": "Indie-udvikler, AdBlock-udvidelse"
+      },
+      "quote2": {
+        "text": "Endelig et værktøj, der forstår Chrome-udvidelsesformatet. Ikke mere rettelse af ødelagte pladsholdere efter oversættelse.",
+        "author": "Marcus T.",
+        "role": "Vedligeholder af udvidelse"
+      },
+      "quote3": {
+        "text": "Gennemsigtig prissætning var det afgørende. Jeg vidste præcis, hvad jeg skulle betale, før jeg uploadede noget.",
+        "author": "Dev J.",
+        "role": "Open source-bidragsyder"
+      }
+    },
+    "stats": {
+      "localesSupported": "Understøttede sprog",
+      "placeholderSafe": "Pladsholdersikker output",
+      "readyToShip": "Klar til lancering"
+    }
+  },
+  "faq": {
+    "title": "Ofte stillede spørgsmål",
+    "description": "Alt, du behøver at vide om LocalePack.",
+    "items": {
+      "fileFormat": {
+        "question": "Hvilket filformat understøtter I?",
+        "answer": "Vi understøtter {extensionTermSingular} messages.json-formatet. Upload på et hvilket som helst kildesprog—vores AI registrerer det automatisk. Hver fil skal indeholde message-nøgler med 'message', valgfri 'description' og valgfri 'placeholders'-felter. Vi validerer formatet ved upload og afviser ugyldige filer."
+      },
+      "placeholders": {
+        "question": "Oversætter I pladsholdere som $PLACEHOLDER$?",
+        "answer": "Nej—vi bevarer dem præcis, som de er. Vores AI er trænet til at genkende Chrome-pladsholdersyntaks ($PLACEHOLDER$) og lade dem være urørte i alle oversættelser. Den omkringliggende tekst bliver oversat, mens pladsholdere forbliver intakte."
+      },
+      "pricing": {
+        "question": "Hvordan beregnes prisen?",
+        "answer": "Prisen er baseret på et minimumsgebyr på $9.99 plus en pris pr. sprog, der skalerer med din fils token-antal. Større filer = højere priser. Vi tilbyder også valgfri Prioriteret behandling (+$5) for at springe køen over og blive færdig inden for 1 time. Du ser den præcise pris efter upload af din fil."
+      },
+      "translationTime": {
+        "question": "Hvor lang tid tager oversættelsen?",
+        "answer": "De fleste opgaver bliver færdige på under 5 minutter. Vi behandler alle sprog parallelt med GPT-5. Prioriterede opgaver behandles foran køen og er typisk færdige på 1-2 minutter."
+      },
+      "fileStorage": {
+        "question": "Gemmer I mine filer?",
+        "answer": "Vi gemmer din kildefil og de genererede oversættelser i 7 dage, så du kan downloade dem igen. Efter 7 dage bliver alle filer slettet permanent. Vi deler aldrig dit indhold med tredjeparter ud over OpenAI's API (som er nødvendigt for oversættelse)."
+      },
+      "supportedLanguages": {
+        "question": "Hvilke sprog understøttes?",
+        "answer": "Vi understøtter 52 locales, der dækker alle større {storeName}-sprog: tysk, fransk, spansk, italiensk, portugisisk (Brasilien og Portugal), japansk, koreansk, kinesisk (forenklet og traditionelt), arabisk, hindi, russisk og mange flere. Hver locale bruger den korrekte locale-kode (f.eks. pt_BR, zh_CN)."
+      },
+      "otherBrowsers": {
+        "question": "Understøtter I andre browsere end {browserName}?",
+        "answer": "Ja! LocalePack understøtter lokalisering af udvidelser til alle større browsere. messages.json-formatet deles på tværs af browserudvidelsesplatforme."
+      }
+    },
+    "comingSoon": "Kommer snart"
+  },
+  "finalCta": {
+    "title": "Klar til at udgive din {extensionTermSingular} globalt?",
+    "description": "Betal én gang - Download ZIP - Udgiv globalt"
+  },
+  "exampleModal": {
+    "title": "Eksempeloutput",
+    "description": "Se, hvordan LocalePack omdanner din kilde-messages.json til en ZIP, der er klar til udgivelse.",
+    "input": "Indtastning",
+    "output": "Output",
+    "inputFile": "messages.json (kilde)",
+    "outputFile": "de/messages.json (tysk)",
+    "zipStructure": "ZIP-filstruktur",
+    "zipInstruction": "Udpak ZIP-indholdet direkte i roden af din udvidelse. Mappen _locales er klar til brug.",
+    "moreFolders": "... ({count} flere mapper)"
+  },
+  "checkout": {
+    "title": "Kasse",
+    "description": "Vælg, hvad du gerne vil have oversat",
+    "tabExtension": "Browserudvidelse",
+    "tabStoreListing": "Store-opslag",
+    "backToHome": "Tilbage til forsiden",
+    "orderType": {
+      "label": "Ordretype",
+      "browser": "Browserudvidelse",
+      "nextjs": "Next.js (next-intl)",
+      "i18next": "i18next / React Native",
+      "vue": "Vue (vue-i18n)"
+    },
+    "fileUpload": {
+      "dragAndDrop": "Træk og slip din messages.json her, eller klik for at gennemse",
+      "dragAndDropMultiple": "Træk og slip dine namespace-.json-filer her, eller klik for at gennemse",
+      "dragAndDropVue": "Træk og slip din locale-fil (.json eller .yaml) her, eller klik for at gennemse",
+      "dropHere": "Slip din fil her...",
+      "accepted": "Accepteret: .json-filer op til 50MB",
+      "acceptedMultiple": "Accepteret: flere .json namespace-filer (f.eks. common.json, auth.json)",
+      "acceptedVue": "Accepteret: .json- eller .yaml-locale-filer op til 50MB",
+      "uploading": "Uploader...",
+      "processing": "Behandler fil...",
+      "success": "{fileName} - {tokenCount} tokens fundet",
+      "clickToReupload": "Klik eller træk for at uploade en anden fil",
+      "clickToRetry": "Klik eller træk for at prøve igen",
+      "retry": "Prøv upload igen",
+      "errorInvalidJson": "Upload venligst en .json-fil",
+      "errorFileTooLarge": "Filstørrelsen skal være mindre end 50MB",
+      "errorInvalidFormat": "Ugyldigt JSON-format",
+      "errorUploadFailed": "Kunne ikke uploade filen. Prøv venligst igen.",
+      "errorValidationFailed": "Din fil har valideringsfejl:",
+      "restoring": "Gendanner din ordre...",
+      "restorationFailed": "Kunne ikke gendanne din tidligere ordre. Upload venligst din fil igen.",
+      "sessionError": "Kunne ikke oprette forbindelse til serveren. Prøv igen, eller opdater siden."
+    },
+    "sourceLanguage": {
+      "label": "Kildesprog",
+      "placeholder": "Vælg kildesprog",
+      "autoDetected": "(Automatisk registreret af AI)"
+    },
+    "extensionName": {
+      "label": "Udvidelsesnavn (valgfrit)",
+      "projectLabel": "Projektnavn (valgfrit)",
+      "placeholder": "Min udvidelse",
+      "projectPlaceholder": "Mit projektnavn",
+      "translateCheckbox": "Oversæt udvidelsesnavn",
+      "projectTranslateCheckbox": "Oversæt projektnavn"
+    },
+    "targetLanguages": {
+      "title": "Målsprog",
+      "selectedCount": "Valgt: {selected}/{total}",
+      "selectAll": "Vælg alle",
+      "deselectAll": "Fravælg alle",
+      "minRequired": "Vælg venligst mindst ét målsprog"
+    },
+    "priority": {
+      "label": "Prioriteret behandling +$5.00",
+      "description": "Dine oversættelser behandles hurtigere (inden for 1 time)"
+    },
+    "priceSummary": {
+      "title": "Prisoversigt",
+      "tokensDetected": "Registrerede tokens",
+      "languagesSelected": "Valgte sprog",
+      "pricePerLanguage": "Pris pr. sprog",
+      "priorityProcessing": "Prioriteret behandling",
+      "total": "I alt"
+    },
+    "payment": {
+      "emailLabel": "E-mail til ordrebekræftelse",
+      "emailPlaceholder": "you@example.com",
+      "emailHelp": "Vi sender dit downloadlink og ordreopdateringer til denne e-mail",
+      "emailError": "Indtast venligst en gyldig e-mailadresse",
+      "payButton": "Betal med Stripe",
+      "payButtonWithPrice": "Betal med Stripe - ${price}",
+      "uploadFirst": "Upload en fil for at fortsætte",
+      "redirecting": "Omdirigerer til Stripe...",
+      "errorPriceMismatch": "Prisen er ændret. Opdater venligst og prøv igen.",
+      "errorNoOrder": "Ingen ordre fundet. Upload venligst en fil først.",
+      "errorInvalidOrder": "Ugyldig ordre. Prøv venligst igen.",
+      "errorAlreadyPaid": "Denne ordre er allerede betalt.",
+      "errorCheckoutFailed": "Kunne ikke gennemføre betalingen. Prøv venligst igen.",
+      "retry": "Prøv betaling igen"
+    },
+    "detectedFormat": {
+      "label": "Registreret format",
+      "chrome": "Chrome-udvidelse",
+      "next-intl": "next-intl",
+      "react-i18next": "react-i18next",
+      "i18next": "i18next",
+      "simple-json": "Simpel JSON",
+      "vue-i18n": "Vue i18n"
+    },
+    "icuWarning": {
+      "title": "ICU-flertalsbeskeder registreret",
+      "description": "Gebyr på $5 for kompleksitet inkluderet — ICU-syntaks bevares i alle oversættelser."
+    },
+    "outputStructure": {
+      "title": "Outputstruktur",
+      "singleFile": "Én fil pr. locale",
+      "singleFileDesc": "{locale}.json — læg i mappen messages/",
+      "localeFolders": "Locale-mapper",
+      "localeFoldersDesc": "{locale}/messages.json"
+    },
+    "reuploadDialog": {
+      "title": "Erstat den nuværende fil?",
+      "description": "Du har allerede uploadet en fil. Upload af en ny fil vil erstatte den nuværende og nulstille din ordre.",
+      "cancel": "Annuller",
+      "replace": "Erstat fil"
+    },
+    "storeListing": {
+      "extensionNameLabel": "Udvidelsesnavn",
+      "extensionNamePlaceholder": "f.eks. Dark Mode for Chrome",
+      "extensionNameHelper": "Vises i Chrome Web Store og i browserens værktøjslinje",
+      "shortDescLabel": "Kort beskrivelse",
+      "shortDescPlaceholder": "f.eks. Slå Dark Mode til i Chrome-browseren med ét klik.",
+      "shortDescHelper": "Vises under udvidelsesnavnet i søgeresultater",
+      "storeDescLabel": "Butiksbeskrivelse",
+      "storeDescPlaceholder": "Fuld beskrivelse af din udvidelse, som den vises på Chrome Web Store-listingssiden...",
+      "storeDescHelper": "Den fulde listningsbeskrivelse, der er synlig på din udvidelses butiksside",
+      "estimatingPrice": "Beregner pris...",
+      "downloadScriptText": "Download automatiseringsscriptet her.",
+      "readHowToUsePrefix": "Læs, hvordan du bruger det",
+      "readHowToUseLinkText": "nedenfor"
+    }
+  },
+  "checkoutSuccess": {
+    "title": "Betaling gennemført",
+    "heading": "Betaling gennemført!",
+    "description": "Din betaling blev behandlet korrekt. Vi viderestiller dig til din ordre...",
+    "redirectingTo": "Viderestiller til ordresiden...",
+    "manualRedirect": "Hvis du ikke bliver viderestillet automatisk, så klik her"
+  },
+  "checkoutCancel": {
+    "title": "Betaling annulleret",
+    "heading": "Betaling annulleret",
+    "description": "Din betaling blev annulleret. Der blev ikke trukket noget på din konto.",
+    "returnToCheckout": "Tilbage til checkout",
+    "settingsPreserved": "Din fil og dine sprogvalg er blevet bevaret."
+  },
+  "order": {
+    "title": "Ordrestatus",
+    "description": "Følg din oversættelsesprogression og download din localepack",
+    "backToHome": "Tilbage til forsiden",
+    "status": {
+      "loading": "Indlæser ordrestatus...",
+      "inProgress": {
+        "title": "Oversættelse i gang",
+        "subtitle": "Vi oversætter din udvidelse til flere sprog"
+      },
+      "preparingZip": {
+        "title": "Forbereder din ZIP...",
+        "subtitle": "Næsten der! Pakker dine oversættelser"
+      },
+      "complete": {
+        "title": "Oversættelse fuldført!",
+        "subtitle": "Din localepack er klar til download"
+      },
+      "failed": {
+        "title": "Oversættelsen mislykkedes",
+        "subtitle": "Noget gik galt med din ordre",
+        "message": "Noget gik galt med din oversættelsesordre. Du kan prøve oversættelsen igen nedenfor.",
+        "retry": "Prøv oversættelsen igen",
+        "retrying": "Prøver igen...",
+        "retryError": "Kunne ikke prøve igen. Prøv venligst igen senere."
+      },
+      "canceled": {
+        "title": "Ordren er annulleret",
+        "subtitle": "Denne ordre er blevet annulleret",
+        "message": "Denne oversættelsesordre er blevet annulleret. Hvis du mener, at dette er en fejl, bedes du kontakte support."
+      }
+    },
+    "progress": {
+      "count": "{completed} af {total} sprog fuldført"
+    },
+    "languages": {
+      "title": "Sprogstatus"
+    },
+    "download": {
+      "preparing": "Forbereder din ZIP...",
+      "button": "Download localepack.zip",
+      "downloading": "Downloader...",
+      "error": "Download mislykkedes. Prøv venligst igen.",
+      "zipContains": {
+        "title": "Din ZIP indeholder:",
+        "files": "• {count} sprogfiler i _locales/-struktur",
+        "ready": "• Klar til indsendelse til Chrome Web Store"
+      }
+    },
+    "info": {
+      "canClose": {
+        "title": "Du kan lukke denne side og vende tilbage senere",
+        "description": "Vi sender dig også en e-mail, når dine oversættelser er klar."
+      }
+    },
+    "orderUrl": {
+      "label": "Din ordre-URL:"
+    },
+    "error": {
+      "title": "Forbindelsesfejl",
+      "retry": "Prøv igen"
+    }
+  },
+  "nextjs": {
+    "hero": {
+      "badge": "Skræddersyet til Next.js i18n",
+      "title": "AI-lokalisering til",
+      "titleHighlight": "Next.js-apps",
+      "description": "Upload din JSON-oversættelsesfil, vælg målsprog, betal én gang, og download klar-til-brug locale-filer.",
+      "trustBullets": {
+        "icuSafe": "ICU- og placeholder-sikker",
+        "formats": "next-intl / react-i18next",
+        "pricing": "Gennemsigtige priser"
+      },
+      "codePreview": {
+        "source": "Kilde (engelsk)",
+        "output": "Tysk (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Sådan fungerer det",
+      "description": "Tre enkle trin til at lokalisere din Next.js-app. Oversættelser kører efter betaling—vi sætter jobs i kø og genererer filerne på få minutter.",
+      "steps": {
+        "upload": {
+          "title": "Upload",
+          "description": "Slip din JSON-oversættelsesfil (next-intl, react-i18next eller simpel JSON). Vi registrerer formatet automatisk."
+        },
+        "selectLanguages": {
+          "title": "Vælg sprog og se prisen",
+          "description": "Vælg blandt 52 sprog. Se gennemsigtige priser baseret på din filstørrelse og kompleksitet, før du betaler."
+        },
+        "downloadTranslations": {
+          "title": "Download oversættelser",
+          "description": "Betal én gang via Stripe. Vi genererer locale-filer og bevarer din indlejrede struktur, ICU-beskeder og pladsholdere."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Live prisdemo",
+      "title": "Gennemsigtig prisberegner",
+      "description": "Se præcis, hvad du skal betale, før du uploader. Den endelige pris beregnes efter upload baseret på filens kompleksitet og de valgte sprog.",
+      "uploadStep": {
+        "title": "1. Upload fil",
+        "dropzone": "Slip JSON-fil her",
+        "clickToBrowse": "eller klik for at gennemse",
+        "formatNote": "next-intl, react-i18next eller flad JSON. Maks. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Vælg sprog",
+        "selectedCount": "{selected} af {total} sprog valgt"
+      },
+      "estimateStep": {
+        "title": "3. Dit estimat",
+        "languagesSelected": "Valgte sprog",
+        "finalPriceNote": "Endelig pris beregnes efter filupload på betalingssiden",
+        "oneTimePayment": "Engangsbetaling",
+        "noSubscription": "Intet abonnement"
+      }
+    },
+    "features": {
+      "title": "Bygget til Next.js-udviklere",
+      "description": "Specialbygget til Next.js i18n-oversættelsesfiler. Ikke et generisk oversættelsesværktøj.",
+      "items": {
+        "multiFormat": {
+          "title": "Understøttelse af flere formater",
+          "description": "Understøtter next-intl, react-i18next, i18next og simpel flad JSON. Vi registrerer automatisk dit format ved upload."
+        },
+        "icuSafety": {
+          "title": "ICU-sikkerhed for beskeder",
+          "description": "Bevarer ICU plural/select-syntaks som '{count, plural, one {# item} other {# items}}' på tværs af alle oversættelser."
+        },
+        "nestedJson": {
+          "title": "Kendskab til indlejret JSON",
+          "description": "Håndterer dybt indlejrede JSON-strukturer. Dit namespace-hierarki bevares præcist i outputfilerne."
+        },
+        "readyOutput": {
+          "title": "Klar-til-brug-output",
+          "description": "Download oversatte JSON-filer pr. locale. Læg dem i din messages/ eller locales/-mappe, og udgiv."
+        },
+        "parallel": {
+          "title": "Parallel behandling",
+          "description": "Alle sprog oversættes samtidig. De fleste jobs er færdige på under 5 minutter."
+        },
+        "oneTimePayment": {
+          "title": "Engangsbetaling",
+          "description": "Ingen abonnementer, ingen månedlige gebyrer. Betal én gang pr. job, download for evigt."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Sådan fungerer Next.js i18n",
+      "description": "Next.js-apps, der bruger next-intl eller react-i18next, gemmer oversættelser i JSON-filer pr. locale. LocalePack genererer dem alle fra din kildefil.",
+      "folderTitle": "mappestruktur for messages/",
+      "usageTitle": "brug af next-intl",
+      "infoCards": {
+        "runtime": "Runtime-API",
+        "config": "Konfigurationsfil",
+        "placeholders": "Pladsholdere",
+        "plurals": "Flertalsformer"
+      }
+    },
+    "comparison": {
+      "title": "Hvorfor ikke bare bruge generiske værktøjer?",
+      "description": "Generelle oversættelsesværktøjer forstår ikke Next.js’ i18n-format, ICU-beskeder eller indlejrede JSON-strukturer.",
+      "rows": {
+        "setupTime": "Opsætningstid",
+        "costTransparency": "Prisgennemsigtighed",
+        "nestedJson": "Understøttelse af indlejret JSON",
+        "icuSafety": "ICU-sikkerhed for beskeder",
+        "speed": "Hastighed (52 sprog)",
+        "bestFor": "Bedst til"
+      },
+      "values": {
+        "twoMinutes": "2 minutter",
+        "hoursPerLanguage": "Timer pr. sprog",
+        "thirtyMinutes": "30+ minutter",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Uger",
+        "hours": "Timer",
+        "nextjsApps": "Next.js-apps",
+        "smallProjects": "Små projekter",
+        "enterpriseCms": "Enterprise-CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Betroet af Next.js-udviklere",
+      "quotes": {
+        "quote1": {
+          "text": "Sparede mig dagevis af arbejde. Uploadede min next-intl-JSON og fik perfekt strukturerede oversættelser tilbage med ICU-flertalsformer intakte.",
+          "author": "Alex R.",
+          "role": "Full-stack-udvikler, SaaS-app"
+        },
+        "quote2": {
+          "text": "Endelig et værktøj, der forstår indlejret JSON og ikke ødelægger mine ICU-beskeder. Outputtet kan lægges direkte i min messages/-mappe.",
+          "author": "Lisa M.",
+          "role": "Next.js-udvikler"
+        },
+        "quote3": {
+          "text": "Gennemsigtig prissætning var det afgørende. Jeg vidste præcis, hvad jeg skulle betale, før jeg uploadede noget.",
+          "author": "Dev J.",
+          "role": "Open source-bidragsyder"
+        }
+      },
+      "stats": {
+        "localesSupported": "Understøttede sprog",
+        "icuSafe": "ICU-sikkert output",
+        "readyToShip": "Klar til lancering"
+      }
+    },
+    "faq": {
+      "title": "Ofte stillede spørgsmål",
+      "description": "Alt, du behøver at vide om LocalePack til Next.js.",
+      "browserLinksTitle": "Fås også til browserudvidelser:",
+      "items": {
+        "formats": {
+          "question": "Hvilke i18n-formater understøtter I?",
+          "answer": "Vi understøtter next-intl, react-i18next, i18next og simple flade JSON-nøgle-værdi-filer. Upload på et hvilket som helst kildesprog—vores AI registrerer format og kildesprog automatisk. Vi validerer filstrukturen ved upload og afviser ugyldige filer."
+        },
+        "icuPlurals": {
+          "question": "Håndterer I ICU plural- og select-beskeder?",
+          "answer": "Ja—vi understøtter ICU message format fuldt ud. Pluralregler som '{count, plural, one {# item} other {# items}}' oversættes korrekt, mens ICU-syntaksen bevares. Vi validerer strukturen efter oversættelsen for at sikre, at intet går i stykker."
+        },
+        "nestedJson": {
+          "question": "Hvad med indlejrede JSON-strukturer?",
+          "answer": "Vi håndterer dybt indlejrede JSON-objekter i enhver dybde. Dit namespace-hierarki bevares præcist i outputtet. Nøgler oversættes aldrig—kun strengværdier i bladnoder."
+        },
+        "placeholders": {
+          "question": "Bevarer I pladsholdere som '{name}' og '{{variable}}'?",
+          "answer": "Helt sikkert. Vi registrerer dit format''s pladsholder-syntaks ('{name}' for next-intl, '{{name}}' for react-i18next) og bevarer dem præcist, som de er, i alle oversættelser."
+        },
+        "pricing": {
+          "question": "Hvordan beregnes prisen?",
+          "answer": "Prisen er baseret på et minimumsgebyr på $9.99 plus en pris pr. sprog, der skalerer med din fils token-antal. Større eller mere komplekse filer (ICU-beskeder, dyb indlejring) kan koste en smule mere. Du ser den præcise pris efter upload af din fil."
+        },
+        "translationTime": {
+          "question": "Hvor lang tid tager oversættelsen?",
+          "answer": "De fleste opgaver bliver færdige på under 5 minutter. Vi behandler alle sprog parallelt med GPT-5. Prioriterede opgaver behandles foran køen og er typisk færdige på 1-2 minutter."
+        },
+        "outputFormat": {
+          "question": "Hvad er output-formatet?",
+          "answer": "Du får én JSON-fil pr. locale (f.eks. de.json, fr.json, ja.json) med præcis den samme indlejrede struktur som din kildefil. Læg dem i din messages/ eller locales/-mappe, og så er de klar til brug."
+        },
+        "browserExtensions": {
+          "question": "Understøtter I også browserudvidelser?",
+          "answer": "Ja! LocalePack understøtter også Chrome-, Firefox-, Edge-, Opera- og Safari-udvidelsers messages.json-format med fuld placeholder-beskyttelse og _locales/-ZIP-output."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Klar til at lancere din Next.js-app globalt?",
+      "description": "Betal én gang • Download locale-filer • Lancér globalt"
+    },
+    "exampleModal": {
+      "title": "Eksempeloutput",
+      "description": "Se, hvordan LocalePack omdanner din Next.js i18n-JSON til locale-filer, der er klar til brug.",
+      "inputLabel": "Indtastning",
+      "outputLabel": "Output",
+      "inputFile": "messages/en.json",
+      "outputFile": "messages/de.json",
+      "outputStructure": "Outputfilstruktur",
+      "outputNote": "Læg JSON-filerne i din messages/-mappe. Hver fil bevarer din præcise indlejrede struktur."
+    }
+  },
+  "i18next": {
+    "hero": {
+      "badge": "Skræddersyet til i18next",
+      "title": "AI-lokalisering til",
+      "titleHighlight": "i18next-apps",
+      "description": "Upload dine namespace-JSON-filer, vælg målsprog, betal én gang, og download en locales-ZIP, der er klar til brug.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & plural-sikker",
+        "formats": "Flere namespaces",
+        "pricing": "Gennemsigtige priser"
+      },
+      "codePreview": {
+        "source": "Kilde (engelsk)",
+        "output": "Tysk (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Sådan fungerer det",
+      "description": "Tre enkle trin til at lokalisere dit i18next-projekt. Oversættelser kører efter betaling—vi sætter jobs i kø og genererer namespace-filer på få minutter.",
+      "steps": {
+        "upload": {
+          "title": "Upload namespace-filer",
+          "description": "Slip dine JSON-namespaces (f.eks. locales/en/common.json). Vi registrerer i18next-struktur og pluralnøgler automatisk."
+        },
+        "selectLanguages": {
+          "title": "Vælg sprog",
+          "description": "Vælg blandt 52 sprog. Se gennemsigtige priser baseret på din filstørrelse og kompleksitet, før du betaler."
+        },
+        "downloadTranslations": {
+          "title": "Download",
+          "description": "Betal én gang via Stripe. Vi returnerer en ZIP, der spejler locales/'{lang}'/ med dobbelt-krøllede pladsholdere og _one/_other-nøgler bevaret."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Live prisdemo",
+      "title": "Gennemsigtig prisberegner",
+      "description": "Se præcis, hvad du skal betale, før du uploader. Den endelige pris beregnes efter upload baseret på filens kompleksitet og de valgte sprog.",
+      "uploadStep": {
+        "title": "1. Upload fil",
+        "dropzone": "Slip JSON-fil her",
+        "clickToBrowse": "eller klik for at gennemse",
+        "formatNote": "i18next namespace-JSON (locales/**). Maks. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Vælg sprog",
+        "selectedCount": "{selected} af {total} sprog valgt"
+      },
+      "estimateStep": {
+        "title": "3. Dit estimat",
+        "languagesSelected": "Valgte sprog",
+        "finalPriceNote": "Endelig pris beregnes efter filupload på betalingssiden",
+        "oneTimePayment": "Engangsbetaling",
+        "noSubscription": "Intet abonnement"
+      }
+    },
+    "features": {
+      "title": "Bygget til i18next-udviklere",
+      "description": "Specialbygget til i18next JSON-namespaces, dobbelt-krøllede pladsholdere og pluralnøgler—ikke et generisk oversættelsesværktøj.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Namespace-understøttelse",
+          "description": "Holder common.json, auth.json og indlejrede namespaces på linje på tværs af alle mållokaler i din ZIP."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}'-sikkerhed",
+          "description": "Bevarer i18next-interpolationstokens som '{{name}}' og '{{count}}' præcist—ingen ødelagte strenge efter oversættelse."
+        },
+        "pluralKeys": {
+          "title": "Håndtering af pluralnøgler (_one/_other)",
+          "description": "Håndterer i18next-lignende pluralopdelinger som key_one og key_other, så grammatikken forbliver korrekt pr. sprog."
+        },
+        "readyOutput": {
+          "title": "Klar output (namespace-ZIP)",
+          "description": "Download et locales/-træ, der er klar til i18next.init() eller react-i18next—samme stier, oversatte værdier."
+        },
+        "parallel": {
+          "title": "Parallel oversættelse",
+          "description": "Alle sprog oversættes samtidig. De fleste jobs er færdige på under 5 minutter."
+        },
+        "oneTimePayment": {
+          "title": "Engangsbetaling",
+          "description": "Ingen abonnementer, ingen månedlige gebyrer. Betal én gang pr. job, download for evigt."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Sådan hænger i18next JSON sammen",
+      "description": "i18next-projekter opdeler ofte strenge efter namespace under locales/'{lang}'/. LocalePack genererer den samme struktur for hvert sprog, du vælger.",
+      "folderTitle": "locales/-mappestruktur",
+      "usageTitle": "Brug af i18next.t()",
+      "infoCards": {
+        "runtime": "Runtime-API",
+        "config": "Konfigurationsfil",
+        "placeholders": "Pladsholdere",
+        "plurals": "Flertalsformer"
+      }
+    },
+    "comparison": {
+      "title": "Hvorfor ikke bare bruge generiske værktøjer?",
+      "description": "Generelle oversættelsesværktøjer ødelægger ofte i18next-namespaces, dobbelt-krøllede pladsholdere og _one/_other-flertalskonventioner.",
+      "rows": {
+        "setupTime": "Opsætningstid",
+        "costTransparency": "Prisgennemsigtighed",
+        "nestedJson": "Understøttelse af namespace-JSON",
+        "icuSafety": "'{{placeholder}}' & flertals-sikkerhed",
+        "speed": "Hastighed (52 sprog)",
+        "bestFor": "Bedst til"
+      },
+      "values": {
+        "twoMinutes": "2 minutter",
+        "hoursPerLanguage": "Timer pr. sprog",
+        "thirtyMinutes": "30+ minutter",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Uger",
+        "hours": "Timer",
+        "i18nextApps": "i18next- og React-apps",
+        "smallProjects": "Små projekter",
+        "enterpriseCms": "Enterprise-CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Betroet af i18next-udviklere",
+      "quotes": {
+        "quote1": {
+          "text": "Vores locales/en-mappe blev til 12 sprog på en enkelt eftermiddag. '{{variables}}' og plural-nøgler kom tilbage intakte.",
+          "author": "Alex R.",
+          "role": "Full-stack-udvikler, SaaS-app"
+        },
+        "quote2": {
+          "text": "Endelig en pipeline, der respekterer namespaces. ZIP-filen ryger direkte ind i vores repo—ingen manuel sammenfletning.",
+          "author": "Lisa M.",
+          "role": "Frontend-ingeniør"
+        },
+        "quote3": {
+          "text": "Gennemsigtig prissætning overbeviste mig. Jeg så estimatet, før jeg uploadede en eneste common.json.",
+          "author": "Dev J.",
+          "role": "Open source-bidragsyder"
+        }
+      },
+      "stats": {
+        "localesSupported": "Understøttede sprog",
+        "placeholderPluralSafe": "Mustache-stil & plural-sikker",
+        "namespaceZip": "Namespace-ZIP"
+      }
+    },
+    "faq": {
+      "title": "Ofte stillede spørgsmål",
+      "description": "Alt, du behøver at vide om LocalePack til i18next.",
+      "browserLinksTitle": "Fås også til browserudvidelser:",
+      "items": {
+        "namespaces": {
+          "question": "Hvordan håndterer I i18next-namespaces?",
+          "answer": "Upload JSON, der matcher dit locales/'{lang}'/-layout—én fil pr. namespace (f.eks. common.json, auth.json) eller en samlet eksport. Vi bevarer filnavne og mappestruktur i output-ZIP'en, så i18next kan indlæse dem på samme måde som i dag."
+        },
+        "plurals": {
+          "question": "Understøtter I i18next plural-nøgler (_one / _other)?",
+          "answer": "Ja. Vi oversætter key_one, key_other og relaterede suffikser som parrede enheder, så grammatikken forbliver gyldig. Komplekse pluralregler pr. sprog håndteres i modelpasset, og vi validerer, at suffiks-sæt stadig stemmer overens efter oversættelse."
+        },
+        "placeholders": {
+          "question": "Bevares placeholders med dobbelt klammeparentes?",
+          "answer": "Helt sikkert. Interpolationstokens som '{{name}}', '{{count}}' og HTML-lignende wrappers, som du indlejrer i strenge, bevares byte-for-byte dér, hvor de skal optræde i den oversatte tekst."
+        },
+        "pricing": {
+          "question": "Hvordan beregnes prisen?",
+          "answer": "Prisen er baseret på et minimumsgebyr på $9.99 plus en pris pr. sprog, der skalerer med din fils token-antal. Større eller mere komplekse filer (mange namespaces, lange strenge) kan koste en smule mere. Du ser den præcise pris efter upload af din fil."
+        },
+        "translationTime": {
+          "question": "Hvor lang tid tager oversættelsen?",
+          "answer": "De fleste opgaver bliver færdige på under 5 minutter. Vi behandler alle sprog parallelt med GPT-5. Prioriterede opgaver behandles foran køen og er typisk færdige på 1-2 minutter."
+        },
+        "outputFormat": {
+          "question": "Hvad er output-formatet?",
+          "answer": "Du får en ZIP med locales/'{lang}'/**, der spejler dine namespaces—for eksempel locales/de/common.json ved siden af locales/en/common.json. Læg mappen i dit projekt eller i dit CI-artefaktlager."
+        },
+        "reactI18next": {
+          "question": "Virker det med react-i18next?",
+          "answer": "Ja. react-i18next bruger de samme JSON-ressourcer. Så længe dine kildefiler følger de namespaces, du sender til useTranslation('ns'), forbliver vores output kompatibelt med I18nextProvider og backend-plugins."
+        },
+        "browserExtensions": {
+          "question": "Understøtter I også browserudvidelser?",
+          "answer": "Ja! LocalePack understøtter også Chrome-, Firefox-, Edge-, Opera- og Safari-udvidelsers messages.json-format med fuld placeholder-beskyttelse og _locales/-ZIP-output."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Klar til at lancere din i18next-app globalt?",
+      "description": "Betal én gang • Download namespace-ZIP • Lancér globalt"
+    },
+    "exampleModal": {
+      "title": "Eksempeloutput",
+      "description": "Se, hvordan LocalePack omdanner i18next namespace-JSON til klar-til-brug locale-filer.",
+      "inputLabel": "Indtastning",
+      "outputLabel": "Output",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Outputfilstruktur",
+      "outputNote": "Udpak i roden af dit projekt. Hver locales/'{lang}'/-sti matcher dit upload-layout."
+    }
+  },
+  "reactI18next": {
+    "hero": {
+      "badge": "Bygget specifikt til react-i18next",
+      "title": "AI-lokalisering til",
+      "titleHighlight": "react-i18next-apps",
+      "description": "Upload dine namespace-JSON-filer, vælg målsprog, betal én gang, og download locale-filer klar til useTranslation().",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & plural-sikker",
+        "formats": "Kompatibel med useTranslation()",
+        "pricing": "Gennemsigtige priser"
+      },
+      "codePreview": {
+        "source": "Kilde (engelsk)",
+        "output": "Tysk (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Sådan fungerer det",
+      "description": "Tre enkle trin til at lokalisere dit react-i18next-projekt. Upload namespace-JSON, betal én gang, og download filer klar til I18nextProvider.",
+      "steps": {
+        "upload": {
+          "title": "Upload namespace-JSON",
+          "description": "Smid dine locales/ namespace-filer (f.eks. locales/en/common.json). Vi registrerer '{{placeholders}}' og _one/_other plural-nøgler automatisk."
+        },
+        "selectLanguages": {
+          "title": "Vælg sprog",
+          "description": "Vælg blandt 52 sprog. Se gennemsigtige priser baseret på din filstørrelse og kompleksitet, før du betaler."
+        },
+        "downloadTranslations": {
+          "title": "Download",
+          "description": "Betal én gang via Stripe. Få en locales/ ZIP klar til at sende til I18nextProvider—samme namespace-struktur, oversatte værdier."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Live prisdemo",
+      "title": "Gennemsigtig prisberegner",
+      "description": "Se præcis, hvad du skal betale, før du uploader. Den endelige pris beregnes efter upload baseret på filens kompleksitet og de valgte sprog.",
+      "uploadStep": {
+        "title": "1. Upload fil",
+        "dropzone": "Slip JSON-fil her",
+        "clickToBrowse": "eller klik for at gennemse",
+        "formatNote": "react-i18next namespace-JSON (locales/**). Maks. 500 KB."
+      },
+      "languageStep": {
+        "title": "2. Vælg sprog",
+        "selectedCount": "{selected} af {total} sprog valgt"
+      },
+      "estimateStep": {
+        "title": "3. Dit estimat",
+        "languagesSelected": "Valgte sprog",
+        "finalPriceNote": "Endelig pris beregnes efter filupload på betalingssiden",
+        "oneTimePayment": "Engangsbetaling",
+        "noSubscription": "Intet abonnement"
+      }
+    },
+    "features": {
+      "title": "Bygget til react-i18next-udviklere",
+      "description": "Specialbygget til useTranslation(), I18nextProvider og namespace-JSON—ikke et generisk oversættelsesværktøj.",
+      "items": {
+        "namespaceSupport": {
+          "title": "useTranslation() namespace-understøttelse",
+          "description": "Holder common.json, auth.json og alle namespaces synkroniseret på tværs af alle locales, så useTranslation('ns') virker uden ændringer."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}'-sikkerhed",
+          "description": "Bevarer interpolation-tokens som '{{name}}' og '{{count}}' byte-for-byte—ingen ødelagte strenge i dine React-komponenter."
+        },
+        "pluralKeys": {
+          "title": "Håndtering af pluralnøgler (_one/_other)",
+          "description": "Håndterer react-i18next flertalsopdelinger som key_one og key_other, så grammatikken forbliver korrekt på tværs af alle målsprog."
+        },
+        "readyOutput": {
+          "title": "Klar til I18nextProvider",
+          "description": "Download en locales/ ZIP med samme mappestruktur—læg den i dit repo, og send den direkte til I18nextProvider."
+        },
+        "parallel": {
+          "title": "Parallel oversættelse",
+          "description": "Alle sprog oversættes samtidig. De fleste jobs er færdige på under 5 minutter."
+        },
+        "oneTimePayment": {
+          "title": "Engangsbetaling",
+          "description": "Ingen abonnementer, ingen månedlige gebyrer. Betal én gang pr. job, download for evigt."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Sådan hænger react-i18next JSON sammen",
+      "description": "react-i18next indlæser locale-filer via I18nextProvider. LocalePack genererer alle namespace-filer i den samme struktur, som din app allerede forventer.",
+      "folderTitle": "locales/-mappestruktur",
+      "usageTitle": "Brug af useTranslation() hook",
+      "infoCards": {
+        "runtime": "Hook-API",
+        "config": "I18nextProvider",
+        "placeholders": "Pladsholdere",
+        "plurals": "Flertalsformer"
+      }
+    },
+    "comparison": {
+      "title": "Hvorfor ikke bare bruge generiske værktøjer?",
+      "description": "Generiske oversættelsesværktøjer ødelægger useTranslation() namespace-JSON, dobbelt-klamme-pladsholdere og _one/_other flertalskonventioner.",
+      "rows": {
+        "setupTime": "Opsætningstid",
+        "costTransparency": "Prisgennemsigtighed",
+        "nestedJson": "Understøttelse af namespace-JSON",
+        "icuSafety": "'{{placeholder}}' & flertals-sikkerhed",
+        "speed": "Hastighed (52 sprog)",
+        "bestFor": "Bedst til"
+      },
+      "values": {
+        "twoMinutes": "2 minutter",
+        "hoursPerLanguage": "Timer pr. sprog",
+        "thirtyMinutes": "30+ minutter",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Uger",
+        "hours": "Timer",
+        "i18nextApps": "react-i18next-apps",
+        "smallProjects": "Små projekter",
+        "enterpriseCms": "Enterprise-CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Betroet af react-i18next-udviklere",
+      "quotes": {
+        "quote1": {
+          "text": "Vores React-app gik fra kun engelsk til 12 sprog på en eftermiddag. useTranslation()-namespaces kom med intakte.",
+          "author": "Sam K.",
+          "role": "React-udvikler, SaaS-startup"
+        },
+        "quote2": {
+          "text": "I18nextProvider virkede bare efter at have lagt ZIP-filen ind. Ingen manuel sammenfletning, ingen ødelagte '{{variables}}'.",
+          "author": "Priya M.",
+          "role": "Frontend-ingeniør"
+        },
+        "quote3": {
+          "text": "Så prisestimatet, før jeg uploadede en eneste fil. Præcis det, jeg havde brug for til en engangs-lokaliseringsopgave.",
+          "author": "Chris D.",
+          "role": "Freelance React-udvikler"
+        }
+      },
+      "stats": {
+        "localesSupported": "Understøttede sprog",
+        "placeholderPluralSafe": "'{{placeholder}}' & plural-sikker",
+        "namespaceZip": "Namespace-ZIP"
+      }
+    },
+    "faq": {
+      "title": "Ofte stillede spørgsmål",
+      "description": "Alt, du behøver at vide om LocalePack til react-i18next.",
+      "browserLinksTitle": "Fås også til browserudvidelser:",
+      "items": {
+        "namespaces": {
+          "question": "Hvordan håndterer I react-i18next-namespaces?",
+          "answer": "Upload JSON, der matcher dit locales/'{lang}'/-layout—én fil pr. namespace (f.eks. common.json, auth.json). Vi bevarer filnavne og mappestruktur i output-ZIP'en, så useTranslation('common') og useTranslation('auth') virker uden ændringer."
+        },
+        "plurals": {
+          "question": "Understøtter I react-i18next plural-nøgler (_one / _other)?",
+          "answer": "Ja. Vi oversætter key_one, key_other og relaterede suffikser som parrede enheder, så grammatikken forbliver gyldig pr. sprog. Suffiks-sættene valideres efter oversættelse."
+        },
+        "placeholders": {
+          "question": "Bevares double-brace '{{placeholders}}'?",
+          "answer": "Helt sikkert. Interpolations-tokens som '{{name}}', '{{count}}' og eventuelle wrappers, du indlejrer, bevares byte-for-byte i det oversatte output—ingen ødelagt JSX efter oversættelse."
+        },
+        "pricing": {
+          "question": "Hvordan beregnes prisen?",
+          "answer": "Prisen er baseret på et minimumsgebyr på $9.99 plus en pris pr. sprog, der skalerer med din fils token-antal. Du ser den præcise pris efter upload af din fil."
+        },
+        "translationTime": {
+          "question": "Hvor lang tid tager oversættelsen?",
+          "answer": "De fleste opgaver bliver færdige på under 5 minutter. Vi behandler alle sprog parallelt med GPT-5. Prioriterede opgaver er typisk færdige på 1-2 minutter."
+        },
+        "outputFormat": {
+          "question": "Hvad er output-formatet?",
+          "answer": "Du får en ZIP med locales/'{lang}'/**, der spejler dine namespaces—for eksempel locales/de/common.json ved siden af locales/en/common.json. Læg den i roden af dit projekt, og giv den til I18nextProvider."
+        },
+        "reactI18next": {
+          "question": "Virker det her med useTranslation-hooken?",
+          "answer": "Ja. Output-ZIP'en bevarer den præcise namespace-struktur, som dine useTranslation()-kald forventer. Opdatér blot din i18next resources-konfiguration til at inkludere de nye locale-mapper."
+        },
+        "browserExtensions": {
+          "question": "Understøtter I også browserudvidelser?",
+          "answer": "Ja! LocalePack understøtter også Chrome-, Firefox-, Edge-, Opera- og Safari-udvidelsers messages.json-format med fuld placeholder-beskyttelse og _locales/-ZIP-output."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Klar til at lancere din react-i18next-app globalt?",
+      "description": "Betal én gang • Download namespace-ZIP • Lancér globalt"
+    },
+    "exampleModal": {
+      "title": "Eksempeloutput",
+      "description": "Se, hvordan LocalePack omdanner react-i18next namespace-JSON til klar-til-brug locale-filer.",
+      "inputLabel": "Indtastning",
+      "outputLabel": "Output",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Outputfilstruktur",
+      "outputNote": "Udpak i roden af dit projekt. Hver locales/'{lang}'/-sti matcher dit upload-layout—klar til I18nextProvider."
+    }
+  },
+  "reactNative": {
+    "hero": {
+      "badge": "Specialbygget til React Native i18next",
+      "title": "AI-lokalisering til",
+      "titleHighlight": "React Native-apps",
+      "description": "Upload dine i18next locale-JSON-filer, vælg målsprog, betal én gang, og download mobilklare oversættelser til din React Native-app.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & plural-sikker",
+        "formats": "Mobilklar locale-pakke",
+        "pricing": "Gennemsigtige priser"
+      },
+      "codePreview": {
+        "source": "Kilde (engelsk)",
+        "output": "Spansk (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Sådan fungerer det",
+      "description": "Tre enkle trin til at lokalisere din React Native-app. Upload i18next locale-JSON, betal én gang, og download oversættelser, der er klar til react-native-localize.",
+      "steps": {
+        "upload": {
+          "title": "Upload locale-JSON",
+          "description": "Træk dine i18next locale-filer ind (f.eks. locales/en.json eller locales/en/translation.json). Vi registrerer '{{placeholders}}' og pluralnøgler automatisk."
+        },
+        "selectLanguages": {
+          "title": "Vælg sprog",
+          "description": "Vælg blandt 52 sprog. Se gennemsigtige priser baseret på din filstørrelse og kompleksitet, før du betaler."
+        },
+        "downloadTranslations": {
+          "title": "Download",
+          "description": "Betal én gang via Stripe. Få en locale-ZIP, der er klar til react-native-localize eller expo-localization—samme struktur, oversatte værdier."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Live prisdemo",
+      "title": "Gennemsigtig prisberegner",
+      "description": "Se præcis, hvad du skal betale, før du uploader. Den endelige pris beregnes efter upload baseret på filens kompleksitet og de valgte sprog.",
+      "uploadStep": {
+        "title": "1. Upload fil",
+        "dropzone": "Slip JSON-fil her",
+        "clickToBrowse": "eller klik for at gennemse",
+        "formatNote": "i18next locale-JSON til React Native. Maks. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Vælg sprog",
+        "selectedCount": "{selected} af {total} sprog valgt"
+      },
+      "estimateStep": {
+        "title": "3. Dit estimat",
+        "languagesSelected": "Valgte sprog",
+        "finalPriceNote": "Endelig pris beregnes efter filupload på betalingssiden",
+        "oneTimePayment": "Engangsbetaling",
+        "noSubscription": "Intet abonnement"
+      }
+    },
+    "features": {
+      "title": "Bygget til React Native-udviklere",
+      "description": "Specialbygget til i18next locale-JSON på mobil—håndterer '{{placeholders}}', flertalsnøgler og genererer filer, der er klar til react-native-localize og Expo.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Namespace- og enkeltfil-understøttelse",
+          "description": "Fungerer både med opsætninger med namespace pr. fil og med samlede translation.json-bundles. Output afspejler præcis det, din app indlæser ved runtime."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}'-sikkerhed",
+          "description": "Bevarer interpolationstokens som '{{name}}' og '{{count}}' byte-for-byte—ingen ødelagte strenge i dine React Native-komponenter."
+        },
+        "pluralKeys": {
+          "title": "Håndtering af pluralnøgler (_one/_other)",
+          "description": "Håndterer i18next-stil flertalsopdelinger, så grammatikken forbliver korrekt på tværs af alle målsprog i din mobilapp."
+        },
+        "readyOutput": {
+          "title": "Klar til react-native-localize",
+          "description": "Download en locale-ZIP, der er kompatibel med react-native-localize, expo-localization og i18next—samme filstruktur, oversatte værdier."
+        },
+        "parallel": {
+          "title": "Parallel oversættelse",
+          "description": "Alle sprog oversættes samtidig. De fleste jobs bliver færdige på under 5 minutter—udgiv din mobilrelease til tiden."
+        },
+        "oneTimePayment": {
+          "title": "Engangsbetaling",
+          "description": "Ingen abonnementer, ingen månedlige gebyrer. Betal én gang pr. job, download for evigt."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Sådan hænger React Native i18next sammen",
+      "description": "React Native i18next-projekter indlæser locale-JSON ved opstart via i18next.init(). LocalePack genererer alle locale-filer i den samme struktur, som din app allerede forventer.",
+      "folderTitle": "locales/-mappestruktur",
+      "usageTitle": "i18next.t() i React Native",
+      "infoCards": {
+        "runtime": "Hook-API",
+        "config": "i18next.init()",
+        "placeholders": "Pladsholdere",
+        "plurals": "Flertalsformer"
+      }
+    },
+    "comparison": {
+      "title": "Hvorfor ikke bare bruge generiske værktøjer?",
+      "description": "Generiske oversættelsesværktøjer ødelægger i18next namespace-JSON, dobbelt-klamme-placeholdere og _one/_other-flertalskonventioner, som React Native-apps forventer.",
+      "rows": {
+        "setupTime": "Opsætningstid",
+        "costTransparency": "Prisgennemsigtighed",
+        "nestedJson": "Understøttelse af namespace-JSON",
+        "icuSafety": "'{{placeholder}}' & flertals-sikkerhed",
+        "speed": "Hastighed (52 sprog)",
+        "bestFor": "Bedst til"
+      },
+      "values": {
+        "twoMinutes": "2 minutter",
+        "hoursPerLanguage": "Timer pr. sprog",
+        "thirtyMinutes": "30+ minutter",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Uger",
+        "hours": "Timer",
+        "i18nextApps": "React Native-apps",
+        "smallProjects": "Små projekter",
+        "enterpriseCms": "Enterprise-CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Betroet af React Native-udviklere",
+      "quotes": {
+        "quote1": {
+          "text": "Vores React Native-app blev lanceret på 10 sprog på én eftermiddag. Locale-ZIP'en røg direkte ind i vores Expo-projekt.",
+          "author": "Jordan T.",
+          "role": "React Native-udvikler"
+        },
+        "quote2": {
+          "text": "react-native-localize opfangede de oversatte filer uden nogen konfigurationsændringer. '{{variables}}' og flertalsnøgler kom tilbage intakte.",
+          "author": "Mei L.",
+          "role": "Mobilingeniør"
+        },
+        "quote3": {
+          "text": "Engangsbetaling er perfekt til indie-app-lanceringer. Intet TMS-abonnement nødvendigt til en enkeltstående lokaliseringsopgave.",
+          "author": "Alex R.",
+          "role": "Indie-mobiludvikler"
+        }
+      },
+      "stats": {
+        "localesSupported": "Understøttede sprog",
+        "placeholderPluralSafe": "'{{placeholder}}' & plural-sikker",
+        "namespaceZip": "Mobilklar ZIP"
+      }
+    },
+    "faq": {
+      "title": "Ofte stillede spørgsmål",
+      "description": "Alt, du behøver at vide om LocalePack til React Native i18next.",
+      "browserLinksTitle": "Fås også til browserudvidelser:",
+      "items": {
+        "namespaces": {
+          "question": "Hvilke React Native i18next-filstrukturer understøtter I?",
+          "answer": "Vi understøtter både enkeltfil (locales/en.json) og namespace-pr.-fil-strukturer (locales/en/translation.json, locales/en/common.json). Output spejler din kildestruktur præcist."
+        },
+        "plurals": {
+          "question": "Understøtter I i18next-flertalsnøgler (_one / _other) til mobil?",
+          "answer": "Ja. Vi oversætter key_one, key_other og relaterede suffikser som parrede enheder, så grammatikken forbliver korrekt for hvert målsprog, din app udgives på."
+        },
+        "placeholders": {
+          "question": "Bevares '{{placeholders}}' i React Native-strenge?",
+          "answer": "Helt sikkert. Interpolationstokens som '{{name}}', '{{count}}' og alle brugerdefinerede tokens bevares byte-for-byte i alle oversatte filer—ingen ødelagte runtime-strenge."
+        },
+        "pricing": {
+          "question": "Hvordan beregnes prisen?",
+          "answer": "Prisen er baseret på et minimumsgebyr på $9.99 plus en pris pr. sprog, der skalerer med din fils token-antal. Du ser den præcise pris efter upload af din fil."
+        },
+        "translationTime": {
+          "question": "Hvor lang tid tager oversættelsen?",
+          "answer": "De fleste opgaver bliver færdige på under 5 minutter. Vi behandler alle sprog parallelt med GPT-5—hurtigt nok til at passe ind i din release-pipeline."
+        },
+        "outputFormat": {
+          "question": "Hvad er output-formatet?",
+          "answer": "Du får en ZIP med locale-filer i samme struktur som din kilde. Læg den ind i dit projekt, og indlæs den via i18next.init() med react-native-localize eller expo-localization."
+        },
+        "reactI18next": {
+          "question": "Virker det her med Expo?",
+          "answer": "Ja. De genererede locale-filer er ren JSON, kompatibel med expo-localization og i18next. Ingen native moduler kræves—virker både med Expo Go og bare workflow."
+        },
+        "browserExtensions": {
+          "question": "Understøtter I også browserudvidelser?",
+          "answer": "Ja! LocalePack understøtter også Chrome-, Firefox-, Edge-, Opera- og Safari-udvidelsers messages.json-format med fuld placeholder-beskyttelse og _locales/-ZIP-output."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Klar til at lancere din React Native-app globalt?",
+      "description": "Betal én gang • Download locale-ZIP • Udgiv på iOS og Android"
+    },
+    "exampleModal": {
+      "title": "Eksempeloutput",
+      "description": "Se, hvordan LocalePack omdanner React Native i18next locale-JSON til oversættelsesfiler, der er klar til brug.",
+      "inputLabel": "Indtastning",
+      "outputLabel": "Output",
+      "inputFile": "locales/en/translation.json",
+      "outputFile": "locales/es/translation.json",
+      "outputStructure": "Outputfilstruktur",
+      "outputNote": "Udpak i roden af dit projekt. Hver locales/'{lang}'/-sti er klar til i18next.init() med react-native-localize."
+    }
+  },
+  "vue": {
+    "hero": {
+      "badge": "Specialbygget til vue-i18n",
+      "title": "AI-lokalisering til",
+      "titleHighlight": "Vue.js-apps",
+      "description": "Upload din vue-i18n JSON eller YAML, vælg målsprog, betal én gang, og download klar-til-brug locale-filer.",
+      "trustBullets": {
+        "icuSafe": "Pipe-pluraler og '{name}'-placeholders",
+        "formats": "vue-i18n JSON og YAML",
+        "pricing": "Gennemsigtige priser"
+      },
+      "codePreview": {
+        "source": "Kilde (engelsk)",
+        "output": "Tysk (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Sådan fungerer det",
+      "description": "Tre enkle trin til at lokalisere dit Vue.js-projekt. Oversættelser kører efter betaling—vi sætter jobs i kø og genererer locale-filer på få minutter.",
+      "steps": {
+        "upload": {
+          "title": "Upload locale-fil",
+          "description": "Slip din vue-i18n JSON- eller YAML-fil (f.eks. locales/en.json). Vi registrerer pipe-pluraler og '{placeholder}'-tokens automatisk."
+        },
+        "selectLanguages": {
+          "title": "Vælg sprog",
+          "description": "Vælg blandt 52 sprog. Se gennemsigtige priser baseret på din filstørrelse og kompleksitet, før du betaler."
+        },
+        "downloadTranslations": {
+          "title": "Download",
+          "description": "Betal én gang via Stripe. Vi returnerer locale-filer med pipe-separerede pluraler og '{variable}'-placeholders bevaret."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Live prisdemo",
+      "title": "Gennemsigtig prisberegner",
+      "description": "Se præcis, hvad du skal betale, før du uploader. Den endelige pris beregnes efter upload baseret på filens kompleksitet og de valgte sprog.",
+      "uploadStep": {
+        "title": "1. Upload fil",
+        "dropzone": "Slip JSON eller YAML her",
+        "clickToBrowse": "eller klik for at gennemse",
+        "formatNote": "vue-i18n locale-filer (JSON eller YAML). Maks. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Vælg sprog",
+        "selectedCount": "{selected} af {total} sprog valgt"
+      },
+      "estimateStep": {
+        "title": "3. Dit estimat",
+        "languagesSelected": "Valgte sprog",
+        "finalPriceNote": "Endelig pris beregnes efter filupload på betalingssiden",
+        "oneTimePayment": "Engangsbetaling",
+        "noSubscription": "Intet abonnement"
+      }
+    },
+    "features": {
+      "title": "Bygget til vue-i18n-udviklere",
+      "description": "Specialbygget til vue-i18n pipe-pluraler, '{placeholder}'-tokens og indlejrede message-objekter—ikke et generisk oversættelsesværktøj.",
+      "items": {
+        "pluralPipes": {
+          "title": "Håndtering af pipe-pluraler",
+          "description": "Håndterer vue-i18n pipe-separerede pluraler som \"car | cars\" og \"no items | one item | '{n}' items\" korrekt for hvert målsprog."
+        },
+        "placeholderSafety": {
+          "title": "'{placeholder}'-sikkerhed",
+          "description": "Bevarer vue-i18n interpolationstokens som '{name}', '{count}' og navngiven formatering præcist—ingen ødelagte strenge efter oversættelse."
+        },
+        "jsonYaml": {
+          "title": "JSON- og YAML-understøttelse",
+          "description": "Upload enten JSON- eller YAML-locale-filer. Vi registrerer formatet og returnerer oversættelser i samme format, som du uploadede."
+        },
+        "readyOutput": {
+          "title": "Klar output",
+          "description": "Download locale-filer, der er klar til vue-i18n's createI18n()—samme struktur, oversatte værdier, læg dem direkte ind i dit projekt."
+        },
+        "parallel": {
+          "title": "Parallel oversættelse",
+          "description": "Alle sprog oversættes samtidig. De fleste jobs er færdige på under 5 minutter."
+        },
+        "oneTimePayment": {
+          "title": "Engangsbetaling",
+          "description": "Ingen abonnementer, ingen månedlige gebyrer. Betal én gang pr. job, download for evigt."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Sådan hænger vue-i18n locale-filer sammen",
+      "description": "vue-i18n-projekter gemmer locale-beskeder i JSON- eller YAML-filer under locales/. LocalePack genererer den samme struktur for hvert sprog, du vælger.",
+      "folderTitle": "locales/-mappestruktur",
+      "usageTitle": "$t()-brug i templates",
+      "infoCards": {
+        "runtime": "Template-API",
+        "config": "Konfiguration",
+        "placeholders": "Pladsholdere",
+        "plurals": "Flertalsformer"
+      }
+    },
+    "comparison": {
+      "title": "Hvorfor ikke bare bruge generiske værktøjer?",
+      "description": "Generelle oversættelsesværktøjer ødelægger ofte vue-i18n pipe-pluraler, '{placeholder}'-tokens og indlejrede beskedstrukturer.",
+      "rows": {
+        "setupTime": "Opsætningstid",
+        "costTransparency": "Prisgennemsigtighed",
+        "nestedJson": "Understøttelse af indlejret JSON/YAML",
+        "pluralSafety": "'{placeholder}' & plural-sikkerhed",
+        "speed": "Hastighed (52 sprog)",
+        "bestFor": "Bedst til"
+      },
+      "values": {
+        "twoMinutes": "2 minutter",
+        "hoursPerLanguage": "Timer pr. sprog",
+        "thirtyMinutes": "30+ minutter",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Uger",
+        "hours": "Timer",
+        "vueApps": "Vue.js- og Nuxt-apps",
+        "smallProjects": "Små projekter",
+        "enterpriseCms": "Enterprise-CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Betroet af Vue.js-udviklere",
+      "quotes": {
+        "quote1": {
+          "text": "Vores Vue-app gik fra kun engelsk til 12 sprog på én eftermiddag. Pipe-pluraler og '{name}'-placeholders kom tilbage intakte.",
+          "author": "Marco S.",
+          "role": "Full-stack-udvikler, Vue SPA"
+        },
+        "quote2": {
+          "text": "Endelig et værktøj, der forstår vue-i18n-formatet. Outputtet røg direkte ind i vores locales/-mappe—ingen manuel rettelse.",
+          "author": "Claire D.",
+          "role": "Frontend-ingeniør, Nuxt-app"
+        },
+        "quote3": {
+          "text": "Gennemsigtige priser overbeviste mig. Jeg så estimatet, før jeg uploadede en eneste locale-fil.",
+          "author": "Jin K.",
+          "role": "Open source-bidragsyder"
+        }
+      },
+      "stats": {
+        "localesSupported": "Understøttede sprog",
+        "placeholderPluralSafe": "Pladsholder- og plural-sikker",
+        "readyOutput": "Klar output"
+      }
+    },
+    "faq": {
+      "title": "Ofte stillede spørgsmål",
+      "description": "Alt, hvad du behøver at vide om LocalePack til vue-i18n.",
+      "browserLinksTitle": "Fås også til browserudvidelser:",
+      "items": {
+        "plurals": {
+          "question": "Hvordan håndterer I vue-i18n pipe-pluraler?",
+          "answer": "Vi parser og oversætter hver pipe-adskilte pluralform (f.eks. \"car | cars\" eller \"no items | one item | '{n}' items\") som parrede enheder, så grammatikken forbliver gyldig. Komplekse pluralregler pr. sprog håndteres i modelpasset."
+        },
+        "placeholders": {
+          "question": "Bevares '{placeholder}'-tokens?",
+          "answer": "Helt sikkert. Interpolationstokens som '{name}', '{count}' og linkede locale-beskeder (@:key) bevares byte-for-byte dér, hvor de skal optræde i den oversatte tekst."
+        },
+        "yaml": {
+          "question": "Understøtter I YAML-locale-filer?",
+          "answer": "Ja. Upload enten JSON eller YAML—vi registrerer formatet automatisk. Output returneres i samme format, som du uploadede, så du kan lægge det direkte ind i dit projekt."
+        },
+        "pricing": {
+          "question": "Hvordan beregnes prisen?",
+          "answer": "Prisen er baseret på et minimumsgebyr på $9.99 plus en pris pr. sprog, der skalerer med din fils token-antal. Større eller mere komplekse filer kan koste en smule mere. Du ser den præcise pris efter upload af din fil."
+        },
+        "translationTime": {
+          "question": "Hvor lang tid tager oversættelsen?",
+          "answer": "De fleste opgaver bliver færdige på under 5 minutter. Vi behandler alle sprog parallelt med GPT-5. Prioriterede opgaver behandles foran køen og er typisk færdige på 1-2 minutter."
+        },
+        "outputFormat": {
+          "question": "Hvad er output-formatet?",
+          "answer": "Du får locale-filer, der matcher dit uploadformat (JSON eller YAML). Hver fil er en komplet oversættelse, klar til vue-i18n's createI18n()-konfiguration."
+        },
+        "nuxt": {
+          "question": "Virker det her med Nuxt i18n?",
+          "answer": "Ja. Nuxt i18n bruger vue-i18n under motorhjelmen. Så længe dine kildefiler følger vue-i18n-meddelelsesformatet, er vores output fuldt kompatibelt med @nuxtjs/i18n-modulets konfiguration."
+        },
+        "browserExtensions": {
+          "question": "Understøtter I også browserudvidelser?",
+          "answer": "Ja! LocalePack understøtter også Chrome-, Firefox-, Edge-, Opera- og Safari-udvidelsers messages.json-format med fuld placeholder-beskyttelse og _locales/-ZIP-output."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Klar til at lancere din Vue.js-app globalt?",
+      "description": "Betal én gang • Download locale-filer • Lancér globalt"
+    },
+    "exampleModal": {
+      "title": "Eksempeloutput",
+      "description": "Se, hvordan LocalePack omdanner vue-i18n-locale-filer til klar-til-brug-oversættelser.",
+      "inputLabel": "Indtastning",
+      "outputLabel": "Output",
+      "inputFile": "locales/en.json",
+      "outputFile": "locales/de.json",
+      "outputStructure": "Outputfilstruktur",
+      "outputNote": "Læg locale-filer i dit projekts locales/-mappe. Hver fil matcher din uploadstruktur."
+    }
+  },
+  "browserTech": {
+    "title": "Sådan fungerer i18n for {browserName}-udvidelser",
+    "folderStructureLabel": "_locales/-mappestruktur",
+    "runtimeApiLabel": "Runtime-API",
+    "exampleCallLabel": "Eksempel på kald",
+    "requiredInManifestLabel": "Påkrævet i manifestet"
+  },
+  "browserConfig": {
+    "chrome": {
+      "extensionTerm": "Chrome-udvidelser",
+      "extensionTermSingular": "Chrome-udvidelse",
+      "storeName": "Chrome Webshop",
+      "badge": "Specialbygget til Chrome-udvidelser",
+      "heroHighlight": "Chrome-udvidelser",
+      "bestFor": "Chrome-udvidelser",
+      "formatNote": "Kun Chrome-udvidelsesformat. Maks. 500 KB.",
+      "testimonialQuote": "Endelig et værktøj, der forstår Chrome-udvidelsesformatet. Ikke mere rettelse af ødelagte pladsholdere efter oversættelse.",
+      "techSection": {
+        "formatNote": "Chrome-udvidelser angiver \"default_locale\" i manifest.json for at aktivere i18n. Browseren læser derefter lokaliseringsstrenge fra _locales/{locale}/messages.json ved kørsel. Hver nøgle har et \"message\"-felt, en valgfri \"description\" til kontekst og valgfrie \"placeholders\" til dynamiske værdier — alt sammen noget, som LocalePack understøtter direkte.",
+        "storeNote": "Chrome Webshop viser automatisk dit udvidelsesnavn og din beskrivelse i den besøgendes sprog, når _locales/ indeholder deres sprogmappe.",
+        "blogLink": {
+          "label": "Lær _locales-formatet →"
+        }
+      }
+    },
+    "firefox": {
+      "extensionTerm": "Firefox-tilføjelser",
+      "extensionTermSingular": "Firefox-tilføjelse",
+      "storeName": "Firefox-tilføjelser (AMO)",
+      "badge": "Skræddersyet til Firefox-tilføjelser",
+      "heroHighlight": "Firefox-tilføjelser",
+      "bestFor": "Firefox-tilføjelser",
+      "formatNote": "Kun Firefox WebExtension-format. Maks. 500KB.",
+      "testimonialQuote": "Endelig et værktøj, der forstår Firefox-tilføjelsesformatet. Ikke mere rettelse af ødelagte pladsholdere efter oversættelse.",
+      "techSection": {
+        "formatNote": "Firefox WebExtensions bruger det samme messages.json-format under _locales/. Feltet \"default_locale\" i manifest.json er påkrævet, når mappen _locales/ findes — hvis det udelades, bliver tilføjelsen afvist. browser.i18n-API'et læser lokaliseringsstrenge ved kørsel, med fuld understøttelse af $PLACEHOLDER$-substitution.",
+        "storeNote": "AMO (addons.mozilla.org) viser dit tilføjelsesnavn og din beskrivelse i anmelderens sprog, når _locales/ er til stede. Konsistente oversættelser på tværs af alle sprog forbedrer godkendelsesraten i butikken.",
+        "blogLink": {
+          "label": "Firefox i18n i dybden →"
+        }
+      }
+    },
+    "edge": {
+      "extensionTerm": "Edge-udvidelser",
+      "extensionTermSingular": "Edge-udvidelse",
+      "storeName": "Microsoft Edge-tilføjelser",
+      "badge": "Skræddersyet til Edge-udvidelser",
+      "heroHighlight": "Edge-udvidelser",
+      "bestFor": "Edge-udvidelser",
+      "formatNote": "Kun Edge-udvidelsesformat. Maks. 500KB.",
+      "testimonialQuote": "Endelig et værktøj, der forstår Edge-udvidelsesformatet. Ikke mere rettelse af ødelagte pladsholdere efter oversættelse.",
+      "techSection": {
+        "formatNote": "Microsoft Edge-udvidelser bruger det identiske Chromium i18n-format — den samme _locales/{locale}/messages.json-struktur som Chrome. Hvis din udvidelse allerede er målrettet Chrome, fungerer LocalePack-outputtet til Edge uden nogen ændringer.",
+        "chromiumCompatNote": "Edge er bygget på Chromium. Enhver _locales ZIP, der virker til Chrome, virker til Edge som den er.",
+        "storeNote": "Microsoft Edge Add-ons-butikken læser _locales/ for at vise lokaliserede udvidelsesnavne og beskrivelser til brugere, der gennemser butikken på deres sprog.",
+        "blogLink": {
+          "label": "Lær Chromium i18n-formatet →"
+        }
+      }
+    },
+    "opera": {
+      "extensionTerm": "Opera-udvidelser",
+      "extensionTermSingular": "Opera-udvidelse",
+      "storeName": "Opera-tilføjelser",
+      "badge": "Skræddersyet til Opera-udvidelser",
+      "heroHighlight": "Opera-udvidelser",
+      "bestFor": "Opera-udvidelser",
+      "formatNote": "Kun Opera-udvidelsesformat. Maks. 500KB.",
+      "testimonialQuote": "Endelig et værktøj, der forstår Opera-udvidelsesformatet. Ikke mere rettelse af ødelagte pladsholdere efter oversættelse.",
+      "techSection": {
+        "formatNote": "Opera-udvidelser er bygget på Chromium WebExtension-platformen — den samme _locales/{locale}/messages.json-struktur som Chrome. chrome.i18n API'et er tilgængeligt i Opera uden ændringer, og LocalePacks ZIP-output er drop-in-kompatibelt.",
+        "chromiumCompatNote": "Opera er bygget på Chromium. Enhver _locales ZIP, der virker til Chrome, vil virke til Opera som den er.",
+        "storeNote": "Opera Addons-butikken betjener brugere på tværs af mange sprog. En komplet _locales/-mappe forbedrer markant synligheden for ikke-engelsktalende brugere.",
+        "blogLink": {
+          "label": "Lær Chromium i18n-formatet →"
+        }
+      }
+    },
+    "safari": {
+      "extensionTerm": "Safari-udvidelser",
+      "extensionTermSingular": "Safari-udvidelse",
+      "storeName": "App Store (Safari-udvidelser)",
+      "badge": "Specialbygget til Safari-udvidelser",
+      "heroHighlight": "Safari-udvidelser",
+      "bestFor": "Safari-udvidelser",
+      "formatNote": "Kun Safari WebExtension-format. Maks. 500KB.",
+      "testimonialQuote": "Endelig et værktøj, der forstår Safari-udvidelsesformatet. Ikke mere rettelse af ødelagte pladsholdere efter oversættelse.",
+      "techSection": {
+        "formatNote": "Safari Web Extensions bruger det samme WebExtension-format som Chrome og Firefox — identisk _locales/{locale}/messages.json-struktur. Apple har taget standardformatet til sig for at gøre det nemt at porte eksisterende udvidelser. browser.i18n API'et er tilgængeligt i Safari Web Extensions, og LocalePacks output er fuldt kompatibelt.",
+        "storeNote": "Mac App Store og iOS App Store viser din udvidelses lokaliserede navn og beskrivelse, når _locales/ indeholder brugerens sprog. App Store Connect respekterer landekoderne i din _locales/-mappe.",
+        "blogLink": {
+          "label": "Noter om i18n til Safari Web Extensions →"
+        }
+      }
+    },
+    "nextjs": {
+      "extensionTerm": "Next.js-apps",
+      "extensionTermSingular": "Next.js-app",
+      "storeName": "Vercel / selvhostet",
+      "badge": "Specialbygget til next-intl & react-i18next",
+      "heroHighlight": "Next.js-apps",
+      "bestFor": "Next.js / React i18n",
+      "formatNote": "next-intl, react-i18next, i18next, simpel JSON. Maks. 500KB.",
+      "testimonialQuote": "Vi uploadede vores next-intl messages.json og fik perfekt strukturerede locale-filer tilbage på få minutter.",
+      "techSection": {
+        "formatNote": "Next.js i18n bruger indlejrede JSON-filer under messages/ eller locales/. LocalePack registrerer next-intl-, react-i18next- og i18next-formater automatisk, bevarer '{variable}' og '{{variable}}' pladsholdere og håndterer ICU-flertalsbeskeder.",
+        "storeNote": "Deploy locale-filer til din messages/ eller public/locales/-mappe. next-intl læser som standard fra messages/{locale}.json.",
+        "blogLink": {
+          "label": "Forstå messages.json-formatet →"
+        }
+      }
+    }
+  },
+  "breadcrumbs": {
+    "home": "Hjem",
+    "guides": "Vejledninger",
+    "successCases": "Succeshistorier",
+    "browserLabels": {
+      "chrome": "Chrome-udvidelser",
+      "firefox": "Firefox-tilføjelser",
+      "edge": "Edge-udvidelser",
+      "safari": "Safari-udvidelser",
+      "opera": "Opera-udvidelser",
+      "nextjs": "Next.js-apps",
+      "i18next": "i18next JSON-lokalisering",
+      "vue": "Vue.js-apps",
+      "react-i18next": "react-i18next-lokalisering",
+      "react-native": "React Native-lokalisering"
+    }
+  },
+  "privacy": {
+    "title": "Privatlivspolitik"
+  },
+  "terms": {
+    "title": "Servicevilkår"
+  },
+  "support": {
+    "title": "Kontakt support",
+    "backToHome": "Tilbage til forsiden",
+    "messageSent": "Besked sendt!",
+    "messageSentDesc": "Vi vender tilbage til dig hurtigst muligt.",
+    "sendAnother": "Send en ny besked",
+    "cardDesc": "Har du et spørgsmål eller et problem? Vi er her for at hjælpe.",
+    "nameLabel": "Navn",
+    "nameOptional": "(valgfrit)",
+    "namePlaceholder": "Dit navn",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "Indtast venligst en gyldig e-mailadresse",
+    "orderIdLabel": "Ordre-ID",
+    "orderIdPlaceholder": "f.eks. abc123-def456",
+    "orderIdHelp": "Hvis din henvendelse handler om en specifik ordre, så angiv venligst ordre-ID'et",
+    "messageLabel": "Besked",
+    "messagePlaceholder": "Beskriv dit problem eller spørgsmål...",
+    "recaptchaRequired": "Fuldfør venligst reCAPTCHA-verificeringen.",
+    "sending": "Sender...",
+    "sendButton": "Send besked",
+    "directEmailText": "Du kan også sende os en e-mail direkte på"
+  },
+  "auth": {
+    "signInTitle": "Log ind på din konto",
+    "signUpTitle": "Opret din konto",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "Indtast din e-mail",
+    "passwordLabel": "Adgangskode",
+    "passwordPlaceholder": "Indtast din adgangskode",
+    "loading": "Indlæser...",
+    "signInButton": "Log ind",
+    "signUpButton": "Tilmeld dig",
+    "orContinueWith": "Eller fortsæt med",
+    "newToPlatform": "Ny på vores platform?",
+    "alreadyHaveAccount": "Har du allerede en konto?",
+    "createAccount": "Opret en konto",
+    "signInToExisting": "Log ind på en eksisterende konto",
+    "errors": {
+      "authRequired": "Godkendelse påkrævet",
+      "invalidCredentials": "Ugyldig e-mail eller adgangskode. Prøv igen.",
+      "signUpFailed": "Kunne ikke oprette konto. Prøv igen.",
+      "googleSignInFailed": "Google-login mislykkedes. Prøv igen.",
+      "generic": "Der opstod en fejl. Prøv igen.",
+      "passwordSameAsCurrent": "Den nye adgangskode skal være forskellig fra den nuværende adgangskode.",
+      "passwordMismatch": "Den nye adgangskode og bekræftelsesadgangskoden stemmer ikke overens.",
+      "updatePasswordFailed": "Kunne ikke opdatere adgangskoden.",
+      "incorrectPasswordDelete": "Forkert adgangskode. Sletning af konto mislykkedes.",
+      "deleteAccountFailed": "Kunne ikke slette kontoen. Prøv igen.",
+      "updateAccountFailed": "Kunne ikke opdatere kontoen."
+    },
+    "success": {
+      "passwordUpdated": "Adgangskoden blev opdateret.",
+      "accountUpdated": "Kontoen blev opdateret."
+    }
+  },
+  "dashboard": {
+    "copyToClipboard": "Kopiér til udklipsholder",
+    "loading": "Indlæser...",
+    "getStarted": "Kom i gang"
+  },
+  "storeListing": {
+    "hero": {
+      "badge": "Oversættelse af Chrome Web Store-listing",
+      "title": "Oversæt din",
+      "titleHighlight": "Chrome Web Store-listing",
+      "description": "Indtast navnet på din udvidelse, en kort beskrivelse og butiksbeskrivelsen. Få oversættelser til 52 sprogvarianter i en ZIP, der er klar til upload.",
+      "tryItNow": "Prøv det nu",
+      "trustBullets": {
+        "cwsReady": "Output klar til CWS",
+        "charLimits": "Tegngrænser håndhæves",
+        "transparentPricing": "Gennemsigtige priser"
+      },
+      "codePreview": {
+        "source": "Kilde (engelsk)",
+        "output": "Tysk (output)"
+      },
+      "localesBadge": "52 sprogvarianter"
+    },
+    "howItWorks": {
+      "title": "Sådan fungerer det",
+      "description": "Tre enkle trin til at lokalisere din Chrome Web Store-listing. Ingen filupload nødvendig — du skal bare indtaste din listing-tekst.",
+      "steps": {
+        "enterListing": {
+          "title": "Indtast din listing",
+          "description": "Udfyld 3 felter: Udvidelsesnavn (75 tegn), Kort beskrivelse (132 tegn) og Butiksbeskrivelse (16.000 tegn). Vi validerer tegngrænser i realtid."
+        },
+        "selectLanguages": {
+          "title": "Vælg sprog og se prisen",
+          "description": "Vælg blandt 52 sprog. Se gennemsigtig prissætning baseret på din tekstlængde, før du betaler."
+        },
+        "downloadZip": {
+          "title": "Download ZIP",
+          "description": "Betal én gang via Stripe. Vi genererer _locales/'{lang}'/messages.json-filer med nøglerne appName, shortDesc og storeDesc — samlet i en ZIP."
+        }
+      }
+    },
+    "features": {
+      "title": "Bygget til CWS-udgivere",
+      "description": "Udviklet specifikt til oversættelse af Chrome Web Store-listings. Ikke et generisk oversættelsesværktøj.",
+      "items": {
+        "cwsFormatAware": {
+          "title": "Kender CWS-formatet",
+          "description": "Bygget specifikt til felterne i Chrome Web Store-listings: Udvidelsesnavn (75 tegn), Kort beskrivelse (132 tegn) og Butiksbeskrivelse (16.000 tegn)."
+        },
+        "charLimitEnforcement": {
+          "title": "Håndhævelse af tegnbegrænsning",
+          "description": "Hver oversættelse valideres mod CWS' tegngrænser pr. felt pr. sprog. Ingen manuel kontrol nødvendig."
+        },
+        "marketingQuality": {
+          "title": "Oversættelser i marketingkvalitet",
+          "description": "AI'en er finjusteret til marketingtekster — naturlige, overbevisende oversættelser, der bevarer emoji, formatering og brandnavne."
+        },
+        "zipExport": {
+          "title": "ZIP-eksport + automatiseringsscript",
+          "description": "Download en ZIP med _locales/'{lang}'/messages.json-struktur samt et automatiseringsscript til masseupload til CWS Dashboard."
+        },
+        "parallelProcessing": {
+          "title": "Parallel behandling",
+          "description": "Alle 52 sprog oversættes samtidig. De fleste jobs bliver færdige på under 5 minutter."
+        },
+        "oneTimePayment": {
+          "title": "Engangsbetaling",
+          "description": "Ingen abonnementer, ingen månedlige gebyrer. Betal én gang pr. job, download for evigt."
+        }
+      }
+    },
+    "comparison": {
+      "title": "Hvorfor ikke oversætte manuelt?",
+      "description": "52 sprog × 3 felter = 156 individuelle oversættelser. LocalePack klarer det på få minutter.",
+      "rows": {
+        "setupTime": "Opsætningstid",
+        "charLimitEnforcement": "Håndhævelse af tegnbegrænsning",
+        "cwsFormatOutput": "Output i CWS-format",
+        "automationScript": "Automatiseringsscript inkluderet",
+        "speed": "Hastighed (52 sprog)",
+        "bestFor": "Bedst til"
+      },
+      "values": {
+        "twoMinutes": "2 minutter",
+        "hoursPerLanguage": "Timer pr. sprog",
+        "thirtyMinutes": "30+ minutter",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Uger",
+        "hours": "Timer",
+        "cwsListings": "CWS-lister",
+        "oneToTwoLanguages": "1-2 sprog",
+        "enterpriseWebApps": "Enterprise-webapps"
+      }
+    },
+    "faq": {
+      "title": "Ofte stillede spørgsmål",
+      "description": "Alt, du behøver at vide om oversættelse af CWS-lister.",
+      "crossLinksTitle": "Også tilgængelig:",
+      "crossLinks": {
+        "chromeExtension": "Chrome-udvidelse",
+        "nextjs": "Next.js"
+      },
+      "items": {
+        "differenceVsExtension": {
+          "question": "Hvad er forskellen på dette og oversættelsen i Chrome-udvidelsen?",
+          "answer": "Chrome-udvidelsesmodulet oversætter din messages.json-fil i udvidelsen (UI-strenge). Dette modul oversætter din Chrome Web Store-liste — navnet, den korte beskrivelse og den fulde butiksbeskrivelse, som brugerne ser på butikssiden. Begge producerer det samme _locales/ ZIP-format."
+        },
+        "charLimits": {
+          "question": "Hvad er tegnbegrænsningerne?",
+          "answer": "Udvidelsesnavn: maks. 75 tegn, Kort beskrivelse: maks. 132 tegn, Butiksbeskrivelse: maks. 16.000 tegn. Disse grænser håndhæves pr. sprog — vi sikrer, at hver oversættelse holder sig inden for CWS-grænserne."
+        },
+        "uploadTranslations": {
+          "question": "Hvordan uploader jeg oversættelser til Chrome Web Store?",
+          "answer": "Din ZIP indeholder et automatiseringsscript (automate.js). Åbn CWS Developer Dashboard → fanen Store Listing, indsæt scriptet i DevTools-konsollen, vælg mappen _locales, og så udfylder den alle sprog automatisk. Trin-for-trin-guide inkluderet."
+        },
+        "storeDescManifest": {
+          "question": "Hvad sker der med storeDesc i manifest.json?",
+          "answer": "Nøglen storeDesc bruges IKKE i manifest.json — den er kun til CWS Dashboard. Din manifest.json refererer til appName og shortDesc via pladsholderne __MSG_appName__ og __MSG_shortDesc__. Butiksbeskrivelsen uploades separat via CWS-brugerfladen."
+        },
+        "pricing": {
+          "question": "Hvordan beregnes prisen?",
+          "answer": "Prisen er baseret på et minimumsgebyr på $9.99 plus en pris pr. sprog, der skalerer med dit teksts token-antal. Længere butiksbeskrivelser = højere priser. Du ser den præcise pris, før du betaler."
+        },
+        "emojiFormatting": {
+          "question": "Bevares emoji og formatering?",
+          "answer": "Ja. Vores AI bevarer emoji-tegn (🔥, ⭐ osv.), linjeskift, punktopstillinger, nummererede lister og brandnavne præcis, som du har skrevet dem. Kun den oversættelige tekst bliver konverteret."
+        },
+        "supportedLanguages": {
+          "question": "Hvilke sprog understøttes?",
+          "answer": "Vi understøtter alle 52 Chrome Web Store-lokaliteter: tysk, fransk, spansk, japansk, koreansk, kinesisk (forenklet og traditionelt), arabisk, hindi, russisk og mange flere. Hver lokalitet bruger den korrekte CWS-lokalekode."
+        },
+        "inExtensionStrings": {
+          "question": "Kan jeg også oversætte mine strenge i udvidelsen?",
+          "answer": "Ja! Brug vores Chrome-udvidelsesmodul til at oversætte din messages.json-fil til UI-strenge i udvidelsen. Begge moduler producerer det samme _locales/-ZIP-format, så du kan kombinere outputtene."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "Betroet af CWS-udgivere",
+      "quotes": {
+        "quote1": {
+          "text": "At oversætte min CWS-liste manuelt til 20 sprog tog mig en hel dag. LocalePack klarede alle 52 på under 5 minutter.",
+          "author": "Alex R.",
+          "role": "Indie-udvikler, Tab Manager-udvidelse"
+        },
+        "quote2": {
+          "text": "Automatiseringsscriptet alene sparede mig for timevis af klik i CWS Dashboardets sprogskifter. En absolut game-changer.",
+          "author": "Priya M.",
+          "role": "Udvidelsesudgiver"
+        },
+        "quote3": {
+          "text": "Tegngrænser på oversat tekst var altid en hovedpine. LocalePack håndterer det automatisk — ikke flere afkortede butiksbeskrivelser.",
+          "author": "Jonas K.",
+          "role": "Chrome-udvidelsesbureau"
+        }
+      },
+      "stats": {
+        "localesSupported": "Understøttede sprog",
+        "fieldsPerLocale": "Felter pr. lokalitet",
+        "readyToUpload": "Klar til upload"
+      }
+    },
+    "finalCta": {
+      "title": "Klar til at lokalisere din Chrome Web Store-liste?",
+      "description": "Betal én gang • Download ZIP • Upload til CWS på få sekunder",
+      "tryLocalePack": "Prøv LocalePack"
+    },
+    "codeExample": {
+      "title": "Sådan fungerer CWS-liste-i18n",
+      "descriptionPart1": "Chrome Web Store bruger den samme",
+      "descriptionPart2": "mappestruktur som i18n i udvidelsen. Din listes navn og korte beskrivelse refereres i",
+      "descriptionPart3": "via",
+      "descriptionPart4": "pladsholdere, mens den fulde butiksbeskrivelse uploades direkte til CWS Dashboard.",
+      "folderStructureLabel": "_locales/-mappestruktur",
+      "messagesJsonLabel": "messages.json (pr. lokalitet)",
+      "manifestJsonLabel": "manifest.json",
+      "charLimits": {
+        "appName": "appName",
+        "shortDesc": "shortDesc",
+        "storeDesc": "storeDesc",
+        "appNameLimit": "maks. 75 tegn",
+        "shortDescLimit": "maks. 132 tegn",
+        "storeDescLimit": "maks. 16.000 tegn"
+      },
+      "footerNote": "Chrome Web Store viser automatisk dit udvidelsesnavn og din korte beskrivelse i den besøgendes lokalitet. Butiksbeskrivelsen skal uploades pr. sprog via CWS Dashboard — LocalePack inkluderer et automatiseringsscript, der klarer det på få sekunder."
+    }
+  },
+  "storeListingEstimator": {
+    "badge": "Live prisdemo",
+    "title": "Gennemsigtig prisberegner",
+    "description": "Indtast din listetekst, vælg sprog, og se prisen, før du betaler.",
+    "enterListingTitle": "1. Indtast din liste",
+    "selectLanguagesTitle": "2. Vælg sprog",
+    "estimateTitle": "3. Dit estimat",
+    "extensionNameLabel": "Udvidelsesnavn",
+    "shortDescLabel": "Kort beskrivelse",
+    "storeDescLabel": "Butiksbeskrivelse",
+    "extensionNamePlaceholder": "f.eks. Mørk tilstand",
+    "shortDescPlaceholder": "f.eks. Slå Mørk tilstand til med et enkelt klik.",
+    "storeDescPlaceholder": "Fuld butiksbeskrivelse...",
+    "fieldsNote": "3 felter → oversat til alle valgte sprog",
+    "fields": "Felter",
+    "fieldsValue": "3 (navn, kort, fuld)",
+    "finalPriceNote": "Endelig pris beregnes efter indsendelse på betalingssiden",
+    "selectedCount": "{selected} af {total} sprog valgt",
+    "languagesSelected": "Valgte sprog",
+    "oneTimePaymentNote": "Engangsbetaling • Intet abonnement"
+  },
+  "server": {
+    "error": {
+      "ORDER_NOT_FOUND": "Ordren blev ikke fundet",
+      "FILE_REQUIRED": "Fil er påkrævet",
+      "FILE_NOT_UPLOADED": "Upload venligst en fil først",
+      "FILE_UPLOAD_FAILED": "Kunne ikke uploade filen. Prøv venligst igen.",
+      "INVALID_LANGUAGES": "Vælg venligst mindst ét målsprog",
+      "PRICE_MISMATCH": "Prisen er ændret. Opdater venligst og prøv igen.",
+      "ZIP_NOT_READY": "Din ZIP er ikke klar endnu. Vent venligst.",
+      "ORDER_RETRY_AFTER_DOWNLOAD": "Ordren kan ikke prøves igen efter download",
+      "ORDER_ALREADY_PAID": "Denne ordre er allerede betalt",
+      "ORDER_ALREADY_REFUNDED": "Denne ordre er allerede refunderet",
+      "NO_PAYMENT_RECORD": "Ordren har ingen betalingsregistrering",
+      "INVALID_ORDER_STATUS": "Ordren har ikke den krævede status til denne handling",
+      "STRIPE_SESSION_NOT_FOUND": "Der blev ikke fundet nogen betalt betalingssession for denne ordre",
+      "RECAPTCHA_REQUIRED": "reCAPTCHA-verifikation er påkrævet",
+      "RECAPTCHA_FAILED": "reCAPTCHA-verifikation mislykkedes",
+      "TOKEN_NOT_AUTHORIZED": "Du har ikke tilladelse til at få adgang til denne ordre",
+      "INVALID_TOKEN": "Ugyldigt eller udløbet session-token",
+      "ADMIN_KEY_NOT_CONFIGURED": "Administratoradgang er ikke konfigureret",
+      "INVALID_ADMIN_KEY": "Ugyldige administratoroplysninger",
+      "MISSING_STRIPE_SIGNATURE": "Manglende betalingssignatur",
+      "MISSING_RAW_BODY": "Ugyldig betalingsanmodning",
+      "WEBHOOK_PROCESSING_FAILED": "Betalingsbehandlingen mislykkedes",
+      "UNKNOWN": "Der opstod en uventet fejl. Prøv venligst igen."
+    }
+  }
+}

@@ -1,0 +1,1912 @@
+{
+  "metadata": {
+    "title": "LocalePack - بومی‌سازی مبتنی بر هوش مصنوعی برای افزونه‌های کروم",
+    "description": "messages.json منبع خود را آپلود کنید، زبان‌ها را انتخاب کنید، یک‌بار پرداخت کنید و یک ZIP از _locales آماده برای انتشار دانلود کنید. مخصوص افزونه‌های کروم ساخته شده است."
+  },
+  "common": {
+    "cookieConsent": {
+      "links": {
+        "privacyPolicy": "سیاست حفظ حریم خصوصی",
+        "cookiePolicy": "سیاست کوکی‌ها"
+      },
+      "consentModal": {
+        "title": "ما از کوکی‌ها استفاده می‌کنیم",
+        "description": "ما از کوکی‌ها برای بهبود تجربه مرور شما و تحلیل ترافیک سایت استفاده می‌کنیم. با کلیک روی \"پذیرفتن همه\"، با استفاده ما از کوکی‌ها موافقت می‌کنید.",
+        "acceptAllBtn": "پذیرفتن همه",
+        "acceptNecessaryBtn": "رد کردن همه",
+        "showPreferencesBtn": "مدیریت ترجیحات"
+      },
+      "preferencesModal": {
+        "title": "ترجیحات کوکی",
+        "acceptAllBtn": "پذیرفتن همه",
+        "acceptNecessaryBtn": "رد کردن همه",
+        "savePreferencesBtn": "ذخیره ترجیحات",
+        "closeIconLabel": "بستن",
+        "sections": {
+          "usage": {
+            "title": "استفاده از کوکی‌ها",
+            "description": "ما از کوکی‌ها برای اطمینان از عملکردهای پایه وب‌سایت و بهبود تجربه آنلاین شما استفاده می‌کنیم. شما می‌توانید هر زمان که بخواهید برای هر دسته، پذیرش یا عدم پذیرش را انتخاب کنید."
+          },
+          "necessary": {
+            "title": "کوکی‌های کاملاً ضروری",
+            "description": "این کوکی‌ها برای عملکرد صحیح وب‌سایت ما ضروری هستند. بدون این کوکی‌ها، وب‌سایت به‌درستی کار نخواهد کرد."
+          },
+          "analytics": {
+            "title": "کوکی‌های تحلیلی",
+            "description": "این کوکی‌ها با جمع‌آوری و گزارش‌دهی ناشناس اطلاعات از طریق Google Analytics به ما کمک می‌کنند بفهمیم بازدیدکنندگان چگونه با وب‌سایت ما تعامل می‌کنند."
+          }
+        }
+      }
+    },
+    "brandName": "LocalePack",
+    "tryItNow": "همین حالا امتحان کنید",
+    "seeExample": "دیدن نمونه",
+    "continueToCheckout": "ادامه به صفحه پرداخت",
+    "tryLocalePack": "LocalePack را امتحان کنید",
+    "learnMore": "بیشتر بدانید",
+    "all": "همه",
+    "clear": "پاک کردن",
+    "searchLanguages": "جستجوی زبان‌ها...",
+    "localesCount": "{count} زبان",
+    "privacyLink": "حریم خصوصی",
+    "termsLink": "شرایط",
+    "supportLink": "پشتیبانی",
+    "blogLink": "راهنماها",
+    "devGuidesLink": "راهنماهای توسعه‌دهندگان",
+    "successCasesLink": "نمونه‌های موفق",
+    "browserDropdown": "افزونه مرورگر",
+    "chromeLink": "کروم",
+    "firefoxLink": "فایرفاکس",
+    "edgeLink": "اج",
+    "operaLink": "اپرا",
+    "safariLink": "سافاری",
+    "nextjsLink": "Next.js",
+    "i18nextLink": "i18next",
+    "vueLink": "Vue.js",
+    "reactLink": "React",
+    "reactNativeLink": "React Native",
+    "frontEndDropdown": "فرانت‌اند",
+    "cwsListingLink": "فهرست CWS",
+    "menuOpen": "باز کردن منو",
+    "menuClose": "بستن منو",
+    "mainNavLabel": "ناوبری اصلی",
+    "mobileNavLabel": "ناوبری موبایل",
+    "toggleTheme": "تغییر تم",
+    "noLanguageFound": "هیچ زبانی پیدا نشد.",
+    "statusLink": "وضعیت",
+    "copyright": "© {year} LocalePack. همهٔ حقوق محفوظ است.",
+    "translatedWith": "این پروژه با استفاده از",
+    "selectLanguage": "انتخاب زبان",
+    "localeLabels": {
+      "en": "انگلیسی"
+    }
+  },
+  "hero": {
+    "badge": "طراحی‌شده مخصوص افزونه‌های کروم",
+    "title": "بومی‌سازی هوش مصنوعی برای",
+    "titleHighlight": "افزونه‌های کروم",
+    "description": "messages.json مبدأ را آپلود کنید، زبان‌های مقصد را انتخاب کنید، یک‌بار پرداخت کنید و فایل ZIP آمادهٔ انتشارِ _locales را دانلود کنید.",
+    "trustBullets": {
+      "placeholderSafe": "ترجمه‌های امن برای placeholder",
+      "browserCompliant": "سازگار با messages.json در {browserName}",
+      "transparentPricing": "قیمت‌گذاری شفاف"
+    },
+    "codePreview": {
+      "source": "زبان مبدأ (نمونه)",
+      "output": "آلمانی (خروجی)"
+    }
+  },
+  "howItWorks": {
+    "title": "نحوهٔ کار",
+    "description": "سه گام ساده برای بومی‌سازی {extensionTermSingular}. ترجمه‌ها پس از پرداخت اجرا می‌شوند—کارها را در صف قرار می‌دهیم و ظرف چند دقیقه فایل ZIP را تولید می‌کنیم.",
+    "steps": {
+      "upload": {
+        "title": "آپلود",
+        "description": "فایل messages.json مبدأ را رها کنید. آن را فوراً پردازش می‌کنیم و قالب {extensionTermSingular} را اعتبارسنجی می‌کنیم."
+      },
+      "selectLanguages": {
+        "title": "زبان‌ها را انتخاب کنید و قیمت را ببینید",
+        "description": "از میان ۵۲ زبان انتخاب کنید. قبل از پرداخت، قیمت‌گذاری شفاف را بر اساس اندازهٔ فایل خود ببینید."
+      },
+      "downloadZip": {
+        "title": "دانلود ZIP",
+        "description": "یک‌بار از طریق Stripe پرداخت کنید. ما همهٔ فایل‌های _locales/'{lang}'/messages.json را تولید می‌کنیم و آن‌ها را در یک ZIP بسته‌بندی می‌کنیم."
+      }
+    }
+  },
+  "pricing": {
+    "badge": "دموی قیمت‌گذاری زنده",
+    "title": "برآوردگر قیمت‌گذاری شفاف",
+    "description": "قبل از آپلود دقیقاً ببینید چقدر پرداخت می‌کنید. قیمت نهایی پس از آپلود و بر اساس طول رشته‌ها و زبان‌های انتخاب‌شده محاسبه می‌شود.",
+    "uploadStep": {
+      "title": "۱. آپلود فایل",
+      "dropzone": "messages.json را اینجا رها کنید",
+      "clickToBrowse": "یا برای مرور کلیک کنید",
+      "formatNote": "فقط فرمت افزونهٔ کروم. حداکثر ۵۰۰ کیلوبایت."
+    },
+    "languageStep": {
+      "title": "۲. انتخاب زبان‌ها",
+      "selectedCount": "{selected} از {total} زبان انتخاب شده است"
+    },
+    "estimateStep": {
+      "title": "۳. برآورد شما",
+      "languagesSelected": "زبان‌های انتخاب‌شده",
+      "finalPriceNote": "قیمت نهایی پس از آپلود فایل در صفحهٔ تسویه‌حساب محاسبه می‌شود",
+      "oneTimePayment": "پرداخت یک‌باره",
+      "noSubscription": "بدون اشتراک"
+    }
+  },
+  "features": {
+    "title": "ساخته‌شده برای توسعه‌دهندگان",
+    "description": "به‌طور اختصاصی برای فرمت localeِ {extensionTermSingular} ساخته شده است. ابزار ترجمهٔ عمومی نیست.",
+    "items": {
+      "chromeFormat": {
+        "title": "سازگار با فرمت {browserName}",
+        "description": "به‌طور ویژه برای ساختار messages.jsonِ {extensionTermSingular} با پشتیبانی از message، description و placeholderها ساخته شده است."
+      },
+      "placeholderProtection": {
+        "title": "محافظت از placeholderها",
+        "description": "سینتکس $PLACEHOLDER$ را دقیقاً همان‌طور که هست حفظ می‌کند. متغیرهای شما در همهٔ زبان‌ها دست‌نخورده می‌مانند."
+      },
+      "descriptionContext": {
+        "title": "زمینهٔ توضیحات",
+        "description": "فیلدهای description شما را می‌خوانیم و از آن‌ها به‌عنوان سرنخ‌های زمینه‌ای برای ترجمه‌های دقیق‌ترِ هوش مصنوعی استفاده می‌کنیم."
+      },
+      "zipExport": {
+        "title": "خروجی ZIP آماده",
+        "description": "یک ZIP با ساختار پوشهٔ درستِ _locales/'{'lang'}'/messages.json دانلود کنید. آن را داخل افزونه‌تان قرار دهید."
+      },
+      "parallelProcessing": {
+        "title": "پردازش موازی",
+        "description": "همهٔ زبان‌ها به‌صورت هم‌زمان ترجمه می‌شوند. بیشتر کارها در کمتر از ۵ دقیقه تمام می‌شوند."
+      },
+      "oneTimePayment": {
+        "title": "پرداخت یک‌باره",
+        "description": "بدون اشتراک، بدون هزینهٔ ماهانه. برای هر کار یک‌بار پرداخت کنید، برای همیشه دانلود کنید."
+      }
+    }
+  },
+  "comparison": {
+    "title": "چرا از ابزارهای عمومی استفاده نکنیم؟",
+    "description": "ابزارهای ترجمهٔ عمومی فرمت {extensionTermSingular} را درک نمی‌کنند.",
+    "columns": {
+      "localePack": "LocalePack",
+      "manualTranslation": "ترجمهٔ دستی",
+      "genericTms": "TMS عمومی"
+    },
+    "rows": {
+      "setupTime": "زمان راه‌اندازی",
+      "costTransparency": "شفافیت هزینه",
+      "formatSafety": "ایمنی فرمت {browserName}",
+      "placeholderProtection": "محافظت از placeholderها",
+      "speed": "سرعت (۵۲ زبان)",
+      "bestFor": "مناسب برای"
+    },
+    "values": {
+      "twoMinutes": "۲ دقیقه",
+      "hoursPerLanguage": "ساعت‌ها برای هر زبان",
+      "thirtyMinutes": "۳۰+ دقیقه",
+      "lessThanFiveMin": "< ۵ دقیقه",
+      "weeks": "هفته‌ها",
+      "hours": "ساعت‌ها",
+      "chromeExtensions": "افزونه‌های کروم",
+      "smallProjects": "پروژه‌های کوچک",
+      "enterpriseWebApps": "اپلیکیشن‌های وب سازمانی"
+    }
+  },
+  "notFound": {
+    "title": "صفحه پیدا نشد",
+    "description": "صفحه‌ای که به دنبال آن هستید ممکن است حذف شده باشد، نامش تغییر کرده باشد یا موقتاً در دسترس نباشد.",
+    "backHome": "بازگشت به صفحهٔ اصلی"
+  },
+  "successCasesSection": {
+    "title": "نمونه‌های موفق",
+    "subtitle": "پروژه‌های واقعی که از LocalePack استفاده کردند تا در حداکثر ۵۲ زبان به مخاطبان جهانی برسند.",
+    "viewAll": "مشاهدهٔ همهٔ نمونه‌های موفق"
+  },
+  "testimonials": {
+    "title": "مورد اعتماد توسعه‌دهندگان افزونه",
+    "quotes": {
+      "quote1": {
+        "text": "ساعت‌ها کار خسته‌کننده را از دوشم برداشت. messages.json را آپلود کردم و ترجمه‌های بی‌نقص را دقیقاً در همان فرمتی که لازم داشتم تحویل گرفتم.",
+        "author": "سارا ک.",
+        "role": "توسعه‌دهنده مستقل، افزونه AdBlock"
+      },
+      "quote2": {
+        "text": "بالاخره ابزاری که فرمت افزونه‌های کروم را می‌فهمد. دیگر لازم نیست بعد از ترجمه، جای‌نگهدارهای خراب را درست کنم.",
+        "author": "مارکوس ت.",
+        "role": "نگه‌دارندهٔ افزونه"
+      },
+      "quote3": {
+        "text": "قیمت‌گذاری شفاف نقطهٔ قوتش بود. دقیقاً می‌دانستم قبل از آپلود هر چیزی چقدر پرداخت می‌کنم.",
+        "author": "Dev J.",
+        "role": "مشارکت‌کنندهٔ متن‌باز"
+      }
+    },
+    "stats": {
+      "localesSupported": "زبان‌های پشتیبانی‌شده",
+      "placeholderSafe": "خروجی امن برای جای‌نگهدارها",
+      "readyToShip": "آمادهٔ انتشار"
+    }
+  },
+  "faq": {
+    "title": "سؤالات متداول",
+    "description": "هرآنچه باید دربارهٔ LocalePack بدانید.",
+    "items": {
+      "fileFormat": {
+        "question": "از چه فرمت فایلی پشتیبانی می‌کنید؟",
+        "answer": "ما از فرمت messages.json مربوط به {extensionTermSingular} پشتیبانی می‌کنیم. با هر زبان مبدأیی آپلود کنید—هوش مصنوعی ما آن را به‌صورت خودکار تشخیص می‌دهد. هر فایل باید شامل کلیدهای پیام با فیلد 'message' و فیلدهای اختیاری 'description' و 'placeholders' باشد. ما هنگام آپلود فرمت را اعتبارسنجی می‌کنیم و فایل‌های نامعتبر را رد می‌کنیم."
+      },
+      "placeholders": {
+        "question": "آیا جای‌نگهدارهایی مثل $PLACEHOLDER$ را ترجمه می‌کنید؟",
+        "answer": "نه—آن‌ها را دقیقاً همان‌طور که هستند حفظ می‌کنیم. هوش مصنوعی ما برای تشخیص نحو جای‌نگهدارهای کروم ($PLACEHOLDER$) آموزش دیده و آن‌ها را در همهٔ ترجمه‌ها دست‌نخورده نگه می‌دارد. متن اطراف ترجمه می‌شود، اما جای‌نگهدارها سالم می‌مانند."
+      },
+      "pricing": {
+        "question": "قیمت‌گذاری چگونه محاسبه می‌شود؟",
+        "answer": "قیمت‌گذاری بر اساس حداقل هزینهٔ $9.99 به‌علاوهٔ هزینهٔ هر زبان است که با تعداد توکن‌های فایل شما مقیاس می‌شود. فایل‌های بزرگ‌تر = قیمت بالاتر. همچنین «پردازش اولویت‌دار» اختیاری (+$5) را ارائه می‌دهیم تا صف را رد کنید و کار ظرف ۱ ساعت تکمیل شود. پس از آپلود فایل، قیمت دقیق را می‌بینید."
+      },
+      "translationTime": {
+        "question": "ترجمه چقدر زمان می‌برد؟",
+        "answer": "بیشتر کارها در کمتر از ۵ دقیقه انجام می‌شوند. ما با استفاده از GPT-5 همهٔ زبان‌ها را به‌صورت موازی پردازش می‌کنیم. کارهای اولویت‌دار جلوتر از صف پردازش می‌شوند و معمولاً در ۱ تا ۲ دقیقه تمام می‌شوند."
+      },
+      "fileStorage": {
+        "question": "آیا فایل‌های من را ذخیره می‌کنید؟",
+        "answer": "ما فایل مبدأ و ترجمه‌های تولیدشده را به مدت ۷ روز ذخیره می‌کنیم تا بتوانید دوباره آن‌ها را دانلود کنید. پس از ۷ روز، همهٔ فایل‌ها برای همیشه حذف می‌شوند. ما هرگز محتوای شما را با طرف‌های ثالث به‌جز API شرکت OpenAI (که برای ترجمه لازم است) به اشتراک نمی‌گذاریم."
+      },
+      "supportedLanguages": {
+        "question": "چه زبان‌هایی پشتیبانی می‌شوند؟",
+        "answer": "ما از ۵۲ لوکال پشتیبانی می‌کنیم که همهٔ زبان‌های اصلی {storeName} را پوشش می‌دهند: آلمانی، فرانسوی، اسپانیایی، ایتالیایی، پرتغالی (برزیل و پرتغال)، ژاپنی، کره‌ای، چینی (ساده‌شده و سنتی)، عربی، هندی، روسی و بسیاری دیگر. هر لوکال از کد لوکال درست استفاده می‌کند (مثلاً pt_BR، zh_CN)."
+      },
+      "otherBrowsers": {
+        "question": "آیا علاوه بر {browserName} از مرورگرهای دیگر هم پشتیبانی می‌کنید؟",
+        "answer": "بله! LocalePack از بومی‌سازی افزونه‌ها برای همهٔ مرورگرهای اصلی پشتیبانی می‌کند. فرمت messages.json بین پلتفرم‌های افزونهٔ مرورگر مشترک است."
+      }
+    },
+    "comingSoon": "به‌زودی"
+  },
+  "finalCta": {
+    "title": "آماده‌اید {extensionTermSingular} خود را در سراسر جهان منتشر کنید؟",
+    "description": "یک‌بار پرداخت - دانلود ZIP - انتشار جهانی"
+  },
+  "exampleModal": {
+    "title": "خروجی نمونه",
+    "description": "ببینید LocalePack چگونه فایل messages.json (منبع) شما را به یک ZIP آماده برای انتشار تبدیل می‌کند.",
+    "input": "ورودی",
+    "output": "خروجی",
+    "inputFile": "messages.json (منبع)",
+    "outputFile": "de/messages.json (آلمانی)",
+    "zipStructure": "ساختار فایل ZIP",
+    "zipInstruction": "محتوای ZIP را مستقیماً در ریشه افزونه خود استخراج کنید. پوشه _locales آماده استفاده است.",
+    "moreFolders": "... ({count} پوشه دیگر)"
+  },
+  "checkout": {
+    "title": "تسویه‌حساب",
+    "description": "انتخاب کنید چه چیزی را می‌خواهید ترجمه کنید",
+    "tabExtension": "افزونه مرورگر",
+    "tabStoreListing": "صفحه فروشگاه",
+    "backToHome": "بازگشت به صفحه اصلی",
+    "orderType": {
+      "label": "نوع سفارش",
+      "browser": "افزونه مرورگر",
+      "nextjs": "Next.js (next-intl)",
+      "i18next": "i18next / React Native",
+      "vue": "Vue (vue-i18n)"
+    },
+    "fileUpload": {
+      "dragAndDrop": "فایل messages.json خود را اینجا بکشید و رها کنید یا برای انتخاب کلیک کنید",
+      "dragAndDropMultiple": "فایل‌های namespace با پسوند .json را اینجا بکشید و رها کنید یا برای انتخاب کلیک کنید",
+      "dragAndDropVue": "فایل locale خود (.json یا .yaml) را اینجا بکشید و رها کنید یا برای انتخاب کلیک کنید",
+      "dropHere": "فایل خود را اینجا رها کنید...",
+      "accepted": "مجاز: فایل‌های .json تا 50MB",
+      "acceptedMultiple": "مجاز: چندین فایل namespace با پسوند .json (مثلاً common.json، auth.json)",
+      "acceptedVue": "مجاز: فایل‌های locale با پسوند .json یا .yaml تا 50MB",
+      "uploading": "در حال آپلود...",
+      "processing": "در حال پردازش فایل...",
+      "success": "{fileName} - {tokenCount} توکن شناسایی شد",
+      "clickToReupload": "برای آپلود فایل دیگری کلیک کنید یا بکشید و رها کنید",
+      "clickToRetry": "برای تلاش دوباره کلیک کنید یا بکشید و رها کنید",
+      "retry": "تلاش دوباره برای آپلود",
+      "errorInvalidJson": "لطفاً یک فایل .json آپلود کنید",
+      "errorFileTooLarge": "حجم فایل باید کمتر از 50MB باشد",
+      "errorInvalidFormat": "فرمت JSON نامعتبر است",
+      "errorUploadFailed": "آپلود فایل ناموفق بود. لطفاً دوباره تلاش کنید.",
+      "errorValidationFailed": "فایل شما خطاهای اعتبارسنجی دارد:",
+      "restoring": "در حال بازیابی سفارش شما...",
+      "restorationFailed": "امکان بازیابی سفارش قبلی شما وجود ندارد. لطفاً فایل خود را دوباره بارگذاری کنید.",
+      "sessionError": "اتصال به سرور ناموفق بود. لطفاً دوباره تلاش کنید یا صفحه را تازه‌سازی کنید."
+    },
+    "sourceLanguage": {
+      "label": "زبان مبدأ",
+      "placeholder": "زبان مبدأ را انتخاب کنید",
+      "autoDetected": "(به‌صورت خودکار توسط هوش مصنوعی تشخیص داده شد)"
+    },
+    "extensionName": {
+      "label": "نام افزونه (اختیاری)",
+      "projectLabel": "نام پروژه (اختیاری)",
+      "placeholder": "افزونه من",
+      "projectPlaceholder": "نام پروژه من",
+      "translateCheckbox": "ترجمه نام افزونه",
+      "projectTranslateCheckbox": "ترجمه نام پروژه"
+    },
+    "targetLanguages": {
+      "title": "زبان‌های مقصد",
+      "selectedCount": "انتخاب‌شده: {selected}/{total}",
+      "selectAll": "انتخاب همه",
+      "deselectAll": "لغو انتخاب همه",
+      "minRequired": "لطفاً حداقل یک زبان مقصد انتخاب کنید"
+    },
+    "priority": {
+      "label": "پردازش اولویت‌دار +$5.00",
+      "description": "ترجمه‌های شما سریع‌تر پردازش می‌شوند (ظرف ۱ ساعت)"
+    },
+    "priceSummary": {
+      "title": "خلاصه قیمت",
+      "tokensDetected": "توکن‌های شناسایی‌شده",
+      "languagesSelected": "زبان‌های انتخاب‌شده",
+      "pricePerLanguage": "قیمت به‌ازای هر زبان",
+      "priorityProcessing": "پردازش اولویت‌دار",
+      "total": "مجموع"
+    },
+    "payment": {
+      "emailLabel": "ایمیل برای تأیید سفارش",
+      "emailPlaceholder": "you@example.com",
+      "emailHelp": "لینک دانلود و به‌روزرسانی‌های سفارش را به این ایمیل ارسال می‌کنیم",
+      "emailError": "لطفاً یک آدرس ایمیل معتبر وارد کنید",
+      "payButton": "پرداخت با Stripe",
+      "payButtonWithPrice": "پرداخت با Stripe - ${price}",
+      "uploadFirst": "برای ادامه یک فایل بارگذاری کنید",
+      "redirecting": "در حال هدایت به Stripe...",
+      "errorPriceMismatch": "قیمت تغییر کرده است. لطفاً صفحه را تازه‌سازی کنید و دوباره تلاش کنید.",
+      "errorNoOrder": "هیچ سفارشی پیدا نشد. لطفاً ابتدا یک فایل بارگذاری کنید.",
+      "errorInvalidOrder": "سفارش نامعتبر است. لطفاً دوباره تلاش کنید.",
+      "errorAlreadyPaid": "هزینه این سفارش قبلاً پرداخت شده است.",
+      "errorCheckoutFailed": "پردازش تسویه‌حساب ناموفق بود. لطفاً دوباره تلاش کنید.",
+      "retry": "تلاش مجدد برای پرداخت"
+    },
+    "detectedFormat": {
+      "label": "قالب شناسایی‌شده",
+      "chrome": "افزونهٔ کروم",
+      "next-intl": "next-intl",
+      "react-i18next": "react-i18next",
+      "i18next": "i18next",
+      "simple-json": "JSON ساده",
+      "vue-i18n": "Vue i18n"
+    },
+    "icuWarning": {
+      "title": "پیام‌های جمع ICU شناسایی شد",
+      "description": "هزینهٔ پیچیدگی ۵ دلار لحاظ شده است — نحو ICU در همهٔ ترجمه‌ها حفظ می‌شود."
+    },
+    "outputStructure": {
+      "title": "ساختار خروجی",
+      "singleFile": "یک فایل برای هر زبان",
+      "singleFileDesc": "{locale}.json — در پوشهٔ messages/ قرار دهید",
+      "localeFolders": "پوشه‌های زبان",
+      "localeFoldersDesc": "{locale}/messages.json"
+    },
+    "reuploadDialog": {
+      "title": "فایل فعلی جایگزین شود؟",
+      "description": "شما از قبل یک فایل آپلود کرده‌اید. آپلود فایل جدید، فایل فعلی را جایگزین می‌کند و سفارش شما را بازنشانی می‌کند.",
+      "cancel": "لغو",
+      "replace": "جایگزینی فایل"
+    },
+    "storeListing": {
+      "extensionNameLabel": "نام افزونه",
+      "extensionNamePlaceholder": "مثلاً حالت تاریک برای کروم",
+      "extensionNameHelper": "در فروشگاه وب کروم و نوار ابزار مرورگر نمایش داده می‌شود",
+      "shortDescLabel": "توضیح کوتاه",
+      "shortDescPlaceholder": "مثلاً با یک کلیک، حالت تاریک را برای مرورگر کروم فعال کنید.",
+      "shortDescHelper": "در نتایج جست‌وجو زیر نام افزونه نمایش داده می‌شود",
+      "storeDescLabel": "توضیحات فروشگاه",
+      "storeDescPlaceholder": "توضیح کامل افزونهٔ شما همان‌طور که در صفحهٔ فهرست فروشگاه وب کروم نمایش داده می‌شود...",
+      "storeDescHelper": "توضیحات کامل فهرست که در صفحهٔ فروشگاه افزونهٔ شما قابل مشاهده است",
+      "estimatingPrice": "در حال برآورد قیمت...",
+      "downloadScriptText": "اسکریپت خودکارسازی را از اینجا دانلود کنید.",
+      "readHowToUsePrefix": "راهنمای استفاده را",
+      "readHowToUseLinkText": "در پایین بخوانید"
+    }
+  },
+  "checkoutSuccess": {
+    "title": "پرداخت موفق",
+    "heading": "پرداخت موفق!",
+    "description": "پرداخت شما با موفقیت پردازش شد. در حال انتقال شما به سفارش‌تان...",
+    "redirectingTo": "در حال انتقال به صفحهٔ سفارش...",
+    "manualRedirect": "اگر به‌صورت خودکار منتقل نشدید، اینجا کلیک کنید"
+  },
+  "checkoutCancel": {
+    "title": "پرداخت لغو شد",
+    "heading": "پرداخت لغو شد",
+    "description": "پرداخت شما لغو شد. هیچ مبلغی از حساب شما کسر نشد.",
+    "returnToCheckout": "بازگشت به پرداخت",
+    "settingsPreserved": "فایل و انتخاب‌های زبان شما حفظ شده‌اند."
+  },
+  "order": {
+    "title": "وضعیت سفارش",
+    "description": "روند ترجمه را پیگیری کنید و localepack خود را دانلود کنید",
+    "backToHome": "بازگشت به صفحه اصلی",
+    "status": {
+      "loading": "در حال بارگذاری وضعیت سفارش...",
+      "inProgress": {
+        "title": "ترجمه در حال انجام است",
+        "subtitle": "در حال ترجمه افزونه شما به چندین زبان هستیم"
+      },
+      "preparingZip": {
+        "title": "در حال آماده‌سازی ZIP شما...",
+        "subtitle": "تقریباً آماده است! در حال بسته‌بندی ترجمه‌های شما"
+      },
+      "complete": {
+        "title": "ترجمه تکمیل شد!",
+        "subtitle": "localepack شما برای دانلود آماده است"
+      },
+      "failed": {
+        "title": "ترجمه ناموفق بود",
+        "subtitle": "مشکلی در سفارش شما پیش آمد",
+        "message": "مشکلی در سفارش ترجمه شما پیش آمد. می‌توانید در ادامه ترجمه را دوباره امتحان کنید.",
+        "retry": "تلاش مجدد برای ترجمه",
+        "retrying": "در حال تلاش مجدد...",
+        "retryError": "تلاش مجدد ناموفق بود. لطفاً بعداً دوباره امتحان کنید."
+      },
+      "canceled": {
+        "title": "سفارش لغو شد",
+        "subtitle": "این سفارش لغو شده است",
+        "message": "این سفارش ترجمه لغو شده است. اگر فکر می‌کنید این یک خطاست، لطفاً با پشتیبانی تماس بگیرید."
+      }
+    },
+    "progress": {
+      "count": "{completed} از {total} زبان تکمیل شد"
+    },
+    "languages": {
+      "title": "پیشرفت زبان‌ها"
+    },
+    "download": {
+      "preparing": "در حال آماده‌سازی ZIP شما...",
+      "button": "دانلود localepack.zip",
+      "downloading": "در حال دانلود...",
+      "error": "دانلود ناموفق بود. لطفاً دوباره امتحان کنید.",
+      "zipContains": {
+        "title": "ZIP شما شامل موارد زیر است:",
+        "files": "• {count} فایل زبان در ساختار _locales/",
+        "ready": "• آماده برای ارسال به Chrome Web Store"
+      }
+    },
+    "info": {
+      "canClose": {
+        "title": "می‌توانید این صفحه را ببندید و بعداً برگردید",
+        "description": "وقتی ترجمه‌هایتان آماده شد، به شما ایمیل هم می‌زنیم."
+      }
+    },
+    "orderUrl": {
+      "label": "نشانی اینترنتی سفارش شما:"
+    },
+    "error": {
+      "title": "خطای اتصال",
+      "retry": "تلاش مجدد"
+    }
+  },
+  "nextjs": {
+    "hero": {
+      "badge": "طراحی‌شده مخصوص i18n در Next.js",
+      "title": "بومی‌سازی هوش مصنوعی برای",
+      "titleHighlight": "اپ‌های Next.js",
+      "description": "فایل ترجمه JSON خود را آپلود کنید، زبان‌های مقصد را انتخاب کنید، یک‌بار پرداخت کنید و فایل‌های locale آمادهٔ استفاده را دانلود کنید.",
+      "trustBullets": {
+        "icuSafe": "ایمن برای ICU و placeholderها",
+        "formats": "next-intl / react-i18next",
+        "pricing": "قیمت‌گذاری شفاف"
+      },
+      "codePreview": {
+        "source": "مبدأ (انگلیسی)",
+        "output": "آلمانی (خروجی)"
+      }
+    },
+    "howItWorks": {
+      "title": "نحوهٔ کار",
+      "description": "سه گام ساده برای بومی‌سازی اپ Next.js شما. ترجمه‌ها بعد از پرداخت اجرا می‌شوند—ما کارها را در صف قرار می‌دهیم و فایل‌ها را در چند دقیقه تولید می‌کنیم.",
+      "steps": {
+        "upload": {
+          "title": "آپلود",
+          "description": "فایل ترجمهٔ JSON خود را رها کنید (next-intl، react-i18next، یا JSON ساده). ما فرمت را به‌صورت خودکار تشخیص می‌دهیم."
+        },
+        "selectLanguages": {
+          "title": "زبان‌ها را انتخاب کنید و قیمت را ببینید",
+          "description": "از میان 52 زبان انتخاب کنید. قبل از پرداخت، قیمت‌گذاری شفاف را بر اساس اندازه و پیچیدگی فایل خود ببینید."
+        },
+        "downloadTranslations": {
+          "title": "دانلود ترجمه‌ها",
+          "description": "یک‌بار از طریق Stripe پرداخت کنید. ما فایل‌های locale را تولید می‌کنیم و ساختار تو‌در‌تو، پیام‌های ICU و placeholderها را حفظ می‌کنیم."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "دموی قیمت‌گذاری زنده",
+      "title": "برآوردگر قیمت‌گذاری شفاف",
+      "description": "قبل از آپلود دقیقاً ببینید چقدر پرداخت می‌کنید. قیمت نهایی پس از آپلود و بر اساس پیچیدگی فایل و زبان‌های انتخاب‌شده محاسبه می‌شود.",
+      "uploadStep": {
+        "title": "۱. آپلود فایل",
+        "dropzone": "فایل JSON را اینجا رها کنید",
+        "clickToBrowse": "یا برای مرور کلیک کنید",
+        "formatNote": "next-intl، react-i18next، یا JSON تخت. حداکثر ۵۰۰KB."
+      },
+      "languageStep": {
+        "title": "۲. انتخاب زبان‌ها",
+        "selectedCount": "{selected} از {total} زبان انتخاب شده است"
+      },
+      "estimateStep": {
+        "title": "۳. برآورد شما",
+        "languagesSelected": "زبان‌های انتخاب‌شده",
+        "finalPriceNote": "قیمت نهایی پس از آپلود فایل در صفحهٔ تسویه‌حساب محاسبه می‌شود",
+        "oneTimePayment": "پرداخت یک‌باره",
+        "noSubscription": "بدون اشتراک"
+      }
+    },
+    "features": {
+      "title": "ساخته‌شده برای توسعه‌دهندگان Next.js",
+      "description": "به‌طور اختصاصی برای فایل‌های ترجمهٔ i18n در Next.js ساخته شده است. نه یک ابزار ترجمهٔ عمومی.",
+      "items": {
+        "multiFormat": {
+          "title": "پشتیبانی از چند فرمت",
+          "description": "از next-intl، react-i18next، i18next و JSON تختِ ساده پشتیبانی می‌کند. هنگام آپلود، فرمت شما را به‌صورت خودکار تشخیص می‌دهیم."
+        },
+        "icuSafety": {
+          "title": "ایمنی پیام‌های ICU",
+          "description": "نحو plural/select در ICU مانند '{count, plural, one {# item} other {# items}}' را در همهٔ ترجمه‌ها حفظ می‌کند."
+        },
+        "nestedJson": {
+          "title": "آگاه از JSON تو‌در‌تو",
+          "description": "ساختارهای JSON عمیقاً تو‌در‌تو را مدیریت می‌کند. سلسله‌مراتب namespace شما دقیقاً در فایل‌های خروجی حفظ می‌شود."
+        },
+        "readyOutput": {
+          "title": "خروجی آمادهٔ استفاده",
+          "description": "فایل‌های JSON ترجمه‌شده را برای هر locale دانلود کنید. آن‌ها را داخل پوشهٔ messages/ یا locales/ قرار دهید و منتشر کنید."
+        },
+        "parallel": {
+          "title": "پردازش موازی",
+          "description": "همهٔ زبان‌ها به‌صورت هم‌زمان ترجمه می‌شوند. بیشتر کارها در کمتر از ۵ دقیقه تمام می‌شوند."
+        },
+        "oneTimePayment": {
+          "title": "پرداخت یک‌باره",
+          "description": "بدون اشتراک، بدون هزینهٔ ماهانه. برای هر کار یک‌بار پرداخت کنید، برای همیشه دانلود کنید."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "i18n در Next.js چگونه کار می‌کند",
+      "description": "اپ‌های Next.js که از next-intl یا react-i18next استفاده می‌کنند، ترجمه‌ها را در فایل‌های JSON برای هر locale ذخیره می‌کنند. LocalePack همهٔ آن‌ها را از فایل منبع شما تولید می‌کند.",
+      "folderTitle": "ساختار پوشهٔ messages/",
+      "usageTitle": "نحوهٔ استفاده از next-intl",
+      "infoCards": {
+        "runtime": "API زمان اجرا",
+        "config": "فایل پیکربندی",
+        "placeholders": "Placeholderها",
+        "plurals": "جمع‌ها"
+      }
+    },
+    "comparison": {
+      "title": "چرا از ابزارهای عمومی استفاده نکنیم؟",
+      "description": "ابزارهای ترجمهٔ عمومی، قالب i18n در Next.js، پیام‌های ICU یا ساختارهای JSON تو در تو را درک نمی‌کنند.",
+      "rows": {
+        "setupTime": "زمان راه‌اندازی",
+        "costTransparency": "شفافیت هزینه",
+        "nestedJson": "پشتیبانی از JSON تو در تو",
+        "icuSafety": "ایمنی پیام‌های ICU",
+        "speed": "سرعت (۵۲ زبان)",
+        "bestFor": "مناسب برای"
+      },
+      "values": {
+        "twoMinutes": "۲ دقیقه",
+        "hoursPerLanguage": "ساعت‌ها برای هر زبان",
+        "thirtyMinutes": "۳۰+ دقیقه",
+        "lessThanFiveMin": "< ۵ دقیقه",
+        "weeks": "هفته‌ها",
+        "hours": "ساعت‌ها",
+        "nextjsApps": "اپ‌های Next.js",
+        "smallProjects": "پروژه‌های کوچک",
+        "enterpriseCms": "CMS سازمانی"
+      }
+    },
+    "testimonials": {
+      "title": "مورد اعتماد توسعه‌دهندگان Next.js",
+      "quotes": {
+        "quote1": {
+          "text": "چند روز از کارم را نجات داد. JSON مربوط به next-intl را آپلود کردم و ترجمه‌هایی با ساختار کاملاً درست تحویل گرفتم، با حفظ کامل جمع‌های ICU.",
+          "author": "Alex R.",
+          "role": "توسعه‌دهنده فول‌استک، اپ SaaS"
+        },
+        "quote2": {
+          "text": "بالاخره ابزاری که JSON تو در تو را می‌فهمد و پیام‌های ICU من را خراب نمی‌کند. خروجی مستقیم داخل پوشهٔ messages/ من قرار می‌گیرد.",
+          "author": "Lisa M.",
+          "role": "توسعه‌دهندهٔ Next.js"
+        },
+        "quote3": {
+          "text": "قیمت‌گذاری شفاف نقطهٔ قوتش بود. دقیقاً می‌دانستم قبل از آپلود هر چیزی چقدر پرداخت می‌کنم.",
+          "author": "Dev J.",
+          "role": "مشارکت‌کنندهٔ متن‌باز"
+        }
+      },
+      "stats": {
+        "localesSupported": "زبان‌های پشتیبانی‌شده",
+        "icuSafe": "خروجی امن برای ICU",
+        "readyToShip": "آمادهٔ انتشار"
+      }
+    },
+    "faq": {
+      "title": "سؤالات متداول",
+      "description": "هر آنچه لازم است دربارهٔ LocalePack برای Next.js بدانید.",
+      "browserLinksTitle": "همچنین برای افزونه‌های مرورگر در دسترس است:",
+      "items": {
+        "formats": {
+          "question": "از چه قالب‌های i18n پشتیبانی می‌کنید؟",
+          "answer": "ما از next-intl، react-i18next، i18next و فایل‌های سادهٔ JSON تختِ کلید-مقدار پشتیبانی می‌کنیم. با هر زبان مبدأیی آپلود کنید—هوش مصنوعی ما فرمت و زبان مبدأ را به‌صورت خودکار تشخیص می‌دهد. ما ساختار فایل را هنگام آپلود اعتبارسنجی می‌کنیم و فایل‌های نامعتبر را رد می‌کنیم."
+        },
+        "icuPlurals": {
+          "question": "آیا پیام‌های جمع و انتخاب ICU را مدیریت می‌کنید؟",
+          "answer": "بله—ما به‌طور کامل از فرمت پیام ICU پشتیبانی می‌کنیم. قوانین جمع مانند '{count, plural, one {# item} other {# items}}' به‌درستی ترجمه می‌شوند و نحو ICU دست‌نخورده حفظ می‌شود. پس از ترجمه، ساختار را اعتبارسنجی می‌کنیم تا مطمئن شویم چیزی خراب نشده است."
+        },
+        "nestedJson": {
+          "question": "ساختارهای JSON تو‌در‌تو چطور؟",
+          "answer": "ما آبجکت‌های JSON عمیقاً تو‌در‌تو را با هر عمقی مدیریت می‌کنیم. سلسله‌مراتب namespace شما دقیقاً در خروجی حفظ می‌شود. کلیدها هرگز ترجمه نمی‌شوند—فقط مقادیر رشته‌ایِ برگ‌ها."
+        },
+        "placeholders": {
+          "question": "آیا placeholderهایی مثل '{name}' و '{{variable}}' را حفظ می‌کنید؟",
+          "answer": "قطعاً. ما نحو placeholder مربوط به فرمت شما را تشخیص می‌دهیم (‏'{name}' برای next-intl، ‏'{{name}}' برای react-i18next) و آن‌ها را دقیقاً همان‌طور که هستند در همهٔ ترجمه‌ها حفظ می‌کنیم."
+        },
+        "pricing": {
+          "question": "قیمت‌گذاری چگونه محاسبه می‌شود؟",
+          "answer": "قیمت‌گذاری بر اساس حداقل هزینهٔ 9.99 دلار به‌علاوهٔ هزینهٔ هر زبان است که با تعداد توکن‌های فایل شما مقیاس می‌شود. فایل‌های بزرگ‌تر یا پیچیده‌تر (پیام‌های ICU، تو‌در‌تویی عمیق) ممکن است کمی گران‌تر باشند. پس از آپلود فایل، قیمت دقیق را می‌بینید."
+        },
+        "translationTime": {
+          "question": "ترجمه چقدر زمان می‌برد؟",
+          "answer": "بیشتر کارها در کمتر از ۵ دقیقه انجام می‌شوند. ما با استفاده از GPT-5 همهٔ زبان‌ها را به‌صورت موازی پردازش می‌کنیم. کارهای اولویت‌دار جلوتر از صف پردازش می‌شوند و معمولاً در ۱ تا ۲ دقیقه تمام می‌شوند."
+        },
+        "outputFormat": {
+          "question": "فرمت خروجی چیست؟",
+          "answer": "برای هر locale یک فایل JSON دریافت می‌کنید (مثلاً de.json، fr.json، ja.json) با دقیقاً همان ساختار تو‌در‌توی فایل مبدأ. آن‌ها را داخل پوشهٔ messages/ یا locales/ قرار دهید و آمادهٔ استفاده هستند."
+        },
+        "browserExtensions": {
+          "question": "آیا از افزونه‌های مرورگر هم پشتیبانی می‌کنید؟",
+          "answer": "بله! LocalePack همچنین از فرمت messages.json افزونه‌های Chrome، Firefox، Edge، Opera و Safari با محافظت کامل از placeholderها و خروجی ZIP در _locales/ پشتیبانی می‌کند."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "آماده‌اید اپ Next.js خود را جهانی منتشر کنید؟",
+      "description": "یک‌بار پرداخت • دانلود فایل‌های locale • انتشار جهانی"
+    },
+    "exampleModal": {
+      "title": "خروجی نمونه",
+      "description": "ببینید LocalePack چگونه JSON i18n در Next.js شما را به فایل‌های locale آمادهٔ استفاده تبدیل می‌کند.",
+      "inputLabel": "ورودی",
+      "outputLabel": "خروجی",
+      "inputFile": "messages/en.json",
+      "outputFile": "messages/de.json",
+      "outputStructure": "ساختار فایل خروجی",
+      "outputNote": "فایل‌های JSON را داخل پوشهٔ messages/ قرار دهید. هر فایل دقیقاً ساختار تو‌در‌توی شما را حفظ می‌کند."
+    }
+  },
+  "i18next": {
+    "hero": {
+      "badge": "ساخته‌شده مخصوص i18next",
+      "title": "بومی‌سازی هوش مصنوعی برای",
+      "titleHighlight": "اپ‌های i18next",
+      "description": "فایل‌های JSON namespace خود را آپلود کنید، زبان‌های مقصد را انتخاب کنید، یک‌بار پرداخت کنید و یک ZIP آمادهٔ استفاده از locales دانلود کنید.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' و امن برای جمع",
+        "formats": "چندین namespace",
+        "pricing": "قیمت‌گذاری شفاف"
+      },
+      "codePreview": {
+        "source": "مبدأ (انگلیسی)",
+        "output": "آلمانی (خروجی)"
+      }
+    },
+    "howItWorks": {
+      "title": "نحوهٔ کار",
+      "description": "سه قدم ساده برای بومی‌سازی پروژهٔ i18next شما. ترجمه‌ها بعد از پرداخت اجرا می‌شوند—ما کارها را در صف قرار می‌دهیم و فایل‌های namespace را در چند دقیقه تولید می‌کنیم.",
+      "steps": {
+        "upload": {
+          "title": "آپلود فایل‌های namespace",
+          "description": "namespaceهای JSON خود را قرار دهید (مثلاً locales/en/common.json). ما ساختار i18next و کلیدهای جمع را به‌صورت خودکار تشخیص می‌دهیم."
+        },
+        "selectLanguages": {
+          "title": "انتخاب زبان‌ها",
+          "description": "از میان 52 زبان انتخاب کنید. قبل از پرداخت، قیمت‌گذاری شفاف را بر اساس اندازه و پیچیدگی فایل خود ببینید."
+        },
+        "downloadTranslations": {
+          "title": "دانلود",
+          "description": "یک‌بار از طریق Stripe پرداخت کنید. ما یک ZIP برمی‌گردانیم که ساختار locales/'{lang}'/ را آینه می‌کند و در آن placeholderهای دوبل‌براکت و کلیدهای _one/_other حفظ می‌شوند."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "دموی قیمت‌گذاری زنده",
+      "title": "برآوردگر قیمت‌گذاری شفاف",
+      "description": "قبل از آپلود دقیقاً ببینید چقدر پرداخت می‌کنید. قیمت نهایی پس از آپلود و بر اساس پیچیدگی فایل و زبان‌های انتخاب‌شده محاسبه می‌شود.",
+      "uploadStep": {
+        "title": "۱. آپلود فایل",
+        "dropzone": "فایل JSON را اینجا رها کنید",
+        "clickToBrowse": "یا برای مرور کلیک کنید",
+        "formatNote": "JSON فضای‌نام i18next (locales/**). حداکثر 500KB."
+      },
+      "languageStep": {
+        "title": "۲. انتخاب زبان‌ها",
+        "selectedCount": "{selected} از {total} زبان انتخاب شده است"
+      },
+      "estimateStep": {
+        "title": "۳. برآورد شما",
+        "languagesSelected": "زبان‌های انتخاب‌شده",
+        "finalPriceNote": "قیمت نهایی پس از آپلود فایل در صفحهٔ تسویه‌حساب محاسبه می‌شود",
+        "oneTimePayment": "پرداخت یک‌باره",
+        "noSubscription": "بدون اشتراک"
+      }
+    },
+    "features": {
+      "title": "ساخته‌شده برای توسعه‌دهندگان i18next",
+      "description": "به‌طور اختصاصی برای فضای‌نام‌های JSON در i18next، placeholderهای دوبل‌براکت و کلیدهای جمع—نه یک ابزار ترجمه عمومی.",
+      "items": {
+        "namespaceSupport": {
+          "title": "پشتیبانی از فضای‌نام",
+          "description": "common.json، auth.json و فضای‌نام‌های تو‌در‌تو را در تمام localeهای مقصد داخل ZIP شما هم‌راستا نگه می‌دارد."
+        },
+        "placeholderSafety": {
+          "title": "ایمنی '{{placeholder}}'",
+          "description": "توکن‌های درون‌یابی i18next مثل '{{name}}' و '{{count}}' را دقیقاً حفظ می‌کند—بعد از ترجمه هیچ رشته‌ای خراب نمی‌شود."
+        },
+        "pluralKeys": {
+          "title": "مدیریت کلیدهای جمع (_one/_other)",
+          "description": "تفکیک‌های جمع به سبک i18next مانند key_one و key_other را مدیریت می‌کند تا دستور زبان در هر زبان درست بماند."
+        },
+        "readyOutput": {
+          "title": "خروجی آماده (ZIP فضای‌نام)",
+          "description": "یک درخت locales/ آماده برای i18next.init() یا react-i18next دانلود کنید—همان مسیرها، مقادیر ترجمه‌شده."
+        },
+        "parallel": {
+          "title": "ترجمهٔ موازی",
+          "description": "همهٔ زبان‌ها به‌صورت هم‌زمان ترجمه می‌شوند. بیشتر کارها در کمتر از ۵ دقیقه تمام می‌شوند."
+        },
+        "oneTimePayment": {
+          "title": "پرداخت یک‌باره",
+          "description": "بدون اشتراک، بدون هزینهٔ ماهانه. برای هر کار یک‌بار پرداخت کنید، برای همیشه دانلود کنید."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "اینکه JSON در i18next چطور کنار هم قرار می‌گیرد",
+      "description": "پروژه‌های i18next معمولاً رشته‌ها را بر اساس فضای‌نام زیر locales/'{lang}'/ جدا می‌کنند. LocalePack برای هر زبانی که انتخاب می‌کنید همان ساختار را تولید می‌کند.",
+      "folderTitle": "ساختار پوشهٔ locales/",
+      "usageTitle": "نحوه استفاده از i18next.t()",
+      "infoCards": {
+        "runtime": "API زمان اجرا",
+        "config": "فایل پیکربندی",
+        "placeholders": "Placeholderها",
+        "plurals": "جمع‌ها"
+      }
+    },
+    "comparison": {
+      "title": "چرا از ابزارهای عمومی استفاده نکنیم؟",
+      "description": "ابزارهای ترجمه عمومی اغلب فضای‌نام‌های i18next، placeholderهای دوبل‌براکت و قراردادهای جمع _one/_other را خراب می‌کنند.",
+      "rows": {
+        "setupTime": "زمان راه‌اندازی",
+        "costTransparency": "شفافیت هزینه",
+        "nestedJson": "پشتیبانی از JSON در فضای نام",
+        "icuSafety": "'{{placeholder}}' و ایمنی جمع",
+        "speed": "سرعت (۵۲ زبان)",
+        "bestFor": "مناسب برای"
+      },
+      "values": {
+        "twoMinutes": "۲ دقیقه",
+        "hoursPerLanguage": "ساعت‌ها برای هر زبان",
+        "thirtyMinutes": "۳۰+ دقیقه",
+        "lessThanFiveMin": "< ۵ دقیقه",
+        "weeks": "هفته‌ها",
+        "hours": "ساعت‌ها",
+        "i18nextApps": "i18next و اپ‌های React",
+        "smallProjects": "پروژه‌های کوچک",
+        "enterpriseCms": "CMS سازمانی"
+      }
+    },
+    "testimonials": {
+      "title": "مورد اعتماد توسعه‌دهندگان i18next",
+      "quotes": {
+        "quote1": {
+          "text": "پوشه locales/en ما در یک بعدازظهر به ۱۲ زبان رسید. '{{variables}}' و کلیدهای جمع دست‌نخورده برگشتند.",
+          "author": "Alex R.",
+          "role": "توسعه‌دهنده فول‌استک، اپ SaaS"
+        },
+        "quote2": {
+          "text": "بالاخره یک پایپ‌لاین که به فضای نام احترام می‌گذارد. ZIP مستقیم داخل ریپوی ما می‌نشیند—بدون ادغام دستی.",
+          "author": "Lisa M.",
+          "role": "مهندس فرانت‌اند"
+        },
+        "quote3": {
+          "text": "قیمت‌گذاری شفاف من را قانع کرد. قبل از آپلود حتی یک common.json برآورد را دیدم.",
+          "author": "Dev J.",
+          "role": "مشارکت‌کنندهٔ متن‌باز"
+        }
+      },
+      "stats": {
+        "localesSupported": "زبان‌های پشتیبانی‌شده",
+        "placeholderPluralSafe": "سبک Mustache و امن برای جمع",
+        "namespaceZip": "ZIP نام‌فضا"
+      }
+    },
+    "faq": {
+      "title": "سؤالات متداول",
+      "description": "هرآنچه لازم است درباره LocalePack برای i18next بدانید.",
+      "browserLinksTitle": "همچنین برای افزونه‌های مرورگر در دسترس است:",
+      "items": {
+        "namespaces": {
+          "question": "فضاهای نام i18next را چگونه مدیریت می‌کنید؟",
+          "answer": "JSONای را آپلود کنید که با چیدمان locales/'{lang}'/ شما هم‌خوان باشد—برای هر فضای نام یک فایل (مثلاً common.json، auth.json) یا یک خروجی تجمیع‌شده. ما نام فایل‌ها و ساختار پوشه‌ها را در ZIP خروجی حفظ می‌کنیم تا i18next بتواند آن‌ها را دقیقاً مثل امروز بارگذاری کند."
+        },
+        "plurals": {
+          "question": "آیا از کلیدهای جمع i18next (_one / _other) پشتیبانی می‌کنید؟",
+          "answer": "بله. ما key_one، key_other و پسوندهای مرتبط را به‌صورت واحدهای جفتی ترجمه می‌کنیم تا دستور زبان معتبر بماند. قواعد جمع پیچیده برای هر زبان در مرحله مدل مدیریت می‌شوند و بررسی می‌کنیم که مجموعه پسوندها بعد از ترجمه همچنان با هم هم‌راستا باشند."
+        },
+        "placeholders": {
+          "question": "آیا جای‌نگهدارهای دابل‌بریس حفظ می‌شوند؟",
+          "answer": "قطعاً. توکن‌های درون‌یابی مثل '{{name}}'، '{{count}}' و پوشش‌های شبیه HTML که داخل رشته‌ها قرار می‌دهید، دقیقاً به‌صورت byte-for-byte در جایی که باید در متن ترجمه‌شده ظاهر شوند حفظ می‌شوند."
+        },
+        "pricing": {
+          "question": "قیمت‌گذاری چگونه محاسبه می‌شود؟",
+          "answer": "قیمت‌گذاری بر اساس حداقل هزینه ۹٫۹۹ دلار به‌علاوه هزینه به‌ازای هر زبان است که با تعداد توکن‌های فایل شما مقیاس می‌گیرد. فایل‌های بزرگ‌تر یا پیچیده‌تر (فضاهای نام زیاد، رشته‌های طولانی) ممکن است کمی گران‌تر باشند. پس از آپلود فایل، قیمت دقیق را می‌بینید."
+        },
+        "translationTime": {
+          "question": "ترجمه چقدر زمان می‌برد؟",
+          "answer": "بیشتر کارها در کمتر از ۵ دقیقه انجام می‌شوند. ما با استفاده از GPT-5 همهٔ زبان‌ها را به‌صورت موازی پردازش می‌کنیم. کارهای اولویت‌دار جلوتر از صف پردازش می‌شوند و معمولاً در ۱ تا ۲ دقیقه تمام می‌شوند."
+        },
+        "outputFormat": {
+          "question": "فرمت خروجی چیست؟",
+          "answer": "یک فایل ZIP دریافت می‌کنید که locales/'{lang}'/** را مطابق با فضای‌نام‌های شما آینه می‌کند—برای مثال locales/de/common.json در کنار locales/en/common.json. پوشه را داخل پروژه‌تان یا مخزن آرتیفکت CI قرار دهید."
+        },
+        "reactI18next": {
+          "question": "آیا این با react-i18next کار می‌کند؟",
+          "answer": "بله. react-i18next همان منابع JSON را مصرف می‌کند. تا وقتی فایل‌های مبدأ شما از فضای‌نام‌هایی که به useTranslation('ns') می‌دهید پیروی کنند، خروجی ما با I18nextProvider و پلاگین‌های بک‌اند سازگار می‌ماند."
+        },
+        "browserExtensions": {
+          "question": "آیا از افزونه‌های مرورگر هم پشتیبانی می‌کنید؟",
+          "answer": "بله! LocalePack همچنین از فرمت messages.json افزونه‌های Chrome، Firefox، Edge، Opera و Safari با محافظت کامل از placeholderها و خروجی ZIP در _locales/ پشتیبانی می‌کند."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "آماده‌اید اپ i18next خود را جهانی منتشر کنید؟",
+      "description": "یک‌بار پرداخت • دانلود ZIP فضای‌نام‌ها • انتشار جهانی"
+    },
+    "exampleModal": {
+      "title": "خروجی نمونه",
+      "description": "ببینید LocalePack چگونه JSON فضای‌نام i18next را به فایل‌های locale آمادهٔ استفاده تبدیل می‌کند.",
+      "inputLabel": "ورودی",
+      "outputLabel": "خروجی",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "ساختار فایل خروجی",
+      "outputNote": "در ریشهٔ پروژه‌تان از حالت فشرده خارج کنید. هر مسیر locales/'{lang}'/ با چیدمان آپلود شما مطابقت دارد."
+    }
+  },
+  "reactI18next": {
+    "hero": {
+      "badge": "طراحی‌شده مخصوص react-i18next",
+      "title": "بومی‌سازی هوش مصنوعی برای",
+      "titleHighlight": "اپ‌های react-i18next",
+      "description": "فایل‌های JSON فضای‌نام خود را آپلود کنید، زبان‌های مقصد را انتخاب کنید، یک‌بار پرداخت کنید و فایل‌های locale آماده برای useTranslation() را دانلود کنید.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' و امن برای جمع",
+        "formats": "سازگار با useTranslation()",
+        "pricing": "قیمت‌گذاری شفاف"
+      },
+      "codePreview": {
+        "source": "مبدأ (انگلیسی)",
+        "output": "آلمانی (خروجی)"
+      }
+    },
+    "howItWorks": {
+      "title": "نحوهٔ کار",
+      "description": "سه گام ساده برای بومی‌سازی پروژهٔ react-i18next شما. JSON فضای‌نام را آپلود کنید، یک‌بار پرداخت کنید و فایل‌های آماده برای I18nextProvider را دانلود کنید.",
+      "steps": {
+        "upload": {
+          "title": "آپلود JSON فضای‌نام",
+          "description": "فایل‌های فضای‌نام locales/ خود را رها کنید (مثلاً locales/en/common.json). ما '{{placeholders}}' و کلیدهای جمع _one/_other را به‌صورت خودکار تشخیص می‌دهیم."
+        },
+        "selectLanguages": {
+          "title": "انتخاب زبان‌ها",
+          "description": "از میان 52 زبان انتخاب کنید. قبل از پرداخت، قیمت‌گذاری شفاف را بر اساس اندازه و پیچیدگی فایل خود ببینید."
+        },
+        "downloadTranslations": {
+          "title": "دانلود",
+          "description": "یک‌بار از طریق Stripe پرداخت کنید. یک ZIP از locales/ دریافت کنید که آمادهٔ استفاده در I18nextProvider است—همان ساختار فضای‌نام، با مقادیر ترجمه‌شده."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "دموی قیمت‌گذاری زنده",
+      "title": "برآوردگر قیمت‌گذاری شفاف",
+      "description": "قبل از آپلود دقیقاً ببینید چقدر پرداخت می‌کنید. قیمت نهایی پس از آپلود و بر اساس پیچیدگی فایل و زبان‌های انتخاب‌شده محاسبه می‌شود.",
+      "uploadStep": {
+        "title": "۱. آپلود فایل",
+        "dropzone": "فایل JSON را اینجا رها کنید",
+        "clickToBrowse": "یا برای مرور کلیک کنید",
+        "formatNote": "JSON فضای‌نام react-i18next (locales/**). حداکثر 500KB."
+      },
+      "languageStep": {
+        "title": "۲. انتخاب زبان‌ها",
+        "selectedCount": "{selected} از {total} زبان انتخاب شده است"
+      },
+      "estimateStep": {
+        "title": "۳. برآورد شما",
+        "languagesSelected": "زبان‌های انتخاب‌شده",
+        "finalPriceNote": "قیمت نهایی پس از آپلود فایل در صفحهٔ تسویه‌حساب محاسبه می‌شود",
+        "oneTimePayment": "پرداخت یک‌باره",
+        "noSubscription": "بدون اشتراک"
+      }
+    },
+    "features": {
+      "title": "ساخته‌شده برای توسعه‌دهندگان react-i18next",
+      "description": "به‌طور اختصاصی برای useTranslation()، I18nextProvider و JSON فضای‌نام طراحی شده است—نه یک ابزار ترجمهٔ عمومی.",
+      "items": {
+        "namespaceSupport": {
+          "title": "پشتیبانی از فضای‌نام در useTranslation()",
+          "description": "common.json، auth.json و همهٔ فضای‌نام‌ها را در تمام localeها هم‌راستا نگه می‌دارد تا useTranslation('ns') بدون تغییر کار کند."
+        },
+        "placeholderSafety": {
+          "title": "ایمنی '{{placeholder}}'",
+          "description": "توکن‌های درون‌گذاری مانند '{{name}}' و '{{count}}' را دقیقاً به همان شکل (byte-for-byte) حفظ می‌کند—بدون رشته‌های خراب در کامپوننت‌های React شما."
+        },
+        "pluralKeys": {
+          "title": "مدیریت کلیدهای جمع (_one/_other)",
+          "description": "تقسیم‌های جمع در react-i18next مانند key_one و key_other را مدیریت می‌کند تا دستور زبان در همهٔ زبان‌های مقصد درست بماند."
+        },
+        "readyOutput": {
+          "title": "آماده برای I18nextProvider",
+          "description": "یک ZIP از locales/ با همان ساختار پوشه دانلود کنید—آن را داخل مخزن‌تان قرار دهید و مستقیم به I18nextProvider بدهید."
+        },
+        "parallel": {
+          "title": "ترجمهٔ موازی",
+          "description": "همهٔ زبان‌ها به‌صورت هم‌زمان ترجمه می‌شوند. بیشتر کارها در کمتر از ۵ دقیقه تمام می‌شوند."
+        },
+        "oneTimePayment": {
+          "title": "پرداخت یک‌باره",
+          "description": "بدون اشتراک، بدون هزینهٔ ماهانه. برای هر کار یک‌بار پرداخت کنید، برای همیشه دانلود کنید."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "اینکه JSON در react-i18next چطور کنار هم قرار می‌گیرد",
+      "description": "react-i18next فایل‌های locale را از طریق I18nextProvider بارگذاری می‌کند. LocalePack همهٔ فایل‌های فضای‌نام را با همان ساختاری که اپ شما از قبل انتظار دارد تولید می‌کند.",
+      "folderTitle": "ساختار پوشهٔ locales/",
+      "usageTitle": "نحوهٔ استفاده از هوک useTranslation()",
+      "infoCards": {
+        "runtime": "API هوک",
+        "config": "I18nextProvider",
+        "placeholders": "Placeholderها",
+        "plurals": "جمع‌ها"
+      }
+    },
+    "comparison": {
+      "title": "چرا از ابزارهای عمومی استفاده نکنیم؟",
+      "description": "ابزارهای ترجمهٔ عمومی، JSON فضای‌نام useTranslation()، placeholderهای دابل‌بریس و قراردادهای جمع _one/_other را خراب می‌کنند.",
+      "rows": {
+        "setupTime": "زمان راه‌اندازی",
+        "costTransparency": "شفافیت هزینه",
+        "nestedJson": "پشتیبانی از JSON در فضای نام",
+        "icuSafety": "'{{placeholder}}' و ایمنی جمع",
+        "speed": "سرعت (۵۲ زبان)",
+        "bestFor": "مناسب برای"
+      },
+      "values": {
+        "twoMinutes": "۲ دقیقه",
+        "hoursPerLanguage": "ساعت‌ها برای هر زبان",
+        "thirtyMinutes": "۳۰+ دقیقه",
+        "lessThanFiveMin": "< ۵ دقیقه",
+        "weeks": "هفته‌ها",
+        "hours": "ساعت‌ها",
+        "i18nextApps": "اپ‌های react-i18next",
+        "smallProjects": "پروژه‌های کوچک",
+        "enterpriseCms": "CMS سازمانی"
+      }
+    },
+    "testimonials": {
+      "title": "مورد اعتماد توسعه‌دهندگان react-i18next",
+      "quotes": {
+        "quote1": {
+          "text": "اپ React ما در یک بعدازظهر از فقط انگلیسی به ۱۲ زبان رسید. namespaceهای useTranslation() دست‌نخورده برگشتند.",
+          "author": "سم ک.",
+          "role": "توسعه‌دهنده React، استارتاپ SaaS"
+        },
+        "quote2": {
+          "text": "I18nextProvider بعد از انداختن فایل ZIP به‌سادگی کار کرد. بدون ادغام دستی، بدون '{{variables}}' خراب.",
+          "author": "پریا م.",
+          "role": "مهندس فرانت‌اند"
+        },
+        "quote3": {
+          "text": "قبل از اینکه حتی یک فایل آپلود کنم، برآورد قیمت را دیدم. دقیقاً همان چیزی که برای یک کار لوکالایزیشن یک‌باره لازم داشتم.",
+          "author": "کریس د.",
+          "role": "توسعه‌دهنده فریلنس React"
+        }
+      },
+      "stats": {
+        "localesSupported": "زبان‌های پشتیبانی‌شده",
+        "placeholderPluralSafe": "'{{placeholder}}' و امن برای جمع",
+        "namespaceZip": "ZIP نام‌فضا"
+      }
+    },
+    "faq": {
+      "title": "سؤالات متداول",
+      "description": "هر آنچه لازم است درباره LocalePack برای react-i18next بدانید.",
+      "browserLinksTitle": "همچنین برای افزونه‌های مرورگر در دسترس است:",
+      "items": {
+        "namespaces": {
+          "question": "نام‌فضاهای react-i18next را چگونه مدیریت می‌کنید؟",
+          "answer": "JSONای را آپلود کنید که با چیدمان locales/'{lang}'/ شما مطابقت داشته باشد—برای هر نام‌فضا یک فایل (مثلاً common.json، auth.json). ما نام فایل‌ها و ساختار پوشه‌ها را در ZIP خروجی حفظ می‌کنیم تا useTranslation('common') و useTranslation('auth') بدون هیچ تغییری کار کنند."
+        },
+        "plurals": {
+          "question": "آیا از کلیدهای جمع react-i18next (_one / _other) پشتیبانی می‌کنید؟",
+          "answer": "بله. ما key_one، key_other و پسوندهای مرتبط را به‌صورت جفتی ترجمه می‌کنیم تا دستور زبان در هر زبان معتبر بماند. مجموعه پسوندها پس از ترجمه اعتبارسنجی می‌شوند."
+        },
+        "placeholders": {
+          "question": "آیا '{{placeholders}}' با آکولاد دوتایی حفظ می‌شوند؟",
+          "answer": "قطعاً. توکن‌های درون‌یابی مثل '{{name}}'، '{{count}}' و هر wrapperی که اضافه کنید، در خروجی ترجمه‌شده دقیقاً byte-for-byte حفظ می‌شوند—بدون JSX خراب بعد از ترجمه."
+        },
+        "pricing": {
+          "question": "قیمت‌گذاری چگونه محاسبه می‌شود؟",
+          "answer": "قیمت‌گذاری بر اساس حداقل هزینه 9.99 دلار به‌علاوه هزینهٔ هر زبان است که با تعداد توکن‌های فایل شما مقیاس می‌گیرد. بعد از آپلود فایل، قیمت دقیق را می‌بینید."
+        },
+        "translationTime": {
+          "question": "ترجمه چقدر زمان می‌برد؟",
+          "answer": "بیشتر کارها در کمتر از ۵ دقیقه انجام می‌شوند. ما همه زبان‌ها را به‌صورت موازی با استفاده از GPT-5 پردازش می‌کنیم. کارهای اولویت‌دار معمولاً در ۱ تا ۲ دقیقه تمام می‌شوند."
+        },
+        "outputFormat": {
+          "question": "فرمت خروجی چیست؟",
+          "answer": "یک ZIP دریافت می‌کنید با locales/'{lang}'/** که نام‌فضاهای شما را آینه می‌کند—برای مثال locales/de/common.json کنار locales/en/common.json. آن را در ریشه پروژه‌تان قرار دهید و به I18nextProvider بدهید."
+        },
+        "reactI18next": {
+          "question": "آیا این با هوک useTranslation کار می‌کند؟",
+          "answer": "بله. ZIP خروجی دقیقاً همان ساختار نام‌فضایی را که فراخوانی‌های useTranslation() شما انتظار دارند حفظ می‌کند. فقط پیکربندی منابع i18next را به‌روزرسانی کنید تا پوشه‌های locale جدید را شامل شود."
+        },
+        "browserExtensions": {
+          "question": "آیا از افزونه‌های مرورگر هم پشتیبانی می‌کنید؟",
+          "answer": "بله! LocalePack همچنین از فرمت messages.json افزونه‌های Chrome، Firefox، Edge، Opera و Safari با محافظت کامل از placeholderها و خروجی ZIP در _locales/ پشتیبانی می‌کند."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "آماده‌اید اپ react-i18next خود را جهانی منتشر کنید؟",
+      "description": "یک‌بار پرداخت • دانلود ZIP فضای‌نام‌ها • انتشار جهانی"
+    },
+    "exampleModal": {
+      "title": "خروجی نمونه",
+      "description": "ببینید LocalePack چگونه JSON فضای نام react-i18next را به فایل‌های محلی آمادهٔ استفاده تبدیل می‌کند.",
+      "inputLabel": "ورودی",
+      "outputLabel": "خروجی",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "ساختار فایل خروجی",
+      "outputNote": "در ریشهٔ پروژه‌تان از حالت فشرده خارج کنید. هر مسیر locales/'{lang}'/ با چیدمان آپلود شما مطابقت دارد—آماده برای I18nextProvider."
+    }
+  },
+  "reactNative": {
+    "hero": {
+      "badge": "طراحی‌شده مخصوص i18next در React Native",
+      "title": "بومی‌سازی هوش مصنوعی برای",
+      "titleHighlight": "اپ‌های React Native",
+      "description": "فایل‌های JSON محلی i18next خود را آپلود کنید، زبان‌های مقصد را انتخاب کنید، یک‌بار پرداخت کنید و ترجمه‌های آمادهٔ موبایل را برای اپ React Native خود دانلود کنید.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' و امن برای جمع",
+        "formats": "بستهٔ محلی آمادهٔ موبایل",
+        "pricing": "قیمت‌گذاری شفاف"
+      },
+      "codePreview": {
+        "source": "مبدأ (انگلیسی)",
+        "output": "اسپانیایی (خروجی)"
+      }
+    },
+    "howItWorks": {
+      "title": "نحوهٔ کار",
+      "description": "سه گام ساده برای بومی‌سازی اپ React Native شما. JSON محلی i18next را آپلود کنید، یک‌بار پرداخت کنید و ترجمه‌های آماده برای react-native-localize را دانلود کنید.",
+      "steps": {
+        "upload": {
+          "title": "آپلود JSON محلی",
+          "description": "فایل‌های محلی i18next خود را رها کنید (مثلاً locales/en.json یا locales/en/translation.json). ما '{{placeholders}}' و کلیدهای جمع را به‌صورت خودکار تشخیص می‌دهیم."
+        },
+        "selectLanguages": {
+          "title": "انتخاب زبان‌ها",
+          "description": "از میان 52 زبان انتخاب کنید. قبل از پرداخت، قیمت‌گذاری شفاف را بر اساس اندازه و پیچیدگی فایل خود ببینید."
+        },
+        "downloadTranslations": {
+          "title": "دانلود",
+          "description": "یک‌بار از طریق Stripe پرداخت کنید. یک ZIP محلی آماده برای react-native-localize یا expo-localization دریافت کنید—همان ساختار، مقادیر ترجمه‌شده."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "دموی قیمت‌گذاری زنده",
+      "title": "برآوردگر قیمت‌گذاری شفاف",
+      "description": "قبل از آپلود دقیقاً ببینید چقدر پرداخت می‌کنید. قیمت نهایی پس از آپلود و بر اساس پیچیدگی فایل و زبان‌های انتخاب‌شده محاسبه می‌شود.",
+      "uploadStep": {
+        "title": "۱. آپلود فایل",
+        "dropzone": "فایل JSON را اینجا رها کنید",
+        "clickToBrowse": "یا برای مرور کلیک کنید",
+        "formatNote": "JSON محلی i18next برای React Native. حداکثر 500KB."
+      },
+      "languageStep": {
+        "title": "۲. انتخاب زبان‌ها",
+        "selectedCount": "{selected} از {total} زبان انتخاب شده است"
+      },
+      "estimateStep": {
+        "title": "۳. برآورد شما",
+        "languagesSelected": "زبان‌های انتخاب‌شده",
+        "finalPriceNote": "قیمت نهایی پس از آپلود فایل در صفحهٔ تسویه‌حساب محاسبه می‌شود",
+        "oneTimePayment": "پرداخت یک‌باره",
+        "noSubscription": "بدون اشتراک"
+      }
+    },
+    "features": {
+      "title": "ساخته‌شده برای توسعه‌دهندگان React Native",
+      "description": "به‌طور اختصاصی برای JSONهای محلی‌سازی i18next در موبایل ساخته شده—با '{{placeholders}}'، کلیدهای جمع، و خروجیِ فایل‌های آماده برای react-native-localize و Expo کار می‌کند.",
+      "items": {
+        "namespaceSupport": {
+          "title": "پشتیبانی از namespace و فایلِ تکی",
+          "description": "هم با ساختارهای namespace-per-file و هم با بسته‌های تکی translation.json کار می‌کند. خروجی دقیقاً همان چیزی را بازتاب می‌دهد که اپ شما در زمان اجرا بارگذاری می‌کند."
+        },
+        "placeholderSafety": {
+          "title": "ایمنی '{{placeholder}}'",
+          "description": "توکن‌های درون‌یابی مثل '{{name}}' و '{{count}}' را بایت‌به‌بایت حفظ می‌کند—بدون رشته‌های خراب در کامپوننت‌های React Native شما."
+        },
+        "pluralKeys": {
+          "title": "مدیریت کلیدهای جمع (_one/_other)",
+          "description": "تفکیک‌های جمع به سبک i18next را مدیریت می‌کند تا دستور زبان در همه زبان‌های هدف در اپ موبایل شما درست بماند."
+        },
+        "readyOutput": {
+          "title": "آماده برای react-native-localize",
+          "description": "یک ZIP محلی‌سازی سازگار با react-native-localize، expo-localization و i18next دانلود کنید—همان ساختار فایل، با مقادیر ترجمه‌شده."
+        },
+        "parallel": {
+          "title": "ترجمهٔ موازی",
+          "description": "همه زبان‌ها به‌صورت هم‌زمان ترجمه می‌شوند. بیشتر کارها در کمتر از ۵ دقیقه تمام می‌شوند—انتشار موبایل‌تان را طبق برنامه ارسال کنید."
+        },
+        "oneTimePayment": {
+          "title": "پرداخت یک‌باره",
+          "description": "بدون اشتراک، بدون هزینهٔ ماهانه. برای هر کار یک‌بار پرداخت کنید، برای همیشه دانلود کنید."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "این‌که i18next در React Native چطور کنار هم قرار می‌گیرد",
+      "description": "پروژه‌های i18next در React Native در زمان شروع، JSONهای محلی‌سازی را از طریق i18next.init() بارگذاری می‌کنند. LocalePack همه فایل‌های محلی‌سازی را با همان ساختاری تولید می‌کند که اپ شما از قبل انتظار دارد.",
+      "folderTitle": "ساختار پوشهٔ locales/",
+      "usageTitle": "i18next.t() در React Native",
+      "infoCards": {
+        "runtime": "API هوک",
+        "config": "i18next.init()",
+        "placeholders": "Placeholderها",
+        "plurals": "جمع‌ها"
+      }
+    },
+    "comparison": {
+      "title": "چرا از ابزارهای عمومی استفاده نکنیم؟",
+      "description": "ابزارهای ترجمه عمومی، JSONهای namespace در i18next، placeholderهای دوبل‌براکت، و قراردادهای جمعِ _one/_other مورد انتظار اپ‌های React Native را خراب می‌کنند.",
+      "rows": {
+        "setupTime": "زمان راه‌اندازی",
+        "costTransparency": "شفافیت هزینه",
+        "nestedJson": "پشتیبانی از JSON در فضای نام",
+        "icuSafety": "'{{placeholder}}' و ایمنی جمع",
+        "speed": "سرعت (۵۲ زبان)",
+        "bestFor": "مناسب برای"
+      },
+      "values": {
+        "twoMinutes": "۲ دقیقه",
+        "hoursPerLanguage": "ساعت‌ها برای هر زبان",
+        "thirtyMinutes": "۳۰+ دقیقه",
+        "lessThanFiveMin": "< ۵ دقیقه",
+        "weeks": "هفته‌ها",
+        "hours": "ساعت‌ها",
+        "i18nextApps": "اپ‌های React Native",
+        "smallProjects": "پروژه‌های کوچک",
+        "enterpriseCms": "CMS سازمانی"
+      }
+    },
+    "testimonials": {
+      "title": "مورد اعتماد توسعه‌دهندگان React Native",
+      "quotes": {
+        "quote1": {
+          "text": "اپلیکیشن React Native ما در یک بعدازظهر به ۱۰ زبان منتشر شد. فایل ZIP لوکال‌ها مستقیم داخل پروژه Expo ما قرار گرفت.",
+          "author": "Jordan T.",
+          "role": "توسعه‌دهنده React Native"
+        },
+        "quote2": {
+          "text": "react-native-localize فایل‌های ترجمه‌شده را بدون هیچ تغییر پیکربندی شناسایی کرد. '{{variables}}' و کلیدهای جمع به همان شکل سالم برگشتند.",
+          "author": "Mei L.",
+          "role": "مهندس موبایل"
+        },
+        "quote3": {
+          "text": "قیمت‌گذاری پرداختِ یک‌باره برای انتشار اپ‌های مستقل عالی است. برای یک کار لوکالایزیشن یک‌باره، نیازی به اشتراک TMS نیست.",
+          "author": "Alex R.",
+          "role": "توسعه‌دهنده موبایل مستقل"
+        }
+      },
+      "stats": {
+        "localesSupported": "زبان‌های پشتیبانی‌شده",
+        "placeholderPluralSafe": "'{{placeholder}}' و امن برای جمع",
+        "namespaceZip": "ZIP آمادهٔ موبایل"
+      }
+    },
+    "faq": {
+      "title": "سؤالات متداول",
+      "description": "هر چیزی که باید درباره LocalePack برای React Native i18next بدانید.",
+      "browserLinksTitle": "همچنین برای افزونه‌های مرورگر در دسترس است:",
+      "items": {
+        "namespaces": {
+          "question": "از چه چیدمان‌های فایل React Native i18next پشتیبانی می‌کنید؟",
+          "answer": "هم از چیدمان تک‌فایلی (locales/en.json) و هم از چیدمان یک namespace برای هر فایل (locales/en/translation.json, locales/en/common.json) پشتیبانی می‌کنیم. خروجی دقیقاً ساختار منبع شما را آینه می‌کند."
+        },
+        "plurals": {
+          "question": "آیا از کلیدهای جمع i18next (_one / _other) برای موبایل پشتیبانی می‌کنید؟",
+          "answer": "بله. ما key_one، key_other و پسوندهای مرتبط را به‌صورت جفتی ترجمه می‌کنیم تا دستور زبان برای هر زبان مقصدی که اپ شما در آن منتشر می‌شود معتبر بماند."
+        },
+        "placeholders": {
+          "question": "آیا '{{placeholders}}' در رشته‌های React Native حفظ می‌شوند؟",
+          "answer": "قطعاً. توکن‌های interpolation مثل '{{name}}'، '{{count}}' و هر توکن سفارشی، در همه فایل‌های ترجمه‌شده دقیقاً byte-for-byte حفظ می‌شوند—بدون رشته‌های خراب در زمان اجرا."
+        },
+        "pricing": {
+          "question": "قیمت‌گذاری چگونه محاسبه می‌شود؟",
+          "answer": "قیمت‌گذاری بر اساس حداقل هزینه 9.99 دلار به‌علاوه هزینهٔ هر زبان است که با تعداد توکن‌های فایل شما مقیاس می‌گیرد. بعد از آپلود فایل، قیمت دقیق را می‌بینید."
+        },
+        "translationTime": {
+          "question": "ترجمه چقدر زمان می‌برد؟",
+          "answer": "بیشتر کارها در کمتر از ۵ دقیقه تمام می‌شوند. ما همه زبان‌ها را به‌صورت موازی با GPT-5 پردازش می‌کنیم—به‌اندازه‌ای سریع که در پایپ‌لاین انتشار شما جا شود."
+        },
+        "outputFormat": {
+          "question": "فرمت خروجی چیست؟",
+          "answer": "یک ZIP با فایل‌های لوکال در همان ساختار منبع دریافت می‌کنید. آن را داخل پروژه‌تان قرار دهید و از طریق i18next.init() با react-native-localize یا expo-localization بارگذاری کنید."
+        },
+        "reactI18next": {
+          "question": "آیا این با Expo کار می‌کند؟",
+          "answer": "بله. فایل‌های لوکال خروجی، JSON ساده و سازگار با expo-localization و i18next هستند. هیچ ماژول نیتیو لازم نیست—هم با Expo Go و هم با bare workflow کار می‌کند."
+        },
+        "browserExtensions": {
+          "question": "آیا از افزونه‌های مرورگر هم پشتیبانی می‌کنید؟",
+          "answer": "بله! LocalePack همچنین از فرمت messages.json افزونه‌های Chrome، Firefox، Edge، Opera و Safari با محافظت کامل از placeholderها و خروجی ZIP در _locales/ پشتیبانی می‌کند."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "آماده‌اید اپ React Native خود را جهانی منتشر کنید؟",
+      "description": "یک‌بار پرداخت • دانلود ZIP لوکال • انتشار روی iOS و Android"
+    },
+    "exampleModal": {
+      "title": "خروجی نمونه",
+      "description": "ببینید LocalePack چگونه JSON لوکال React Native i18next را به فایل‌های ترجمهٔ آمادهٔ استفاده تبدیل می‌کند.",
+      "inputLabel": "ورودی",
+      "outputLabel": "خروجی",
+      "inputFile": "locales/en/translation.json",
+      "outputFile": "locales/es/translation.json",
+      "outputStructure": "ساختار فایل خروجی",
+      "outputNote": "در ریشهٔ پروژه‌تان از حالت فشرده خارج کنید. هر مسیر locales/'{lang}'/ برای i18next.init() همراه با react-native-localize آماده است."
+    }
+  },
+  "vue": {
+    "hero": {
+      "badge": "طراحی‌شده مخصوص vue-i18n",
+      "title": "بومی‌سازی هوش مصنوعی برای",
+      "titleHighlight": "اپ‌های Vue.js",
+      "description": "فایل JSON یا YAML مربوط به vue-i18n را آپلود کنید، زبان‌های مقصد را انتخاب کنید، یک‌بار پرداخت کنید و فایل‌های locale آمادهٔ استفاده را دانلود کنید.",
+      "trustBullets": {
+        "icuSafe": "جمع‌های pipe و جای‌نگهدارهای '{name}'",
+        "formats": "JSON و YAML برای vue-i18n",
+        "pricing": "قیمت‌گذاری شفاف"
+      },
+      "codePreview": {
+        "source": "مبدأ (انگلیسی)",
+        "output": "آلمانی (خروجی)"
+      }
+    },
+    "howItWorks": {
+      "title": "نحوهٔ کار",
+      "description": "سه قدم ساده برای بومی‌سازی پروژهٔ Vue.js شما. ترجمه‌ها بعد از پرداخت اجرا می‌شوند—ما کارها را در صف می‌گذاریم و در چند دقیقه فایل‌های locale تولید می‌کنیم.",
+      "steps": {
+        "upload": {
+          "title": "آپلود فایل locale",
+          "description": "فایل JSON یا YAML مربوط به vue-i18n را رها کنید (مثلاً locales/en.json). ما جمع‌های pipe و توکن‌های '{placeholder}' را به‌صورت خودکار تشخیص می‌دهیم."
+        },
+        "selectLanguages": {
+          "title": "انتخاب زبان‌ها",
+          "description": "از میان 52 زبان انتخاب کنید. قبل از پرداخت، قیمت‌گذاری شفاف را بر اساس اندازه و پیچیدگی فایل خود ببینید."
+        },
+        "downloadTranslations": {
+          "title": "دانلود",
+          "description": "یک‌بار از طریق Stripe پرداخت کنید. ما فایل‌های locale را برمی‌گردانیم، با حفظ جمع‌های جداشده با pipe و جای‌نگهدارهای '{variable}'."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "دموی قیمت‌گذاری زنده",
+      "title": "برآوردگر قیمت‌گذاری شفاف",
+      "description": "قبل از آپلود دقیقاً ببینید چقدر پرداخت می‌کنید. قیمت نهایی پس از آپلود و بر اساس پیچیدگی فایل و زبان‌های انتخاب‌شده محاسبه می‌شود.",
+      "uploadStep": {
+        "title": "۱. آپلود فایل",
+        "dropzone": "JSON یا YAML را اینجا رها کنید",
+        "clickToBrowse": "یا برای مرور کلیک کنید",
+        "formatNote": "فایل‌های locale برای vue-i18n (JSON یا YAML). حداکثر ۵۰۰KB."
+      },
+      "languageStep": {
+        "title": "۲. انتخاب زبان‌ها",
+        "selectedCount": "{selected} از {total} زبان انتخاب شده است"
+      },
+      "estimateStep": {
+        "title": "۳. برآورد شما",
+        "languagesSelected": "زبان‌های انتخاب‌شده",
+        "finalPriceNote": "قیمت نهایی پس از آپلود فایل در صفحهٔ تسویه‌حساب محاسبه می‌شود",
+        "oneTimePayment": "پرداخت یک‌باره",
+        "noSubscription": "بدون اشتراک"
+      }
+    },
+    "features": {
+      "title": "ساخته‌شده برای توسعه‌دهندگان vue-i18n",
+      "description": "طراحی‌شده مخصوص جمع‌های pipe در vue-i18n، توکن‌های '{placeholder}' و آبجکت‌های پیام تو در تو—نه یک ابزار ترجمهٔ عمومی.",
+      "items": {
+        "pluralPipes": {
+          "title": "مدیریت جمع‌های pipe",
+          "description": "جمع‌های جداشده با pipe در vue-i18n مثل \"car | cars\" و \"no items | one item | '{n}' items\" را متناسب با هر زبان مقصد به‌درستی مدیریت می‌کند."
+        },
+        "placeholderSafety": {
+          "title": "ایمنی '{placeholder}'",
+          "description": "توکن‌های درون‌گذاری vue-i18n مثل '{name}'، '{count}' و قالب‌بندی نام‌دار را دقیقاً حفظ می‌کند—بعد از ترجمه هیچ رشته‌ای خراب نمی‌شود."
+        },
+        "jsonYaml": {
+          "title": "پشتیبانی از JSON و YAML",
+          "description": "فایل‌های locale را به‌صورت JSON یا YAML آپلود کنید. ما فرمت را تشخیص می‌دهیم و ترجمه‌ها را در همان فرمتی که آپلود کرده‌اید برمی‌گردانیم."
+        },
+        "readyOutput": {
+          "title": "خروجی آماده",
+          "description": "فایل‌های locale آماده برای createI18n() در vue-i18n را دانلود کنید—همان ساختار، مقادیر ترجمه‌شده، و مستقیم در پروژه‌تان قرار دهید."
+        },
+        "parallel": {
+          "title": "ترجمهٔ موازی",
+          "description": "همهٔ زبان‌ها به‌صورت هم‌زمان ترجمه می‌شوند. بیشتر کارها در کمتر از ۵ دقیقه تمام می‌شوند."
+        },
+        "oneTimePayment": {
+          "title": "پرداخت یک‌باره",
+          "description": "بدون اشتراک، بدون هزینهٔ ماهانه. برای هر کار یک‌بار پرداخت کنید، برای همیشه دانلود کنید."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "فایل‌های locale در vue-i18n چگونه کنار هم قرار می‌گیرند",
+      "description": "پروژه‌های vue-i18n پیام‌های locale را در فایل‌های JSON یا YAML زیر locales/ نگه می‌دارند. LocalePack برای هر زبانی که انتخاب می‌کنید همان ساختار را تولید می‌کند.",
+      "folderTitle": "ساختار پوشهٔ locales/",
+      "usageTitle": "نحوه استفاده از $t() در قالب‌ها",
+      "infoCards": {
+        "runtime": "API قالب",
+        "config": "پیکربندی",
+        "placeholders": "Placeholderها",
+        "plurals": "جمع‌ها"
+      }
+    },
+    "comparison": {
+      "title": "چرا از ابزارهای عمومی استفاده نکنیم؟",
+      "description": "ابزارهای ترجمه عمومی اغلب جمع‌های pipe در vue-i18n، توکن‌های '{placeholder}' و ساختارهای پیام تو در تو را خراب می‌کنند.",
+      "rows": {
+        "setupTime": "زمان راه‌اندازی",
+        "costTransparency": "شفافیت هزینه",
+        "nestedJson": "پشتیبانی از JSON/YAML تو در تو",
+        "pluralSafety": "ایمنی '{placeholder}' و جمع",
+        "speed": "سرعت (۵۲ زبان)",
+        "bestFor": "مناسب برای"
+      },
+      "values": {
+        "twoMinutes": "۲ دقیقه",
+        "hoursPerLanguage": "ساعت‌ها برای هر زبان",
+        "thirtyMinutes": "۳۰+ دقیقه",
+        "lessThanFiveMin": "< ۵ دقیقه",
+        "weeks": "هفته‌ها",
+        "hours": "ساعت‌ها",
+        "vueApps": "اپ‌های Vue.js و Nuxt",
+        "smallProjects": "پروژه‌های کوچک",
+        "enterpriseCms": "CMS سازمانی"
+      }
+    },
+    "testimonials": {
+      "title": "مورد اعتماد توسعه‌دهندگان Vue.js",
+      "quotes": {
+        "quote1": {
+          "text": "اپ Vue ما از فقط انگلیسی به ۱۲ زبان در یک بعدازظهر رسید. جمع‌های pipe و placeholderهای '{name}' دست‌نخورده برگشتند.",
+          "author": "مارکو اس.",
+          "role": "توسعه‌دهنده فول‌استک، Vue SPA"
+        },
+        "quote2": {
+          "text": "بالاخره ابزاری که فرمت vue-i18n را می‌فهمد. خروجی مستقیم داخل پوشه locales/ ما قرار گرفت—بدون هیچ اصلاح دستی.",
+          "author": "کلر د.",
+          "role": "مهندس فرانت‌اند، اپ Nuxt"
+        },
+        "quote3": {
+          "text": "قیمت‌گذاری شفاف قانعم کرد. قبل از آپلود حتی یک فایل locale، برآورد را دیدم.",
+          "author": "جین ک.",
+          "role": "مشارکت‌کنندهٔ متن‌باز"
+        }
+      },
+      "stats": {
+        "localesSupported": "زبان‌های پشتیبانی‌شده",
+        "placeholderPluralSafe": "ایمن برای جای‌گذاری و جمع",
+        "readyOutput": "خروجی آماده"
+      }
+    },
+    "faq": {
+      "title": "سؤالات متداول",
+      "description": "هرآنچه باید درباره LocalePack برای vue-i18n بدانید.",
+      "browserLinksTitle": "همچنین برای افزونه‌های مرورگر در دسترس است:",
+      "items": {
+        "plurals": {
+          "question": "جمع‌های pipe در vue-i18n را چگونه مدیریت می‌کنید؟",
+          "answer": "ما هر صورت جمعِ جداشده با pipe را (مثلاً \"car | cars\" یا \"no items | one item | '{n}' items\") به‌صورت واحدهای جفتی تجزیه و ترجمه می‌کنیم تا دستور زبان معتبر بماند. قواعد جمعِ پیچیده برای هر زبان در مرحله پردازش مدل مدیریت می‌شوند."
+        },
+        "placeholders": {
+          "question": "آیا توکن‌های '{placeholder}' حفظ می‌شوند؟",
+          "answer": "قطعاً. توکن‌های درون‌یابی مانند '{name}'، '{count}' و پیام‌های لینک‌شدهٔ محلی (@:key) دقیقاً همان‌طور که باید در متن ترجمه‌شده ظاهر شوند، بدون هیچ تغییری حفظ می‌شوند."
+        },
+        "yaml": {
+          "question": "آیا از فایل‌های محلی‌سازی YAML پشتیبانی می‌کنید؟",
+          "answer": "بله. JSON یا YAML را آپلود کنید—ما فرمت را به‌صورت خودکار تشخیص می‌دهیم. خروجی در همان فرمتی که آپلود کرده‌اید برگردانده می‌شود تا بتوانید آن را مستقیم داخل پروژه‌تان قرار دهید."
+        },
+        "pricing": {
+          "question": "قیمت‌گذاری چگونه محاسبه می‌شود؟",
+          "answer": "قیمت‌گذاری بر اساس حداقل هزینهٔ 9.99 دلار به‌علاوهٔ هزینهٔ هر زبان است که با تعداد توکن‌های فایل شما مقیاس می‌گیرد. فایل‌های بزرگ‌تر یا پیچیده‌تر ممکن است کمی گران‌تر باشند. پس از آپلود فایل، قیمت دقیق را می‌بینید."
+        },
+        "translationTime": {
+          "question": "ترجمه چقدر زمان می‌برد؟",
+          "answer": "بیشتر کارها در کمتر از ۵ دقیقه انجام می‌شوند. ما با استفاده از GPT-5 همهٔ زبان‌ها را به‌صورت موازی پردازش می‌کنیم. کارهای اولویت‌دار جلوتر از صف پردازش می‌شوند و معمولاً در ۱ تا ۲ دقیقه تمام می‌شوند."
+        },
+        "outputFormat": {
+          "question": "فرمت خروجی چیست؟",
+          "answer": "فایل‌های محلی‌سازی مطابق با فرمت آپلود شما (JSON یا YAML) دریافت می‌کنید. هر فایل یک ترجمهٔ کامل و آماده برای پیکربندی createI18n() در vue-i18n است."
+        },
+        "nuxt": {
+          "question": "آیا این با Nuxt i18n کار می‌کند؟",
+          "answer": "بله. Nuxt i18n در پشت‌صحنه از vue-i18n استفاده می‌کند. تا زمانی که فایل‌های منبع شما از فرمت پیام‌های vue-i18n پیروی کنند، خروجی ما کاملاً با پیکربندی ماژول @nuxtjs/i18n سازگار است."
+        },
+        "browserExtensions": {
+          "question": "آیا از افزونه‌های مرورگر هم پشتیبانی می‌کنید؟",
+          "answer": "بله! LocalePack همچنین از فرمت messages.json افزونه‌های Chrome، Firefox، Edge، Opera و Safari با محافظت کامل از placeholderها و خروجی ZIP در _locales/ پشتیبانی می‌کند."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "آماده‌اید اپ Vue.js خود را جهانی منتشر کنید؟",
+      "description": "یک‌بار پرداخت • دانلود فایل‌های locale • انتشار جهانی"
+    },
+    "exampleModal": {
+      "title": "خروجی نمونه",
+      "description": "ببینید LocalePack چگونه فایل‌های محلی‌سازی vue-i18n را به ترجمه‌های آمادهٔ استفاده تبدیل می‌کند.",
+      "inputLabel": "ورودی",
+      "outputLabel": "خروجی",
+      "inputFile": "locales/en.json",
+      "outputFile": "locales/de.json",
+      "outputStructure": "ساختار فایل خروجی",
+      "outputNote": "فایل‌های محلی‌سازی را در پوشهٔ locales/ پروژه‌تان قرار دهید. هر فایل با ساختار آپلود شما مطابقت دارد."
+    }
+  },
+  "browserTech": {
+    "title": "i18n افزونهٔ {browserName} چگونه کار می‌کند",
+    "folderStructureLabel": "ساختار پوشهٔ _locales/",
+    "runtimeApiLabel": "API زمان اجرا",
+    "exampleCallLabel": "نمونه فراخوانی",
+    "requiredInManifestLabel": "الزامی در manifest"
+  },
+  "browserConfig": {
+    "chrome": {
+      "extensionTerm": "افزونه‌های کروم",
+      "extensionTermSingular": "افزونهٔ کروم",
+      "storeName": "فروشگاه وب کروم",
+      "badge": "طراحی‌شده مخصوص افزونه‌های کروم",
+      "heroHighlight": "افزونه‌های کروم",
+      "bestFor": "افزونه‌های کروم",
+      "formatNote": "فقط فرمت افزونهٔ کروم. حداکثر ۵۰۰ کیلوبایت.",
+      "testimonialQuote": "بالاخره ابزاری که فرمت افزونه‌های کروم را می‌فهمد. دیگر لازم نیست بعد از ترجمه، جای‌نگهدارهای خراب را درست کنم.",
+      "techSection": {
+        "formatNote": "افزونه‌های کروم برای فعال‌سازی i18n، مقدار \"default_locale\" را در manifest.json اعلام می‌کنند. سپس مرورگر در زمان اجرا رشته‌های محلی‌سازی را از مسیر _locales/{locale}/messages.json می‌خواند. هر کلید یک فیلد \"message\" دارد، یک \"description\" اختیاری برای ارائهٔ زمینه، و \"placeholders\" اختیاری برای مقادیر پویا — که همهٔ آن‌ها توسط LocalePack به‌صورت بومی پشتیبانی می‌شوند.",
+        "storeNote": "فروشگاه وب کروم وقتی _locales/ شامل پوشهٔ زبان بازدیدکننده باشد، به‌طور خودکار نام و توضیحات افزونهٔ شما را در زبان او نمایش می‌دهد.",
+        "blogLink": {
+          "label": "با قالب _locales آشنا شوید →"
+        }
+      }
+    },
+    "firefox": {
+      "extensionTerm": "افزونه‌های فایرفاکس",
+      "extensionTermSingular": "افزونهٔ فایرفاکس",
+      "storeName": "افزونه‌های فایرفاکس (AMO)",
+      "badge": "طراحی‌شده به‌طور اختصاصی برای افزونه‌های فایرفاکس",
+      "heroHighlight": "افزونه‌های فایرفاکس",
+      "bestFor": "افزونه‌های فایرفاکس",
+      "formatNote": "فقط قالب Firefox WebExtension. حداکثر 500KB.",
+      "testimonialQuote": "بالاخره ابزاری که قالب افزونهٔ فایرفاکس را می‌فهمد. دیگر لازم نیست بعد از ترجمه، جای‌نگهدارهای خراب را درست کنیم.",
+      "techSection": {
+        "formatNote": "Firefox WebExtensions از همان قالب messages.json در مسیر _locales/ استفاده می‌کنند. هر زمان که پوشهٔ _locales/ وجود داشته باشد، فیلد \"default_locale\" در manifest.json الزامی است — حذف آن باعث رد شدن افزونه می‌شود. API مرورگر browser.i18n رشته‌های محلی‌سازی را در زمان اجرا می‌خواند و به‌طور کامل از جایگزینی $PLACEHOLDER$ پشتیبانی می‌کند.",
+        "storeNote": "AMO (addons.mozilla.org) وقتی _locales/ وجود داشته باشد، نام و توضیحات افزونهٔ شما را در زبان بازبین نمایش می‌دهد. ترجمه‌های یکپارچه در همهٔ زبان‌ها نرخ تأیید در فروشگاه را بهبود می‌دهد.",
+        "blogLink": {
+          "label": "بررسی عمیق i18n در فایرفاکس →"
+        }
+      }
+    },
+    "edge": {
+      "extensionTerm": "افزونه‌های اج",
+      "extensionTermSingular": "افزونهٔ اج",
+      "storeName": "افزونه‌های Microsoft Edge",
+      "badge": "طراحی‌شده به‌طور اختصاصی برای افزونه‌های اج",
+      "heroHighlight": "افزونه‌های اج",
+      "bestFor": "افزونه‌های اج",
+      "formatNote": "فقط قالب افزونهٔ اج. حداکثر 500KB.",
+      "testimonialQuote": "بالاخره ابزاری که قالب افزونهٔ اج را می‌فهمد. دیگر لازم نیست بعد از ترجمه، جای‌نگهدارهای خراب را درست کنیم.",
+      "techSection": {
+        "formatNote": "افزونه‌های Microsoft Edge از قالب i18n کرومیومِ کاملاً یکسان استفاده می‌کنند — همان ساختار _locales/{locale}/messages.json مانند کروم. اگر افزونهٔ شما از قبل کروم را هدف گرفته باشد، خروجی LocalePack بدون هیچ تغییری برای اج هم کار می‌کند.",
+        "chromiumCompatNote": "اج بر پایهٔ کرومیوم ساخته شده است. هر ZIP از _locales که برای کروم کار کند، برای اج هم بدون تغییر کار می‌کند.",
+        "storeNote": "فروشگاه Microsoft Edge Add-ons مسیر _locales/ را می‌خواند تا نام‌ها و توضیحات محلی‌سازی‌شدهٔ افزونه را به کاربرانی که فروشگاه را به زبان خود مرور می‌کنند نمایش دهد.",
+        "blogLink": {
+          "label": "با قالب i18n کرومیوم آشنا شوید →"
+        }
+      }
+    },
+    "opera": {
+      "extensionTerm": "افزونه‌های اپرا",
+      "extensionTermSingular": "افزونهٔ اپرا",
+      "storeName": "افزونه‌های اپرا",
+      "badge": "طراحی‌شده به‌طور اختصاصی برای افزونه‌های اپرا",
+      "heroHighlight": "افزونه‌های اپرا",
+      "bestFor": "افزونه‌های اپرا",
+      "formatNote": "فقط قالب افزونهٔ اپرا. حداکثر 500KB.",
+      "testimonialQuote": "بالاخره ابزاری که قالب افزونهٔ اپرا را می‌فهمد. دیگر لازم نیست بعد از ترجمه، جای‌نگهدارهای خراب را درست کنیم.",
+      "techSection": {
+        "formatNote": "افزونه‌های Opera بر پایهٔ پلتفرم WebExtension کرومیوم ساخته می‌شوند — همان ساختار _locales/{locale}/messages.json مانند Chrome. API ‏chrome.i18n در Opera بدون هیچ تغییری در دسترس است و خروجی ZIP در LocalePack به‌صورت مستقیم سازگار است.",
+        "chromiumCompatNote": "Opera بر پایهٔ Chromium ساخته شده است. هر ZIP از _locales که برای Chrome کار کند، برای Opera هم بدون تغییر کار می‌کند.",
+        "storeNote": "فروشگاه Opera Addons به کاربران در زبان‌های زیادی خدمات می‌دهد. داشتن یک پوشهٔ کامل _locales/ قابلیت کشف شدن را برای کاربران غیرانگلیسی‌زبان به‌طور چشمگیری بهتر می‌کند.",
+        "blogLink": {
+          "label": "با قالب i18n کرومیوم آشنا شوید →"
+        }
+      }
+    },
+    "safari": {
+      "extensionTerm": "افزونه‌های Safari",
+      "extensionTermSingular": "افزونهٔ Safari",
+      "storeName": "اپ استور (افزونه‌های سافاری)",
+      "badge": "طراحی‌شده مخصوص افزونه‌های Safari",
+      "heroHighlight": "افزونه‌های Safari",
+      "bestFor": "افزونه‌های Safari",
+      "formatNote": "فقط قالب Safari WebExtension. حداکثر 500KB.",
+      "testimonialQuote": "بالاخره ابزاری که قالب افزونهٔ Safari را می‌فهمد. دیگر لازم نیست بعد از ترجمه، placeholderهای خراب را درست کنیم.",
+      "techSection": {
+        "formatNote": "Safari Web Extensions از همان قالب WebExtension مانند Chrome و Firefox استفاده می‌کنند — ساختار _locales/{locale}/messages.json کاملاً یکسان است. اپل قالب استاندارد را پذیرفت تا انتقال افزونه‌های موجود آسان باشد. API ‏browser.i18n در Safari Web Extensions در دسترس است و خروجی LocalePack کاملاً سازگار است.",
+        "storeNote": "Mac App Store و iOS App Store وقتی _locales/ شامل زبان کاربر باشد، نام و توضیحات بومی‌سازی‌شدهٔ افزونهٔ شما را نمایش می‌دهند. App Store Connect به کدهای locale در پوشهٔ _locales/ شما احترام می‌گذارد.",
+        "blogLink": {
+          "label": "نکات i18n برای Safari Web Extensions →"
+        }
+      }
+    },
+    "nextjs": {
+      "extensionTerm": "اپ‌های Next.js",
+      "extensionTermSingular": "اپلیکیشن Next.js",
+      "storeName": "Vercel / خودمیزبان",
+      "badge": "طراحی‌شده مخصوص next-intl و react-i18next",
+      "heroHighlight": "اپ‌های Next.js",
+      "bestFor": "i18n برای Next.js / React",
+      "formatNote": "next-intl، react-i18next، i18next، JSON ساده. حداکثر 500KB.",
+      "testimonialQuote": "messages.json مربوط به next-intl را آپلود کردیم و ظرف چند دقیقه فایل‌های locale با ساختار کاملاً درست تحویل گرفتیم.",
+      "techSection": {
+        "formatNote": "i18n در Next.js از فایل‌های JSON تو در تو زیر messages/ یا locales/ استفاده می‌کند. LocalePack قالب‌های next-intl، react-i18next و i18next را به‌صورت خودکار تشخیص می‌دهد، placeholderهای '{variable}' و '{{variable}}' را حفظ می‌کند و پیام‌های جمع ICU را مدیریت می‌کند.",
+        "storeNote": "فایل‌های locale را در مسیر messages/ یا public/locales/ دیپلوی کنید. next-intl به‌طور پیش‌فرض از messages/{locale}.json می‌خواند.",
+        "blogLink": {
+          "label": "قالب messages.json را درک کنید →"
+        }
+      }
+    }
+  },
+  "breadcrumbs": {
+    "home": "خانه",
+    "guides": "راهنماها",
+    "successCases": "نمونه‌های موفق",
+    "browserLabels": {
+      "chrome": "افزونه‌های Chrome",
+      "firefox": "افزونه‌های Firefox",
+      "edge": "افزونه‌های Edge",
+      "safari": "افزونه‌های Safari",
+      "opera": "افزونه‌های Opera",
+      "nextjs": "اپلیکیشن‌های Next.js",
+      "i18next": "بومی‌سازی JSON با i18next",
+      "vue": "اپلیکیشن‌های Vue.js",
+      "react-i18next": "بومی‌سازی با react-i18next",
+      "react-native": "بومی‌سازی React Native"
+    }
+  },
+  "privacy": {
+    "title": "سیاست حفظ حریم خصوصی"
+  },
+  "terms": {
+    "title": "شرایط استفاده"
+  },
+  "support": {
+    "title": "تماس با پشتیبانی",
+    "backToHome": "بازگشت به صفحه اصلی",
+    "messageSent": "پیام ارسال شد!",
+    "messageSentDesc": "در اسرع وقت با شما تماس می‌گیریم.",
+    "sendAnother": "ارسال پیام دیگر",
+    "cardDesc": "سؤال یا مشکلی دارید؟ ما اینجا هستیم تا کمک کنیم.",
+    "nameLabel": "نام",
+    "nameOptional": "(اختیاری)",
+    "namePlaceholder": "نام شما",
+    "emailLabel": "ایمیل",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "لطفاً یک آدرس ایمیل معتبر وارد کنید",
+    "orderIdLabel": "شناسه سفارش",
+    "orderIdPlaceholder": "مثلاً abc123-def456",
+    "orderIdHelp": "اگر درخواست شما درباره یک سفارش مشخص است، لطفاً شناسه سفارش را وارد کنید",
+    "messageLabel": "پیام",
+    "messagePlaceholder": "مشکل یا سؤال خود را توضیح دهید...",
+    "recaptchaRequired": "لطفاً تأیید reCAPTCHA را تکمیل کنید.",
+    "sending": "در حال ارسال...",
+    "sendButton": "ارسال پیام",
+    "directEmailText": "همچنین می‌توانید مستقیماً به این آدرس به ما ایمیل بزنید:"
+  },
+  "auth": {
+    "signInTitle": "به حساب کاربری خود وارد شوید",
+    "signUpTitle": "حساب کاربری خود را ایجاد کنید",
+    "emailLabel": "ایمیل",
+    "emailPlaceholder": "ایمیل خود را وارد کنید",
+    "passwordLabel": "گذرواژه",
+    "passwordPlaceholder": "رمز عبور خود را وارد کنید",
+    "loading": "در حال بارگذاری...",
+    "signInButton": "ورود",
+    "signUpButton": "ثبت‌نام",
+    "orContinueWith": "یا ادامه با",
+    "newToPlatform": "تازه به پلتفرم ما آمده‌اید؟",
+    "alreadyHaveAccount": "از قبل حساب کاربری دارید؟",
+    "createAccount": "ایجاد حساب کاربری",
+    "signInToExisting": "ورود به حساب کاربری موجود",
+    "errors": {
+      "authRequired": "احراز هویت لازم است",
+      "invalidCredentials": "ایمیل یا رمز عبور نامعتبر است. لطفاً دوباره تلاش کنید.",
+      "signUpFailed": "ایجاد حساب کاربری ناموفق بود. لطفاً دوباره تلاش کنید.",
+      "googleSignInFailed": "ورود با گوگل ناموفق بود. لطفاً دوباره تلاش کنید.",
+      "generic": "خطایی رخ داد. لطفاً دوباره تلاش کنید.",
+      "passwordSameAsCurrent": "رمز عبور جدید باید با رمز عبور فعلی متفاوت باشد.",
+      "passwordMismatch": "رمز عبور جدید و رمز عبور تأیید با هم مطابقت ندارند.",
+      "updatePasswordFailed": "به‌روزرسانی رمز عبور ناموفق بود.",
+      "incorrectPasswordDelete": "رمز عبور نادرست است. حذف حساب ناموفق بود.",
+      "deleteAccountFailed": "حذف حساب ناموفق بود. لطفاً دوباره تلاش کنید.",
+      "updateAccountFailed": "به‌روزرسانی حساب ناموفق بود."
+    },
+    "success": {
+      "passwordUpdated": "رمز عبور با موفقیت به‌روزرسانی شد.",
+      "accountUpdated": "حساب با موفقیت به‌روزرسانی شد."
+    }
+  },
+  "dashboard": {
+    "copyToClipboard": "کپی در کلیپ‌بورد",
+    "loading": "در حال بارگذاری...",
+    "getStarted": "شروع کنید"
+  },
+  "storeListing": {
+    "hero": {
+      "badge": "ترجمه صفحهٔ افزونه در Chrome Web Store",
+      "title": "ترجمهٔ",
+      "titleHighlight": "صفحهٔ افزونه در Chrome Web Store",
+      "description": "نام افزونه، توضیح کوتاه و توضیحات فروشگاه را وارد کنید. ترجمهٔ ۵۲ زبان را در قالب یک فایل ZIP آمادهٔ آپلود دریافت کنید.",
+      "tryItNow": "همین حالا امتحان کنید",
+      "trustBullets": {
+        "cwsReady": "خروجی آمادهٔ CWS",
+        "charLimits": "اعمال محدودیت کاراکتر",
+        "transparentPricing": "قیمت‌گذاری شفاف"
+      },
+      "codePreview": {
+        "source": "مبدأ (انگلیسی)",
+        "output": "آلمانی (خروجی)"
+      },
+      "localesBadge": "۵۲ زبان"
+    },
+    "howItWorks": {
+      "title": "نحوهٔ کار",
+      "description": "سه گام ساده برای بومی‌سازی صفحهٔ افزونه در Chrome Web Store. نیازی به آپلود فایل نیست — فقط متن صفحهٔ افزونه را تایپ کنید.",
+      "steps": {
+        "enterListing": {
+          "title": "اطلاعات صفحهٔ افزونه را وارد کنید",
+          "description": "۳ فیلد را پر کنید: نام افزونه (۷۵ کاراکتر)، توضیح کوتاه (۱۳۲ کاراکتر) و توضیحات فروشگاه (۱۶٬۰۰۰ کاراکتر). محدودیت کاراکتر را به‌صورت لحظه‌ای بررسی می‌کنیم."
+        },
+        "selectLanguages": {
+          "title": "زبان‌ها را انتخاب کنید و قیمت را ببینید",
+          "description": "از میان ۵۲ زبان انتخاب کنید. قبل از پرداخت، قیمت‌گذاری شفاف بر اساس طول متن را ببینید."
+        },
+        "downloadZip": {
+          "title": "دانلود ZIP",
+          "description": "یک‌بار از طریق Stripe پرداخت کنید. ما فایل‌های _locales/'{lang}'/messages.json را با کلیدهای appName، shortDesc و storeDesc تولید می‌کنیم — و همه را در یک ZIP بسته‌بندی می‌کنیم."
+        }
+      }
+    },
+    "features": {
+      "title": "ساخته‌شده برای ناشران CWS",
+      "description": "به‌طور اختصاصی برای ترجمهٔ صفحهٔ افزونه در Chrome Web Store ساخته شده است. یک ابزار ترجمهٔ عمومی نیست.",
+      "items": {
+        "cwsFormatAware": {
+          "title": "آگاه از قالب CWS",
+          "description": "به‌طور ویژه برای فیلدهای صفحهٔ افزونه در Chrome Web Store ساخته شده است: نام افزونه (۷۵ کاراکتر)، توضیح کوتاه (۱۳۲ کاراکتر) و توضیحات فروشگاه (۱۶٬۰۰۰ کاراکتر)."
+        },
+        "charLimitEnforcement": {
+          "title": "اعمال محدودیت تعداد کاراکتر",
+          "description": "هر ترجمه بر اساس محدودیت کاراکترهای CWS برای هر فیلد و هر زبان اعتبارسنجی می‌شود. نیازی به بررسی دستی نیست."
+        },
+        "marketingQuality": {
+          "title": "ترجمه‌های با کیفیت بازاریابی",
+          "description": "هوش مصنوعی برای متن‌های بازاریابی تنظیم شده است — ترجمه‌هایی طبیعی و جذاب که ایموجی‌ها، قالب‌بندی و نام‌های برند را حفظ می‌کنند."
+        },
+        "zipExport": {
+          "title": "خروجی ZIP + اسکریپت خودکارسازی",
+          "description": "یک فایل ZIP با ساختار _locales/'{lang}'/messages.json به‌همراه یک اسکریپت اتوماسیون برای آپلود گروهی در داشبورد CWS دانلود کنید."
+        },
+        "parallelProcessing": {
+          "title": "پردازش موازی",
+          "description": "هر ۵۲ زبان به‌صورت هم‌زمان ترجمه می‌شوند. بیشتر کارها در کمتر از ۵ دقیقه تکمیل می‌شوند."
+        },
+        "oneTimePayment": {
+          "title": "پرداخت یک‌باره",
+          "description": "بدون اشتراک، بدون هزینهٔ ماهانه. برای هر کار یک‌بار پرداخت کنید، برای همیشه دانلود کنید."
+        }
+      }
+    },
+    "comparison": {
+      "title": "چرا دستی ترجمه نکنیم؟",
+      "description": "۵۲ زبان × ۳ فیلد = ۱۵۶ ترجمهٔ جداگانه. LocalePack این کار را در چند دقیقه انجام می‌دهد.",
+      "rows": {
+        "setupTime": "زمان راه‌اندازی",
+        "charLimitEnforcement": "اعمال محدودیت تعداد کاراکتر",
+        "cwsFormatOutput": "خروجی با فرمت CWS",
+        "automationScript": "اسکریپت اتوماسیون شامل می‌شود",
+        "speed": "سرعت (۵۲ زبان)",
+        "bestFor": "مناسب برای"
+      },
+      "values": {
+        "twoMinutes": "۲ دقیقه",
+        "hoursPerLanguage": "ساعت‌ها برای هر زبان",
+        "thirtyMinutes": "۳۰+ دقیقه",
+        "lessThanFiveMin": "< ۵ دقیقه",
+        "weeks": "هفته‌ها",
+        "hours": "ساعت‌ها",
+        "cwsListings": "لیستینگ‌های CWS",
+        "oneToTwoLanguages": "۱ تا ۲ زبان",
+        "enterpriseWebApps": "اپلیکیشن‌های وب سازمانی"
+      }
+    },
+    "faq": {
+      "title": "سؤالات متداول",
+      "description": "هرآنچه لازم است دربارهٔ ترجمهٔ لیستینگ CWS بدانید.",
+      "crossLinksTitle": "همچنین موجود است:",
+      "crossLinks": {
+        "chromeExtension": "افزونهٔ کروم",
+        "nextjs": "Next.js"
+      },
+      "items": {
+        "differenceVsExtension": {
+          "question": "تفاوت این مورد با ترجمهٔ افزونهٔ کروم چیست؟",
+          "answer": "ماژول افزونهٔ کروم فایل messages.json داخل افزونهٔ شما (رشته‌های رابط کاربری) را ترجمه می‌کند. این ماژول لیستینگ Chrome Web Store شما را ترجمه می‌کند — نام، توضیح کوتاه و توضیح کامل فروشگاه که کاربران در صفحهٔ فروشگاه می‌بینند. هر دو خروجی را با همان فرمت ZIPِ _locales/ تولید می‌کنند."
+        },
+        "charLimits": {
+          "question": "محدودیت‌های تعداد کاراکتر چیست؟",
+          "answer": "نام افزونه: حداکثر ۷۵ کاراکتر، توضیح کوتاه: حداکثر ۱۳۲ کاراکتر، توضیح فروشگاه: حداکثر ۱۶٬۰۰۰ کاراکتر. این محدودیت‌ها برای هر زبان اعمال می‌شوند — ما مطمئن می‌شویم هر ترجمه در محدوده‌های CWS جا می‌گیرد."
+        },
+        "uploadTranslations": {
+          "question": "چطور ترجمه‌ها را در Chrome Web Store آپلود کنم؟",
+          "answer": "فایل ZIP شما شامل یک اسکریپت اتوماسیون (automate.js) است. داشبورد توسعه‌دهندگان CWS → تب Store Listing را باز کنید، اسکریپت را در کنسول DevTools جای‌گذاری کنید، پوشهٔ _locales را انتخاب کنید و به‌صورت خودکار همهٔ زبان‌ها را پر می‌کند. راهنمای گام‌به‌گام هم شامل شده است."
+        },
+        "storeDescManifest": {
+          "question": "برای storeDesc در manifest.json چه اتفاقی می‌افتد؟",
+          "answer": "کلید storeDesc در manifest.json استفاده نمی‌شود — فقط برای داشبورد CWS است. فایل manifest.json شما از طریق جای‌نگهدارهای __MSG_appName__ و __MSG_shortDesc__ به appName و shortDesc ارجاع می‌دهد. توضیح فروشگاه جداگانه از طریق رابط کاربری CWS آپلود می‌شود."
+        },
+        "pricing": {
+          "question": "قیمت‌گذاری چگونه محاسبه می‌شود؟",
+          "answer": "قیمت‌گذاری بر اساس حداقل هزینهٔ ۹٫۹۹ دلار به‌علاوهٔ هزینهٔ هر زبان است که با تعداد توکن‌های متن شما مقیاس می‌شود. توضیحات طولانی‌تر فروشگاه = قیمت بالاتر. قبل از پرداخت، قیمت دقیق را می‌بینید."
+        },
+        "emojiFormatting": {
+          "question": "آیا ایموجی و قالب‌بندی حفظ می‌شوند؟",
+          "answer": "بله. هوش مصنوعی ما کاراکترهای ایموجی (🔥، ⭐ و غیره)، شکست خط، بولت‌ها، فهرست‌های شماره‌دار و نام‌های برند را دقیقاً همان‌طور که نوشته‌اید حفظ می‌کند. فقط متن قابل ترجمه تبدیل می‌شود."
+        },
+        "supportedLanguages": {
+          "question": "چه زبان‌هایی پشتیبانی می‌شوند؟",
+          "answer": "ما از هر ۵۲ زبان/منطقهٔ Chrome Web Store پشتیبانی می‌کنیم: آلمانی، فرانسوی، اسپانیایی، ژاپنی، کره‌ای، چینی (ساده‌شده و سنتی)، عربی، هندی، روسی و بسیاری دیگر. هر زبان/منطقه از کد محلی صحیح CWS استفاده می‌کند."
+        },
+        "inExtensionStrings": {
+          "question": "آیا می‌توانم رشته‌های داخل افزونه‌ام را هم ترجمه کنم؟",
+          "answer": "بله! از ماژول افزونهٔ کروم ما استفاده کنید تا فایل messages.json شما برای رشته‌های رابط کاربری داخل افزونه ترجمه شود. هر دو ماژول همان قالب ZIPِ _locales/ را تولید می‌کنند، بنابراین می‌توانید خروجی‌ها را با هم ترکیب کنید."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "مورد اعتماد ناشران CWS",
+      "quotes": {
+        "quote1": {
+          "text": "ترجمهٔ دستی لیستینگ CWS من برای ۲۰ زبان یک روز کامل از من وقت می‌گرفت. LocalePack هر ۵۲ تا را در کمتر از ۵ دقیقه انجام داد.",
+          "author": "Alex R.",
+          "role": "توسعه‌دهندهٔ مستقل، افزونهٔ Tab Manager"
+        },
+        "quote2": {
+          "text": "همان اسکریپت اتوماسیون به‌تنهایی ساعت‌ها کلیک‌کردن در تعویض‌گر زبان داشبورد CWS را از من گرفت. واقعاً بازی را عوض کرد.",
+          "author": "پریا م.",
+          "role": "ناشر افزونه"
+        },
+        "quote3": {
+          "text": "محدودیت تعداد کاراکتر در متن‌های ترجمه‌شده همیشه دردسر بود. LocalePack آن را خودکار مدیریت می‌کند — دیگر خبری از توضیحات فروشگاهِ بریده‌شده نیست.",
+          "author": "Jonas K.",
+          "role": "آژانس افزونهٔ کروم"
+        }
+      },
+      "stats": {
+        "localesSupported": "زبان‌های پشتیبانی‌شده",
+        "fieldsPerLocale": "فیلدها در هر زبان/منطقه",
+        "readyToUpload": "آمادهٔ آپلود"
+      }
+    },
+    "finalCta": {
+      "title": "آماده‌اید لیستینگ Chrome Web Store خود را بومی‌سازی کنید؟",
+      "description": "یک‌بار پرداخت • دانلود ZIP • آپلود در CWS در چند ثانیه",
+      "tryLocalePack": "LocalePack را امتحان کنید"
+    },
+    "codeExample": {
+      "title": "i18n لیستینگ CWS چگونه کار می‌کند",
+      "descriptionPart1": "Chrome Web Store از همان",
+      "descriptionPart2": "ساختار پوشه‌ای مانند i18n داخل افزونه استفاده می‌کند. نام و توضیح کوتاه لیستینگ شما در",
+      "descriptionPart3": "از طریق",
+      "descriptionPart4": "جای‌نگهدارها ارجاع داده می‌شوند، در حالی که توضیح کامل فروشگاه مستقیماً در داشبورد CWS آپلود می‌شود.",
+      "folderStructureLabel": "ساختار پوشهٔ _locales/",
+      "messagesJsonLabel": "messages.json (برای هر زبان/منطقه)",
+      "manifestJsonLabel": "manifest.json",
+      "charLimits": {
+        "appName": "appName",
+        "shortDesc": "shortDesc",
+        "storeDesc": "storeDesc",
+        "appNameLimit": "حداکثر ۷۵ کاراکتر",
+        "shortDescLimit": "حداکثر ۱۳۲ کاراکتر",
+        "storeDescLimit": "حداکثر ۱۶٬۰۰۰ کاراکتر"
+      },
+      "footerNote": "Chrome Web Store به‌صورت خودکار نام افزونه و توضیح کوتاه شما را در زبان/منطقهٔ بازدیدکننده نمایش می‌دهد. توضیح فروشگاه باید برای هر زبان از طریق داشبورد CWS آپلود شود — LocalePack یک اسکریپت اتوماسیون دارد که این کار را در چند ثانیه انجام می‌دهد."
+    }
+  },
+  "storeListingEstimator": {
+    "badge": "دموی قیمت‌گذاری زنده",
+    "title": "برآوردگر قیمت‌گذاری شفاف",
+    "description": "متن لیستینگ خود را وارد کنید، زبان‌ها را انتخاب کنید و قبل از پرداخت قیمت را ببینید.",
+    "enterListingTitle": "۱. لیستینگ خود را وارد کنید",
+    "selectLanguagesTitle": "۲. انتخاب زبان‌ها",
+    "estimateTitle": "۳. برآورد شما",
+    "extensionNameLabel": "نام افزونه",
+    "shortDescLabel": "توضیح کوتاه",
+    "storeDescLabel": "توضیحات فروشگاه",
+    "extensionNamePlaceholder": "مثلاً: حالت تاریک",
+    "shortDescPlaceholder": "مثلاً: با یک کلیک حالت تاریک را فعال کنید.",
+    "storeDescPlaceholder": "توضیحات کامل فروشگاه...",
+    "fieldsNote": "۳ فیلد → به همه زبان‌های انتخاب‌شده ترجمه می‌شود",
+    "fields": "فیلدها",
+    "fieldsValue": "۳ (نام، کوتاه، کامل)",
+    "finalPriceNote": "قیمت نهایی پس از ارسال در صفحه پرداخت محاسبه می‌شود",
+    "selectedCount": "{selected} از {total} زبان انتخاب شده است",
+    "languagesSelected": "زبان‌های انتخاب‌شده",
+    "oneTimePaymentNote": "پرداخت یک‌باره • بدون اشتراک"
+  },
+  "server": {
+    "error": {
+      "ORDER_NOT_FOUND": "سفارش یافت نشد",
+      "FILE_REQUIRED": "فایل الزامی است",
+      "FILE_NOT_UPLOADED": "لطفاً ابتدا یک فایل بارگذاری کنید",
+      "FILE_UPLOAD_FAILED": "آپلود فایل ناموفق بود. لطفاً دوباره تلاش کنید.",
+      "INVALID_LANGUAGES": "لطفاً حداقل یک زبان مقصد انتخاب کنید",
+      "PRICE_MISMATCH": "قیمت تغییر کرده است. لطفاً صفحه را تازه‌سازی کنید و دوباره تلاش کنید.",
+      "ZIP_NOT_READY": "فایل ZIP شما هنوز آماده نیست. لطفاً صبر کنید.",
+      "ORDER_RETRY_AFTER_DOWNLOAD": "پس از دانلود، امکان تلاش مجدد برای سفارش وجود ندارد",
+      "ORDER_ALREADY_PAID": "هزینه این سفارش قبلاً پرداخت شده است",
+      "ORDER_ALREADY_REFUNDED": "مبلغ این سفارش قبلاً بازپرداخت شده است",
+      "NO_PAYMENT_RECORD": "این سفارش هیچ سابقه پرداختی ندارد",
+      "INVALID_ORDER_STATUS": "وضعیت سفارش برای انجام این اقدام مناسب نیست",
+      "STRIPE_SESSION_NOT_FOUND": "برای این سفارش هیچ نشست پرداختِ پرداخت‌شده‌ای یافت نشد",
+      "RECAPTCHA_REQUIRED": "تأیید reCAPTCHA الزامی است",
+      "RECAPTCHA_FAILED": "تأیید reCAPTCHA ناموفق بود",
+      "TOKEN_NOT_AUTHORIZED": "شما مجاز به دسترسی به این سفارش نیستید",
+      "INVALID_TOKEN": "توکن نشست نامعتبر یا منقضی شده است",
+      "ADMIN_KEY_NOT_CONFIGURED": "دسترسی مدیر پیکربندی نشده است",
+      "INVALID_ADMIN_KEY": "اعتبارنامه‌های مدیر نامعتبر است",
+      "MISSING_STRIPE_SIGNATURE": "امضای پرداخت موجود نیست",
+      "MISSING_RAW_BODY": "درخواست پرداخت نامعتبر است",
+      "WEBHOOK_PROCESSING_FAILED": "پردازش پرداخت ناموفق بود",
+      "UNKNOWN": "یک خطای غیرمنتظره رخ داد. لطفاً دوباره تلاش کنید."
+    }
+  }
+}

@@ -1,0 +1,1912 @@
+{
+  "metadata": {
+    "title": "LocalePack — MI lokalizācija Chrome paplašinājumiem",
+    "description": "Augšupielādējiet savu avota messages.json, izvēlieties valodas, samaksājiet vienreiz un lejupielādējiet gatavu _locales ZIP. Izstrādāts tieši Chrome paplašinājumiem."
+  },
+  "common": {
+    "cookieConsent": {
+      "links": {
+        "privacyPolicy": "Privātuma politika",
+        "cookiePolicy": "Sīkdatņu politika"
+      },
+      "consentModal": {
+        "title": "Mēs izmantojam sīkdatnes",
+        "description": "Mēs izmantojam sīkdatnes, lai uzlabotu jūsu pārlūkošanas pieredzi un analizētu vietnes datplūsmu. Noklikšķinot uz \"Pieņemt visas\", jūs piekrītat sīkdatņu izmantošanai.",
+        "acceptAllBtn": "Pieņemt visas",
+        "acceptNecessaryBtn": "Noraidīt visas",
+        "showPreferencesBtn": "Pārvaldīt iestatījumus"
+      },
+      "preferencesModal": {
+        "title": "Sīkfailu preferences",
+        "acceptAllBtn": "Pieņemt visas",
+        "acceptNecessaryBtn": "Noraidīt visas",
+        "savePreferencesBtn": "Saglabāt preferences",
+        "closeIconLabel": "Aizvērt",
+        "sections": {
+          "usage": {
+            "title": "Sīkfailu izmantošana",
+            "description": "Mēs izmantojam sīkfailus, lai nodrošinātu vietnes pamatfunkcionalitāti un uzlabotu jūsu tiešsaistes pieredzi. Jūs varat izvēlēties piekrist vai atteikties no katras kategorijas jebkurā laikā."
+          },
+          "necessary": {
+            "title": "Stingri nepieciešamie sīkfaili",
+            "description": "Šie sīkfaili ir būtiski mūsu vietnes pareizai darbībai. Bez šiem sīkfailiem vietne nedarbotos pareizi."
+          },
+          "analytics": {
+            "title": "Analītikas sīkfaili",
+            "description": "Šīs sīkdatnes palīdz mums saprast, kā apmeklētāji mijiedarbojas ar mūsu vietni, anonīmi apkopojot un ziņojot informāciju, izmantojot Google Analytics."
+          }
+        }
+      }
+    },
+    "brandName": "LocalePack",
+    "tryItNow": "Izmēģiniet tagad",
+    "seeExample": "Skatīt piemēru",
+    "continueToCheckout": "Turpināt uz apmaksu",
+    "tryLocalePack": "Izmēģiniet LocalePack",
+    "learnMore": "Uzzināt vairāk",
+    "all": "Visi",
+    "clear": "Notīrīt",
+    "searchLanguages": "Meklēt valodas...",
+    "localesCount": "{count} lokalizācijas",
+    "privacyLink": "Privātums",
+    "termsLink": "Noteikumi",
+    "supportLink": "Atbalsts",
+    "blogLink": "Ceļveži",
+    "devGuidesLink": "Izstrādātāju ceļveži",
+    "successCasesLink": "Veiksmes stāsti",
+    "browserDropdown": "Pārlūka paplašinājums",
+    "chromeLink": "Chrome",
+    "firefoxLink": "Firefox",
+    "edgeLink": "Edge",
+    "operaLink": "Opera",
+    "safariLink": "Safari",
+    "nextjsLink": "Next.js",
+    "i18nextLink": "i18next",
+    "vueLink": "Vue.js",
+    "reactLink": "React",
+    "reactNativeLink": "React Native",
+    "frontEndDropdown": "Priekšgals",
+    "cwsListingLink": "CWS saraksts",
+    "menuOpen": "Atvērt izvēlni",
+    "menuClose": "Aizvērt izvēlni",
+    "mainNavLabel": "Galvenā navigācija",
+    "mobileNavLabel": "Mobilā navigācija",
+    "toggleTheme": "Pārslēgt tēmu",
+    "noLanguageFound": "Valoda netika atrasta.",
+    "statusLink": "Statuss",
+    "copyright": "© {year} LocalePack. Visas tiesības aizsargātas.",
+    "translatedWith": "Šis projekts tika tulkots ar",
+    "selectLanguage": "Izvēlēties valodu",
+    "localeLabels": {
+      "en": "Angļu"
+    }
+  },
+  "hero": {
+    "badge": "Īpaši izstrādāts Chrome paplašinājumiem",
+    "title": "MI lokalizācija",
+    "titleHighlight": "Chrome paplašinājumi",
+    "description": "Augšupielādējiet savu avota messages.json, izvēlieties mērķa valodas, samaksājiet vienreiz un lejupielādējiet gatavu _locales ZIP.",
+    "trustBullets": {
+      "placeholderSafe": "Tulkojumi ar drošiem vietturiem",
+      "browserCompliant": "Atbilst {browserName} messages.json prasībām",
+      "transparentPricing": "Caurspīdīga cenu noteikšana"
+    },
+    "codePreview": {
+      "source": "Avota valoda (piemērs)",
+      "output": "Vācu (rezultāts)"
+    }
+  },
+  "howItWorks": {
+    "title": "Kā tas darbojas",
+    "description": "Trīs vienkārši soļi, lai lokalizētu jūsu {extensionTermSingular}. Tulkojumi tiek veikti pēc apmaksas — mēs ievietojam uzdevumus rindā un dažu minūšu laikā izveidojam ZIP.",
+    "steps": {
+      "upload": {
+        "title": "Augšupielādēt",
+        "description": "Iemetiet savu avota messages.json failu. Mēs to uzreiz parsējam un pārbaudām {extensionTermSingular} formātu."
+      },
+      "selectLanguages": {
+        "title": "Izvēlieties valodas un skatiet cenu",
+        "description": "Izvēlieties no 52 valodām. Pirms apmaksas skatiet caurspīdīgu cenu, kas balstīta uz jūsu faila izmēru."
+      },
+      "downloadZip": {
+        "title": "Lejupielādējiet ZIP",
+        "description": "Samaksājiet vienreiz ar Stripe. Mēs izveidojam visus _locales/'{lang}'/messages.json failus un apvienojam tos ZIP."
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Tiešsaistes cenu demonstrācija",
+    "title": "Caurspīdīgs cenu aprēķinātājs",
+    "description": "Pirms augšupielādes precīzi uzziniet, cik maksāsiet. Galīgais piedāvājums tiek aprēķināts pēc augšupielādes, balstoties uz virkņu garumu un izvēlētajām valodām.",
+    "uploadStep": {
+      "title": "1. Augšupielādējiet failu",
+      "dropzone": "Ievelciet šeit messages.json",
+      "clickToBrowse": "vai noklikšķiniet, lai pārlūkotu",
+      "formatNote": "Tikai Chrome paplašinājuma formāts. Maks. 500KB."
+    },
+    "languageStep": {
+      "title": "2. Izvēlieties valodas",
+      "selectedCount": "Atlasītas {selected} no {total} valodām"
+    },
+    "estimateStep": {
+      "title": "3. Jūsu aprēķins",
+      "languagesSelected": "Atlasītās valodas",
+      "finalPriceNote": "Galīgā cena tiks aprēķināta pēc faila augšupielādes norēķinu lapā",
+      "oneTimePayment": "Vienreizējs maksājums",
+      "noSubscription": "Bez abonementa"
+    }
+  },
+  "features": {
+    "title": "Radīts izstrādātājiem",
+    "description": "Mērķtiecīgi veidots {extensionTermSingular} lokalizācijas formātam. Nevis vispārīgs tulkošanas rīks.",
+    "items": {
+      "chromeFormat": {
+        "title": "Atbalsta {browserName} formātu",
+        "description": "Izstrādāts tieši {extensionTermSingular} messages.json struktūrai ar message, description un placeholderu atbalstu."
+      },
+      "placeholderProtection": {
+        "title": "Placeholderu aizsardzība",
+        "description": "Precīzi saglabā $PLACEHOLDER$ sintaksi. Jūsu mainīgie paliek neskarti visās valodās."
+      },
+      "descriptionContext": {
+        "title": "Apraksta konteksts",
+        "description": "Mēs nolasām jūsu description laukus un izmantojam tos kā konteksta norādes precīzākiem MI tulkojumiem."
+      },
+      "zipExport": {
+        "title": "Gatavs ZIP eksportam",
+        "description": "Lejupielādējiet ZIP ar pareizu _locales/'{'lang'}'/messages.json mapju struktūru. Ievietojiet to savā paplašinājumā."
+      },
+      "parallelProcessing": {
+        "title": "Paralēlā apstrāde",
+        "description": "Visas valodas tiek tulkotas vienlaikus. Lielākā daļa darbu tiek pabeigti mazāk nekā 5 minūtēs."
+      },
+      "oneTimePayment": {
+        "title": "Vienreizējs maksājums",
+        "description": "Bez abonementiem, bez ikmēneša maksām. Maksājiet vienreiz par darbu, lejupielādējiet uz visiem laikiem."
+      }
+    }
+  },
+  "comparison": {
+    "title": "Kāpēc neizmantot vienkārši vispārīgus rīkus?",
+    "description": "Vispārējas nozīmes tulkošanas rīki nesaprot {extensionTermSingular} formātu.",
+    "columns": {
+      "localePack": "LocalePack",
+      "manualTranslation": "Manuāls tulkojums",
+      "genericTms": "Vispārīgs TMS"
+    },
+    "rows": {
+      "setupTime": "Iestatīšanas laiks",
+      "costTransparency": "Cenu caurspīdīgums",
+      "formatSafety": "{browserName} formāta drošība",
+      "placeholderProtection": "Placeholderu aizsardzība",
+      "speed": "Ātrums (52 valodas)",
+      "bestFor": "Vislabāk piemērots"
+    },
+    "values": {
+      "twoMinutes": "2 minūtes",
+      "hoursPerLanguage": "Stundas uz valodu",
+      "thirtyMinutes": "30+ minūtes",
+      "lessThanFiveMin": "< 5 min",
+      "weeks": "Nedēļas",
+      "hours": "Stundas",
+      "chromeExtensions": "Chrome paplašinājumi",
+      "smallProjects": "Mazi projekti",
+      "enterpriseWebApps": "Uzņēmumu tīmekļa lietotnes"
+    }
+  },
+  "notFound": {
+    "title": "Lapa nav atrasta",
+    "description": "Lapa, kuru meklējat, iespējams, ir noņemta, tai ir mainīts nosaukums vai tā īslaicīgi nav pieejama.",
+    "backHome": "Atpakaļ uz sākumlapu"
+  },
+  "successCasesSection": {
+    "title": "Veiksmes stāsti",
+    "subtitle": "Reāli projekti, kas izmantoja LocalePack, lai sasniegtu globālu auditoriju līdz pat 52 valodās.",
+    "viewAll": "Skatīt visus veiksmes stāstus"
+  },
+  "testimonials": {
+    "title": "Paplašinājumu izstrādātāju uzticēts",
+    "quotes": {
+      "quote1": {
+        "text": "Ietaupīja man stundas garlaicīga darba. Augšupielādēju savu messages.json un saņēmu perfektus tulkojumus tieši tādā formātā, kāds man bija vajadzīgs.",
+        "author": "Sarah K.",
+        "role": "Neatkarīga izstrādātāja, AdBlock paplašinājums"
+      },
+      "quote2": {
+        "text": "Beidzot rīks, kas saprot Chrome paplašinājumu formātu. Vairs nav jālabo salauzti vietturi pēc tulkošanas.",
+        "author": "Marcus T.",
+        "role": "Paplašinājuma uzturētājs"
+      },
+      "quote3": {
+        "text": "Caurspīdīga cenu noteikšana bija izšķirošais faktors. Es precīzi zināju, cik maksāšu, pirms augšupielādēju jebko.",
+        "author": "Dev J.",
+        "role": "Atvērtā koda līdzautors"
+      }
+    },
+    "stats": {
+      "localesSupported": "Atbalstītās lokalizācijas",
+      "placeholderSafe": "Vietturi drošs rezultāts",
+      "readyToShip": "Gatavs palaišanai"
+    }
+  },
+  "faq": {
+    "title": "Biežāk uzdotie jautājumi",
+    "description": "Viss, kas jums jāzina par LocalePack.",
+    "items": {
+      "fileFormat": {
+        "question": "Kādu faila formātu jūs atbalstāt?",
+        "answer": "Mēs atbalstām {extensionTermSingular} messages.json formātu. Augšupielādējiet jebkurā avota valodā — mūsu MI to automātiski atpazīst. Katrā failā jābūt ziņojumu atslēgām ar lauku 'message', pēc izvēles 'description' un pēc izvēles 'placeholders'. Augšupielādes laikā mēs validējam formātu un noraidām nederīgus failus."
+      },
+      "placeholders": {
+        "question": "Vai jūs tulkojat vietturus, piemēram, $PLACEHOLDER$?",
+        "answer": "Nē — mēs tos saglabājam tieši tādus, kādi tie ir. Mūsu MI ir apmācīts atpazīt Chrome vietturu sintaksi ($PLACEHOLDER$) un atstāt to neskartu visos tulkojumos. Apkārtējais teksts tiek tulkots, bet vietturi paliek neskarti."
+      },
+      "pricing": {
+        "question": "Kā tiek aprēķināta cena?",
+        "answer": "Cena tiek aprēķināta, balstoties uz minimālo maksu $9.99 apmērā, plus maksu par katru valodu, kas mērogojas atkarībā no jūsu faila tokenu skaita. Lielāki faili = augstākas cenas. Piedāvājam arī izvēles prioritāro apstrādi (+$5), lai izlaistu rindu un pabeigtu 1 stundas laikā. Precīzu cenu redzat pēc faila augšupielādes."
+      },
+      "translationTime": {
+        "question": "Cik ilgi aizņem tulkošana?",
+        "answer": "Lielākā daļa darbu tiek pabeigti mazāk nekā 5 minūtēs. Mēs apstrādājam visas valodas paralēli, izmantojot GPT-5. Prioritārie darbi tiek apstrādāti rindas priekšā un parasti tiek pabeigti 1–2 minūtēs."
+      },
+      "fileStorage": {
+        "question": "Vai jūs glabājat manus failus?",
+        "answer": "Mēs glabājam jūsu avota failu un ģenerētos tulkojumus 7 dienas, lai jūs varētu tos atkārtoti lejupielādēt. Pēc 7 dienām visi faili tiek neatgriezeniski dzēsti. Mēs nekad nedalāmies ar jūsu saturu ar trešajām pusēm, izņemot OpenAI API (kas ir nepieciešams tulkošanai)."
+      },
+      "supportedLanguages": {
+        "question": "Kādas valodas tiek atbalstītas?",
+        "answer": "Mēs atbalstām 52 lokalizācijas, aptverot visas galvenās {storeName} valodas: vācu, franču, spāņu, itāļu, portugāļu (Brazīlija un Portugāle), japāņu, korejiešu, ķīniešu (vienkāršotā un tradicionālā), arābu, hindi, krievu un daudzas citas. Katra lokalizācija izmanto pareizo lokalizācijas kodu (piem., pt_BR, zh_CN)."
+      },
+      "otherBrowsers": {
+        "question": "Vai jūs atbalstāt citus pārlūkus, izņemot {browserName}?",
+        "answer": "Jā! LocalePack atbalsta paplašinājumu lokalizāciju visos galvenajos pārlūkos. messages.json formāts ir kopīgs visām pārlūku paplašinājumu platformām."
+      }
+    },
+    "comingSoon": "Drīzumā"
+  },
+  "finalCta": {
+    "title": "Gatavs(-a) izlaist savu {extensionTermSingular} visā pasaulē?",
+    "description": "Maksā vienreiz — lejupielādē ZIP — izlaid visā pasaulē"
+  },
+  "exampleModal": {
+    "title": "Izvades piemērs",
+    "description": "Skaties, kā LocalePack pārveido tavu avota messages.json par gatavu ZIP izplatīšanai.",
+    "input": "Ievade",
+    "output": "Izvade",
+    "inputFile": "messages.json (avots)",
+    "outputFile": "de/messages.json (vācu)",
+    "zipStructure": "ZIP faila struktūra",
+    "zipInstruction": "Izpako ZIP saturu tieši paplašinājuma saknes mapē. Mape _locales ir gatava lietošanai.",
+    "moreFolders": "... (vēl {count} mapes)"
+  },
+  "checkout": {
+    "title": "Apmaksa",
+    "description": "Izvēlies, ko vēlies tulkot",
+    "tabExtension": "Pārlūka paplašinājums",
+    "tabStoreListing": "Veikala apraksts",
+    "backToHome": "Atpakaļ uz sākumlapu",
+    "orderType": {
+      "label": "Pasūtījuma veids",
+      "browser": "Pārlūka paplašinājums",
+      "nextjs": "Next.js (next-intl)",
+      "i18next": "i18next / React Native",
+      "vue": "Vue (vue-i18n)"
+    },
+    "fileUpload": {
+      "dragAndDrop": "Velc un nomet savu messages.json šeit vai noklikšķini, lai pārlūkotu",
+      "dragAndDropMultiple": "Velc un nomet savus nosaukumvietu .json failus šeit vai noklikšķini, lai pārlūkotu",
+      "dragAndDropVue": "Velc un nomet savu lokalizācijas failu (.json vai .yaml) šeit vai noklikšķini, lai pārlūkotu",
+      "dropHere": "Nomet savu failu šeit...",
+      "accepted": "Pieņemts: .json faili līdz 50MB",
+      "acceptedMultiple": "Pieņemts: vairāki .json nosaukumvietu faili (piem., common.json, auth.json)",
+      "acceptedVue": "Pieņemts: .json vai .yaml lokalizācijas faili līdz 50MB",
+      "uploading": "Augšupielādē...",
+      "processing": "Apstrādā failu...",
+      "success": "{fileName} — atrasti {tokenCount} tokeni",
+      "clickToReupload": "Noklikšķini vai velc, lai augšupielādētu citu failu",
+      "clickToRetry": "Noklikšķini vai velc, lai mēģinātu vēlreiz",
+      "retry": "Mēģināt augšupielādi vēlreiz",
+      "errorInvalidJson": "Lūdzu, augšupielādē .json failu",
+      "errorFileTooLarge": "Faila izmēram jābūt mazākam par 50MB",
+      "errorInvalidFormat": "Nederīgs JSON formāts",
+      "errorUploadFailed": "Neizdevās augšupielādēt failu. Lūdzu, mēģini vēlreiz.",
+      "errorValidationFailed": "Tavam failam ir validācijas kļūdas:",
+      "restoring": "Atjauno jūsu pasūtījumu...",
+      "restorationFailed": "Neizdevās atjaunot jūsu iepriekšējo pasūtījumu. Lūdzu, augšupielādējiet failu vēlreiz.",
+      "sessionError": "Neizdevās izveidot savienojumu ar serveri. Lūdzu, mēģiniet vēlreiz vai atsvaidziniet lapu."
+    },
+    "sourceLanguage": {
+      "label": "Avota valoda",
+      "placeholder": "Atlasiet avota valodu",
+      "autoDetected": "(Automātiski noteikts ar AI)"
+    },
+    "extensionName": {
+      "label": "Paplašinājuma nosaukums (neobligāti)",
+      "projectLabel": "Projekta nosaukums (neobligāti)",
+      "placeholder": "Mans paplašinājums",
+      "projectPlaceholder": "Mans projekta nosaukums",
+      "translateCheckbox": "Tulkot paplašinājuma nosaukumu",
+      "projectTranslateCheckbox": "Tulkot projekta nosaukumu"
+    },
+    "targetLanguages": {
+      "title": "Mērķa valodas",
+      "selectedCount": "Atlasīts: {selected}/{total}",
+      "selectAll": "Atlasīt visu",
+      "deselectAll": "Noņemt atlasi visam",
+      "minRequired": "Lūdzu, atlasiet vismaz vienu mērķa valodu"
+    },
+    "priority": {
+      "label": "Prioritāra apstrāde +$5.00",
+      "description": "Jūsu tulkojumi tiks apstrādāti ātrāk (1 stundas laikā)"
+    },
+    "priceSummary": {
+      "title": "Cenu kopsavilkums",
+      "tokensDetected": "Noteiktie tokeni",
+      "languagesSelected": "Atlasītās valodas",
+      "pricePerLanguage": "Cena par valodu",
+      "priorityProcessing": "Prioritāra apstrāde",
+      "total": "Kopā"
+    },
+    "payment": {
+      "emailLabel": "E-pasts pasūtījuma apstiprinājumam",
+      "emailPlaceholder": "you@example.com",
+      "emailHelp": "Uz šo e-pastu nosūtīsim jūsu lejupielādes saiti un pasūtījuma atjauninājumus",
+      "emailError": "Lūdzu, ievadiet derīgu e-pasta adresi",
+      "payButton": "Maksāt ar Stripe",
+      "payButtonWithPrice": "Maksāt ar Stripe - ${price}",
+      "uploadFirst": "Lai turpinātu, augšupielādējiet failu",
+      "redirecting": "Novirza uz Stripe...",
+      "errorPriceMismatch": "Cena ir mainījusies. Lūdzu, atsvaidziniet un mēģiniet vēlreiz.",
+      "errorNoOrder": "Pasūtījums nav atrasts. Lūdzu, vispirms augšupielādējiet failu.",
+      "errorInvalidOrder": "Nederīgs pasūtījums. Lūdzu, mēģiniet vēlreiz.",
+      "errorAlreadyPaid": "Šis pasūtījums jau ir apmaksāts.",
+      "errorCheckoutFailed": "Neizdevās apstrādāt apmaksu. Lūdzu, mēģiniet vēlreiz.",
+      "retry": "Mēģināt apmaksu vēlreiz"
+    },
+    "detectedFormat": {
+      "label": "Noteiktais formāts",
+      "chrome": "Chrome paplašinājums",
+      "next-intl": "next-intl",
+      "react-i18next": "react-i18next",
+      "i18next": "i18next",
+      "simple-json": "Vienkāršs JSON",
+      "vue-i18n": "Vue i18n"
+    },
+    "icuWarning": {
+      "title": "Konstatēti ICU daudzskaitļa ziņojumi",
+      "description": "Iekļauta $5 sarežģītības maksa — ICU sintakse tiek saglabāta visos tulkojumos."
+    },
+    "outputStructure": {
+      "title": "Izvades struktūra",
+      "singleFile": "Viens fails katrai lokalizācijai",
+      "singleFileDesc": "{locale}.json — ievietojiet mapē messages/",
+      "localeFolders": "Lokalizāciju mapes",
+      "localeFoldersDesc": "{locale}/messages.json"
+    },
+    "reuploadDialog": {
+      "title": "Aizstāt pašreizējo failu?",
+      "description": "Jums jau ir augšupielādēts fails. Augšupielādējot jaunu failu, tas aizstās pašreizējo un atiestatīs jūsu pasūtījumu.",
+      "cancel": "Atcelt",
+      "replace": "Aizstāt failu"
+    },
+    "storeListing": {
+      "extensionNameLabel": "Paplašinājuma nosaukums",
+      "extensionNamePlaceholder": "piem., Dark Mode for Chrome",
+      "extensionNameHelper": "Tiek rādīts Chrome Web Store un pārlūka rīkjoslā",
+      "shortDescLabel": "Īss apraksts",
+      "shortDescPlaceholder": "piem., Ieslēdziet tumšo režīmu Chrome pārlūkā ar vienu klikšķi.",
+      "shortDescHelper": "Tiek rādīts zem paplašinājuma nosaukuma meklēšanas rezultātos",
+      "storeDescLabel": "Veikala apraksts",
+      "storeDescPlaceholder": "Pilns jūsu paplašinājuma apraksts, kā tas tiek rādīts Chrome Web Store saraksta lapā...",
+      "storeDescHelper": "Pilns saraksta apraksts, kas redzams jūsu paplašinājuma veikala lapā",
+      "estimatingPrice": "Aprēķina cenu...",
+      "downloadScriptText": "Lejupielādējiet automatizācijas skriptu šeit.",
+      "readHowToUsePrefix": "Izlasiet, kā to izmantot",
+      "readHowToUseLinkText": "zemāk"
+    }
+  },
+  "checkoutSuccess": {
+    "title": "Maksājums veiksmīgs",
+    "heading": "Maksājums veiksmīgs!",
+    "description": "Jūsu maksājums tika veiksmīgi apstrādāts. Novirzām jūs uz jūsu pasūtījumu...",
+    "redirectingTo": "Novirza uz pasūtījuma lapu...",
+    "manualRedirect": "Ja netiekat novirzīts automātiski, noklikšķiniet šeit"
+  },
+  "checkoutCancel": {
+    "title": "Maksājums atcelts",
+    "heading": "Maksājums atcelts",
+    "description": "Jūsu maksājums tika atcelts. No jūsu konta netika ieturēta maksa.",
+    "returnToCheckout": "Atgriezties uz apmaksu",
+    "settingsPreserved": "Jūsu faila un valodas izvēles ir saglabātas."
+  },
+  "order": {
+    "title": "Pasūtījuma statuss",
+    "description": "Sekojiet līdzi tulkošanas progresam un lejupielādējiet savu localepack",
+    "backToHome": "Atpakaļ uz sākumlapu",
+    "status": {
+      "loading": "Ielādē pasūtījuma statusu...",
+      "inProgress": {
+        "title": "Tulkošana notiek",
+        "subtitle": "Mēs tulkojam jūsu paplašinājumu vairākās valodās"
+      },
+      "preparingZip": {
+        "title": "Sagatavojam jūsu ZIP...",
+        "subtitle": "Gandrīz gatavs! Iepakojam jūsu tulkojumus"
+      },
+      "complete": {
+        "title": "Tulkošana pabeigta!",
+        "subtitle": "Jūsu localepack ir gatavs lejupielādei"
+      },
+      "failed": {
+        "title": "Tulkošana neizdevās",
+        "subtitle": "Kaut kas nogāja greizi ar jūsu pasūtījumu",
+        "message": "Kaut kas nogāja greizi ar jūsu tulkošanas pasūtījumu. Zemāk varat mēģināt tulkot vēlreiz.",
+        "retry": "Mēģināt tulkot vēlreiz",
+        "retrying": "Mēģina vēlreiz...",
+        "retryError": "Neizdevās mēģināt vēlreiz. Lūdzu, pamēģiniet vēlāk."
+      },
+      "canceled": {
+        "title": "Pasūtījums atcelts",
+        "subtitle": "Šis pasūtījums ir atcelts",
+        "message": "Šis tulkošanas pasūtījums ir atcelts. Ja uzskatāt, ka tā ir kļūda, lūdzu, sazinieties ar atbalsta dienestu."
+      }
+    },
+    "progress": {
+      "count": "{completed} no {total} valodām pabeigtas"
+    },
+    "languages": {
+      "title": "Valodu progress"
+    },
+    "download": {
+      "preparing": "Sagatavojam jūsu ZIP...",
+      "button": "Lejupielādēt localepack.zip",
+      "downloading": "Lejupielādē...",
+      "error": "Neizdevās lejupielādēt. Lūdzu, mēģiniet vēlreiz.",
+      "zipContains": {
+        "title": "Jūsu ZIP satur:",
+        "files": "• {count} valodu failus _locales/ struktūrā",
+        "ready": "• Gatavs iesniegšanai Chrome Web Store"
+      }
+    },
+    "info": {
+      "canClose": {
+        "title": "Varat aizvērt šo lapu un atgriezties vēlāk",
+        "description": "Mēs arī nosūtīsim jums e-pastu, kad jūsu tulkojumi būs gatavi."
+      }
+    },
+    "orderUrl": {
+      "label": "Jūsu pasūtījuma URL:"
+    },
+    "error": {
+      "title": "Savienojuma kļūda",
+      "retry": "Mēģināt vēlreiz"
+    }
+  },
+  "nextjs": {
+    "hero": {
+      "badge": "Īpaši izstrādāts Next.js i18n vajadzībām",
+      "title": "MI lokalizācija",
+      "titleHighlight": "Next.js lietotnes",
+      "description": "Augšupielādējiet savu JSON tulkojumu failu, izvēlieties mērķa valodas, samaksājiet vienreiz un lejupielādējiet lietošanai gatavus lokalizācijas failus.",
+      "trustBullets": {
+        "icuSafe": "Drošs ICU un vietturu lietošanai",
+        "formats": "next-intl / react-i18next",
+        "pricing": "Caurspīdīga cenu noteikšana"
+      },
+      "codePreview": {
+        "source": "Avots (angļu)",
+        "output": "Vācu (rezultāts)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kā tas darbojas",
+      "description": "Trīs vienkārši soļi, lai lokalizētu savu Next.js lietotni. Tulkojumi tiek veikti pēc apmaksas — mēs ievietojam uzdevumus rindā un dažu minūšu laikā ģenerējam failus.",
+      "steps": {
+        "upload": {
+          "title": "Augšupielādēt",
+          "description": "Ievietojiet savu JSON tulkojumu failu (next-intl, react-i18next vai vienkāršs JSON). Mēs automātiski atpazīstam formātu."
+        },
+        "selectLanguages": {
+          "title": "Izvēlieties valodas un skatiet cenu",
+          "description": "Izvēlieties no 52 valodām. Pirms apmaksas redziet caurspīdīgu cenu, kas balstīta uz jūsu faila izmēru un sarežģītību."
+        },
+        "downloadTranslations": {
+          "title": "Lejupielādēt tulkojumus",
+          "description": "Apmaksājiet vienreiz ar Stripe. Mēs ģenerējam lokalizācijas failus, saglabājot jūsu ligzdoto struktūru, ICU ziņojumus un vietturus."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Tiešsaistes cenu demonstrācija",
+      "title": "Caurspīdīgs cenu aprēķinātājs",
+      "description": "Pirms augšupielādes precīzi redziet, cik maksāsiet. Galīgais piedāvājums tiek aprēķināts pēc augšupielādes, balstoties uz faila sarežģītību un izvēlētajām valodām.",
+      "uploadStep": {
+        "title": "1. Augšupielādējiet failu",
+        "dropzone": "Ievelciet JSON failu šeit",
+        "clickToBrowse": "vai noklikšķiniet, lai pārlūkotu",
+        "formatNote": "next-intl, react-i18next vai plakans JSON. Maks. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Izvēlieties valodas",
+        "selectedCount": "Atlasītas {selected} no {total} valodām"
+      },
+      "estimateStep": {
+        "title": "3. Jūsu aprēķins",
+        "languagesSelected": "Atlasītās valodas",
+        "finalPriceNote": "Galīgā cena tiks aprēķināta pēc faila augšupielādes norēķinu lapā",
+        "oneTimePayment": "Vienreizējs maksājums",
+        "noSubscription": "Bez abonementa"
+      }
+    },
+    "features": {
+      "title": "Radīts Next.js izstrādātājiem",
+      "description": "Īpaši veidots Next.js i18n tulkojumu failiem. Nevis vispārīgs tulkošanas rīks.",
+      "items": {
+        "multiFormat": {
+          "title": "Vairāku formātu atbalsts",
+          "description": "Atbalsta next-intl, react-i18next, i18next un vienkāršu plakanu JSON. Augšupielādes laikā mēs automātiski atpazīstam jūsu formātu."
+        },
+        "icuSafety": {
+          "title": "ICU ziņojumu drošība",
+          "description": "Saglabā ICU daudzskaitļa/izvēles sintaksi, piemēram, '{count, plural, one {# item} other {# items}}', visos tulkojumos."
+        },
+        "nestedJson": {
+          "title": "Atbalsts ligzdotam JSON",
+          "description": "Apstrādā dziļi ligzdotas JSON struktūras. Jūsu nosaukumtelpas hierarhija izvades failos tiek saglabāta precīzi."
+        },
+        "readyOutput": {
+          "title": "Gatava izvade",
+          "description": "Lejupielādējiet iztulkotus JSON failus katrai lokalizācijai. Ievietojiet tos savā messages/ vai locales/ mapē un publicējiet."
+        },
+        "parallel": {
+          "title": "Paralēlā apstrāde",
+          "description": "Visas valodas tiek tulkotas vienlaikus. Lielākā daļa darbu tiek pabeigti mazāk nekā 5 minūtēs."
+        },
+        "oneTimePayment": {
+          "title": "Vienreizējs maksājums",
+          "description": "Bez abonementiem, bez ikmēneša maksām. Maksājiet vienreiz par darbu, lejupielādējiet uz visiem laikiem."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kā darbojas Next.js i18n",
+      "description": "Next.js lietotnes, kas izmanto next-intl vai react-i18next, glabā tulkojumus JSON failos katrai lokalizācijai. LocalePack ģenerē tos visus no jūsu avota faila.",
+      "folderTitle": "mapes messages/ struktūra",
+      "usageTitle": "next-intl lietošana",
+      "infoCards": {
+        "runtime": "Izpildlaika API",
+        "config": "Konfigurācijas fails",
+        "placeholders": "Vietturi",
+        "plurals": "Daudzskaitlis"
+      }
+    },
+    "comparison": {
+      "title": "Kāpēc neizmantot vienkārši vispārīgus rīkus?",
+      "description": "Vispārīga pielietojuma tulkošanas rīki nesaprot Next.js i18n formātu, ICU ziņojumus vai ligzdotas JSON struktūras.",
+      "rows": {
+        "setupTime": "Iestatīšanas laiks",
+        "costTransparency": "Cenu caurspīdīgums",
+        "nestedJson": "Ligzdota JSON atbalsts",
+        "icuSafety": "ICU ziņojumu drošība",
+        "speed": "Ātrums (52 valodas)",
+        "bestFor": "Vislabāk piemērots"
+      },
+      "values": {
+        "twoMinutes": "2 minūtes",
+        "hoursPerLanguage": "Stundas uz valodu",
+        "thirtyMinutes": "30+ minūtes",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Nedēļas",
+        "hours": "Stundas",
+        "nextjsApps": "Next.js lietotnes",
+        "smallProjects": "Mazi projekti",
+        "enterpriseCms": "Uzņēmuma līmeņa CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Next.js izstrādātāju uzticēts",
+      "quotes": {
+        "quote1": {
+          "text": "Ietaupīja man vairākas darba dienas. Augšupielādēju savu next-intl JSON un saņēmu perfekti strukturētus tulkojumus ar neskartiem ICU daudzskaitļiem.",
+          "author": "Alex R.",
+          "role": "Pilna steka izstrādātājs, SaaS lietotne"
+        },
+        "quote2": {
+          "text": "Beidzot rīks, kas saprot ligzdotu JSON un nesalauž manus ICU ziņojumus. Rezultātu var uzreiz ievietot manā messages/ mapē.",
+          "author": "Lisa M.",
+          "role": "Next.js izstrādātāja"
+        },
+        "quote3": {
+          "text": "Caurspīdīga cenu noteikšana bija izšķirošais faktors. Es precīzi zināju, cik maksāšu, pirms augšupielādēju jebko.",
+          "author": "Dev J.",
+          "role": "Atvērtā koda līdzautors"
+        }
+      },
+      "stats": {
+        "localesSupported": "Atbalstītās lokalizācijas",
+        "icuSafe": "ICU-droša izvade",
+        "readyToShip": "Gatavs palaišanai"
+      }
+    },
+    "faq": {
+      "title": "Biežāk uzdotie jautājumi",
+      "description": "Viss, kas jums jāzina par LocalePack priekš Next.js.",
+      "browserLinksTitle": "Pieejams arī pārlūkprogrammu paplašinājumiem:",
+      "items": {
+        "formats": {
+          "question": "Kādus i18n formātus jūs atbalstāt?",
+          "answer": "Mēs atbalstām next-intl, react-i18next, i18next un vienkāršus plakanus JSON atslēgu–vērtību failus. Augšupielādējiet jebkurā avota valodā — mūsu MI automātiski nosaka formātu un avota valodu. Augšupielādes laikā mēs pārbaudām faila struktūru un noraidām nederīgus failus."
+        },
+        "icuPlurals": {
+          "question": "Vai jūs apstrādājat ICU daudzskaitļa un izvēles (select) ziņojumus?",
+          "answer": "Jā — mēs pilnībā atbalstām ICU ziņojumu formātu. Daudzskaitļa noteikumi, piemēram, '{count, plural, one {# item} other {# items}}', tiek iztulkoti korekti, saglabājot ICU sintaksi. Pēc tulkošanas mēs validējam struktūru, lai pārliecinātos, ka nekas nav salauzts."
+        },
+        "nestedJson": {
+          "question": "Kā ir ar ligzdotām JSON struktūrām?",
+          "answer": "Mēs apstrādājam dziļi ligzdotus JSON objektus jebkurā dziļumā. Jūsu nosaukumtelpu hierarhija izvadē tiek saglabāta precīzi. Atslēgas nekad netiek tulkotas — tikai gala virkņu vērtības."
+        },
+        "placeholders": {
+          "question": "Vai jūs saglabājat vietturus, piemēram, '{name}' un '{{variable}}'?",
+          "answer": "Pilnīgi noteikti. Mēs atpazīstam jūsu formāta vietturu sintaksi (next-intl gadījumā '{name}', react-i18next gadījumā '{{name}}') un saglabājam to precīzi tādu, kāda tā ir, visos tulkojumos."
+        },
+        "pricing": {
+          "question": "Kā tiek aprēķināta cena?",
+          "answer": "Cenu veido minimālā maksa $9.99 apmērā plus maksa par katru valodu, kas mērogojas atkarībā no jūsu faila tokenu skaita. Lielāki vai sarežģītāki faili (ICU ziņojumi, dziļa ligzdošana) var maksāt nedaudz vairāk. Precīzu cenu redzēsiet pēc faila augšupielādes."
+        },
+        "translationTime": {
+          "question": "Cik ilgi aizņem tulkošana?",
+          "answer": "Lielākā daļa darbu tiek pabeigti mazāk nekā 5 minūtēs. Mēs apstrādājam visas valodas paralēli, izmantojot GPT-5. Prioritārie darbi tiek apstrādāti rindas priekšā un parasti tiek pabeigti 1–2 minūtēs."
+        },
+        "outputFormat": {
+          "question": "Kāds ir izvades formāts?",
+          "answer": "Jūs saņemat vienu JSON failu katrai lokalizācijai (piem., de.json, fr.json, ja.json) ar tieši tādu pašu ligzdoto struktūru kā avota failam. Ievietojiet tos savā messages/ vai locales/ mapē, un tie ir gatavi lietošanai."
+        },
+        "browserExtensions": {
+          "question": "Vai jūs atbalstāt arī pārlūkprogrammu paplašinājumus?",
+          "answer": "Jā! LocalePack atbalsta arī Chrome, Firefox, Edge, Opera un Safari paplašinājumu messages.json formātu ar pilnu vietturu aizsardzību un _locales/ ZIP izvadi."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Gatavs palaist savu Next.js lietotni globāli?",
+      "description": "Samaksā vienreiz • Lejupielādē lokalizācijas failus • Palaid globāli"
+    },
+    "exampleModal": {
+      "title": "Izvades piemērs",
+      "description": "Skatiet, kā LocalePack pārvērš jūsu Next.js i18n JSON par gataviem lokalizācijas failiem.",
+      "inputLabel": "Ievade",
+      "outputLabel": "Izvade",
+      "inputFile": "messages/en.json",
+      "outputFile": "messages/de.json",
+      "outputStructure": "Izvades failu struktūra",
+      "outputNote": "Ievietojiet JSON failus savā messages/ mapē. Katrs fails saglabā jūsu precīzo ligzdoto struktūru."
+    }
+  },
+  "i18next": {
+    "hero": {
+      "badge": "Izstrādāts tieši i18next",
+      "title": "MI lokalizācija",
+      "titleHighlight": "i18next lietotnēm",
+      "description": "Augšupielādējiet savus nosaukumtelpu JSON failus, izvēlieties mērķa valodas, samaksājiet vienreiz un lejupielādējiet gatavu locales ZIP.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' un drošs daudzskaitlim",
+        "formats": "Vairākas nosaukumtelpas",
+        "pricing": "Caurspīdīga cenu noteikšana"
+      },
+      "codePreview": {
+        "source": "Avots (angļu)",
+        "output": "Vācu (rezultāts)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kā tas darbojas",
+      "description": "Trīs vienkārši soļi, lai lokalizētu savu i18next projektu. Tulkojumi tiek palaisti pēc apmaksas — mēs ievietojam darbus rindā un dažu minūšu laikā ģenerējam nosaukumtelpu failus.",
+      "steps": {
+        "upload": {
+          "title": "Augšupielādējiet nosaukumtelpu failus",
+          "description": "Ievietojiet savas JSON nosaukumtelpas (piem. locales/en/common.json). Mēs automātiski atpazīstam i18next struktūru un daudzskaitļa atslēgas."
+        },
+        "selectLanguages": {
+          "title": "Izvēlieties valodas",
+          "description": "Izvēlieties no 52 valodām. Pirms apmaksas redziet caurspīdīgu cenu, kas balstīta uz jūsu faila izmēru un sarežģītību."
+        },
+        "downloadTranslations": {
+          "title": "Lejupielādēt",
+          "description": "Samaksājiet vienreiz, izmantojot Stripe. Mēs atgriežam ZIP ar tādu pašu struktūru kā locales/'{lang}'/, saglabājot dubulto figūriekavu vietturus un _one/_other atslēgas."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Tiešsaistes cenu demonstrācija",
+      "title": "Caurspīdīgs cenu aprēķinātājs",
+      "description": "Pirms augšupielādes precīzi redziet, cik maksāsiet. Galīgais piedāvājums tiek aprēķināts pēc augšupielādes, balstoties uz faila sarežģītību un izvēlētajām valodām.",
+      "uploadStep": {
+        "title": "1. Augšupielādējiet failu",
+        "dropzone": "Ievelciet JSON failu šeit",
+        "clickToBrowse": "vai noklikšķiniet, lai pārlūkotu",
+        "formatNote": "i18next nosaukumvietas JSON (locales/**). Maks. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Izvēlieties valodas",
+        "selectedCount": "Atlasītas {selected} no {total} valodām"
+      },
+      "estimateStep": {
+        "title": "3. Jūsu aprēķins",
+        "languagesSelected": "Atlasītās valodas",
+        "finalPriceNote": "Galīgā cena tiks aprēķināta pēc faila augšupielādes norēķinu lapā",
+        "oneTimePayment": "Vienreizējs maksājums",
+        "noSubscription": "Bez abonementa"
+      }
+    },
+    "features": {
+      "title": "Izstrādāts i18next izstrādātājiem",
+      "description": "Mērķtiecīgi veidots i18next JSON nosaukumvietām, dubulto figūriekavu vietturiem un daudzskaitļa atslēgām — nevis vispārīgs tulkošanas rīks.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Nosaukumvietu atbalsts",
+          "description": "Uztur common.json, auth.json un ligzdotas nosaukumvietas saskaņotas visās mērķa lokalizācijās jūsu ZIP failā."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' drošība",
+          "description": "Precīzi saglabā i18next interpolācijas tokenus, piemēram, '{{name}}' un '{{count}}' — pēc tulkošanas nav salauztu virkņu."
+        },
+        "pluralKeys": {
+          "title": "Daudzskaitļa atslēgu apstrāde (_one/_other)",
+          "description": "Apstrādā i18next stila daudzskaitļa sadalījumus, piemēram, key_one un key_other, lai gramatika katrā valodā būtu pareiza."
+        },
+        "readyOutput": {
+          "title": "Gatava izvade (nosaukumvietu ZIP)",
+          "description": "Lejupielādējiet locales/ koku, kas gatavs i18next.init() vai react-i18next — tie paši ceļi, iztulkotas vērtības."
+        },
+        "parallel": {
+          "title": "Paralēlā tulkošana",
+          "description": "Visas valodas tiek tulkotas vienlaikus. Lielākā daļa darbu tiek pabeigti mazāk nekā 5 minūtēs."
+        },
+        "oneTimePayment": {
+          "title": "Vienreizējs maksājums",
+          "description": "Bez abonementiem, bez ikmēneša maksām. Maksājiet vienreiz par darbu, lejupielādējiet uz visiem laikiem."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kā i18next JSON saliekas kopā",
+      "description": "i18next projektos virknes bieži tiek sadalītas pa nosaukumvietām zem locales/'{lang}'/. LocalePack ģenerē tādu pašu struktūru katrai jūsu izvēlētajai valodai.",
+      "folderTitle": "locales/ mapes struktūra",
+      "usageTitle": "i18next.t() lietojums",
+      "infoCards": {
+        "runtime": "Izpildlaika API",
+        "config": "Konfigurācijas fails",
+        "placeholders": "Vietturi",
+        "plurals": "Daudzskaitlis"
+      }
+    },
+    "comparison": {
+      "title": "Kāpēc neizmantot vienkārši vispārīgus rīkus?",
+      "description": "Vispārīga pielietojuma tulkošanas rīki bieži salauž i18next nosaukumvietas, dubulto figūriekavu vietturus un _one/_other daudzskaitļa konvencijas.",
+      "rows": {
+        "setupTime": "Iestatīšanas laiks",
+        "costTransparency": "Cenu caurspīdīgums",
+        "nestedJson": "Nosaukumvietu JSON atbalsts",
+        "icuSafety": "'{{placeholder}}' un daudzskaitļa drošība",
+        "speed": "Ātrums (52 valodas)",
+        "bestFor": "Vislabāk piemērots"
+      },
+      "values": {
+        "twoMinutes": "2 minūtes",
+        "hoursPerLanguage": "Stundas uz valodu",
+        "thirtyMinutes": "30+ minūtes",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Nedēļas",
+        "hours": "Stundas",
+        "i18nextApps": "i18next un React lietotnes",
+        "smallProjects": "Mazi projekti",
+        "enterpriseCms": "Uzņēmuma līmeņa CMS"
+      }
+    },
+    "testimonials": {
+      "title": "i18next izstrādātāju uzticēts",
+      "quotes": {
+        "quote1": {
+          "text": "Mūsu locales/en mape vienā pēcpusdienā tika pārtulkota 12 valodās. '{{variables}}' un daudzskaitļa atslēgas atgriezās neskartas.",
+          "author": "Alex R.",
+          "role": "Pilna steka izstrādātājs, SaaS lietotne"
+        },
+        "quote2": {
+          "text": "Beidzot cauruļvads, kas respektē vārdtelpas. ZIP tiek ielikts tieši mūsu repozitorijā — bez manuālas apvienošanas.",
+          "author": "Lisa M.",
+          "role": "Frontend inženiere"
+        },
+        "quote3": {
+          "text": "Caurspīdīga cenu politika mani pārliecināja. Es redzēju tāmi, pirms augšupielādēju kaut vienu common.json.",
+          "author": "Dev J.",
+          "role": "Atvērtā koda līdzautors"
+        }
+      },
+      "stats": {
+        "localesSupported": "Atbalstītās lokalizācijas",
+        "placeholderPluralSafe": "Mustache stila un daudzskaitļa drošs",
+        "namespaceZip": "Vārdtelpu ZIP"
+      }
+    },
+    "faq": {
+      "title": "Biežāk uzdotie jautājumi",
+      "description": "Viss, kas jāzina par LocalePack i18next vajadzībām.",
+      "browserLinksTitle": "Pieejams arī pārlūkprogrammu paplašinājumiem:",
+      "items": {
+        "namespaces": {
+          "question": "Kā jūs apstrādājat i18next vārdtelpas?",
+          "answer": "Augšupielādējiet JSON, kas atbilst jūsu locales/'{lang}'/ izkārtojumam — viens fails katrai vārdtelpai (piem., common.json, auth.json) vai apvienots eksports. Izvades ZIP mēs saglabājam failu nosaukumus un mapju struktūru, lai i18next varētu tos ielādēt tāpat kā līdz šim."
+        },
+        "plurals": {
+          "question": "Vai jūs atbalstāt i18next daudzskaitļa atslēgas (_one / _other)?",
+          "answer": "Jā. Mēs tulkojam key_one, key_other un saistītos sufiksus kā sapārotas vienības, lai gramatika paliktu korekta. Sarežģītie daudzskaitļa noteikumi katrai valodai tiek apstrādāti modeļa posmā, un mēs validējam, ka sufiksu kopas pēc tulkošanas joprojām sakrīt."
+        },
+        "placeholders": {
+          "question": "Vai dubulto figūriekavu vietturi tiek saglabāti?",
+          "answer": "Pilnīgi noteikti. Interpolācijas tokeni, piemēram, '{{name}}', '{{count}}', un HTML līdzīgie ietvari, ko jūs ieguldat virknēs, tiek saglabāti baits pret baitu tur, kur tiem jāparādās tulkotajā tekstā."
+        },
+        "pricing": {
+          "question": "Kā tiek aprēķināta cena?",
+          "answer": "Cena tiek noteikta, balstoties uz minimālo maksu $9.99 plus izmaksām par katru valodu, kas mērogojas atkarībā no jūsu faila tokenu skaita. Lielāki vai sarežģītāki faili (daudzas vārdtelpas, garas virknes) var maksāt nedaudz vairāk. Precīzu cenu jūs redzat pēc faila augšupielādes."
+        },
+        "translationTime": {
+          "question": "Cik ilgi aizņem tulkošana?",
+          "answer": "Lielākā daļa darbu tiek pabeigti mazāk nekā 5 minūtēs. Mēs apstrādājam visas valodas paralēli, izmantojot GPT-5. Prioritārie darbi tiek apstrādāti rindas priekšā un parasti tiek pabeigti 1–2 minūtēs."
+        },
+        "outputFormat": {
+          "question": "Kāds ir izvades formāts?",
+          "answer": "Jūs saņemat ZIP ar locales/'{lang}'/**, kas atspoguļo jūsu nosaukumtelpas — piemēram, locales/de/common.json blakus locales/en/common.json. Ievietojiet mapi savā projektā vai CI artefaktu krātuvē."
+        },
+        "reactI18next": {
+          "question": "Vai tas darbojas ar react-i18next?",
+          "answer": "Jā. react-i18next izmanto tos pašus JSON resursus. Kamēr jūsu avota faili seko nosaukumtelpām, ko nododat useTranslation('ns'), mūsu izvade paliek saderīga ar I18nextProvider un backend spraudņiem."
+        },
+        "browserExtensions": {
+          "question": "Vai jūs atbalstāt arī pārlūkprogrammu paplašinājumus?",
+          "answer": "Jā! LocalePack atbalsta arī Chrome, Firefox, Edge, Opera un Safari paplašinājumu messages.json formātu ar pilnu vietturu aizsardzību un _locales/ ZIP izvadi."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Gatavs palaist savu i18next lietotni visā pasaulē?",
+      "description": "Maksā vienreiz • Lejupielādē namespace ZIP • Piegādā visā pasaulē"
+    },
+    "exampleModal": {
+      "title": "Izvades piemērs",
+      "description": "Skatiet, kā LocalePack pārveido i18next nosaukumtelpu JSON par gataviem lokalizācijas failiem.",
+      "inputLabel": "Ievade",
+      "outputLabel": "Izvade",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Izvades failu struktūra",
+      "outputNote": "Atarhivējiet projekta saknē. Katrs locales/'{lang}'/ ceļš atbilst jūsu augšupielādes izkārtojumam."
+    }
+  },
+  "reactI18next": {
+    "hero": {
+      "badge": "Īpaši veidots react-i18next",
+      "title": "MI lokalizācija",
+      "titleHighlight": "react-i18next lietotnes",
+      "description": "Augšupielādējiet savus nosaukumtelpu JSON failus, izvēlieties mērķa valodas, samaksājiet vienreiz un lejupielādējiet lokalizācijas failus, kas ir gatavi lietošanai ar useTranslation().",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' un drošs daudzskaitlim",
+        "formats": "Saderīgs ar useTranslation()",
+        "pricing": "Caurspīdīga cenu noteikšana"
+      },
+      "codePreview": {
+        "source": "Avots (angļu)",
+        "output": "Vācu (rezultāts)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kā tas darbojas",
+      "description": "Trīs vienkārši soļi, lai lokalizētu savu react-i18next projektu. Augšupielādējiet nosaukumtelpu JSON, samaksājiet vienreiz un lejupielādējiet failus, kas ir gatavi I18nextProvider.",
+      "steps": {
+        "upload": {
+          "title": "Augšupielādējiet nosaukumtelpu JSON",
+          "description": "Iemetiet savus locales/ nosaukumtelpu failus (piem., locales/en/common.json). Mēs automātiski atpazīstam '{{placeholders}}' un _one/_other daudzskaitļa atslēgas."
+        },
+        "selectLanguages": {
+          "title": "Izvēlieties valodas",
+          "description": "Izvēlieties no 52 valodām. Pirms apmaksas redziet caurspīdīgu cenu, kas balstīta uz jūsu faila izmēru un sarežģītību."
+        },
+        "downloadTranslations": {
+          "title": "Lejupielādēt",
+          "description": "Samaksājiet vienreiz ar Stripe. Saņemiet locales/ ZIP, kas ir gatavs nodošanai I18nextProvider — tā pati nosaukumtelpu struktūra, tulkotas vērtības."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Tiešsaistes cenu demonstrācija",
+      "title": "Caurspīdīgs cenu aprēķinātājs",
+      "description": "Pirms augšupielādes precīzi redziet, cik maksāsiet. Galīgais piedāvājums tiek aprēķināts pēc augšupielādes, balstoties uz faila sarežģītību un izvēlētajām valodām.",
+      "uploadStep": {
+        "title": "1. Augšupielādējiet failu",
+        "dropzone": "Ievelciet JSON failu šeit",
+        "clickToBrowse": "vai noklikšķiniet, lai pārlūkotu",
+        "formatNote": "react-i18next nosaukumvietas JSON (locales/**). Maks. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Izvēlieties valodas",
+        "selectedCount": "Atlasītas {selected} no {total} valodām"
+      },
+      "estimateStep": {
+        "title": "3. Jūsu aprēķins",
+        "languagesSelected": "Atlasītās valodas",
+        "finalPriceNote": "Galīgā cena tiks aprēķināta pēc faila augšupielādes norēķinu lapā",
+        "oneTimePayment": "Vienreizējs maksājums",
+        "noSubscription": "Bez abonementa"
+      }
+    },
+    "features": {
+      "title": "Izstrādāts react-i18next izstrādātājiem",
+      "description": "Mērķtiecīgi veidots useTranslation(), I18nextProvider un nosaukumvietu JSON lietošanai — nevis vispārīgs tulkošanas rīks.",
+      "items": {
+        "namespaceSupport": {
+          "title": "useTranslation() nosaukumvietu atbalsts",
+          "description": "Uztur common.json, auth.json un visas nosaukumvietas saskaņotas visās lokalizācijās, lai useTranslation('ns') darbotos bez izmaiņām."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' drošība",
+          "description": "Saglabā interpolācijas marķierus, piemēram, '{{name}}' un '{{count}}', baits pa baitam — bez salauztām virknēm jūsu React komponentos."
+        },
+        "pluralKeys": {
+          "title": "Daudzskaitļa atslēgu apstrāde (_one/_other)",
+          "description": "Apstrādā react-i18next daudzskaitļa sadalījumus, piemēram, key_one un key_other, lai gramatika paliktu pareiza visās mērķa valodās."
+        },
+        "readyOutput": {
+          "title": "Gatavs I18nextProvider",
+          "description": "Lejupielādējiet locales/ ZIP ar tādu pašu mapju struktūru — iemetiet to savā repozitorijā un nododiet tieši I18nextProvider."
+        },
+        "parallel": {
+          "title": "Paralēlā tulkošana",
+          "description": "Visas valodas tiek tulkotas vienlaikus. Lielākā daļa darbu tiek pabeigti mazāk nekā 5 minūtēs."
+        },
+        "oneTimePayment": {
+          "title": "Vienreizējs maksājums",
+          "description": "Bez abonementiem, bez ikmēneša maksām. Maksājiet vienreiz par darbu, lejupielādējiet uz visiem laikiem."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kā kopā sader react-i18next JSON",
+      "description": "react-i18next ielādē lokalizācijas failus, izmantojot I18nextProvider. LocalePack ģenerē visus nosaukumvietu failus tajā pašā struktūrā, kādu jūsu lietotne jau sagaida.",
+      "folderTitle": "locales/ mapes struktūra",
+      "usageTitle": "useTranslation() āķa lietojums",
+      "infoCards": {
+        "runtime": "Āķu API",
+        "config": "I18nextProvider",
+        "placeholders": "Vietturi",
+        "plurals": "Daudzskaitlis"
+      }
+    },
+    "comparison": {
+      "title": "Kāpēc neizmantot vienkārši vispārīgus rīkus?",
+      "description": "Vispārīgi tulkošanas rīki salauž useTranslation() nosaukumvietu JSON, dubulto figūriekavu vietturus un _one/_other daudzskaitļa konvencijas.",
+      "rows": {
+        "setupTime": "Iestatīšanas laiks",
+        "costTransparency": "Cenu caurspīdīgums",
+        "nestedJson": "Nosaukumvietu JSON atbalsts",
+        "icuSafety": "'{{placeholder}}' un daudzskaitļa drošība",
+        "speed": "Ātrums (52 valodas)",
+        "bestFor": "Vislabāk piemērots"
+      },
+      "values": {
+        "twoMinutes": "2 minūtes",
+        "hoursPerLanguage": "Stundas uz valodu",
+        "thirtyMinutes": "30+ minūtes",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Nedēļas",
+        "hours": "Stundas",
+        "i18nextApps": "react-i18next lietotnes",
+        "smallProjects": "Mazi projekti",
+        "enterpriseCms": "Uzņēmuma līmeņa CMS"
+      }
+    },
+    "testimonials": {
+      "title": "react-i18next izstrādātāju uzticēts risinājums",
+      "quotes": {
+        "quote1": {
+          "text": "Mūsu React lietotne vienas pēcpusdienas laikā no tikai angļu valodas pārgāja uz 12 valodām. useTranslation() vārdtelpas saglabājās neskartas.",
+          "author": "Sam K.",
+          "role": "React izstrādātājs, SaaS jaunuzņēmums"
+        },
+        "quote2": {
+          "text": "I18nextProvider vienkārši strādāja pēc ZIP ielikšanas. Nekādas manuālas apvienošanas, nekādu salauztu '{{variables}}'.",
+          "author": "Priya M.",
+          "role": "Frontend inženiere"
+        },
+        "quote3": {
+          "text": "Cenas aprēķinu ieraudzīju vēl pirms augšupielādēju kaut vienu failu. Tieši tas, kas man bija vajadzīgs vienreizējam lokalizācijas darbam.",
+          "author": "Chris D.",
+          "role": "Freelance React izstrādātājs"
+        }
+      },
+      "stats": {
+        "localesSupported": "Atbalstītās lokalizācijas",
+        "placeholderPluralSafe": "'{{placeholder}}' un drošs daudzskaitlim",
+        "namespaceZip": "Vārdtelpu ZIP"
+      }
+    },
+    "faq": {
+      "title": "Biežāk uzdotie jautājumi",
+      "description": "Viss, kas jāzina par LocalePack react-i18next vajadzībām.",
+      "browserLinksTitle": "Pieejams arī pārlūkprogrammu paplašinājumiem:",
+      "items": {
+        "namespaces": {
+          "question": "Kā jūs apstrādājat react-i18next vārdtelpas?",
+          "answer": "Augšupielādējiet JSON, kas atbilst jūsu locales/'{lang}'/ izkārtojumam—viens fails katrai vārdtelpai (piem., common.json, auth.json). Mēs saglabājam failu nosaukumus un mapju struktūru izvades ZIP, lai useTranslation('common') un useTranslation('auth') strādātu bez jebkādām izmaiņām."
+        },
+        "plurals": {
+          "question": "Vai jūs atbalstāt react-i18next daudzskaitļa atslēgas (_one / _other)?",
+          "answer": "Jā. Mēs tulkojam key_one, key_other un saistītos sufiksus kā sapārotas vienības, lai gramatika katrā valodā paliktu korekta. Sufiksu kopas pēc tulkošanas tiek validētas."
+        },
+        "placeholders": {
+          "question": "Vai dubultiekavu '{{placeholders}}' vietturi tiek saglabāti?",
+          "answer": "Pilnīgi noteikti. Interpolācijas tokeni, piemēram, '{{name}}', '{{count}}', un jebkuri ietinumi, ko jūs iekļaujat, tiek saglabāti baits pret baitu tulkotajā izvadē—pēc tulkošanas nekāds salauzts JSX."
+        },
+        "pricing": {
+          "question": "Kā tiek aprēķināta cena?",
+          "answer": "Cena tiek aprēķināta, balstoties uz minimālo maksu $9.99 plus maksu par katru valodu, kas mērogojas atkarībā no jūsu faila tokenu skaita. Precīzu cenu redzat pēc faila augšupielādes."
+        },
+        "translationTime": {
+          "question": "Cik ilgi aizņem tulkošana?",
+          "answer": "Lielākā daļa darbu tiek pabeigti mazāk nekā 5 minūtēs. Mēs apstrādājam visas valodas paralēli, izmantojot GPT-5. Prioritārie darbi parasti tiek pabeigti 1–2 minūtēs."
+        },
+        "outputFormat": {
+          "question": "Kāds ir izvades formāts?",
+          "answer": "Jūs saņemat ZIP ar locales/'{lang}'/**, kas atspoguļo jūsu vārdtelpas—piemēram, locales/de/common.json blakus locales/en/common.json. Ielieciet to sava projekta saknē un padodiet to I18nextProvider."
+        },
+        "reactI18next": {
+          "question": "Vai tas strādā ar useTranslation āķi?",
+          "answer": "Jā. Izvades ZIP saglabā precīzu vārdtelpu struktūru, kādu sagaida jūsu useTranslation() izsaukumi. Vienkārši atjauniniet savu i18next resursu konfigurāciju, lai iekļautu jaunās lokalizācijas mapes."
+        },
+        "browserExtensions": {
+          "question": "Vai jūs atbalstāt arī pārlūkprogrammu paplašinājumus?",
+          "answer": "Jā! LocalePack atbalsta arī Chrome, Firefox, Edge, Opera un Safari paplašinājumu messages.json formātu ar pilnu vietturu aizsardzību un _locales/ ZIP izvadi."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Gatavs palaist savu react-i18next lietotni globāli?",
+      "description": "Maksā vienreiz • Lejupielādē namespace ZIP • Piegādā visā pasaulē"
+    },
+    "exampleModal": {
+      "title": "Izvades piemērs",
+      "description": "Skaties, kā LocalePack pārvērš react-i18next namespace JSON par gataviem lokalizācijas failiem.",
+      "inputLabel": "Ievade",
+      "outputLabel": "Izvade",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Izvades failu struktūra",
+      "outputNote": "Atarhivē projekta saknē. Katrs locales/'{lang}'/ ceļš atbilst tavai augšupielādes struktūrai — gatavs I18nextProvider."
+    }
+  },
+  "reactNative": {
+    "hero": {
+      "badge": "Izstrādāts tieši React Native i18next vajadzībām",
+      "title": "MI lokalizācija",
+      "titleHighlight": "React Native lietotnes",
+      "description": "Augšupielādē savus i18next lokalizācijas JSON failus, izvēlies mērķa valodas, maksā vienreiz un lejupielādē mobilajām ierīcēm gatavus tulkojumus savai React Native lietotnei.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' un drošs daudzskaitlim",
+        "formats": "Mobilajām ierīcēm gatavs lokalizācijas komplekts",
+        "pricing": "Caurspīdīga cenu noteikšana"
+      },
+      "codePreview": {
+        "source": "Avots (angļu)",
+        "output": "Spāņu (izvade)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kā tas darbojas",
+      "description": "Trīs vienkārši soļi, lai lokalizētu savu React Native lietotni. Augšupielādē i18next lokalizācijas JSON, maksā vienreiz un lejupielādē tulkojumus, kas gatavi react-native-localize.",
+      "steps": {
+        "upload": {
+          "title": "Augšupielādē lokalizācijas JSON",
+          "description": "Iemet savus i18next lokalizācijas failus (piem., locales/en.json vai locales/en/translation.json). Mēs automātiski atpazīstam '{{placeholders}}' un daudzskaitļa atslēgas."
+        },
+        "selectLanguages": {
+          "title": "Izvēlieties valodas",
+          "description": "Izvēlieties no 52 valodām. Pirms apmaksas redziet caurspīdīgu cenu, kas balstīta uz jūsu faila izmēru un sarežģītību."
+        },
+        "downloadTranslations": {
+          "title": "Lejupielādēt",
+          "description": "Maksā vienreiz ar Stripe. Saņem lokalizācijas ZIP, kas gatavs react-native-localize vai expo-localization — tā pati struktūra, iztulkotas vērtības."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Tiešsaistes cenu demonstrācija",
+      "title": "Caurspīdīgs cenu aprēķinātājs",
+      "description": "Pirms augšupielādes precīzi redziet, cik maksāsiet. Galīgais piedāvājums tiek aprēķināts pēc augšupielādes, balstoties uz faila sarežģītību un izvēlētajām valodām.",
+      "uploadStep": {
+        "title": "1. Augšupielādējiet failu",
+        "dropzone": "Ievelciet JSON failu šeit",
+        "clickToBrowse": "vai noklikšķiniet, lai pārlūkotu",
+        "formatNote": "i18next lokalizācijas JSON React Native. Maks. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Izvēlieties valodas",
+        "selectedCount": "Atlasītas {selected} no {total} valodām"
+      },
+      "estimateStep": {
+        "title": "3. Jūsu aprēķins",
+        "languagesSelected": "Atlasītās valodas",
+        "finalPriceNote": "Galīgā cena tiks aprēķināta pēc faila augšupielādes norēķinu lapā",
+        "oneTimePayment": "Vienreizējs maksājums",
+        "noSubscription": "Bez abonementa"
+      }
+    },
+    "features": {
+      "title": "Izstrādāts React Native izstrādātājiem",
+      "description": "Īpaši veidots i18next lokalizācijas JSON mobilajām lietotnēm—apstrādā '{{placeholders}}', daudzskaitļa atslēgas un ģenerē failus, kas gatavi react-native-localize un Expo.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Vārdtelpu un viena faila atbalsts",
+          "description": "Darbojas gan ar konfigurācijām, kur katrai vārdtelpai ir savs fails, gan ar vienu translation.json komplektu. Izvade precīzi atspoguļo to, ko jūsu lietotne ielādē izpildlaikā."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' drošība",
+          "description": "Saglabā interpolācijas marķierus, piemēram, '{{name}}' un '{{count}}', baits pa baitam—bez bojātām virknēm jūsu React Native komponentos."
+        },
+        "pluralKeys": {
+          "title": "Daudzskaitļa atslēgu apstrāde (_one/_other)",
+          "description": "Apstrādā i18next stila daudzskaitļa sadalījumus, lai gramatika paliktu pareiza visās mērķa valodās jūsu mobilajā lietotnē."
+        },
+        "readyOutput": {
+          "title": "Gatavs react-native-localize",
+          "description": "Lejupielādējiet lokalizāciju ZIP, kas ir saderīgs ar react-native-localize, expo-localization un i18next—tāda pati failu struktūra, iztulkotas vērtības."
+        },
+        "parallel": {
+          "title": "Paralēlā tulkošana",
+          "description": "Visas valodas tiek tulkotas vienlaikus. Lielākā daļa darbu tiek pabeigti mazāk nekā 5 minūtēs—izlaidiet savu mobilo versiju pēc grafika."
+        },
+        "oneTimePayment": {
+          "title": "Vienreizējs maksājums",
+          "description": "Bez abonementiem, bez ikmēneša maksām. Maksājiet vienreiz par darbu, lejupielādējiet uz visiem laikiem."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kā kopā darbojas React Native i18next",
+      "description": "React Native i18next projekti startēšanas laikā ielādē lokalizācijas JSON, izmantojot i18next.init(). LocalePack ģenerē visus lokalizācijas failus tajā pašā struktūrā, kādu jūsu lietotne jau sagaida.",
+      "folderTitle": "locales/ mapes struktūra",
+      "usageTitle": "i18next.t() React Native",
+      "infoCards": {
+        "runtime": "Āķu API",
+        "config": "i18next.init()",
+        "placeholders": "Vietturi",
+        "plurals": "Daudzskaitlis"
+      }
+    },
+    "comparison": {
+      "title": "Kāpēc neizmantot vienkārši vispārīgus rīkus?",
+      "description": "Vispārīgi tulkošanas rīki sabojā i18next vārdtelpu JSON, dubulto figūriekavu vietturus un _one/_other daudzskaitļa konvencijas, ko sagaida React Native lietotnes.",
+      "rows": {
+        "setupTime": "Iestatīšanas laiks",
+        "costTransparency": "Cenu caurspīdīgums",
+        "nestedJson": "Nosaukumvietu JSON atbalsts",
+        "icuSafety": "'{{placeholder}}' un daudzskaitļa drošība",
+        "speed": "Ātrums (52 valodas)",
+        "bestFor": "Vislabāk piemērots"
+      },
+      "values": {
+        "twoMinutes": "2 minūtes",
+        "hoursPerLanguage": "Stundas uz valodu",
+        "thirtyMinutes": "30+ minūtes",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Nedēļas",
+        "hours": "Stundas",
+        "i18nextApps": "React Native lietotnes",
+        "smallProjects": "Mazi projekti",
+        "enterpriseCms": "Uzņēmuma līmeņa CMS"
+      }
+    },
+    "testimonials": {
+      "title": "React Native izstrādātāju uzticēts",
+      "quotes": {
+        "quote1": {
+          "text": "Mūsu React Native lietotne vienā pēcpusdienā tika izlaista 10 valodās. Lokalizāciju ZIP tika iemests tieši mūsu Expo projektā.",
+          "author": "Jordan T.",
+          "role": "React Native izstrādātājs"
+        },
+        "quote2": {
+          "text": "react-native-localize paņēma tulkotos failus bez jebkādām konfigurācijas izmaiņām. '{{variables}}' un daudzskaitļa atslēgas atgriezās neskartas.",
+          "author": "Mei L.",
+          "role": "Mobilo lietotņu inženieris"
+        },
+        "quote3": {
+          "text": "Vienreizējs maksājums ir ideāls indie lietotņu izlaidumiem. Vienreizējam lokalizācijas darbam nav vajadzīgs TMS abonements.",
+          "author": "Alex R.",
+          "role": "Indie mobilo lietotņu izstrādātājs"
+        }
+      },
+      "stats": {
+        "localesSupported": "Atbalstītās lokalizācijas",
+        "placeholderPluralSafe": "'{{placeholder}}' un drošs daudzskaitlim",
+        "namespaceZip": "Mobilajām ierīcēm gatavs ZIP"
+      }
+    },
+    "faq": {
+      "title": "Biežāk uzdotie jautājumi",
+      "description": "Viss, kas jāzina par LocalePack React Native i18next vajadzībām.",
+      "browserLinksTitle": "Pieejams arī pārlūkprogrammu paplašinājumiem:",
+      "items": {
+        "namespaces": {
+          "question": "Kādus React Native i18next failu izkārtojumus jūs atbalstāt?",
+          "answer": "Atbalstām gan viena faila (locales/en.json), gan izkārtojumu ar vienu nosaukumvietu katrā failā (locales/en/translation.json, locales/en/common.json). Izvade precīzi atspoguļo jūsu avota struktūru."
+        },
+        "plurals": {
+          "question": "Vai mobilajām lietotnēm atbalstāt i18next daudzskaitļa atslēgas (_one / _other)?",
+          "answer": "Jā. Mēs tulkojam key_one, key_other un saistītos sufiksus kā savstarpēji saistītas vienības, lai gramatika būtu pareiza katrā mērķa valodā, kurā jūsu lietotne tiek izlaista."
+        },
+        "placeholders": {
+          "question": "Vai React Native virknēs tiek saglabāti '{{placeholders}}'?",
+          "answer": "Pilnīgi noteikti. Interpolācijas tokeni, piemēram, '{{name}}', '{{count}}', un jebkuri pielāgoti tokeni tiek saglabāti baits pret baitu visos tulkotajos failos — nekādu salauztu virkņu izpildlaikā."
+        },
+        "pricing": {
+          "question": "Kā tiek aprēķināta cena?",
+          "answer": "Cena tiek aprēķināta, balstoties uz minimālo maksu $9.99 plus maksu par katru valodu, kas mērogojas atkarībā no jūsu faila tokenu skaita. Precīzu cenu redzat pēc faila augšupielādes."
+        },
+        "translationTime": {
+          "question": "Cik ilgi aizņem tulkošana?",
+          "answer": "Lielākā daļa darbu tiek pabeigti mazāk nekā 5 minūtēs. Mēs apstrādājam visas valodas paralēli, izmantojot GPT-5 — pietiekami ātri, lai iekļautos jūsu izlaides procesā."
+        },
+        "outputFormat": {
+          "question": "Kāds ir izvades formāts?",
+          "answer": "Jūs saņemat ZIP ar lokalizācijas failiem tādā pašā struktūrā kā jūsu avots. Iemetiet to savā projektā un ielādējiet ar i18next.init() kopā ar react-native-localize vai expo-localization."
+        },
+        "reactI18next": {
+          "question": "Vai tas darbojas ar Expo?",
+          "answer": "Jā. Izvades lokalizācijas faili ir vienkāršs JSON, kas ir saderīgs ar expo-localization un i18next. Nav nepieciešami native moduļi — darbojas gan ar Expo Go, gan ar bare workflow."
+        },
+        "browserExtensions": {
+          "question": "Vai jūs atbalstāt arī pārlūkprogrammu paplašinājumus?",
+          "answer": "Jā! LocalePack atbalsta arī Chrome, Firefox, Edge, Opera un Safari paplašinājumu messages.json formātu ar pilnu vietturu aizsardzību un _locales/ ZIP izvadi."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Gatavi izlaist savu React Native lietotni visā pasaulē?",
+      "description": "Maksā vienreiz • Lejupielādē lokalizāciju ZIP • Izlaid iOS un Android"
+    },
+    "exampleModal": {
+      "title": "Izvades piemērs",
+      "description": "Apskatiet, kā LocalePack pārvērš React Native i18next lokalizācijas JSON par gataviem tulkojumu failiem.",
+      "inputLabel": "Ievade",
+      "outputLabel": "Izvade",
+      "inputFile": "locales/en/translation.json",
+      "outputFile": "locales/es/translation.json",
+      "outputStructure": "Izvades failu struktūra",
+      "outputNote": "Atarhivējiet projekta saknē. Katrs locales/'{lang}'/ ceļš ir gatavs i18next.init() lietošanai ar react-native-localize."
+    }
+  },
+  "vue": {
+    "hero": {
+      "badge": "Izstrādāts tieši vue-i18n vajadzībām",
+      "title": "MI lokalizācija",
+      "titleHighlight": "Vue.js lietotnes",
+      "description": "Augšupielādējiet savu vue-i18n JSON vai YAML, izvēlieties mērķa valodas, samaksājiet vienreiz un lejupielādējiet lietošanai gatavus lokalizācijas failus.",
+      "trustBullets": {
+        "icuSafe": "Pipe daudzskaitļi un '{name}' vietturi",
+        "formats": "vue-i18n JSON un YAML",
+        "pricing": "Caurspīdīga cenu noteikšana"
+      },
+      "codePreview": {
+        "source": "Avots (angļu)",
+        "output": "Vācu (rezultāts)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kā tas darbojas",
+      "description": "Trīs vienkārši soļi, lai lokalizētu savu Vue.js projektu. Tulkojumi tiek veikti pēc apmaksas — mēs rindojam uzdevumus un dažu minūšu laikā ģenerējam lokalizācijas failus.",
+      "steps": {
+        "upload": {
+          "title": "Augšupielādējiet lokalizācijas failu",
+          "description": "Iemetiet savu vue-i18n JSON vai YAML failu (piem., locales/en.json). Mēs automātiski atpazīstam pipe daudzskaitļus un '{placeholder}' marķierus."
+        },
+        "selectLanguages": {
+          "title": "Izvēlieties valodas",
+          "description": "Izvēlieties no 52 valodām. Pirms apmaksas redziet caurspīdīgu cenu, kas balstīta uz jūsu faila izmēru un sarežģītību."
+        },
+        "downloadTranslations": {
+          "title": "Lejupielādēt",
+          "description": "Samaksājiet vienreiz ar Stripe. Mēs atgriežam lokalizācijas failus ar saglabātiem pipe atdalītiem daudzskaitļiem un '{variable}' vietturiem."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Tiešsaistes cenu demonstrācija",
+      "title": "Caurspīdīgs cenu aprēķinātājs",
+      "description": "Pirms augšupielādes precīzi redziet, cik maksāsiet. Galīgais piedāvājums tiek aprēķināts pēc augšupielādes, balstoties uz faila sarežģītību un izvēlētajām valodām.",
+      "uploadStep": {
+        "title": "1. Augšupielādējiet failu",
+        "dropzone": "Iemetiet šeit JSON vai YAML",
+        "clickToBrowse": "vai noklikšķiniet, lai pārlūkotu",
+        "formatNote": "vue-i18n lokalizācijas faili (JSON vai YAML). Maks. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Izvēlieties valodas",
+        "selectedCount": "Atlasītas {selected} no {total} valodām"
+      },
+      "estimateStep": {
+        "title": "3. Jūsu aprēķins",
+        "languagesSelected": "Atlasītās valodas",
+        "finalPriceNote": "Galīgā cena tiks aprēķināta pēc faila augšupielādes norēķinu lapā",
+        "oneTimePayment": "Vienreizējs maksājums",
+        "noSubscription": "Bez abonementa"
+      }
+    },
+    "features": {
+      "title": "Izstrādāts vue-i18n izstrādātājiem",
+      "description": "Izstrādāts tieši vue-i18n pipe daudzskaitļiem, '{placeholder}' marķieriem un ligzdotiem ziņojumu objektiem — nevis vispārīgs tulkošanas rīks.",
+      "items": {
+        "pluralPipes": {
+          "title": "Pipe daudzskaitļu apstrāde",
+          "description": "Pareizi apstrādā vue-i18n ar pipe atdalītus daudzskaitļus, piemēram, \"car | cars\" un \"no items | one item | '{n}' items\", atbilstoši katrai mērķa valodai."
+        },
+        "placeholderSafety": {
+          "title": "'{placeholder}' drošība",
+          "description": "Precīzi saglabā vue-i18n interpolācijas marķierus, piemēram, '{name}', '{count}', un nosaukto formatēšanu — pēc tulkošanas nav bojātu virkņu."
+        },
+        "jsonYaml": {
+          "title": "JSON un YAML atbalsts",
+          "description": "Augšupielādējiet JSON vai YAML lokalizācijas failus. Mēs atpazīstam formātu un atgriežam tulkojumus tajā pašā formātā, kādu augšupielādējāt."
+        },
+        "readyOutput": {
+          "title": "Gatava izvade",
+          "description": "Lejupielādējiet lokalizācijas failus, kas ir gatavi vue-i18n createI18n()—tāda pati struktūra, iztulkotas vērtības, ielieciet savā projektā."
+        },
+        "parallel": {
+          "title": "Paralēlā tulkošana",
+          "description": "Visas valodas tiek tulkotas vienlaikus. Lielākā daļa darbu tiek pabeigti mazāk nekā 5 minūtēs."
+        },
+        "oneTimePayment": {
+          "title": "Vienreizējs maksājums",
+          "description": "Bez abonementiem, bez ikmēneša maksām. Maksājiet vienreiz par darbu, lejupielādējiet uz visiem laikiem."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kā kopā sader vue-i18n lokalizācijas faili",
+      "description": "vue-i18n projektos lokalizācijas ziņojumi tiek glabāti JSON vai YAML failos mapē locales/. LocalePack ģenerē tādu pašu struktūru katrai jūsu izvēlētajai valodai.",
+      "folderTitle": "locales/ mapes struktūra",
+      "usageTitle": "$t() lietojums veidnēs",
+      "infoCards": {
+        "runtime": "Veidņu API",
+        "config": "Konfigurācija",
+        "placeholders": "Vietturi",
+        "plurals": "Daudzskaitlis"
+      }
+    },
+    "comparison": {
+      "title": "Kāpēc neizmantot vienkārši vispārīgus rīkus?",
+      "description": "Vispārējas nozīmes tulkošanas rīki bieži sabojā vue-i18n pipe plurālus, '{placeholder}' tokenus un ligzdotas ziņojumu struktūras.",
+      "rows": {
+        "setupTime": "Iestatīšanas laiks",
+        "costTransparency": "Cenu caurspīdīgums",
+        "nestedJson": "Ligzdota JSON/YAML atbalsts",
+        "pluralSafety": "'{placeholder}' un plurālu drošība",
+        "speed": "Ātrums (52 valodas)",
+        "bestFor": "Vislabāk piemērots"
+      },
+      "values": {
+        "twoMinutes": "2 minūtes",
+        "hoursPerLanguage": "Stundas uz valodu",
+        "thirtyMinutes": "30+ minūtes",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Nedēļas",
+        "hours": "Stundas",
+        "vueApps": "Vue.js un Nuxt lietotnes",
+        "smallProjects": "Mazi projekti",
+        "enterpriseCms": "Uzņēmuma līmeņa CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Vue.js izstrādātāju uzticēts",
+      "quotes": {
+        "quote1": {
+          "text": "Mūsu Vue lietotne vienas pēcpusdienas laikā no tikai angļu valodas pārgāja uz 12 valodām. Pipe plurāli un '{name}' vietturi atgriezās neskarti.",
+          "author": "Marco S.",
+          "role": "Pilna steka izstrādātājs, Vue SPA"
+        },
+        "quote2": {
+          "text": "Beidzot rīks, kas saprot vue-i18n formātu. Izvade tika ielikta tieši mūsu locales/ mapē—bez manuālas labošana.",
+          "author": "Claire D.",
+          "role": "Frontend inženieris, Nuxt lietotne"
+        },
+        "quote3": {
+          "text": "Caurspīdīga cenu noteikšana mani pārliecināja. Es redzēju aprēķinu, pirms augšupielādēju kaut vienu lokalizācijas failu.",
+          "author": "Jin K.",
+          "role": "Atvērtā koda līdzautors"
+        }
+      },
+      "stats": {
+        "localesSupported": "Atbalstītās lokalizācijas",
+        "placeholderPluralSafe": "Vietturi un drošs daudzskaitlim",
+        "readyOutput": "Gatava izvade"
+      }
+    },
+    "faq": {
+      "title": "Biežāk uzdotie jautājumi",
+      "description": "Viss, kas jāzina par LocalePack priekš vue-i18n.",
+      "browserLinksTitle": "Pieejams arī pārlūkprogrammu paplašinājumiem:",
+      "items": {
+        "plurals": {
+          "question": "Kā jūs apstrādājat vue-i18n daudzskaitļus ar | (pipe)?",
+          "answer": "Mēs parsējam un tulkojam katru ar | atdalīto daudzskaitļa formu (piem., \"car | cars\" vai \"no items | one item | '{n}' items\") kā sapārotas vienības, lai gramatika paliktu korekta. Sarežģītus daudzskaitļa noteikumus katrai valodai apstrādā modelēšanas posmā."
+        },
+        "placeholders": {
+          "question": "Vai '{placeholder}' marķieri tiek saglabāti?",
+          "answer": "Pilnīgi noteikti. Interpolācijas marķieri, piemēram, '{name}', '{count}', un sasaistītie lokalizācijas ziņojumi (@:key) tiek saglabāti baits pret baitu tieši tur, kur tiem jāparādās tulkotajā tekstā."
+        },
+        "yaml": {
+          "question": "Vai jūs atbalstāt YAML lokalizācijas failus?",
+          "answer": "Jā. Augšupielādējiet vai nu JSON, vai YAML — mēs formātu nosakām automātiski. Izvade tiek atgriezta tajā pašā formātā, ko augšupielādējāt, lai varētu to uzreiz ielikt savā projektā."
+        },
+        "pricing": {
+          "question": "Kā tiek aprēķināta cena?",
+          "answer": "Cenu veido minimālā maksa $9.99 apmērā plus maksa par katru valodu, kas mērogojas atkarībā no jūsu faila tokenu skaita. Lielāki vai sarežģītāki faili var maksāt nedaudz vairāk. Precīzu cenu redzēsiet pēc faila augšupielādes."
+        },
+        "translationTime": {
+          "question": "Cik ilgi aizņem tulkošana?",
+          "answer": "Lielākā daļa darbu tiek pabeigti mazāk nekā 5 minūtēs. Mēs apstrādājam visas valodas paralēli, izmantojot GPT-5. Prioritārie darbi tiek apstrādāti rindas priekšā un parasti tiek pabeigti 1–2 minūtēs."
+        },
+        "outputFormat": {
+          "question": "Kāds ir izvades formāts?",
+          "answer": "Jūs saņemat lokalizācijas failus, kas atbilst jūsu augšupielādes formātam (JSON vai YAML). Katrs fails ir pilns tulkojums, gatavs vue-i18n createI18n() konfigurācijai."
+        },
+        "nuxt": {
+          "question": "Vai tas darbojas ar Nuxt i18n?",
+          "answer": "Jā. Nuxt i18n izmanto vue-i18n zem pārsega. Kamēr jūsu avota faili atbilst vue-i18n ziņojumu formātam, mūsu izvade ir pilnībā saderīga ar @nuxtjs/i18n moduļa konfigurāciju."
+        },
+        "browserExtensions": {
+          "question": "Vai jūs atbalstāt arī pārlūkprogrammu paplašinājumus?",
+          "answer": "Jā! LocalePack atbalsta arī Chrome, Firefox, Edge, Opera un Safari paplašinājumu messages.json formātu ar pilnu vietturu aizsardzību un _locales/ ZIP izvadi."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Gatavs palaist savu Vue.js lietotni globāli?",
+      "description": "Samaksā vienreiz • Lejupielādē lokalizācijas failus • Palaid globāli"
+    },
+    "exampleModal": {
+      "title": "Izvades piemērs",
+      "description": "Skatiet, kā LocalePack pārveido vue-i18n lokalizācijas failus par lietošanai gataviem tulkojumiem.",
+      "inputLabel": "Ievade",
+      "outputLabel": "Izvade",
+      "inputFile": "locales/en.json",
+      "outputFile": "locales/de.json",
+      "outputStructure": "Izvades failu struktūra",
+      "outputNote": "Ievietojiet lokalizācijas failus sava projekta locales/ direktorijā. Katrs fails atbilst jūsu augšupielādes struktūrai."
+    }
+  },
+  "browserTech": {
+    "title": "Kā darbojas {browserName} paplašinājuma i18n",
+    "folderStructureLabel": "_locales/ mapes struktūra",
+    "runtimeApiLabel": "Izpildlaika API",
+    "exampleCallLabel": "Izsaukuma piemērs",
+    "requiredInManifestLabel": "Nepieciešams manifestā"
+  },
+  "browserConfig": {
+    "chrome": {
+      "extensionTerm": "Chrome paplašinājumi",
+      "extensionTermSingular": "Chrome paplašinājums",
+      "storeName": "Chrome interneta veikals",
+      "badge": "Īpaši izstrādāts Chrome paplašinājumiem",
+      "heroHighlight": "Chrome paplašinājumi",
+      "bestFor": "Chrome paplašinājumi",
+      "formatNote": "Tikai Chrome paplašinājuma formāts. Maks. 500KB.",
+      "testimonialQuote": "Beidzot rīks, kas saprot Chrome paplašinājumu formātu. Vairs nav jālabo salauzti vietturi pēc tulkošanas.",
+      "techSection": {
+        "formatNote": "Chrome paplašinājumi manifest.json failā deklarē \"default_locale\", lai iespējotu i18n. Pēc tam pārlūks izpildlaikā nolasa lokalizācijas virknes no _locales/{locale}/messages.json. Katrai atslēgai ir lauks \"message\", izvēles lauks \"description\" kontekstam un izvēles lauks \"placeholders\" dinamiskām vērtībām — to visu LocalePack atbalsta nativā veidā.",
+        "storeNote": "Chrome interneta veikals automātiski parāda jūsu paplašinājuma nosaukumu un aprakstu apmeklētāja lokalizācijā, ja mapē _locales/ ir viņu valodas mape.",
+        "blogLink": {
+          "label": "Uzziniet par _locales formātu →"
+        }
+      }
+    },
+    "firefox": {
+      "extensionTerm": "Firefox papildinājumi",
+      "extensionTermSingular": "Firefox papildinājums",
+      "storeName": "Firefox papildinājumi (AMO)",
+      "badge": "Īpaši izstrādāts Firefox papildinājumiem",
+      "heroHighlight": "Firefox papildinājumi",
+      "bestFor": "Firefox papildinājumi",
+      "formatNote": "Tikai Firefox WebExtension formāts. Maks. 500KB.",
+      "testimonialQuote": "Beidzot rīks, kas saprot Firefox papildinājumu formātu. Vairs nav jālabo salauzti vietturi pēc tulkošanas.",
+      "techSection": {
+        "formatNote": "Firefox WebExtensions izmanto to pašu messages.json formātu mapē _locales/. Lauks \"default_locale\" manifest.json failā ir obligāts vienmēr, kad pastāv direktorija _locales/ — ja to izlaiž, papildinājums tiek noraidīts. browser.i18n API izpildlaikā nolasa lokalizācijas virknes, ar pilnu $PLACEHOLDER$ aizvietošanas atbalstu.",
+        "storeNote": "AMO (addons.mozilla.org) parāda jūsu papildinājuma nosaukumu un aprakstu recenzenta lokalizācijā, ja ir _locales/. Konsekventi tulkojumi visās lokalizācijās uzlabo apstiprināšanas rādītājus veikalā.",
+        "blogLink": {
+          "label": "Padziļināts ieskats Firefox i18n →"
+        }
+      }
+    },
+    "edge": {
+      "extensionTerm": "Edge paplašinājumi",
+      "extensionTermSingular": "Edge paplašinājums",
+      "storeName": "Microsoft Edge papildinājumi",
+      "badge": "Īpaši izstrādāts Edge paplašinājumiem",
+      "heroHighlight": "Edge paplašinājumi",
+      "bestFor": "Edge paplašinājumi",
+      "formatNote": "Tikai Edge paplašinājuma formāts. Maks. 500KB.",
+      "testimonialQuote": "Beidzot rīks, kas saprot Edge paplašinājumu formātu. Vairs nav jālabo salauzti vietturi pēc tulkošanas.",
+      "techSection": {
+        "formatNote": "Microsoft Edge paplašinājumi izmanto identisku Chromium i18n formātu — to pašu _locales/{locale}/messages.json struktūru kā Chrome. Ja jūsu paplašinājums jau ir paredzēts Chrome, LocalePack izvade darbosies Edge bez jebkādām izmaiņām.",
+        "chromiumCompatNote": "Edge ir veidots uz Chromium bāzes. Jebkurš _locales ZIP, kas darbojas Chrome, darbosies Edge bez izmaiņām.",
+        "storeNote": "Microsoft Edge papildinājumu veikals nolasa _locales/, lai lietotājiem, kuri pārlūko veikalu savā valodā, parādītu lokalizētus paplašinājumu nosaukumus un aprakstus.",
+        "blogLink": {
+          "label": "Uzziniet Chromium i18n formātu →"
+        }
+      }
+    },
+    "opera": {
+      "extensionTerm": "Opera paplašinājumi",
+      "extensionTermSingular": "Opera paplašinājums",
+      "storeName": "Opera papildinājumi",
+      "badge": "Īpaši izstrādāts Opera paplašinājumiem",
+      "heroHighlight": "Opera paplašinājumi",
+      "bestFor": "Opera paplašinājumi",
+      "formatNote": "Tikai Opera paplašinājuma formāts. Maks. 500KB.",
+      "testimonialQuote": "Beidzot rīks, kas saprot Opera paplašinājumu formātu. Vairs nav jālabo salauzti vietturi pēc tulkošanas.",
+      "techSection": {
+        "formatNote": "Opera paplašinājumi ir veidoti uz Chromium WebExtension platformas — tāda pati _locales/{locale}/messages.json struktūra kā Chrome. chrome.i18n API Opera pārlūkā ir pieejams bez izmaiņām, un LocalePack ZIP izvade ir saderīga kā “drop-in”.",
+        "chromiumCompatNote": "Opera ir veidota uz Chromium. Jebkurš _locales ZIP, kas darbojas Chrome, darbosies arī Opera bez izmaiņām.",
+        "storeNote": "Opera Addons veikals apkalpo lietotājus daudzās lokalizācijās. Pilnīga _locales/ mape būtiski uzlabo atrodamību lietotājiem, kuri nerunā angliski.",
+        "blogLink": {
+          "label": "Uzziniet Chromium i18n formātu →"
+        }
+      }
+    },
+    "safari": {
+      "extensionTerm": "Safari paplašinājumi",
+      "extensionTermSingular": "Safari paplašinājums",
+      "storeName": "App Store (Safari paplašinājumi)",
+      "badge": "Īpaši izstrādāts Safari paplašinājumiem",
+      "heroHighlight": "Safari paplašinājumi",
+      "bestFor": "Safari paplašinājumi",
+      "formatNote": "Tikai Safari WebExtension formāts. Maks. 500KB.",
+      "testimonialQuote": "Beidzot rīks, kas saprot Safari paplašinājumu formātu. Vairs nav jālabo salauzti vietturi pēc tulkošanas.",
+      "techSection": {
+        "formatNote": "Safari Web Extensions izmanto to pašu WebExtension formātu kā Chrome un Firefox — identiska _locales/{locale}/messages.json struktūra. Apple pieņēma standarta formātu, lai būtu viegli pārnest esošos paplašinājumus. browser.i18n API ir pieejams Safari Web Extensions, un LocalePack izvade ir pilnībā saderīga.",
+        "storeNote": "Mac App Store un iOS App Store parāda jūsu paplašinājuma lokalizēto nosaukumu un aprakstu, ja _locales/ satur lietotāja valodu. App Store Connect ievēro lokalizācijas kodus jūsu _locales/ mapē.",
+        "blogLink": {
+          "label": "Safari Web Extensions i18n piezīmes →"
+        }
+      }
+    },
+    "nextjs": {
+      "extensionTerm": "Next.js lietotnes",
+      "extensionTermSingular": "Next.js lietotne",
+      "storeName": "Vercel / pašmitināts",
+      "badge": "Īpaši izstrādāts next-intl un react-i18next",
+      "heroHighlight": "Next.js lietotnes",
+      "bestFor": "Next.js / React i18n",
+      "formatNote": "next-intl, react-i18next, i18next, vienkāršs JSON. Maks. 500KB.",
+      "testimonialQuote": "Augšupielādējām mūsu next-intl messages.json un dažu minūšu laikā saņēmām perfekti strukturētus lokalizācijas failus.",
+      "techSection": {
+        "formatNote": "Next.js i18n izmanto ligzdotus JSON failus mapēs messages/ vai locales/. LocalePack automātiski atpazīst next-intl, react-i18next un i18next formātus, saglabā '{variable}' un '{{variable}}' vietturus un apstrādā ICU daudzskaitļa ziņojumus.",
+        "storeNote": "Izvietojiet lokalizācijas failus savā messages/ vai public/locales/ direktorijā. next-intl pēc noklusējuma lasa no messages/{locale}.json.",
+        "blogLink": {
+          "label": "Izprotiet messages.json formātu →"
+        }
+      }
+    }
+  },
+  "breadcrumbs": {
+    "home": "Sākums",
+    "guides": "Ceļveži",
+    "successCases": "Veiksmes stāsti",
+    "browserLabels": {
+      "chrome": "Chrome paplašinājumi",
+      "firefox": "Firefox papildinājumi",
+      "edge": "Edge paplašinājumi",
+      "safari": "Safari paplašinājumi",
+      "opera": "Opera paplašinājumi",
+      "nextjs": "Next.js lietotnes",
+      "i18next": "i18next JSON lokalizācija",
+      "vue": "Vue.js lietotnes",
+      "react-i18next": "react-i18next lokalizācija",
+      "react-native": "React Native lokalizācija"
+    }
+  },
+  "privacy": {
+    "title": "Privātuma politika"
+  },
+  "terms": {
+    "title": "Pakalpojuma noteikumi"
+  },
+  "support": {
+    "title": "Sazināties ar atbalstu",
+    "backToHome": "Atpakaļ uz sākumlapu",
+    "messageSent": "Ziņojums nosūtīts!",
+    "messageSentDesc": "Sazināsimies ar jums, cik drīz vien iespējams.",
+    "sendAnother": "Nosūtīt vēl vienu ziņojumu",
+    "cardDesc": "Ir jautājums vai problēma? Mēs esam šeit, lai palīdzētu.",
+    "nameLabel": "Nosaukums",
+    "nameOptional": "(nav obligāti)",
+    "namePlaceholder": "Jūsu vārds",
+    "emailLabel": "E-pasts",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "Lūdzu, ievadiet derīgu e-pasta adresi",
+    "orderIdLabel": "Pasūtījuma ID",
+    "orderIdPlaceholder": "piem., abc123-def456",
+    "orderIdHelp": "Ja jūsu pieprasījums ir par konkrētu pasūtījumu, lūdzu, norādiet pasūtījuma ID",
+    "messageLabel": "Ziņojums",
+    "messagePlaceholder": "Aprakstiet savu problēmu vai jautājumu...",
+    "recaptchaRequired": "Lūdzu, pabeidziet reCAPTCHA verifikāciju.",
+    "sending": "Sūta...",
+    "sendButton": "Sūtīt ziņojumu",
+    "directEmailText": "Varat arī rakstīt mums tieši uz e-pastu"
+  },
+  "auth": {
+    "signInTitle": "Pierakstieties savā kontā",
+    "signUpTitle": "Izveidojiet savu kontu",
+    "emailLabel": "E-pasts",
+    "emailPlaceholder": "Ievadiet savu e-pastu",
+    "passwordLabel": "Parole",
+    "passwordPlaceholder": "Ievadiet savu paroli",
+    "loading": "Ielādē...",
+    "signInButton": "Pierakstīties",
+    "signUpButton": "Reģistrēties",
+    "orContinueWith": "Vai turpiniet ar",
+    "newToPlatform": "Jauns mūsu platformā?",
+    "alreadyHaveAccount": "Jau ir konts?",
+    "createAccount": "Izveidot kontu",
+    "signInToExisting": "Pierakstīties esošajā kontā",
+    "errors": {
+      "authRequired": "Nepieciešama autentifikācija",
+      "invalidCredentials": "Nederīgs e-pasts vai parole. Lūdzu, mēģiniet vēlreiz.",
+      "signUpFailed": "Neizdevās izveidot kontu. Lūdzu, mēģiniet vēlreiz.",
+      "googleSignInFailed": "Neizdevās pierakstīties ar Google. Lūdzu, mēģiniet vēlreiz.",
+      "generic": "Radās kļūda. Lūdzu, mēģiniet vēlreiz.",
+      "passwordSameAsCurrent": "Jaunajai parolei jāatšķiras no pašreizējās paroles.",
+      "passwordMismatch": "Jaunā parole un apstiprinājuma parole nesakrīt.",
+      "updatePasswordFailed": "Neizdevās atjaunināt paroli.",
+      "incorrectPasswordDelete": "Nepareiza parole. Konta dzēšana neizdevās.",
+      "deleteAccountFailed": "Neizdevās dzēst kontu. Lūdzu, mēģiniet vēlreiz.",
+      "updateAccountFailed": "Neizdevās atjaunināt kontu."
+    },
+    "success": {
+      "passwordUpdated": "Parole veiksmīgi atjaunināta.",
+      "accountUpdated": "Konts veiksmīgi atjaunināts."
+    }
+  },
+  "dashboard": {
+    "copyToClipboard": "Kopēt starpliktuvē",
+    "loading": "Ielādē...",
+    "getStarted": "Sākt"
+  },
+  "storeListing": {
+    "hero": {
+      "badge": "Chrome Web Store ieraksta tulkošana",
+      "title": "Iztulkojiet savu",
+      "titleHighlight": "Chrome Web Store ierakstu",
+      "description": "Ievadiet paplašinājuma nosaukumu, īso aprakstu un veikala aprakstu. Saņemiet tulkojumus 52 lokalizācijām gatavā augšupielādei ZIP failā.",
+      "tryItNow": "Izmēģiniet tagad",
+      "trustBullets": {
+        "cwsReady": "CWS gatava izvade",
+        "charLimits": "Ievēroti rakstzīmju ierobežojumi",
+        "transparentPricing": "Caurspīdīga cenu noteikšana"
+      },
+      "codePreview": {
+        "source": "Avots (angļu)",
+        "output": "Vācu (rezultāts)"
+      },
+      "localesBadge": "52 lokalizācijas"
+    },
+    "howItWorks": {
+      "title": "Kā tas darbojas",
+      "description": "Trīs vienkārši soļi, lai lokalizētu savu Chrome Web Store ierakstu. Nav nepieciešama failu augšupielāde — vienkārši ievadiet ieraksta tekstu.",
+      "steps": {
+        "enterListing": {
+          "title": "Ievadiet savu ierakstu",
+          "description": "Aizpildiet 3 laukus: paplašinājuma nosaukums (75 rakstzīmes), īss apraksts (132 rakstzīmes) un veikala apraksts (16 000 rakstzīmes). Mēs reāllaikā pārbaudām rakstzīmju ierobežojumus."
+        },
+        "selectLanguages": {
+          "title": "Izvēlieties valodas un skatiet cenu",
+          "description": "Izvēlieties no 52 valodām. Pirms apmaksas redziet caurspīdīgu cenu, kas balstīta uz jūsu teksta garumu."
+        },
+        "downloadZip": {
+          "title": "Lejupielādējiet ZIP",
+          "description": "Maksājiet vienreiz, izmantojot Stripe. Mēs ģenerējam _locales/'{lang}'/messages.json failus ar appName, shortDesc un storeDesc atslēgām — apkopotus ZIP failā."
+        }
+      }
+    },
+    "features": {
+      "title": "Izstrādāts CWS izdevējiem",
+      "description": "Mērķtiecīgi veidots Chrome Web Store ierakstu tulkošanai. Nevis vispārīgs tulkošanas rīks.",
+      "items": {
+        "cwsFormatAware": {
+          "title": "Pielāgots CWS formātam",
+          "description": "Izstrādāts tieši Chrome Web Store ieraksta laukiem: paplašinājuma nosaukums (75 rakstzīmes), īss apraksts (132 rakstzīmes) un veikala apraksts (16 000 rakstzīmes)."
+        },
+        "charLimitEnforcement": {
+          "title": "Rakstzīmju ierobežojumu ievērošanas nodrošināšana",
+          "description": "Katrs tulkojums tiek pārbaudīts pret CWS rakstzīmju ierobežojumiem katram laukam katrā valodā. Nav nepieciešama manuāla pārbaude."
+        },
+        "marketingQuality": {
+          "title": "Mārketinga līmeņa tulkojumi",
+          "description": "MI ir pielāgots mārketinga tekstiem — dabiski, pārliecinoši tulkojumi, kas saglabā emocijzīmes, formatējumu un zīmolu nosaukumus."
+        },
+        "zipExport": {
+          "title": "ZIP eksports + automatizācijas skripts",
+          "description": "Lejupielādējiet ZIP ar _locales/'{lang}'/messages.json struktūru, kā arī automatizācijas skriptu masveida augšupielādei CWS informācijas paneļa (Dashboard) vidē."
+        },
+        "parallelProcessing": {
+          "title": "Paralēlā apstrāde",
+          "description": "Visas 52 valodas tiek tulkotas vienlaikus. Lielākā daļa darbu tiek pabeigti mazāk nekā 5 minūtēs."
+        },
+        "oneTimePayment": {
+          "title": "Vienreizējs maksājums",
+          "description": "Bez abonementiem, bez ikmēneša maksām. Maksājiet vienreiz par darbu, lejupielādējiet uz visiem laikiem."
+        }
+      }
+    },
+    "comparison": {
+      "title": "Kāpēc netulkot manuāli?",
+      "description": "52 valodas × 3 lauki = 156 atsevišķi tulkojumi. LocalePack to paveic dažu minūšu laikā.",
+      "rows": {
+        "setupTime": "Iestatīšanas laiks",
+        "charLimitEnforcement": "Rakstzīmju ierobežojumu ievērošanas nodrošināšana",
+        "cwsFormatOutput": "CWS formāta izvade",
+        "automationScript": "Iekļauts automatizācijas skripts",
+        "speed": "Ātrums (52 valodas)",
+        "bestFor": "Vislabāk piemērots"
+      },
+      "values": {
+        "twoMinutes": "2 minūtes",
+        "hoursPerLanguage": "Stundas uz valodu",
+        "thirtyMinutes": "30+ minūtes",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Nedēļas",
+        "hours": "Stundas",
+        "cwsListings": "CWS saraksti",
+        "oneToTwoLanguages": "1–2 valodas",
+        "enterpriseWebApps": "Uzņēmumu tīmekļa lietotnes"
+      }
+    },
+    "faq": {
+      "title": "Biežāk uzdotie jautājumi",
+      "description": "Viss, kas jums jāzina par CWS saraksta tulkošanu.",
+      "crossLinksTitle": "Pieejams arī:",
+      "crossLinks": {
+        "chromeExtension": "Chrome paplašinājums",
+        "nextjs": "Next.js"
+      },
+      "items": {
+        "differenceVsExtension": {
+          "question": "Kāda ir atšķirība starp šo un Chrome paplašinājuma tulkošanu?",
+          "answer": "Chrome paplašinājuma modulis tulko jūsu paplašinājuma messages.json failu (UI virknes). Šis modulis tulko jūsu Chrome Web Store sarakstu — nosaukumu, īso aprakstu un pilno veikala aprakstu, ko lietotāji redz veikala lapā. Abi izvada vienādu _locales/ ZIP formātu."
+        },
+        "charLimits": {
+          "question": "Kādi ir rakstzīmju ierobežojumi?",
+          "answer": "Paplašinājuma nosaukums: maks. 75 rakstzīmes, Īsais apraksts: maks. 132 rakstzīmes, Veikala apraksts: maks. 16 000 rakstzīmes. Šie ierobežojumi tiek piemēroti katrai valodai — mēs nodrošinām, ka katrs tulkojums iekļaujas CWS limitos."
+        },
+        "uploadTranslations": {
+          "question": "Kā augšupielādēt tulkojumus Chrome Web Store?",
+          "answer": "Jūsu ZIP ietver automatizācijas skriptu (automate.js). Atveriet CWS izstrādātāju informācijas paneli (Developer Dashboard) → cilni Store Listing, ielīmējiet skriptu DevTools konsolē, atlasiet _locales mapi, un tas automātiski aizpilda visas valodas. Iekļauta soli pa solim instrukcija."
+        },
+        "storeDescManifest": {
+          "question": "Kas notiek ar storeDesc failā manifest.json?",
+          "answer": "Atslēga storeDesc netiek izmantota failā manifest.json — tā ir paredzēta tikai CWS informācijas panelim (Dashboard). Jūsu manifest.json atsaucas uz appName un shortDesc, izmantojot __MSG_appName__ un __MSG_shortDesc__ vietturus. Veikala apraksts tiek augšupielādēts atsevišķi, izmantojot CWS lietotāja saskarni."
+        },
+        "pricing": {
+          "question": "Kā tiek aprēķināta cena?",
+          "answer": "Cenu veido minimālā maksa $9.99 apmērā plus maksa par katru valodu, kas mērogojas atkarībā no jūsu teksta tokenu skaita. Garāki veikala apraksti = augstākas cenas. Precīzu cenu redzat pirms apmaksas."
+        },
+        "emojiFormatting": {
+          "question": "Vai emocijzīmes un formatējums tiek saglabāti?",
+          "answer": "Jā. Mūsu MI saglabā emocijzīmju rakstzīmes (🔥, ⭐ u. c.), rindu pārtraukumus, aizzīmju punktus, numurētus sarakstus un zīmolu nosaukumus tieši tā, kā tos uzrakstījāt. Tiek pārveidots tikai tulkojamais teksts."
+        },
+        "supportedLanguages": {
+          "question": "Kādas valodas tiek atbalstītas?",
+          "answer": "Mēs atbalstām visas 52 Chrome Web Store lokalizācijas: vācu, franču, spāņu, japāņu, korejiešu, ķīniešu (vienkāršoto un tradicionālo), arābu, hindi, krievu un daudzas citas. Katra lokalizācija izmanto pareizo CWS lokalizācijas kodu."
+        },
+        "inExtensionStrings": {
+          "question": "Vai es varu arī iztulkot savas paplašinājuma iekšējās virknes?",
+          "answer": "Jā! Izmantojiet mūsu Chrome paplašinājuma moduli, lai iztulkotu savu messages.json failu paplašinājuma iekšējām UI virknēm. Abi moduļi ģenerē vienādu _locales/ ZIP formātu, tāpēc varat apvienot rezultātus."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "CWS izdevēju uzticēts",
+      "quotes": {
+        "quote1": {
+          "text": "Manuāli iztulkot manu CWS ierakstu 20 valodās man aizņēma veselu dienu. LocalePack paveica visas 52 mazāk nekā 5 minūtēs.",
+          "author": "Alex R.",
+          "role": "Neatkarīgs izstrādātājs, Tab Manager paplašinājums"
+        },
+        "quote2": {
+          "text": "Vien automatizācijas skripts man ietaupīja stundas, klikšķinot cauri CWS informācijas paneļa valodu pārslēdzējam. Pilnīgs spēles mainītājs.",
+          "author": "Priya M.",
+          "role": "Paplašinājuma izdevējs"
+        },
+        "quote3": {
+          "text": "Rakstzīmju ierobežojumi tulkotajā tekstā vienmēr bija galvassāpes. LocalePack to apstrādā automātiski — vairs nekādu saīsinātu veikala aprakstu.",
+          "author": "Jonas K.",
+          "role": "Chrome paplašinājumu aģentūra"
+        }
+      },
+      "stats": {
+        "localesSupported": "Atbalstītās lokalizācijas",
+        "fieldsPerLocale": "Lauki katrai lokalizācijai",
+        "readyToUpload": "Gatavs augšupielādei"
+      }
+    },
+    "finalCta": {
+      "title": "Gatavs lokalizēt savu Chrome Web Store ierakstu?",
+      "description": "Maksā vienreiz • Lejupielādē ZIP • Augšupielādē CWS dažu sekunžu laikā",
+      "tryLocalePack": "Izmēģiniet LocalePack"
+    },
+    "codeExample": {
+      "title": "Kā darbojas CWS ieraksta i18n",
+      "descriptionPart1": "Chrome Web Store izmanto to pašu",
+      "descriptionPart2": "mapju struktūru kā paplašinājuma iekšējais i18n. Jūsu ieraksta nosaukums un īsais apraksts tiek atsaukti",
+      "descriptionPart3": "izmantojot",
+      "descriptionPart4": "vietturus, savukārt pilnais veikala apraksts tiek augšupielādēts tieši CWS informācijas panelī.",
+      "folderStructureLabel": "_locales/ mapes struktūra",
+      "messagesJsonLabel": "messages.json (katrai lokalizācijai)",
+      "manifestJsonLabel": "manifest.json",
+      "charLimits": {
+        "appName": "appName",
+        "shortDesc": "shortDesc",
+        "storeDesc": "storeDesc",
+        "appNameLimit": "maks. 75 rakstzīmes",
+        "shortDescLimit": "maks. 132 rakstzīmes",
+        "storeDescLimit": "maks. 16 000 rakstzīmes"
+      },
+      "footerNote": "Chrome Web Store automātiski parāda jūsu paplašinājuma nosaukumu un īso aprakstu apmeklētāja lokalizācijā. Veikala apraksts ir jāaugšupielādē katrai valodai atsevišķi, izmantojot CWS informācijas paneli — LocalePack ietver automatizācijas skriptu, lai to paveiktu dažu sekunžu laikā."
+    }
+  },
+  "storeListingEstimator": {
+    "badge": "Tiešsaistes cenu demonstrācija",
+    "title": "Caurspīdīgs cenu aprēķinātājs",
+    "description": "Ievadiet sava ieraksta tekstu, izvēlieties valodas un apskatiet cenu pirms apmaksas.",
+    "enterListingTitle": "1. Ievadiet savu ierakstu",
+    "selectLanguagesTitle": "2. Izvēlieties valodas",
+    "estimateTitle": "3. Jūsu aprēķins",
+    "extensionNameLabel": "Paplašinājuma nosaukums",
+    "shortDescLabel": "Īss apraksts",
+    "storeDescLabel": "Veikala apraksts",
+    "extensionNamePlaceholder": "piem., Tumšais režīms",
+    "shortDescPlaceholder": "piem., Ieslēdziet tumšo režīmu ar vienu klikšķi.",
+    "storeDescPlaceholder": "Pilns veikala apraksts...",
+    "fieldsNote": "3 lauki → tulkoti visās atlasītajās valodās",
+    "fields": "Lauki",
+    "fieldsValue": "3 (nosaukums, īss, pilns)",
+    "finalPriceNote": "Galīgā cena tiek aprēķināta pēc iesniegšanas norēķinu lapā",
+    "selectedCount": "Atlasītas {selected} no {total} valodām",
+    "languagesSelected": "Atlasītās valodas",
+    "oneTimePaymentNote": "Vienreizējs maksājums • Nav abonementa"
+  },
+  "server": {
+    "error": {
+      "ORDER_NOT_FOUND": "Pasūtījums nav atrasts",
+      "FILE_REQUIRED": "Fails ir obligāts",
+      "FILE_NOT_UPLOADED": "Lūdzu, vispirms augšupielādējiet failu",
+      "FILE_UPLOAD_FAILED": "Neizdevās augšupielādēt failu. Lūdzu, mēģini vēlreiz.",
+      "INVALID_LANGUAGES": "Lūdzu, atlasiet vismaz vienu mērķa valodu",
+      "PRICE_MISMATCH": "Cena ir mainījusies. Lūdzu, atsvaidziniet un mēģiniet vēlreiz.",
+      "ZIP_NOT_READY": "Jūsu ZIP vēl nav gatavs. Lūdzu, uzgaidiet.",
+      "ORDER_RETRY_AFTER_DOWNLOAD": "Pasūtījumu nevar atkārtot pēc lejupielādes",
+      "ORDER_ALREADY_PAID": "Šis pasūtījums jau ir apmaksāts",
+      "ORDER_ALREADY_REFUNDED": "Šim pasūtījumam jau ir veikta atmaksa",
+      "NO_PAYMENT_RECORD": "Pasūtījumam nav maksājuma ieraksta",
+      "INVALID_ORDER_STATUS": "Pasūtījumam nav šai darbībai nepieciešamā statusa",
+      "STRIPE_SESSION_NOT_FOUND": "Šim pasūtījumam nav atrasta apmaksāta maksājuma sesija",
+      "RECAPTCHA_REQUIRED": "Nepieciešama reCAPTCHA verifikācija",
+      "RECAPTCHA_FAILED": "reCAPTCHA verifikācija neizdevās",
+      "TOKEN_NOT_AUTHORIZED": "Jums nav tiesību piekļūt šim pasūtījumam",
+      "INVALID_TOKEN": "Nederīgs vai beidzies sesijas tokens",
+      "ADMIN_KEY_NOT_CONFIGURED": "Administratora piekļuve nav konfigurēta",
+      "INVALID_ADMIN_KEY": "Nederīgi administratora piekļuves dati",
+      "MISSING_STRIPE_SIGNATURE": "Trūkst maksājuma paraksta",
+      "MISSING_RAW_BODY": "Nederīgs maksājuma pieprasījums",
+      "WEBHOOK_PROCESSING_FAILED": "Maksājuma apstrāde neizdevās",
+      "UNKNOWN": "Radās negaidīta kļūda. Lūdzu, mēģiniet vēlreiz."
+    }
+  }
+}

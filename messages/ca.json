@@ -1,0 +1,1912 @@
+{
+  "metadata": {
+    "title": "LocalePack - Localització amb IA per a extensions de Chrome",
+    "description": "Puja el teu messages.json d'origen, tria idiomes, paga una sola vegada i descarrega un ZIP de _locales llest per publicar. Creat específicament per a extensions de Chrome."
+  },
+  "common": {
+    "cookieConsent": {
+      "links": {
+        "privacyPolicy": "Política de privadesa",
+        "cookiePolicy": "Política de cookies"
+      },
+      "consentModal": {
+        "title": "Utilitzem cookies",
+        "description": "Utilitzem cookies per millorar la teva experiència de navegació i analitzar el trànsit del lloc. En fer clic a \"Accepta-ho tot\", dones el teu consentiment per al nostre ús de cookies.",
+        "acceptAllBtn": "Accepta-ho tot",
+        "acceptNecessaryBtn": "Rebutja-ho tot",
+        "showPreferencesBtn": "Gestiona les preferències"
+      },
+      "preferencesModal": {
+        "title": "Preferències de cookies",
+        "acceptAllBtn": "Accepta-ho tot",
+        "acceptNecessaryBtn": "Rebutja-ho tot",
+        "savePreferencesBtn": "Desa les preferències",
+        "closeIconLabel": "Tanca",
+        "sections": {
+          "usage": {
+            "title": "Ús de cookies",
+            "description": "Utilitzem cookies per garantir les funcionalitats bàsiques del lloc web i per millorar la teva experiència en línia. Pots triar acceptar o rebutjar cada categoria quan vulguis."
+          },
+          "necessary": {
+            "title": "Cookies estrictament necessàries",
+            "description": "Aquestes cookies són essencials per al funcionament correcte del nostre lloc web. Sense aquestes cookies, el lloc web no funcionaria correctament."
+          },
+          "analytics": {
+            "title": "Cookies d'analítica",
+            "description": "Aquestes cookies ens ajuden a entendre com interactuen els visitants amb el nostre lloc web recopilant i informant de manera anònima mitjançant Google Analytics."
+          }
+        }
+      }
+    },
+    "brandName": "LocalePack",
+    "tryItNow": "Prova-ho ara",
+    "seeExample": "Veure exemple",
+    "continueToCheckout": "Continua al pagament",
+    "tryLocalePack": "Prova LocalePack",
+    "learnMore": "Més informació",
+    "all": "Tots",
+    "clear": "Esborra",
+    "searchLanguages": "Cerca idiomes...",
+    "localesCount": "{count} configuracions regionals",
+    "privacyLink": "Privadesa",
+    "termsLink": "Termes",
+    "supportLink": "Suport",
+    "blogLink": "Guies",
+    "devGuidesLink": "Guies per a desenvolupadors",
+    "successCasesLink": "Casos d'èxit",
+    "browserDropdown": "Extensió del navegador",
+    "chromeLink": "Chrome",
+    "firefoxLink": "Firefox",
+    "edgeLink": "Edge",
+    "operaLink": "Opera",
+    "safariLink": "Safari",
+    "nextjsLink": "Next.js",
+    "i18nextLink": "i18next",
+    "vueLink": "Vue.js",
+    "reactLink": "React",
+    "reactNativeLink": "React Native",
+    "frontEndDropdown": "Front-end",
+    "cwsListingLink": "Fitxa a la CWS",
+    "menuOpen": "Obre el menú",
+    "menuClose": "Tanca el menú",
+    "mainNavLabel": "Navegació principal",
+    "mobileNavLabel": "Navegació mòbil",
+    "toggleTheme": "Canvia el tema",
+    "noLanguageFound": "No s'ha trobat cap idioma.",
+    "statusLink": "Estat",
+    "copyright": "© {year} LocalePack. Tots els drets reservats.",
+    "translatedWith": "Aquest projecte s'ha traduït amb",
+    "selectLanguage": "Selecciona l'idioma",
+    "localeLabels": {
+      "en": "Anglès"
+    }
+  },
+  "hero": {
+    "badge": "Dissenyat específicament per a extensions de Chrome",
+    "title": "Localització amb IA per a",
+    "titleHighlight": "Extensions de Chrome",
+    "description": "Puja el teu messages.json d'origen, tria els idiomes de destinació, paga una sola vegada i descarrega un ZIP de _locales llest per publicar.",
+    "trustBullets": {
+      "placeholderSafe": "Traduccions segures per a marcadors de posició",
+      "browserCompliant": "Compatible amb messages.json de {browserName}",
+      "transparentPricing": "Preus transparents"
+    },
+    "codePreview": {
+      "source": "Idioma d'origen (exemple)",
+      "output": "Alemany (sortida)"
+    }
+  },
+  "howItWorks": {
+    "title": "Com funciona",
+    "description": "Tres passos senzills per localitzar la teva {extensionTermSingular}. Les traduccions s'executen després del pagament: posem les tasques a la cua i generem el ZIP en minuts.",
+    "steps": {
+      "upload": {
+        "title": "Puja",
+        "description": "Arrossega el teu fitxer messages.json d'origen. L'analitzem a l'instant i validem el format de la {extensionTermSingular}."
+      },
+      "selectLanguages": {
+        "title": "Selecciona idiomes i consulta el preu",
+        "description": "Tria entre 52 idiomes. Consulta preus transparents segons la mida del fitxer abans de pagar."
+      },
+      "downloadZip": {
+        "title": "Descarrega el ZIP",
+        "description": "Paga una sola vegada amb Stripe. Generem tots els fitxers _locales/'{lang}'/messages.json i els empaquetem en un ZIP."
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Demo de preus en directe",
+    "title": "Estimador de preus transparent",
+    "description": "Mira exactament quant pagaràs abans de pujar res. El pressupost final es calcula després de la pujada segons la longitud de les cadenes i els idiomes seleccionats.",
+    "uploadStep": {
+      "title": "1. Puja el fitxer",
+      "dropzone": "Deixa anar aquí messages.json",
+      "clickToBrowse": "o fes clic per navegar",
+      "formatNote": "Només format d'extensió de Chrome. Màx. 500KB."
+    },
+    "languageStep": {
+      "title": "2. Selecciona idiomes",
+      "selectedCount": "{selected} de {total} idiomes seleccionats"
+    },
+    "estimateStep": {
+      "title": "3. El teu pressupost",
+      "languagesSelected": "Idiomes seleccionats",
+      "finalPriceNote": "El preu final es calcula després de pujar el fitxer a la pàgina de pagament",
+      "oneTimePayment": "Pagament únic",
+      "noSubscription": "Sense subscripció"
+    }
+  },
+  "features": {
+    "title": "Creat per a desenvolupadors",
+    "description": "Dissenyat específicament per al format de locale de {extensionTermSingular}. No és una eina de traducció genèrica.",
+    "items": {
+      "chromeFormat": {
+        "title": "Compatible amb el format de {browserName}",
+        "description": "Creat específicament per a l'estructura messages.json de {extensionTermSingular}, amb suport per a message, description i placeholders."
+      },
+      "placeholderProtection": {
+        "title": "Protecció de placeholders",
+        "description": "Preserva la sintaxi $PLACEHOLDER$ exactament tal com és. Les teves variables es mantenen intactes en tots els idiomes."
+      },
+      "descriptionContext": {
+        "title": "Context de descripció",
+        "description": "Llegim els teus camps description i els fem servir com a pistes de context per obtenir traduccions amb IA més precises."
+      },
+      "zipExport": {
+        "title": "Exportació ZIP a punt",
+        "description": "Descarrega un ZIP amb l'estructura correcta de carpetes _locales/'{'lang'}'/messages.json. Afegeix-lo a la teva extensió."
+      },
+      "parallelProcessing": {
+        "title": "Processament en paral·lel",
+        "description": "Tots els idiomes es tradueixen simultàniament. La majoria de feines es completen en menys de 5 minuts."
+      },
+      "oneTimePayment": {
+        "title": "Pagament únic",
+        "description": "Sense subscripcions, sense quotes mensuals. Paga un cop per feina i descarrega per sempre."
+      }
+    }
+  },
+  "comparison": {
+    "title": "Per què no fer servir eines genèriques?",
+    "description": "Les eines de traducció d'ús general no entenen el format de {extensionTermSingular}.",
+    "columns": {
+      "localePack": "LocalePack",
+      "manualTranslation": "Traducció manual",
+      "genericTms": "TMS genèric"
+    },
+    "rows": {
+      "setupTime": "Temps de configuració",
+      "costTransparency": "Transparència de costos",
+      "formatSafety": "Seguretat del format de {browserName}",
+      "placeholderProtection": "Protecció de placeholders",
+      "speed": "Velocitat (52 idiomes)",
+      "bestFor": "Millor per a"
+    },
+    "values": {
+      "twoMinutes": "2 minuts",
+      "hoursPerLanguage": "Hores per idioma",
+      "thirtyMinutes": "30+ minuts",
+      "lessThanFiveMin": "< 5 min",
+      "weeks": "Setmanes",
+      "hours": "Hores",
+      "chromeExtensions": "Extensions de Chrome",
+      "smallProjects": "Projectes petits",
+      "enterpriseWebApps": "Aplicacions web empresarials"
+    }
+  },
+  "notFound": {
+    "title": "Pàgina no trobada",
+    "description": "És possible que la pàgina que cerqueu s'hagi eliminat, que se n'hagi canviat el nom o que no estigui disponible temporalment.",
+    "backHome": "Torna a l'inici"
+  },
+  "successCasesSection": {
+    "title": "Casos d'èxit",
+    "subtitle": "Projectes reals que van utilitzar LocalePack per arribar a una audiència global en fins a 52 idiomes.",
+    "viewAll": "Veure tots els casos d'èxit"
+  },
+  "testimonials": {
+    "title": "De confiança per a desenvolupadors d'extensions",
+    "quotes": {
+      "quote1": {
+        "text": "Em va estalviar hores de feina feixuga. Vaig pujar el meu messages.json i vaig rebre traduccions perfectes en el format exacte que necessitava.",
+        "author": "Sarah K.",
+        "role": "Desenvolupadora indie, extensió AdBlock"
+      },
+      "quote2": {
+        "text": "Per fi una eina que entén el format de les extensions de Chrome. Ja no cal arreglar placeholders trencats després de la traducció.",
+        "author": "Marcus T.",
+        "role": "Mantenidor d'extensions"
+      },
+      "quote3": {
+        "text": "La transparència de preus va ser el punt decisiu. Sabia exactament què pagaria abans de pujar res.",
+        "author": "Dev J.",
+        "role": "Col·laborador de codi obert"
+      }
+    },
+    "stats": {
+      "localesSupported": "Idiomes compatibles",
+      "placeholderSafe": "Sortida segura per a placeholders",
+      "readyToShip": "A punt per publicar"
+    }
+  },
+  "faq": {
+    "title": "Preguntes freqüents",
+    "description": "Tot el que necessiteu saber sobre LocalePack.",
+    "items": {
+      "fileFormat": {
+        "question": "Quin format de fitxer admeteu?",
+        "answer": "Admetem el format messages.json de {extensionTermSingular}. Podeu pujar-lo en qualsevol idioma d'origen: la nostra IA el detecta automàticament. Cada fitxer ha de contenir claus de missatge amb el camp 'message', i opcionalment els camps 'description' i 'placeholders'. Validem el format en pujar-lo i rebutgem els fitxers no vàlids."
+      },
+      "placeholders": {
+        "question": "Traduïu placeholders com $PLACEHOLDER$?",
+        "answer": "No: els preservem exactament tal com són. La nostra IA està entrenada per reconèixer la sintaxi de placeholders de Chrome ($PLACEHOLDER$) i mantenir-la intacta en totes les traduccions. El text del voltant es tradueix mentre els placeholders es mantenen intactes."
+      },
+      "pricing": {
+        "question": "Com es calcula el preu?",
+        "answer": "El preu es basa en una tarifa mínima de 9,99 $ més un cost per idioma que escala segons el recompte de tokens del vostre fitxer. Fitxers més grans = preus més alts. També oferim Processament prioritari opcional (+5 $) per saltar la cua i completar-ho en 1 hora. Veureu el preu exacte després de pujar el vostre fitxer."
+      },
+      "translationTime": {
+        "question": "Quant triga la traducció?",
+        "answer": "La majoria de feines es completen en menys de 5 minuts. Processem tots els idiomes en paral·lel amb GPT-5. Les feines prioritàries es processen per davant de la cua i normalment acaben en 1-2 minuts."
+      },
+      "fileStorage": {
+        "question": "Emmagatzemeu els meus fitxers?",
+        "answer": "Emmagatzemem el vostre fitxer d'origen i les traduccions generades durant 7 dies perquè les pugueu tornar a descarregar. Passats 7 dies, tots els fitxers s'eliminen permanentment. No compartim mai el vostre contingut amb tercers més enllà de l'API d'OpenAI (que és necessària per a la traducció)."
+      },
+      "supportedLanguages": {
+        "question": "Quins idiomes s'admeten?",
+        "answer": "Admetem 52 configuracions regionals que cobreixen tots els idiomes principals de {storeName}: alemany, francès, espanyol, italià, portuguès (Brasil i Portugal), japonès, coreà, xinès (simplificat i tradicional), àrab, hindi, rus i molts més. Cada configuració regional utilitza el codi de configuració regional correcte (p. ex., pt_BR, zh_CN)."
+      },
+      "otherBrowsers": {
+        "question": "Admeteu altres navegadors a part de {browserName}?",
+        "answer": "Sí! LocalePack admet la localització d'extensions per a tots els navegadors principals. El format messages.json es comparteix entre les plataformes d'extensions de navegador."
+      }
+    },
+    "comingSoon": "Properament"
+  },
+  "finalCta": {
+    "title": "A punt per publicar la teva {extensionTermSingular} a escala global?",
+    "description": "Paga una vegada - Descarrega el ZIP - Publica a escala global"
+  },
+  "exampleModal": {
+    "title": "Sortida d'exemple",
+    "description": "Mira com LocalePack transforma el teu messages.json d'origen en un ZIP llest per publicar.",
+    "input": "Entrada",
+    "output": "Sortida",
+    "inputFile": "messages.json (origen)",
+    "outputFile": "de/messages.json (alemany)",
+    "zipStructure": "Estructura del fitxer ZIP",
+    "zipInstruction": "Extreu el contingut del ZIP directament a l'arrel de la teva extensió. La carpeta _locales està llesta per utilitzar.",
+    "moreFolders": "... ({count} carpetes més)"
+  },
+  "checkout": {
+    "title": "Pagament",
+    "description": "Tria què t'agradaria traduir",
+    "tabExtension": "Extensió del navegador",
+    "tabStoreListing": "Fitxa de la botiga",
+    "backToHome": "Torna a l'inici",
+    "orderType": {
+      "label": "Tipus de comanda",
+      "browser": "Extensió del navegador",
+      "nextjs": "Next.js (next-intl)",
+      "i18next": "i18next / React Native",
+      "vue": "Vue (vue-i18n)"
+    },
+    "fileUpload": {
+      "dragAndDrop": "Arrossega i deixa anar el teu messages.json aquí o fes clic per cercar",
+      "dragAndDropMultiple": "Arrossega i deixa anar els teus fitxers .json de namespace aquí o fes clic per cercar",
+      "dragAndDropVue": "Arrossega i deixa anar el teu fitxer de locale (.json o .yaml) aquí o fes clic per cercar",
+      "dropHere": "Deixa anar el teu fitxer aquí...",
+      "accepted": "Acceptats: fitxers .json de fins a 50MB",
+      "acceptedMultiple": "Acceptats: diversos fitxers .json de namespace (p. ex. common.json, auth.json)",
+      "acceptedVue": "Acceptats: fitxers de locale .json o .yaml de fins a 50MB",
+      "uploading": "S'està pujant...",
+      "processing": "S'està processant el fitxer...",
+      "success": "{fileName} - {tokenCount} tokens detectats",
+      "clickToReupload": "Fes clic o arrossega per pujar un fitxer diferent",
+      "clickToRetry": "Fes clic o arrossega per tornar-ho a provar",
+      "retry": "Torna a intentar la pujada",
+      "errorInvalidJson": "Si us plau, puja un fitxer .json",
+      "errorFileTooLarge": "La mida del fitxer ha de ser inferior a 50MB",
+      "errorInvalidFormat": "Format JSON no vàlid",
+      "errorUploadFailed": "No s'ha pogut pujar el fitxer. Si us plau, torna-ho a provar.",
+      "errorValidationFailed": "El teu fitxer té errors de validació:",
+      "restoring": "S'està restaurant la teva comanda...",
+      "restorationFailed": "No s'ha pogut restaurar la teva comanda anterior. Torna a pujar el fitxer.",
+      "sessionError": "No s'ha pogut connectar amb el servidor. Torna-ho a provar o actualitza la pàgina."
+    },
+    "sourceLanguage": {
+      "label": "Idioma d'origen",
+      "placeholder": "Selecciona l'idioma d'origen",
+      "autoDetected": "(Detectat automàticament per la IA)"
+    },
+    "extensionName": {
+      "label": "Nom de l'extensió (opcional)",
+      "projectLabel": "Nom del projecte (opcional)",
+      "placeholder": "La meva extensió",
+      "projectPlaceholder": "El meu nom de projecte",
+      "translateCheckbox": "Traduir el nom de l'extensió",
+      "projectTranslateCheckbox": "Traduir el nom del projecte"
+    },
+    "targetLanguages": {
+      "title": "Idiomes de destinació",
+      "selectedCount": "Seleccionats: {selected}/{total}",
+      "selectAll": "Selecciona-ho tot",
+      "deselectAll": "Desselecciona-ho tot",
+      "minRequired": "Selecciona com a mínim un idioma de destinació"
+    },
+    "priority": {
+      "label": "Processament prioritari +$5.00",
+      "description": "Les teves traduccions es processaran més ràpid (en 1 hora)"
+    },
+    "priceSummary": {
+      "title": "Resum del preu",
+      "tokensDetected": "Tokens detectats",
+      "languagesSelected": "Idiomes seleccionats",
+      "pricePerLanguage": "Preu per idioma",
+      "priorityProcessing": "Processament prioritari",
+      "total": "Total"
+    },
+    "payment": {
+      "emailLabel": "Correu electrònic per a la confirmació de la comanda",
+      "emailPlaceholder": "you@example.com",
+      "emailHelp": "Enviarem l'enllaç de descàrrega i les actualitzacions de la comanda a aquest correu",
+      "emailError": "Introdueix una adreça de correu electrònic vàlida",
+      "payButton": "Paga amb Stripe",
+      "payButtonWithPrice": "Paga amb Stripe - ${price}",
+      "uploadFirst": "Puja un fitxer per continuar",
+      "redirecting": "S'està redirigint a Stripe...",
+      "errorPriceMismatch": "El preu ha canviat. Actualitza i torna-ho a provar.",
+      "errorNoOrder": "No s'ha trobat cap comanda. Primer puja un fitxer.",
+      "errorInvalidOrder": "Comanda no vàlida. Torna-ho a provar.",
+      "errorAlreadyPaid": "Aquesta comanda ja s'ha pagat.",
+      "errorCheckoutFailed": "No s'ha pogut processar el pagament. Torna-ho a provar.",
+      "retry": "Torna a intentar el pagament"
+    },
+    "detectedFormat": {
+      "label": "Format detectat",
+      "chrome": "Extensió de Chrome",
+      "next-intl": "next-intl",
+      "react-i18next": "react-i18next",
+      "i18next": "i18next",
+      "simple-json": "JSON simple",
+      "vue-i18n": "Vue i18n"
+    },
+    "icuWarning": {
+      "title": "S'han detectat missatges plurals ICU",
+      "description": "S'inclou una tarifa de complexitat de 5 $ — la sintaxi ICU es conserva en totes les traduccions."
+    },
+    "outputStructure": {
+      "title": "Estructura de sortida",
+      "singleFile": "Un sol fitxer per configuració regional",
+      "singleFileDesc": "{locale}.json — posa'l a la carpeta messages/",
+      "localeFolders": "Carpetes per configuració regional",
+      "localeFoldersDesc": "{locale}/messages.json"
+    },
+    "reuploadDialog": {
+      "title": "Voleu substituir el fitxer actual?",
+      "description": "Ja teniu un fitxer pujat. Si en pugeu un de nou, se substituirà l'actual i es reiniciarà la vostra comanda.",
+      "cancel": "Cancel·la",
+      "replace": "Substitueix el fitxer"
+    },
+    "storeListing": {
+      "extensionNameLabel": "Nom de l'extensió",
+      "extensionNamePlaceholder": "p. ex. Mode fosc per a Chrome",
+      "extensionNameHelper": "Es mostra a la Chrome Web Store i a la barra d'eines del navegador",
+      "shortDescLabel": "Descripció curta",
+      "shortDescPlaceholder": "p. ex. Activa el mode fosc al navegador Chrome amb un sol clic.",
+      "shortDescHelper": "Es mostra sota el nom de l'extensió als resultats de cerca",
+      "storeDescLabel": "Descripció de la botiga",
+      "storeDescPlaceholder": "Descripció completa de la vostra extensió tal com es mostra a la pàgina de llistat de la Chrome Web Store...",
+      "storeDescHelper": "La descripció completa del llistat visible a la pàgina de la botiga de la vostra extensió",
+      "estimatingPrice": "S'està estimant el preu...",
+      "downloadScriptText": "Descarrega aquí l'script d'automatització.",
+      "readHowToUsePrefix": "Llegeix com utilitzar-lo",
+      "readHowToUseLinkText": "a continuació"
+    }
+  },
+  "checkoutSuccess": {
+    "title": "Pagament correcte",
+    "heading": "Pagament correcte!",
+    "description": "El vostre pagament s'ha processat correctament. Us estem redirigint a la vostra comanda...",
+    "redirectingTo": "S'està redirigint a la pàgina de la comanda...",
+    "manualRedirect": "Si no se us redirigeix automàticament, feu clic aquí"
+  },
+  "checkoutCancel": {
+    "title": "Pagament cancel·lat",
+    "heading": "Pagament cancel·lat",
+    "description": "El vostre pagament s'ha cancel·lat. No s'ha fet cap càrrec al vostre compte.",
+    "returnToCheckout": "Torna al pagament",
+    "settingsPreserved": "S'han conservat el vostre fitxer i les seleccions d'idioma."
+  },
+  "order": {
+    "title": "Estat de la comanda",
+    "description": "Fes el seguiment del progrés de la traducció i descarrega el teu localepack",
+    "backToHome": "Torna a l'inici",
+    "status": {
+      "loading": "S'està carregant l'estat de la comanda...",
+      "inProgress": {
+        "title": "Traducció en curs",
+        "subtitle": "Estem traduint la teva extensió a diversos idiomes"
+      },
+      "preparingZip": {
+        "title": "S'està preparant el teu ZIP...",
+        "subtitle": "Ja gairebé hi som! S'estan empaquetant les teves traduccions"
+      },
+      "complete": {
+        "title": "Traducció completada!",
+        "subtitle": "El teu localepack està llest per descarregar"
+      },
+      "failed": {
+        "title": "La traducció ha fallat",
+        "subtitle": "Alguna cosa ha anat malament amb la teva comanda",
+        "message": "Alguna cosa ha anat malament amb la teva comanda de traducció. Pots tornar a provar la traducció a continuació.",
+        "retry": "Torna a provar la traducció",
+        "retrying": "S'està tornant a provar...",
+        "retryError": "No s'ha pogut tornar a provar. Torna-ho a provar més tard."
+      },
+      "canceled": {
+        "title": "Comanda cancel·lada",
+        "subtitle": "Aquesta comanda s'ha cancel·lat",
+        "message": "Aquesta comanda de traducció s'ha cancel·lat. Si creus que és un error, posa't en contacte amb el suport."
+      }
+    },
+    "progress": {
+      "count": "{completed} de {total} idiomes completats"
+    },
+    "languages": {
+      "title": "Progrés per idioma"
+    },
+    "download": {
+      "preparing": "S'està preparant el teu ZIP...",
+      "button": "Descarrega localepack.zip",
+      "downloading": "S'està descarregant...",
+      "error": "No s'ha pogut descarregar. Torna-ho a provar.",
+      "zipContains": {
+        "title": "El teu ZIP conté:",
+        "files": "• {count} fitxers d'idioma a l'estructura _locales/",
+        "ready": "• Llest per enviar a Chrome Web Store"
+      }
+    },
+    "info": {
+      "canClose": {
+        "title": "Pots tancar aquesta pàgina i tornar més tard",
+        "description": "També t'enviarem un correu electrònic quan les teves traduccions estiguin llestes."
+      }
+    },
+    "orderUrl": {
+      "label": "L'URL de la teva comanda:"
+    },
+    "error": {
+      "title": "Error de connexió",
+      "retry": "Torna-ho a provar"
+    }
+  },
+  "nextjs": {
+    "hero": {
+      "badge": "Dissenyat específicament per a la i18n de Next.js",
+      "title": "Localització amb IA per a",
+      "titleHighlight": "Aplicacions Next.js",
+      "description": "Puja el teu fitxer JSON de traducció, tria els idiomes de destinació, paga una sola vegada i descarrega fitxers de locale llestos per fer servir.",
+      "trustBullets": {
+        "icuSafe": "Compatible amb ICU i segur amb placeholders",
+        "formats": "next-intl / react-i18next",
+        "pricing": "Preus transparents"
+      },
+      "codePreview": {
+        "source": "Origen (anglès)",
+        "output": "Alemany (sortida)"
+      }
+    },
+    "howItWorks": {
+      "title": "Com funciona",
+      "description": "Tres passos senzills per localitzar la teva aplicació Next.js. Les traduccions s'executen després del pagament: posem les tasques en cua i generem els fitxers en minuts.",
+      "steps": {
+        "upload": {
+          "title": "Puja",
+          "description": "Arrossega el teu fitxer de traduccions JSON (next-intl, react-i18next o JSON simple). Detectem el format automàticament."
+        },
+        "selectLanguages": {
+          "title": "Selecciona idiomes i consulta el preu",
+          "description": "Tria entre 52 idiomes. Consulta un preu transparent basat en la mida i la complexitat del teu fitxer abans de pagar."
+        },
+        "downloadTranslations": {
+          "title": "Descarrega les traduccions",
+          "description": "Paga una sola vegada amb Stripe. Generem fitxers de locale preservant l'estructura imbricada, els missatges ICU i els placeholders."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo de preus en directe",
+      "title": "Estimador de preus transparent",
+      "description": "Mira exactament què pagaràs abans de pujar res. El pressupost final es calcula després de la pujada segons la complexitat del fitxer i els idiomes seleccionats.",
+      "uploadStep": {
+        "title": "1. Puja el fitxer",
+        "dropzone": "Deixa anar el fitxer JSON aquí",
+        "clickToBrowse": "o fes clic per navegar",
+        "formatNote": "next-intl, react-i18next o JSON pla. Màx. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Selecciona idiomes",
+        "selectedCount": "{selected} de {total} idiomes seleccionats"
+      },
+      "estimateStep": {
+        "title": "3. El teu pressupost",
+        "languagesSelected": "Idiomes seleccionats",
+        "finalPriceNote": "El preu final es calcula després de pujar el fitxer a la pàgina de pagament",
+        "oneTimePayment": "Pagament únic",
+        "noSubscription": "Sense subscripció"
+      }
+    },
+    "features": {
+      "title": "Creat per a desenvolupadors de Next.js",
+      "description": "Dissenyat específicament per a fitxers de traducció i18n de Next.js. No és una eina de traducció genèrica.",
+      "items": {
+        "multiFormat": {
+          "title": "Compatibilitat amb múltiples formats",
+          "description": "Compatible amb next-intl, react-i18next, i18next i JSON pla simple. Detectem automàticament el teu format en pujar-lo."
+        },
+        "icuSafety": {
+          "title": "Seguretat dels missatges ICU",
+          "description": "Preserva la sintaxi de plural/select d'ICU com '{count, plural, one {# item} other {# items}}' a totes les traduccions."
+        },
+        "nestedJson": {
+          "title": "Compatible amb JSON imbricat",
+          "description": "Gestiona estructures JSON profundament imbricades. La jerarquia del teu espai de noms es preserva exactament als fitxers de sortida."
+        },
+        "readyOutput": {
+          "title": "Sortida llesta per utilitzar",
+          "description": "Descarrega fitxers JSON traduïts per locale. Posa'ls a la carpeta messages/ o locales/ i publica."
+        },
+        "parallel": {
+          "title": "Processament en paral·lel",
+          "description": "Tots els idiomes es tradueixen simultàniament. La majoria de feines es completen en menys de 5 minuts."
+        },
+        "oneTimePayment": {
+          "title": "Pagament únic",
+          "description": "Sense subscripcions, sense quotes mensuals. Paga un cop per feina i descarrega per sempre."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Com funciona la i18n a Next.js",
+      "description": "Les aplicacions Next.js que fan servir next-intl o react-i18next emmagatzemen les traduccions en fitxers JSON per locale. LocalePack els genera tots a partir del teu fitxer d'origen.",
+      "folderTitle": "Estructura de carpetes de messages/",
+      "usageTitle": "Ús de next-intl",
+      "infoCards": {
+        "runtime": "API d’execució",
+        "config": "Fitxer de configuració",
+        "placeholders": "Marcadors de posició",
+        "plurals": "Plurals"
+      }
+    },
+    "comparison": {
+      "title": "Per què no fer servir eines genèriques?",
+      "description": "Les eines de traducció d'ús general no entenen el format i18n de Next.js, els missatges ICU ni les estructures JSON imbricades.",
+      "rows": {
+        "setupTime": "Temps de configuració",
+        "costTransparency": "Transparència de costos",
+        "nestedJson": "Compatibilitat amb JSON imbricat",
+        "icuSafety": "Seguretat dels missatges ICU",
+        "speed": "Velocitat (52 idiomes)",
+        "bestFor": "Millor per a"
+      },
+      "values": {
+        "twoMinutes": "2 minuts",
+        "hoursPerLanguage": "Hores per idioma",
+        "thirtyMinutes": "30+ minuts",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Setmanes",
+        "hours": "Hores",
+        "nextjsApps": "Aplicacions Next.js",
+        "smallProjects": "Projectes petits",
+        "enterpriseCms": "CMS empresarial"
+      }
+    },
+    "testimonials": {
+      "title": "De confiança per a desenvolupadors de Next.js",
+      "quotes": {
+        "quote1": {
+          "text": "Em va estalviar dies de feina. Vaig pujar el meu JSON de next-intl i vaig rebre traduccions perfectament estructurades amb els plurals ICU intactes.",
+          "author": "Alex R.",
+          "role": "Desenvolupador full-stack, aplicació SaaS"
+        },
+        "quote2": {
+          "text": "Per fi una eina que entén el JSON imbricat i no em trenca els missatges ICU. La sortida encaixa directament a la meva carpeta messages/.",
+          "author": "Lisa M.",
+          "role": "Desenvolupadora de Next.js"
+        },
+        "quote3": {
+          "text": "La transparència de preus va ser el punt decisiu. Sabia exactament què pagaria abans de pujar res.",
+          "author": "Dev J.",
+          "role": "Col·laborador de codi obert"
+        }
+      },
+      "stats": {
+        "localesSupported": "Idiomes compatibles",
+        "icuSafe": "Sortida segura per a ICU",
+        "readyToShip": "A punt per publicar"
+      }
+    },
+    "faq": {
+      "title": "Preguntes freqüents",
+      "description": "Tot el que necessites saber sobre LocalePack per a Next.js.",
+      "browserLinksTitle": "També disponible per a extensions del navegador:",
+      "items": {
+        "formats": {
+          "question": "Quins formats i18n admeteu?",
+          "answer": "Admetem next-intl, react-i18next, i18next i fitxers JSON plans simples de clau-valor. Puja en qualsevol idioma d’origen: la nostra IA detecta automàticament el format i l’idioma d’origen. Validem l’estructura del fitxer en pujar-lo i rebutgem els fitxers no vàlids."
+        },
+        "icuPlurals": {
+          "question": "Gestioneu missatges ICU de plural i select?",
+          "answer": "Sí: admetem completament el format de missatges ICU. Regles de plural com '{count, plural, one {# item} other {# items}}' es tradueixen correctament mantenint la sintaxi ICU. Validem l’estructura després de la traducció per assegurar-nos que no s’ha trencat res."
+        },
+        "nestedJson": {
+          "question": "I les estructures JSON imbricades?",
+          "answer": "Gestionem objectes JSON profundament imbricats de qualsevol profunditat. La jerarquia del teu espai de noms es conserva exactament a la sortida. Les claus no es tradueixen mai: només els valors de cadena finals."
+        },
+        "placeholders": {
+          "question": "Conserveu els placeholders com '{name}' i '{{variable}}'?",
+          "answer": "Absolutament. Detectem la sintaxi de placeholders del teu format (\"'{name}'\" per a next-intl, \"'{{name}}'\" per a react-i18next) i els conservem exactament tal com són en totes les traduccions."
+        },
+        "pricing": {
+          "question": "Com es calcula el preu?",
+          "answer": "El preu es basa en una tarifa mínima de 9,99 $ més un cost per idioma que escala segons el recompte de tokens del teu fitxer. Els fitxers més grans o més complexos (missatges ICU, imbricació profunda) poden costar una mica més. Veuràs el preu exacte després de pujar el fitxer."
+        },
+        "translationTime": {
+          "question": "Quant triga la traducció?",
+          "answer": "La majoria de feines es completen en menys de 5 minuts. Processem tots els idiomes en paral·lel amb GPT-5. Les feines prioritàries es processen per davant de la cua i normalment acaben en 1-2 minuts."
+        },
+        "outputFormat": {
+          "question": "Quin és el format de sortida?",
+          "answer": "Obtens un fitxer JSON per locale (p. ex., de.json, fr.json, ja.json) amb exactament la mateixa estructura imbricada que el teu fitxer d’origen. Col·loca’ls a la carpeta messages/ o locales/ i ja estaran llestos per utilitzar."
+        },
+        "browserExtensions": {
+          "question": "També admeteu extensions del navegador?",
+          "answer": "Sí! LocalePack també admet el format messages.json d'extensions de Chrome, Firefox, Edge, Opera i Safari, amb protecció completa de placeholders i sortida ZIP a _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "A punt per publicar la teva app Next.js a escala global?",
+      "description": "Paga una vegada • Descarrega fitxers de locale • Publica globalment"
+    },
+    "exampleModal": {
+      "title": "Sortida d'exemple",
+      "description": "Mira com LocalePack transforma el teu JSON d’i18n de Next.js en fitxers de locale llestos per utilitzar.",
+      "inputLabel": "Entrada",
+      "outputLabel": "Sortida",
+      "inputFile": "messages/en.json",
+      "outputFile": "messages/de.json",
+      "outputStructure": "Estructura de fitxers de sortida",
+      "outputNote": "Col·loca els fitxers JSON a la carpeta messages/. Cada fitxer conserva la teva estructura imbricada exacta."
+    }
+  },
+  "i18next": {
+    "hero": {
+      "badge": "Creat específicament per a i18next",
+      "title": "Localització amb IA per a",
+      "titleHighlight": "apps i18next",
+      "description": "Puja els teus fitxers JSON d’espai de noms, tria idiomes de destinació, paga una vegada i descarrega un ZIP de locales llest per utilitzar.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' i segur per a plurals",
+        "formats": "Múltiples espais de noms",
+        "pricing": "Preus transparents"
+      },
+      "codePreview": {
+        "source": "Origen (anglès)",
+        "output": "Alemany (sortida)"
+      }
+    },
+    "howItWorks": {
+      "title": "Com funciona",
+      "description": "Tres passos senzills per localitzar el teu projecte i18next. Les traduccions s’executen després del pagament: posem les tasques en cua i generem fitxers d’espai de noms en minuts.",
+      "steps": {
+        "upload": {
+          "title": "Puja fitxers d’espai de noms",
+          "description": "Arrossega els teus espais de noms JSON (p. ex. locales/en/common.json). Detectem automàticament l’estructura d’i18next i les claus de plural."
+        },
+        "selectLanguages": {
+          "title": "Selecciona idiomes",
+          "description": "Tria entre 52 idiomes. Consulta un preu transparent basat en la mida i la complexitat del teu fitxer abans de pagar."
+        },
+        "downloadTranslations": {
+          "title": "Baixa",
+          "description": "Paga una sola vegada amb Stripe. Retornem un ZIP que reflecteix locales/'{lang}'/ amb els placeholders de doble clau i les claus _one/_other preservades."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo de preus en directe",
+      "title": "Estimador de preus transparent",
+      "description": "Mira exactament què pagaràs abans de pujar res. El pressupost final es calcula després de la pujada segons la complexitat del fitxer i els idiomes seleccionats.",
+      "uploadStep": {
+        "title": "1. Puja el fitxer",
+        "dropzone": "Deixa anar el fitxer JSON aquí",
+        "clickToBrowse": "o fes clic per navegar",
+        "formatNote": "JSON de namespace d’i18next (locales/**). Màx. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Selecciona idiomes",
+        "selectedCount": "{selected} de {total} idiomes seleccionats"
+      },
+      "estimateStep": {
+        "title": "3. El teu pressupost",
+        "languagesSelected": "Idiomes seleccionats",
+        "finalPriceNote": "El preu final es calcula després de pujar el fitxer a la pàgina de pagament",
+        "oneTimePayment": "Pagament únic",
+        "noSubscription": "Sense subscripció"
+      }
+    },
+    "features": {
+      "title": "Creat per a desenvolupadors d’i18next",
+      "description": "Dissenyat específicament per a namespaces JSON d’i18next, placeholders de doble clau i claus de plural—no és una eina de traducció genèrica.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Compatibilitat amb namespaces",
+          "description": "Manté common.json, auth.json i els namespaces imbricats alineats a cada locale de destinació dins del teu ZIP."
+        },
+        "placeholderSafety": {
+          "title": "Seguretat de '{{placeholder}}'",
+          "description": "Preserva exactament els tokens d’interpolació d’i18next com '{{name}}' i '{{count}}'—sense cadenes trencades després de la traducció."
+        },
+        "pluralKeys": {
+          "title": "Gestió de claus de plural (_one/_other)",
+          "description": "Gestiona separacions de plural a l’estil d’i18next com key_one i key_other perquè la gramàtica es mantingui correcta per idioma."
+        },
+        "readyOutput": {
+          "title": "Sortida llesta (ZIP de namespaces)",
+          "description": "Descarrega un arbre locales/ llest per a i18next.init() o react-i18next—mateixos camins, valors traduïts."
+        },
+        "parallel": {
+          "title": "Traducció en paral·lel",
+          "description": "Tots els idiomes es tradueixen simultàniament. La majoria de feines es completen en menys de 5 minuts."
+        },
+        "oneTimePayment": {
+          "title": "Pagament únic",
+          "description": "Sense subscripcions, sense quotes mensuals. Paga un cop per feina i descarrega per sempre."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Com encaixa el JSON d’i18next",
+      "description": "Els projectes d’i18next sovint separen les cadenes per namespace sota locales/'{lang}'/. LocalePack genera la mateixa estructura per a cada idioma que triïs.",
+      "folderTitle": "Estructura de la carpeta locales/",
+      "usageTitle": "Ús d’i18next.t()",
+      "infoCards": {
+        "runtime": "API d’execució",
+        "config": "Fitxer de configuració",
+        "placeholders": "Marcadors de posició",
+        "plurals": "Plurals"
+      }
+    },
+    "comparison": {
+      "title": "Per què no fer servir eines genèriques?",
+      "description": "Les eines de traducció d’ús general sovint trenquen els namespaces d’i18next, els placeholders de doble clau i les convencions de plural _one/_other.",
+      "rows": {
+        "setupTime": "Temps de configuració",
+        "costTransparency": "Transparència de costos",
+        "nestedJson": "Suport de JSON d'espais de noms",
+        "icuSafety": "Seguretat de '{{placeholder}}' i dels plurals",
+        "speed": "Velocitat (52 idiomes)",
+        "bestFor": "Millor per a"
+      },
+      "values": {
+        "twoMinutes": "2 minuts",
+        "hoursPerLanguage": "Hores per idioma",
+        "thirtyMinutes": "30+ minuts",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Setmanes",
+        "hours": "Hores",
+        "i18nextApps": "Aplicacions i18next i React",
+        "smallProjects": "Projectes petits",
+        "enterpriseCms": "CMS empresarial"
+      }
+    },
+    "testimonials": {
+      "title": "De confiança per a desenvolupadors d'i18next",
+      "quotes": {
+        "quote1": {
+          "text": "La nostra carpeta locales/en va passar a 12 idiomes en una tarda. '{{variables}}' i les claus de plural van tornar intactes.",
+          "author": "Alex R.",
+          "role": "Desenvolupador full-stack, aplicació SaaS"
+        },
+        "quote2": {
+          "text": "Per fi un pipeline que respecta els espais de noms. El ZIP es copia directament al nostre repo—sense cap fusió manual.",
+          "author": "Lisa M.",
+          "role": "Enginyera frontend"
+        },
+        "quote3": {
+          "text": "La transparència de preus em va convèncer. Vaig veure l'estimació abans de pujar ni un sol common.json.",
+          "author": "Dev J.",
+          "role": "Col·laborador de codi obert"
+        }
+      },
+      "stats": {
+        "localesSupported": "Idiomes compatibles",
+        "placeholderPluralSafe": "Estil Mustache i segur per a plurals",
+        "namespaceZip": "ZIP d'espais de noms"
+      }
+    },
+    "faq": {
+      "title": "Preguntes freqüents",
+      "description": "Tot el que necessites saber sobre LocalePack per a i18next.",
+      "browserLinksTitle": "També disponible per a extensions del navegador:",
+      "items": {
+        "namespaces": {
+          "question": "Com gestioneu els espais de noms d'i18next?",
+          "answer": "Puja JSON que coincideixi amb el teu disseny de locales/'{lang}'/—un fitxer per espai de noms (p. ex. common.json, auth.json) o una exportació agrupada. Conservem els noms dels fitxers i l'estructura de carpetes al ZIP de sortida perquè i18next els pugui carregar de la mateixa manera que avui."
+        },
+        "plurals": {
+          "question": "Admeteu les claus de plural d'i18next (_one / _other)?",
+          "answer": "Sí. Traduïm key_one, key_other i els sufixos relacionats com a unitats aparellades perquè les gramàtiques continuïn sent vàlides. Les regles de plural complexes per idioma es gestionen en el pas del model, i validem que els conjunts de sufixos continuïn alineats després de la traducció."
+        },
+        "placeholders": {
+          "question": "Es conserven els placeholders de doble clau?",
+          "answer": "I tant. Els tokens d'interpolació com '{{name}}', '{{count}}' i els wrappers tipus HTML que incrustes a les cadenes es mantenen byte per byte allà on han d'aparèixer al text traduït."
+        },
+        "pricing": {
+          "question": "Com es calcula el preu?",
+          "answer": "El preu es basa en una tarifa mínima de 9,99 $ més un cost per idioma que escala amb el recompte de tokens del teu fitxer. Els fitxers més grans o més complexos (molts espais de noms, cadenes llargues) poden costar una mica més. Veus el preu exacte després de pujar el teu fitxer."
+        },
+        "translationTime": {
+          "question": "Quant triga la traducció?",
+          "answer": "La majoria de feines es completen en menys de 5 minuts. Processem tots els idiomes en paral·lel amb GPT-5. Les feines prioritàries es processen per davant de la cua i normalment acaben en 1-2 minuts."
+        },
+        "outputFormat": {
+          "question": "Quin és el format de sortida?",
+          "answer": "Obtens un ZIP amb locales/'{lang}'/** que reflecteix els teus espais de noms; per exemple, locales/de/common.json al costat de locales/en/common.json. Copia la carpeta al teu projecte o al magatzem d'artefactes del CI."
+        },
+        "reactI18next": {
+          "question": "Això funciona amb react-i18next?",
+          "answer": "Sí. react-i18next consumeix els mateixos recursos JSON. Sempre que els teus fitxers d'origen segueixin els espais de noms que passes a useTranslation('ns'), la nostra sortida continua sent compatible amb I18nextProvider i els plugins de backend."
+        },
+        "browserExtensions": {
+          "question": "També admeteu extensions del navegador?",
+          "answer": "Sí! LocalePack també admet el format messages.json d'extensions de Chrome, Firefox, Edge, Opera i Safari, amb protecció completa de placeholders i sortida ZIP a _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "A punt per publicar la teva app i18next a escala global?",
+      "description": "Paga una vegada • Descarrega el ZIP del namespace • Publica globalment"
+    },
+    "exampleModal": {
+      "title": "Sortida d'exemple",
+      "description": "Mira com LocalePack transforma el JSON d'espais de noms d'i18next en fitxers de locale llestos per utilitzar.",
+      "inputLabel": "Entrada",
+      "outputLabel": "Sortida",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Estructura de fitxers de sortida",
+      "outputNote": "Descomprimeix-ho a l'arrel del projecte. Cada ruta locales/'{lang}'/ coincideix amb el disseny de la teva pujada."
+    }
+  },
+  "reactI18next": {
+    "hero": {
+      "badge": "Creat específicament per a react-i18next",
+      "title": "Localització amb IA per a",
+      "titleHighlight": "aplicacions react-i18next",
+      "description": "Puja els teus fitxers JSON d'espais de noms, tria els idiomes de destinació, paga un cop i descarrega fitxers de locale llestos per a useTranslation().",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' i segur per a plurals",
+        "formats": "Compatible amb useTranslation()",
+        "pricing": "Preus transparents"
+      },
+      "codePreview": {
+        "source": "Origen (anglès)",
+        "output": "Alemany (sortida)"
+      }
+    },
+    "howItWorks": {
+      "title": "Com funciona",
+      "description": "Tres passos senzills per localitzar el teu projecte react-i18next. Puja el JSON d'espais de noms, paga un cop i descarrega fitxers llestos per a I18nextProvider.",
+      "steps": {
+        "upload": {
+          "title": "Puja el JSON d'espais de noms",
+          "description": "Arrossega els teus fitxers d'espais de noms de locales/ (p. ex. locales/en/common.json). Detectem '{{placeholders}}' i les claus de plural _one/_other automàticament."
+        },
+        "selectLanguages": {
+          "title": "Selecciona idiomes",
+          "description": "Tria entre 52 idiomes. Consulta un preu transparent basat en la mida i la complexitat del teu fitxer abans de pagar."
+        },
+        "downloadTranslations": {
+          "title": "Baixa",
+          "description": "Paga un cop amb Stripe. Obtén un ZIP de locales/ llest per passar a I18nextProvider: mateixa estructura d'espais de noms, valors traduïts."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo de preus en directe",
+      "title": "Estimador de preus transparent",
+      "description": "Mira exactament què pagaràs abans de pujar res. El pressupost final es calcula després de la pujada segons la complexitat del fitxer i els idiomes seleccionats.",
+      "uploadStep": {
+        "title": "1. Puja el fitxer",
+        "dropzone": "Deixa anar el fitxer JSON aquí",
+        "clickToBrowse": "o fes clic per navegar",
+        "formatNote": "JSON d'espais de noms de react-i18next (locales/**). Màx. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Selecciona idiomes",
+        "selectedCount": "{selected} de {total} idiomes seleccionats"
+      },
+      "estimateStep": {
+        "title": "3. El teu pressupost",
+        "languagesSelected": "Idiomes seleccionats",
+        "finalPriceNote": "El preu final es calcula després de pujar el fitxer a la pàgina de pagament",
+        "oneTimePayment": "Pagament únic",
+        "noSubscription": "Sense subscripció"
+      }
+    },
+    "features": {
+      "title": "Creat per a desenvolupadors de react-i18next",
+      "description": "Dissenyat específicament per a useTranslation(), I18nextProvider i el JSON d'espais de noms—no és una eina de traducció genèrica.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Suport d'espais de noms per a useTranslation()",
+          "description": "Manté common.json, auth.json i tots els espais de noms alineats a totes les configuracions regionals perquè useTranslation('ns') funcioni sense canvis."
+        },
+        "placeholderSafety": {
+          "title": "Seguretat de '{{placeholder}}'",
+          "description": "Preserva els tokens d'interpolació com '{{name}}' i '{{count}}' byte per byte—sense cadenes trencades als teus components de React."
+        },
+        "pluralKeys": {
+          "title": "Gestió de claus de plural (_one/_other)",
+          "description": "Gestiona les divisions de plural de react-i18next com ara key_one i key_other perquè la gramàtica es mantingui correcta a tots els idiomes de destinació."
+        },
+        "readyOutput": {
+          "title": "A punt per a I18nextProvider",
+          "description": "Descarrega un ZIP de locales/ amb la mateixa estructura de carpetes—afegeix-lo al teu repositori i passa'l directament a I18nextProvider."
+        },
+        "parallel": {
+          "title": "Traducció en paral·lel",
+          "description": "Tots els idiomes es tradueixen simultàniament. La majoria de feines es completen en menys de 5 minuts."
+        },
+        "oneTimePayment": {
+          "title": "Pagament únic",
+          "description": "Sense subscripcions, sense quotes mensuals. Paga un cop per feina i descarrega per sempre."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Com encaixa el JSON de react-i18next",
+      "description": "react-i18next carrega els fitxers de configuració regional mitjançant I18nextProvider. LocalePack genera tots els fitxers d'espais de noms amb la mateixa estructura que la teva aplicació ja espera.",
+      "folderTitle": "Estructura de la carpeta locales/",
+      "usageTitle": "Ús del hook useTranslation()",
+      "infoCards": {
+        "runtime": "API de hooks",
+        "config": "I18nextProvider",
+        "placeholders": "Marcadors de posició",
+        "plurals": "Plurals"
+      }
+    },
+    "comparison": {
+      "title": "Per què no fer servir eines genèriques?",
+      "description": "Les eines de traducció genèriques trenquen el JSON d'espais de noms de useTranslation(), els placeholders amb doble clau i les convencions de plural _one/_other.",
+      "rows": {
+        "setupTime": "Temps de configuració",
+        "costTransparency": "Transparència de costos",
+        "nestedJson": "Suport de JSON d'espais de noms",
+        "icuSafety": "Seguretat de '{{placeholder}}' i dels plurals",
+        "speed": "Velocitat (52 idiomes)",
+        "bestFor": "Millor per a"
+      },
+      "values": {
+        "twoMinutes": "2 minuts",
+        "hoursPerLanguage": "Hores per idioma",
+        "thirtyMinutes": "30+ minuts",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Setmanes",
+        "hours": "Hores",
+        "i18nextApps": "aplicacions react-i18next",
+        "smallProjects": "Projectes petits",
+        "enterpriseCms": "CMS empresarial"
+      }
+    },
+    "testimonials": {
+      "title": "De confiança per a desenvolupadors de react-i18next",
+      "quotes": {
+        "quote1": {
+          "text": "La nostra aplicació React va passar d'estar només en anglès a 12 idiomes en una tarda. Els espais de noms de useTranslation() van quedar intactes.",
+          "author": "Sam K.",
+          "role": "Desenvolupador React, startup SaaS"
+        },
+        "quote2": {
+          "text": "I18nextProvider va funcionar a la primera després d'afegir el ZIP. Sense fusió manual, sense '{{variables}}' trencades.",
+          "author": "Priya M.",
+          "role": "Enginyera frontend"
+        },
+        "quote3": {
+          "text": "Vaig veure l'estimació del preu abans de pujar ni un sol fitxer. Exactament el que necessitava per a una feina de localització puntual.",
+          "author": "Chris D.",
+          "role": "Desenvolupador React freelance"
+        }
+      },
+      "stats": {
+        "localesSupported": "Idiomes compatibles",
+        "placeholderPluralSafe": "'{{placeholder}}' i segur per a plurals",
+        "namespaceZip": "ZIP d'espais de noms"
+      }
+    },
+    "faq": {
+      "title": "Preguntes freqüents",
+      "description": "Tot el que necessites saber sobre LocalePack per a react-i18next.",
+      "browserLinksTitle": "També disponible per a extensions del navegador:",
+      "items": {
+        "namespaces": {
+          "question": "Com gestioneu els espais de noms de react-i18next?",
+          "answer": "Puja JSON que coincideixi amb el teu disseny de locales/'{lang}'/—un fitxer per espai de noms (p. ex. common.json, auth.json). Conservem els noms dels fitxers i l'estructura de carpetes al ZIP de sortida perquè useTranslation('common') i useTranslation('auth') funcionin sense cap canvi."
+        },
+        "plurals": {
+          "question": "Admeteu les claus de plural de react-i18next (_one / _other)?",
+          "answer": "Sí. Traduïm key_one, key_other i els sufixos relacionats com a unitats aparellades perquè les gramàtiques es mantinguin vàlides per idioma. Els conjunts de sufixos es validen després de la traducció."
+        },
+        "placeholders": {
+          "question": "Es conserven els '{{placeholders}}' amb doble clau?",
+          "answer": "I tant. Els tokens d'interpolació com '{{name}}', '{{count}}' i qualsevol embolcall que hi afegeixis es mantenen byte per byte a la sortida traduïda—sense JSX trencat després de la traducció."
+        },
+        "pricing": {
+          "question": "Com es calcula el preu?",
+          "answer": "El preu es basa en una tarifa mínima de 9,99 $ més un cost per idioma que escala amb el recompte de tokens del teu fitxer. Veus el preu exacte després de pujar el fitxer."
+        },
+        "translationTime": {
+          "question": "Quant triga la traducció?",
+          "answer": "La majoria de feines es completen en menys de 5 minuts. Processem tots els idiomes en paral·lel amb GPT-5. Les feines prioritàries normalment acaben en 1-2 minuts."
+        },
+        "outputFormat": {
+          "question": "Quin és el format de sortida?",
+          "answer": "Reps un ZIP amb locales/'{lang}'/** que reflecteix els teus espais de noms—per exemple locales/de/common.json al costat de locales/en/common.json. Afegeix-lo a l'arrel del projecte i passa'l a I18nextProvider."
+        },
+        "reactI18next": {
+          "question": "Això funciona amb el hook useTranslation?",
+          "answer": "Sí. El ZIP de sortida conserva l'estructura exacta d'espais de noms que esperen les teves crides a useTranslation(). Només cal actualitzar la configuració de recursos d'i18next per incloure les noves carpetes de locale."
+        },
+        "browserExtensions": {
+          "question": "També admeteu extensions del navegador?",
+          "answer": "Sí! LocalePack també admet el format messages.json d'extensions de Chrome, Firefox, Edge, Opera i Safari, amb protecció completa de placeholders i sortida ZIP a _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "A punt per publicar la teva aplicació react-i18next a escala global?",
+      "description": "Paga una vegada • Descarrega el ZIP del namespace • Publica globalment"
+    },
+    "exampleModal": {
+      "title": "Sortida d'exemple",
+      "description": "Mira com LocalePack transforma el JSON del namespace de react-i18next en fitxers de locale llestos per fer servir.",
+      "inputLabel": "Entrada",
+      "outputLabel": "Sortida",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Estructura de fitxers de sortida",
+      "outputNote": "Descomprimeix-lo a l'arrel del projecte. Cada ruta locales/'{lang}'/ coincideix amb el disseny de la teva pujada—llest per a I18nextProvider."
+    }
+  },
+  "reactNative": {
+    "hero": {
+      "badge": "Dissenyat específicament per a i18next a React Native",
+      "title": "Localització amb IA per a",
+      "titleHighlight": "Apps de React Native",
+      "description": "Puja els teus fitxers JSON de locale d'i18next, tria els idiomes de destinació, paga una vegada i descarrega traduccions llestes per a mòbil per a la teva app de React Native.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' i segur per a plurals",
+        "formats": "Paquet de locales llest per a mòbil",
+        "pricing": "Preus transparents"
+      },
+      "codePreview": {
+        "source": "Origen (anglès)",
+        "output": "Espanyol (sortida)"
+      }
+    },
+    "howItWorks": {
+      "title": "Com funciona",
+      "description": "Tres passos senzills per localitzar la teva app de React Native. Puja el JSON de locale d'i18next, paga una vegada i descarrega traduccions llestes per a react-native-localize.",
+      "steps": {
+        "upload": {
+          "title": "Puja el JSON de locale",
+          "description": "Arrossega els teus fitxers de locale d'i18next (p. ex. locales/en.json o locales/en/translation.json). Detectem automàticament '{{placeholders}}' i les claus de plural."
+        },
+        "selectLanguages": {
+          "title": "Selecciona idiomes",
+          "description": "Tria entre 52 idiomes. Consulta un preu transparent basat en la mida i la complexitat del teu fitxer abans de pagar."
+        },
+        "downloadTranslations": {
+          "title": "Baixa",
+          "description": "Paga una vegada amb Stripe. Aconsegueix un ZIP de locales llest per a react-native-localize o expo-localization—mateixa estructura, valors traduïts."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo de preus en directe",
+      "title": "Estimador de preus transparent",
+      "description": "Mira exactament què pagaràs abans de pujar res. El pressupost final es calcula després de la pujada segons la complexitat del fitxer i els idiomes seleccionats.",
+      "uploadStep": {
+        "title": "1. Puja el fitxer",
+        "dropzone": "Deixa anar el fitxer JSON aquí",
+        "clickToBrowse": "o fes clic per navegar",
+        "formatNote": "JSON de locale d'i18next per a React Native. Màx. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Selecciona idiomes",
+        "selectedCount": "{selected} de {total} idiomes seleccionats"
+      },
+      "estimateStep": {
+        "title": "3. El teu pressupost",
+        "languagesSelected": "Idiomes seleccionats",
+        "finalPriceNote": "El preu final es calcula després de pujar el fitxer a la pàgina de pagament",
+        "oneTimePayment": "Pagament únic",
+        "noSubscription": "Sense subscripció"
+      }
+    },
+    "features": {
+      "title": "Creat per a desenvolupadors de React Native",
+      "description": "Dissenyat específicament per a JSON de configuració regional d’i18next en mòbil: gestiona '{{placeholders}}', claus de plural i genera fitxers llestos per a react-native-localize i Expo.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Compatibilitat amb espais de noms i fitxer únic",
+          "description": "Funciona tant amb configuracions d’un espai de noms per fitxer com amb paquets únics translation.json. La sortida reflecteix exactament el que la teva app carrega en temps d’execució."
+        },
+        "placeholderSafety": {
+          "title": "Seguretat de '{{placeholder}}'",
+          "description": "Preserva els tokens d’interpolació com '{{name}}' i '{{count}}' byte a byte, sense cadenes trencades als teus components de React Native."
+        },
+        "pluralKeys": {
+          "title": "Gestió de claus de plural (_one/_other)",
+          "description": "Gestiona les divisions de plural a l’estil i18next perquè la gramàtica es mantingui correcta en totes les llengües de destinació de la teva app mòbil."
+        },
+        "readyOutput": {
+          "title": "A punt per a react-native-localize",
+          "description": "Descarrega un ZIP de configuració regional compatible amb react-native-localize, expo-localization i i18next: mateixa estructura de fitxers, valors traduïts."
+        },
+        "parallel": {
+          "title": "Traducció en paral·lel",
+          "description": "Totes les llengües es tradueixen simultàniament. La majoria de tasques es completen en menys de 5 minuts: publica la teva versió mòbil a temps."
+        },
+        "oneTimePayment": {
+          "title": "Pagament únic",
+          "description": "Sense subscripcions, sense quotes mensuals. Paga un cop per feina i descarrega per sempre."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Com encaixa i18next amb React Native",
+      "description": "Els projectes de React Native amb i18next carreguen el JSON de configuració regional a l’inici mitjançant i18next.init(). LocalePack genera tots els fitxers de configuració regional amb la mateixa estructura que la teva app ja espera.",
+      "folderTitle": "Estructura de la carpeta locales/",
+      "usageTitle": "i18next.t() a React Native",
+      "infoCards": {
+        "runtime": "API de hooks",
+        "config": "i18next.init()",
+        "placeholders": "Marcadors de posició",
+        "plurals": "Plurals"
+      }
+    },
+    "comparison": {
+      "title": "Per què no fer servir eines genèriques?",
+      "description": "Les eines de traducció genèriques trenquen el JSON d’espais de noms d’i18next, els placeholders amb dobles claus i les convencions de plural _one/_other que esperen les apps de React Native.",
+      "rows": {
+        "setupTime": "Temps de configuració",
+        "costTransparency": "Transparència de costos",
+        "nestedJson": "Suport de JSON d'espais de noms",
+        "icuSafety": "Seguretat de '{{placeholder}}' i dels plurals",
+        "speed": "Velocitat (52 idiomes)",
+        "bestFor": "Millor per a"
+      },
+      "values": {
+        "twoMinutes": "2 minuts",
+        "hoursPerLanguage": "Hores per idioma",
+        "thirtyMinutes": "30+ minuts",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Setmanes",
+        "hours": "Hores",
+        "i18nextApps": "Apps de React Native",
+        "smallProjects": "Projectes petits",
+        "enterpriseCms": "CMS empresarial"
+      }
+    },
+    "testimonials": {
+      "title": "De confiança per a desenvolupadors de React Native",
+      "quotes": {
+        "quote1": {
+          "text": "La nostra app de React Native es va publicar en 10 idiomes en una tarda. El ZIP de locales es va integrar directament al nostre projecte Expo.",
+          "author": "Jordan T.",
+          "role": "Desenvolupador de React Native"
+        },
+        "quote2": {
+          "text": "react-native-localize va detectar els fitxers traduïts sense cap canvi de configuració. '{{variables}}' i les claus de plural van tornar intactes.",
+          "author": "Mei L.",
+          "role": "Enginyera mòbil"
+        },
+        "quote3": {
+          "text": "El preu de pagament únic és perfecte per a llançaments d'apps indie. No cal cap subscripció a un TMS per a una feina de localització puntual.",
+          "author": "Alex R.",
+          "role": "Desenvolupador mòbil indie"
+        }
+      },
+      "stats": {
+        "localesSupported": "Idiomes compatibles",
+        "placeholderPluralSafe": "'{{placeholder}}' i segur per a plurals",
+        "namespaceZip": "ZIP llest per a mòbil"
+      }
+    },
+    "faq": {
+      "title": "Preguntes freqüents",
+      "description": "Tot el que cal saber sobre LocalePack per a React Native i18next.",
+      "browserLinksTitle": "També disponible per a extensions del navegador:",
+      "items": {
+        "namespaces": {
+          "question": "Quins dissenys de fitxers de React Native i18next admeteu?",
+          "answer": "Admetem tant el disseny d'un sol fitxer (locales/en.json) com el disseny d'un espai de noms per fitxer (locales/en/translation.json, locales/en/common.json). La sortida reflecteix exactament l'estructura d'origen."
+        },
+        "plurals": {
+          "question": "Admeteu claus de plural d'i18next (_one / _other) per a mòbil?",
+          "answer": "Sí. Traduïm key_one, key_other i els sufixos relacionats com a unitats aparellades perquè la gramàtica es mantingui vàlida per a cada idioma de destinació on es publiqui la teva app."
+        },
+        "placeholders": {
+          "question": "Es conserven els '{{placeholders}}' a les cadenes de React Native?",
+          "answer": "I tant. Els tokens d'interpolació com '{{name}}', '{{count}}' i qualsevol token personalitzat es mantenen byte per byte a tots els fitxers traduïts—sense cadenes en temps d'execució trencades."
+        },
+        "pricing": {
+          "question": "Com es calcula el preu?",
+          "answer": "El preu es basa en una tarifa mínima de 9,99 $ més un cost per idioma que escala amb el recompte de tokens del teu fitxer. Veus el preu exacte després de pujar el fitxer."
+        },
+        "translationTime": {
+          "question": "Quant triga la traducció?",
+          "answer": "La majoria de feines es completen en menys de 5 minuts. Processem tots els idiomes en paral·lel amb GPT-5—prou ràpid per encaixar al teu pipeline de llançament."
+        },
+        "outputFormat": {
+          "question": "Quin és el format de sortida?",
+          "answer": "Obtens un ZIP amb fitxers de locale amb la mateixa estructura que l'origen. Integra'l al projecte i carrega'l via i18next.init() amb react-native-localize o expo-localization."
+        },
+        "reactI18next": {
+          "question": "Això funciona amb Expo?",
+          "answer": "Sí. Els fitxers de locale de sortida són JSON pla compatible amb expo-localization i i18next. No calen mòduls natius—funciona tant amb Expo Go com amb el bare workflow."
+        },
+        "browserExtensions": {
+          "question": "També admeteu extensions del navegador?",
+          "answer": "Sí! LocalePack també admet el format messages.json d'extensions de Chrome, Firefox, Edge, Opera i Safari, amb protecció completa de placeholders i sortida ZIP a _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "A punt per publicar la teva app de React Native a escala global?",
+      "description": "Paga una vegada • Descarrega el ZIP de locales • Publica a iOS i Android"
+    },
+    "exampleModal": {
+      "title": "Sortida d'exemple",
+      "description": "Mira com LocalePack transforma el JSON de locales de React Native i18next en fitxers de traducció llestos per fer servir.",
+      "inputLabel": "Entrada",
+      "outputLabel": "Sortida",
+      "inputFile": "locales/en/translation.json",
+      "outputFile": "locales/es/translation.json",
+      "outputStructure": "Estructura de fitxers de sortida",
+      "outputNote": "Descomprimeix a l'arrel del projecte. Cada ruta locales/'{lang}'/ està preparada per a i18next.init() amb react-native-localize."
+    }
+  },
+  "vue": {
+    "hero": {
+      "badge": "Dissenyat específicament per a vue-i18n",
+      "title": "Localització amb IA per a",
+      "titleHighlight": "Aplicacions Vue.js",
+      "description": "Puja el teu JSON o YAML de vue-i18n, tria els idiomes de destinació, paga una sola vegada i descarrega fitxers de locale llestos per fer servir.",
+      "trustBullets": {
+        "icuSafe": "Plurals amb barra vertical i marcadors de posició '{name}'",
+        "formats": "JSON i YAML de vue-i18n",
+        "pricing": "Preus transparents"
+      },
+      "codePreview": {
+        "source": "Origen (anglès)",
+        "output": "Alemany (sortida)"
+      }
+    },
+    "howItWorks": {
+      "title": "Com funciona",
+      "description": "Tres passos senzills per localitzar el teu projecte Vue.js. Les traduccions s'executen després del pagament: posem les tasques en cua i generem fitxers de locale en minuts.",
+      "steps": {
+        "upload": {
+          "title": "Puja el fitxer de locale",
+          "description": "Arrossega el teu fitxer JSON o YAML de vue-i18n (p. ex. locales/en.json). Detectem automàticament els plurals amb barra vertical i els tokens '{placeholder}'."
+        },
+        "selectLanguages": {
+          "title": "Selecciona idiomes",
+          "description": "Tria entre 52 idiomes. Consulta un preu transparent basat en la mida i la complexitat del teu fitxer abans de pagar."
+        },
+        "downloadTranslations": {
+          "title": "Baixa",
+          "description": "Paga una sola vegada amb Stripe. Et retornem fitxers de locale amb els plurals separats per barres verticals i els marcadors de posició '{variable}' preservats."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo de preus en directe",
+      "title": "Estimador de preus transparent",
+      "description": "Mira exactament què pagaràs abans de pujar res. El pressupost final es calcula després de la pujada segons la complexitat del fitxer i els idiomes seleccionats.",
+      "uploadStep": {
+        "title": "1. Puja el fitxer",
+        "dropzone": "Arrossega aquí JSON o YAML",
+        "clickToBrowse": "o fes clic per navegar",
+        "formatNote": "Fitxers de locale de vue-i18n (JSON o YAML). Màx. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Selecciona idiomes",
+        "selectedCount": "{selected} de {total} idiomes seleccionats"
+      },
+      "estimateStep": {
+        "title": "3. El teu pressupost",
+        "languagesSelected": "Idiomes seleccionats",
+        "finalPriceNote": "El preu final es calcula després de pujar el fitxer a la pàgina de pagament",
+        "oneTimePayment": "Pagament únic",
+        "noSubscription": "Sense subscripció"
+      }
+    },
+    "features": {
+      "title": "Creat per a desenvolupadors de vue-i18n",
+      "description": "Dissenyat específicament per als plurals amb barra vertical de vue-i18n, els tokens '{placeholder}' i els objectes de missatges niats, no una eina de traducció genèrica.",
+      "items": {
+        "pluralPipes": {
+          "title": "Gestió de plurals amb barra vertical",
+          "description": "Gestiona correctament els plurals separats per barres verticals de vue-i18n com \"cotxe | cotxes\" i \"cap element | un element | '{n}' elements\" segons l'idioma de destinació."
+        },
+        "placeholderSafety": {
+          "title": "Seguretat de '{placeholder}'",
+          "description": "Preserva els tokens d'interpolació de vue-i18n com '{name}', '{count}' i el format amb nom exactament, sense cadenes trencades després de la traducció."
+        },
+        "jsonYaml": {
+          "title": "Compatibilitat amb JSON i YAML",
+          "description": "Puja fitxers de locale en JSON o YAML. Detectem el format i retornem les traduccions en el mateix format que has pujat."
+        },
+        "readyOutput": {
+          "title": "Sortida llesta",
+          "description": "Descarrega fitxers de locale llestos per a createI18n() de vue-i18n: mateixa estructura, valors traduïts, i ja ho pots afegir al teu projecte."
+        },
+        "parallel": {
+          "title": "Traducció en paral·lel",
+          "description": "Tots els idiomes es tradueixen simultàniament. La majoria de feines es completen en menys de 5 minuts."
+        },
+        "oneTimePayment": {
+          "title": "Pagament únic",
+          "description": "Sense subscripcions, sense quotes mensuals. Paga un cop per feina i descarrega per sempre."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Com encaixen els fitxers de locale de vue-i18n",
+      "description": "Els projectes vue-i18n guarden els missatges de locale en fitxers JSON o YAML dins de locales/. LocalePack genera la mateixa estructura per a cada idioma que triïs.",
+      "folderTitle": "Estructura de la carpeta locales/",
+      "usageTitle": "Ús de $t() a les plantilles",
+      "infoCards": {
+        "runtime": "API de plantilla",
+        "config": "Configuració",
+        "placeholders": "Marcadors de posició",
+        "plurals": "Plurals"
+      }
+    },
+    "comparison": {
+      "title": "Per què no fer servir eines genèriques?",
+      "description": "Les eines de traducció d'ús general sovint trenquen els plurals amb tub de vue-i18n, els tokens '{placeholder}' i les estructures de missatges niades.",
+      "rows": {
+        "setupTime": "Temps de configuració",
+        "costTransparency": "Transparència de costos",
+        "nestedJson": "Compatibilitat amb JSON/YAML niats",
+        "pluralSafety": "Seguretat de '{placeholder}' i dels plurals",
+        "speed": "Velocitat (52 idiomes)",
+        "bestFor": "Millor per a"
+      },
+      "values": {
+        "twoMinutes": "2 minuts",
+        "hoursPerLanguage": "Hores per idioma",
+        "thirtyMinutes": "30+ minuts",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Setmanes",
+        "hours": "Hores",
+        "vueApps": "Aplicacions Vue.js i Nuxt",
+        "smallProjects": "Projectes petits",
+        "enterpriseCms": "CMS empresarial"
+      }
+    },
+    "testimonials": {
+      "title": "De confiança per a desenvolupadors de Vue.js",
+      "quotes": {
+        "quote1": {
+          "text": "La nostra app Vue va passar d'estar només en anglès a 12 idiomes en una tarda. Els plurals amb tub i els placeholders '{name}' van tornar intactes.",
+          "author": "Marco S.",
+          "role": "Desenvolupador full-stack, Vue SPA"
+        },
+        "quote2": {
+          "text": "Per fi una eina que entén el format de vue-i18n. La sortida es va integrar directament a la nostra carpeta locales/: sense retocs manuals.",
+          "author": "Claire D.",
+          "role": "Enginyera frontend, app Nuxt"
+        },
+        "quote3": {
+          "text": "La transparència de preus em va convèncer. Vaig veure l'estimació abans de pujar ni un sol fitxer de locale.",
+          "author": "Jin K.",
+          "role": "Col·laborador de codi obert"
+        }
+      },
+      "stats": {
+        "localesSupported": "Idiomes compatibles",
+        "placeholderPluralSafe": "Compatible amb placeholders i plurals",
+        "readyOutput": "Sortida llesta"
+      }
+    },
+    "faq": {
+      "title": "Preguntes freqüents",
+      "description": "Tot el que necessites saber sobre LocalePack per a vue-i18n.",
+      "browserLinksTitle": "També disponible per a extensions del navegador:",
+      "items": {
+        "plurals": {
+          "question": "Com gestioneu els plurals amb barra vertical de vue-i18n?",
+          "answer": "Analitzem i traduïm cada forma plural separada per barres verticals (p. ex. \"car | cars\" o \"no items | one item | '{n}' items\") com a unitats aparellades perquè les gramàtiques es mantinguin vàlides. Les regles de plural complexes per idioma es gestionen en el pas del model."
+        },
+        "placeholders": {
+          "question": "Es conserven els tokens '{placeholder}'?",
+          "answer": "Absolutament. Els tokens d'interpolació com '{name}', '{count}' i els missatges de locale enllaçats (@:key) es mantenen byte per byte allà on han d'aparèixer en el text traduït."
+        },
+        "yaml": {
+          "question": "Admeteu fitxers de locale en YAML?",
+          "answer": "Sí. Puja JSON o YAML: detectem el format automàticament. La sortida es retorna en el mateix format que has pujat perquè la puguis afegir directament al teu projecte."
+        },
+        "pricing": {
+          "question": "Com es calcula el preu?",
+          "answer": "El preu es basa en una tarifa mínima de 9,99 $ més un cost per idioma que escala amb el recompte de tokens del teu fitxer. Els fitxers més grans o més complexos poden costar una mica més. Veuràs el preu exacte després de pujar el teu fitxer."
+        },
+        "translationTime": {
+          "question": "Quant triga la traducció?",
+          "answer": "La majoria de feines es completen en menys de 5 minuts. Processem tots els idiomes en paral·lel amb GPT-5. Les feines prioritàries es processen per davant de la cua i normalment acaben en 1-2 minuts."
+        },
+        "outputFormat": {
+          "question": "Quin és el format de sortida?",
+          "answer": "Reps fitxers de locale que coincideixen amb el format de pujada (JSON o YAML). Cada fitxer és una traducció completa llesta per a la configuració createI18n() de vue-i18n."
+        },
+        "nuxt": {
+          "question": "Això funciona amb Nuxt i18n?",
+          "answer": "Sí. Nuxt i18n utilitza vue-i18n per sota. Sempre que els teus fitxers d'origen segueixin el format de missatges de vue-i18n, la nostra sortida és totalment compatible amb la configuració del mòdul @nuxtjs/i18n."
+        },
+        "browserExtensions": {
+          "question": "També admeteu extensions del navegador?",
+          "answer": "Sí! LocalePack també admet el format messages.json d'extensions de Chrome, Firefox, Edge, Opera i Safari, amb protecció completa de placeholders i sortida ZIP a _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "A punt per publicar la teva app de Vue.js a escala global?",
+      "description": "Paga una vegada • Descarrega fitxers de locale • Publica globalment"
+    },
+    "exampleModal": {
+      "title": "Sortida d'exemple",
+      "description": "Mira com LocalePack transforma fitxers de locale de vue-i18n en traduccions llestes per utilitzar.",
+      "inputLabel": "Entrada",
+      "outputLabel": "Sortida",
+      "inputFile": "locales/en.json",
+      "outputFile": "locales/de.json",
+      "outputStructure": "Estructura de fitxers de sortida",
+      "outputNote": "Afegeix els fitxers de locale al directori locales/ del teu projecte. Cada fitxer coincideix amb l'estructura de la teva pujada."
+    }
+  },
+  "browserTech": {
+    "title": "Com funciona la i18n de l'extensió {browserName}",
+    "folderStructureLabel": "Estructura de carpetes de _locales/",
+    "runtimeApiLabel": "API d’execució",
+    "exampleCallLabel": "Crida d'exemple",
+    "requiredInManifestLabel": "Obligatori al manifest"
+  },
+  "browserConfig": {
+    "chrome": {
+      "extensionTerm": "Extensions de Chrome",
+      "extensionTermSingular": "Extensió de Chrome",
+      "storeName": "Chrome Web Store",
+      "badge": "Dissenyat específicament per a extensions de Chrome",
+      "heroHighlight": "Extensions de Chrome",
+      "bestFor": "Extensions de Chrome",
+      "formatNote": "Només format d'extensió de Chrome. Màx. 500KB.",
+      "testimonialQuote": "Per fi una eina que entén el format de les extensions de Chrome. Ja no cal arreglar placeholders trencats després de la traducció.",
+      "techSection": {
+        "formatNote": "Les extensions de Chrome declaren \"default_locale\" a manifest.json per habilitar la internacionalització (i18n). Després, el navegador llegeix les cadenes de la configuració regional des de _locales/{locale}/messages.json en temps d'execució. Cada clau té un camp \"message\", un \"description\" opcional per donar context i \"placeholders\" opcionals per a valors dinàmics — tot això, LocalePack ho entén de manera nativa.",
+        "storeNote": "El Chrome Web Store mostra automàticament el nom i la descripció de la teva extensió en la configuració regional del visitant quan _locales/ conté la carpeta del seu idioma.",
+        "blogLink": {
+          "label": "Aprèn el format _locales →"
+        }
+      }
+    },
+    "firefox": {
+      "extensionTerm": "Complements del Firefox",
+      "extensionTermSingular": "Complement del Firefox",
+      "storeName": "Complements del Firefox (AMO)",
+      "badge": "Creat específicament per a complements del Firefox",
+      "heroHighlight": "Complements del Firefox",
+      "bestFor": "Complements del Firefox",
+      "formatNote": "Només format Firefox WebExtension. Màx. 500KB.",
+      "testimonialQuote": "Per fi una eina que entén el format de complements del Firefox. Ja no cal arreglar placeholders trencats després de la traducció.",
+      "techSection": {
+        "formatNote": "Les Firefox WebExtensions utilitzen el mateix format messages.json dins de _locales/. El camp \"default_locale\" a manifest.json és obligatori sempre que existeixi el directori _locales/ — si s'omet, el complement serà rebutjat. L'API browser.i18n llegeix les cadenes de la configuració regional en temps d'execució, amb suport complet per a la substitució de $PLACEHOLDER$.",
+        "storeNote": "AMO (addons.mozilla.org) mostra el nom i la descripció del teu complement en la configuració regional del revisor quan _locales/ és present. Les traduccions coherents a totes les configuracions regionals milloren les taxes d'aprovació a la botiga.",
+        "blogLink": {
+          "label": "Anàlisi en profunditat de l'i18n del Firefox →"
+        }
+      }
+    },
+    "edge": {
+      "extensionTerm": "Extensions de l'Edge",
+      "extensionTermSingular": "Extensió de l'Edge",
+      "storeName": "Complements del Microsoft Edge",
+      "badge": "Creat específicament per a extensions de l'Edge",
+      "heroHighlight": "Extensions de l'Edge",
+      "bestFor": "Extensions de l'Edge",
+      "formatNote": "Només format d'extensió de l'Edge. Màx. 500KB.",
+      "testimonialQuote": "Per fi una eina que entén el format d'extensió de l'Edge. Ja no cal arreglar placeholders trencats després de la traducció.",
+      "techSection": {
+        "formatNote": "Les extensions de Microsoft Edge utilitzen el format d'i18n de Chromium idèntic — la mateixa estructura _locales/{locale}/messages.json que Chrome. Si la teva extensió ja està orientada a Chrome, la sortida de LocalePack funciona per a Edge sense cap modificació.",
+        "chromiumCompatNote": "L'Edge està basat en Chromium. Qualsevol ZIP de _locales que funcioni per a Chrome funcionarà per a Edge tal qual.",
+        "storeNote": "La botiga Microsoft Edge Add-ons llegeix _locales/ per mostrar noms i descripcions d'extensions localitzats als usuaris que naveguen per la botiga en el seu idioma.",
+        "blogLink": {
+          "label": "Aprèn el format d'i18n de Chromium →"
+        }
+      }
+    },
+    "opera": {
+      "extensionTerm": "Extensions de l'Opera",
+      "extensionTermSingular": "Extensió de l'Opera",
+      "storeName": "Complements de l’Opera",
+      "badge": "Creat específicament per a extensions de l'Opera",
+      "heroHighlight": "Extensions de l'Opera",
+      "bestFor": "Extensions de l'Opera",
+      "formatNote": "Només format d'extensió de l'Opera. Màx. 500KB.",
+      "testimonialQuote": "Per fi una eina que entén el format d'extensió de l'Opera. Ja no cal arreglar placeholders trencats després de la traducció.",
+      "techSection": {
+        "formatNote": "Les extensions d’Opera es basen en la plataforma WebExtension de Chromium — la mateixa estructura _locales/{locale}/messages.json que Chrome. L’API chrome.i18n està disponible a Opera sense modificacions, i la sortida ZIP de LocalePack és compatible de manera directa.",
+        "chromiumCompatNote": "Opera està basat en Chromium. Qualsevol ZIP de _locales que funcioni per a Chrome funcionarà per a Opera tal qual.",
+        "storeNote": "La botiga Opera Addons dona servei a usuaris de molts idiomes. Una carpeta _locales/ completa millora significativament la visibilitat per als usuaris no angloparlants.",
+        "blogLink": {
+          "label": "Aprèn el format d'i18n de Chromium →"
+        }
+      }
+    },
+    "safari": {
+      "extensionTerm": "Extensions de Safari",
+      "extensionTermSingular": "Extensió de Safari",
+      "storeName": "App Store (Extensions de Safari)",
+      "badge": "Dissenyat específicament per a extensions de Safari",
+      "heroHighlight": "Extensions de Safari",
+      "bestFor": "Extensions de Safari",
+      "formatNote": "Només format Safari WebExtension. Màx. 500KB.",
+      "testimonialQuote": "Per fi una eina que entén el format d’extensió de Safari. S’ha acabat arreglar placeholders trencats després de la traducció.",
+      "techSection": {
+        "formatNote": "Safari Web Extensions utilitzen el mateix format WebExtension que Chrome i Firefox — una estructura _locales/{locale}/messages.json idèntica. Apple va adoptar el format estàndard per facilitar la migració d’extensions existents. L’API browser.i18n està disponible a Safari Web Extensions, i la sortida de LocalePack és totalment compatible.",
+        "storeNote": "La Mac App Store i l’iOS App Store mostren el nom i la descripció localitzats de la teva extensió quan _locales/ conté l’idioma de l’usuari. App Store Connect respecta els codis de locale de la teva carpeta _locales/.",
+        "blogLink": {
+          "label": "Notes d’i18n de Safari Web Extensions →"
+        }
+      }
+    },
+    "nextjs": {
+      "extensionTerm": "Aplicacions Next.js",
+      "extensionTermSingular": "Aplicació Next.js",
+      "storeName": "Vercel / autoallotjat",
+      "badge": "Dissenyat específicament per a next-intl i react-i18next",
+      "heroHighlight": "Aplicacions Next.js",
+      "bestFor": "i18n per a Next.js / React",
+      "formatNote": "next-intl, react-i18next, i18next, JSON simple. Màx. 500KB.",
+      "testimonialQuote": "Vam pujar el nostre messages.json de next-intl i en minuts vam obtenir fitxers de locale perfectament estructurats.",
+      "techSection": {
+        "formatNote": "L’i18n de Next.js utilitza fitxers JSON niats sota messages/ o locales/. LocalePack detecta automàticament els formats next-intl, react-i18next i i18next, preserva els placeholders '{variable}' i '{{variable}}', i gestiona missatges de plural ICU.",
+        "storeNote": "Desplega els fitxers de locale al teu directori messages/ o public/locales/. next-intl llegeix de messages/{locale}.json per defecte.",
+        "blogLink": {
+          "label": "Entén el format messages.json →"
+        }
+      }
+    }
+  },
+  "breadcrumbs": {
+    "home": "Inici",
+    "guides": "Guies",
+    "successCases": "Casos d'èxit",
+    "browserLabels": {
+      "chrome": "Extensions de Chrome",
+      "firefox": "Complements de Firefox",
+      "edge": "Extensions d’Edge",
+      "safari": "Extensions de Safari",
+      "opera": "Extensions d’Opera",
+      "nextjs": "Aplicacions Next.js",
+      "i18next": "Localització JSON d’i18next",
+      "vue": "Aplicacions Vue.js",
+      "react-i18next": "Localització de react-i18next",
+      "react-native": "Localització de React Native"
+    }
+  },
+  "privacy": {
+    "title": "Política de privadesa"
+  },
+  "terms": {
+    "title": "Termes del servei"
+  },
+  "support": {
+    "title": "Contacta amb el suport",
+    "backToHome": "Torna a l'inici",
+    "messageSent": "Missatge enviat!",
+    "messageSentDesc": "Et respondrem tan aviat com sigui possible.",
+    "sendAnother": "Envia un altre missatge",
+    "cardDesc": "Tens alguna pregunta o problema? Som aquí per ajudar-te.",
+    "nameLabel": "Nom",
+    "nameOptional": "(opcional)",
+    "namePlaceholder": "El teu nom",
+    "emailLabel": "Correu electrònic",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "Introdueix una adreça de correu electrònic vàlida",
+    "orderIdLabel": "ID de comanda",
+    "orderIdPlaceholder": "p. ex., abc123-def456",
+    "orderIdHelp": "Si la teva consulta és sobre una comanda específica, inclou l'ID de la comanda",
+    "messageLabel": "Missatge",
+    "messagePlaceholder": "Descriu el teu problema o pregunta...",
+    "recaptchaRequired": "Completa la verificació de reCAPTCHA.",
+    "sending": "S'està enviant...",
+    "sendButton": "Envia el missatge",
+    "directEmailText": "També ens pots enviar un correu directament a"
+  },
+  "auth": {
+    "signInTitle": "Inicia sessió al teu compte",
+    "signUpTitle": "Crea el teu compte",
+    "emailLabel": "Correu electrònic",
+    "emailPlaceholder": "Introdueix el teu correu electrònic",
+    "passwordLabel": "Contrasenya",
+    "passwordPlaceholder": "Introdueix la teva contrasenya",
+    "loading": "S'està carregant...",
+    "signInButton": "Inicia sessió",
+    "signUpButton": "Registra't",
+    "orContinueWith": "O continua amb",
+    "newToPlatform": "Ets nou a la nostra plataforma?",
+    "alreadyHaveAccount": "Ja tens un compte?",
+    "createAccount": "Crea un compte",
+    "signInToExisting": "Inicia sessió amb un compte existent",
+    "errors": {
+      "authRequired": "Cal autenticació",
+      "invalidCredentials": "Correu electrònic o contrasenya no vàlids. Torna-ho a provar.",
+      "signUpFailed": "No s'ha pogut crear el compte. Torna-ho a provar.",
+      "googleSignInFailed": "L'inici de sessió amb Google ha fallat. Torna-ho a provar.",
+      "generic": "S'ha produït un error. Torna-ho a provar.",
+      "passwordSameAsCurrent": "La contrasenya nova ha de ser diferent de la contrasenya actual.",
+      "passwordMismatch": "La contrasenya nova i la contrasenya de confirmació no coincideixen.",
+      "updatePasswordFailed": "No s'ha pogut actualitzar la contrasenya.",
+      "incorrectPasswordDelete": "Contrasenya incorrecta. No s'ha pogut suprimir el compte.",
+      "deleteAccountFailed": "No s'ha pogut suprimir el compte. Torna-ho a provar.",
+      "updateAccountFailed": "No s'ha pogut actualitzar el compte."
+    },
+    "success": {
+      "passwordUpdated": "La contrasenya s'ha actualitzat correctament.",
+      "accountUpdated": "El compte s'ha actualitzat correctament."
+    }
+  },
+  "dashboard": {
+    "copyToClipboard": "Copia al porta-retalls",
+    "loading": "S'està carregant...",
+    "getStarted": "Comença"
+  },
+  "storeListing": {
+    "hero": {
+      "badge": "Traducció de la fitxa del Chrome Web Store",
+      "title": "Tradueix la teva",
+      "titleHighlight": "fitxa del Chrome Web Store",
+      "description": "Introdueix el nom de l'extensió, la descripció breu i la descripció de la botiga. Aconsegueix traduccions per a 52 configuracions regionals en un ZIP llest per pujar.",
+      "tryItNow": "Prova-ho ara",
+      "trustBullets": {
+        "cwsReady": "Sortida llesta per a CWS",
+        "charLimits": "Límits de caràcters aplicats",
+        "transparentPricing": "Preus transparents"
+      },
+      "codePreview": {
+        "source": "Origen (anglès)",
+        "output": "Alemany (sortida)"
+      },
+      "localesBadge": "52 configuracions regionals"
+    },
+    "howItWorks": {
+      "title": "Com funciona",
+      "description": "Tres passos senzills per localitzar la teva fitxa del Chrome Web Store. No cal pujar cap fitxer — només escriu el text de la fitxa.",
+      "steps": {
+        "enterListing": {
+          "title": "Introdueix la teva fitxa",
+          "description": "Omple 3 camps: Nom de l'extensió (75 caràcters), Descripció breu (132 caràcters) i Descripció de la botiga (16.000 caràcters). Validem els límits de caràcters en temps real."
+        },
+        "selectLanguages": {
+          "title": "Selecciona idiomes i consulta el preu",
+          "description": "Tria entre 52 idiomes. Consulta un preu transparent basat en la longitud del teu text abans de pagar."
+        },
+        "downloadZip": {
+          "title": "Descarrega el ZIP",
+          "description": "Paga una sola vegada amb Stripe. Generem fitxers _locales/'{lang}'/messages.json amb les claus appName, shortDesc i storeDesc — agrupats en un ZIP."
+        }
+      }
+    },
+    "features": {
+      "title": "Creat per a editors de CWS",
+      "description": "Dissenyat específicament per a la traducció de fitxes del Chrome Web Store. No és una eina de traducció genèrica.",
+      "items": {
+        "cwsFormatAware": {
+          "title": "Coneix el format de CWS",
+          "description": "Creat específicament per als camps de la fitxa del Chrome Web Store: Nom de l'extensió (75 caràcters), Descripció breu (132 caràcters) i Descripció de la botiga (16.000 caràcters)."
+        },
+        "charLimitEnforcement": {
+          "title": "Aplicació dels límits de caràcters",
+          "description": "Cada traducció es valida segons els límits de caràcters de CWS per camp i per idioma. No cal fer comprovacions manuals."
+        },
+        "marketingQuality": {
+          "title": "Traduccions de qualitat de màrqueting",
+          "description": "La IA està ajustada per a textos de màrqueting — traduccions naturals i convincents que preserven emojis, format i noms de marca."
+        },
+        "zipExport": {
+          "title": "Exportació ZIP + script d'automatització",
+          "description": "Baixa un ZIP amb l’estructura _locales/'{lang}'/messages.json més un script d’automatització per pujar-ho en bloc al tauler de CWS."
+        },
+        "parallelProcessing": {
+          "title": "Processament en paral·lel",
+          "description": "Les 52 llengües es tradueixen simultàniament. La majoria de tasques es completen en menys de 5 minuts."
+        },
+        "oneTimePayment": {
+          "title": "Pagament únic",
+          "description": "Sense subscripcions, sense quotes mensuals. Paga un cop per feina i descarrega per sempre."
+        }
+      }
+    },
+    "comparison": {
+      "title": "Per què no traduir manualment?",
+      "description": "52 llengües × 3 camps = 156 traduccions individuals. LocalePack ho fa en minuts.",
+      "rows": {
+        "setupTime": "Temps de configuració",
+        "charLimitEnforcement": "Aplicació dels límits de caràcters",
+        "cwsFormatOutput": "Sortida en format CWS",
+        "automationScript": "Script d’automatització inclòs",
+        "speed": "Velocitat (52 idiomes)",
+        "bestFor": "Millor per a"
+      },
+      "values": {
+        "twoMinutes": "2 minuts",
+        "hoursPerLanguage": "Hores per idioma",
+        "thirtyMinutes": "30+ minuts",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Setmanes",
+        "hours": "Hores",
+        "cwsListings": "Fitxes de CWS",
+        "oneToTwoLanguages": "1-2 llengües",
+        "enterpriseWebApps": "Aplicacions web empresarials"
+      }
+    },
+    "faq": {
+      "title": "Preguntes freqüents",
+      "description": "Tot el que necessites saber sobre la traducció de la fitxa de CWS.",
+      "crossLinksTitle": "També disponible:",
+      "crossLinks": {
+        "chromeExtension": "Extensió de Chrome",
+        "nextjs": "Next.js"
+      },
+      "items": {
+        "differenceVsExtension": {
+          "question": "Quina diferència hi ha entre això i la traducció de l’extensió de Chrome?",
+          "answer": "El mòdul de l’extensió de Chrome tradueix el teu fitxer messages.json dins de l’extensió (cadenes de la IU). Aquest mòdul tradueix la teva fitxa de Chrome Web Store — el nom, la descripció curta i la descripció completa de la botiga que els usuaris veuen a la pàgina de la botiga. Tots dos generen el mateix format de ZIP _locales/."
+        },
+        "charLimits": {
+          "question": "Quins són els límits de caràcters?",
+          "answer": "Nom de l’extensió: màx. 75 caràcters, Descripció curta: màx. 132 caràcters, Descripció de la botiga: màx. 16.000 caràcters. Aquests límits s’apliquen per llengua — ens assegurem que cada traducció s’ajusti als límits de CWS."
+        },
+        "uploadTranslations": {
+          "question": "Com pujo les traduccions a Chrome Web Store?",
+          "answer": "El teu ZIP inclou un script d’automatització (automate.js). Obre el Tauler de desenvolupadors de CWS → pestanya Store Listing, enganxa el script a la consola de DevTools, selecciona la carpeta _locales i omple totes les llengües automàticament. S’hi inclou una guia pas a pas."
+        },
+        "storeDescManifest": {
+          "question": "Què passa amb storeDesc a manifest.json?",
+          "answer": "La clau storeDesc NO s’utilitza a manifest.json — és només per al tauler de CWS. El teu manifest.json fa referència a appName i shortDesc mitjançant els marcadors de posició __MSG_appName__ i __MSG_shortDesc__. La descripció de la botiga es puja per separat a través de la IU de CWS."
+        },
+        "pricing": {
+          "question": "Com es calcula el preu?",
+          "answer": "El preu es basa en una tarifa mínima de 9,99 $ més un cost per llengua que escala segons el recompte de tokens del teu text. Descripcions de botiga més llargues = preus més alts. Veus el preu exacte abans de pagar."
+        },
+        "emojiFormatting": {
+          "question": "Es conserven els emojis i el format?",
+          "answer": "Sí. La nostra IA conserva els caràcters d’emoji (🔥, ⭐, etc.), els salts de línia, els punts amb vinyetes, les llistes numerades i els noms de marca exactament tal com els has escrit. Només es converteix el text traduïble."
+        },
+        "supportedLanguages": {
+          "question": "Quins idiomes s'admeten?",
+          "answer": "Admetem totes les 52 configuracions regionals de la Chrome Web Store: alemany, francès, espanyol, japonès, coreà, xinès (simplificat i tradicional), àrab, hindi, rus i moltes més. Cada configuració regional utilitza el codi de configuració regional correcte de la CWS."
+        },
+        "inExtensionStrings": {
+          "question": "També puc traduir les cadenes dins de l'extensió?",
+          "answer": "Sí! Utilitza el nostre mòdul d'extensió de Chrome per traduir el teu fitxer messages.json per a les cadenes d'UI dins de l'extensió. Tots dos mòduls generen el mateix format ZIP de _locales/, així que pots combinar-ne les sortides."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "De confiança per a editors de la CWS",
+      "quotes": {
+        "quote1": {
+          "text": "Traduir manualment la meva fitxa de la CWS a 20 idiomes em va portar tot un dia. LocalePack va fer els 52 en menys de 5 minuts.",
+          "author": "Alex R.",
+          "role": "Desenvolupador indie, extensió Tab Manager"
+        },
+        "quote2": {
+          "text": "Només l'script d'automatització em va estalviar hores de clicar pel selector d'idioma del tauler de control de la CWS. Un canvi de joc absolut.",
+          "author": "Priya M.",
+          "role": "Editor d'extensions"
+        },
+        "quote3": {
+          "text": "Els límits de caràcters del text traduït sempre eren un maldecap. LocalePack ho gestiona automàticament — s'han acabat les descripcions de la botiga truncades.",
+          "author": "Jonas K.",
+          "role": "Agència d'extensions de Chrome"
+        }
+      },
+      "stats": {
+        "localesSupported": "Idiomes compatibles",
+        "fieldsPerLocale": "Camps per configuració regional",
+        "readyToUpload": "A punt per pujar"
+      }
+    },
+    "finalCta": {
+      "title": "A punt per localitzar la teva fitxa de la Chrome Web Store?",
+      "description": "Paga un cop • Descarrega el ZIP • Puja-ho a la CWS en segons",
+      "tryLocalePack": "Prova LocalePack"
+    },
+    "codeExample": {
+      "title": "Com funciona la i18n de la fitxa de la CWS",
+      "descriptionPart1": "La Chrome Web Store utilitza la mateixa",
+      "descriptionPart2": "estructura de carpetes que la i18n dins de l'extensió. El nom de la teva fitxa i la descripció curta es referencien a",
+      "descriptionPart3": "mitjançant",
+      "descriptionPart4": "marcadors de posició, mentre que la descripció completa de la botiga es puja directament al tauler de control de la CWS.",
+      "folderStructureLabel": "Estructura de carpetes de _locales/",
+      "messagesJsonLabel": "messages.json (per configuració regional)",
+      "manifestJsonLabel": "manifest.json",
+      "charLimits": {
+        "appName": "appName",
+        "shortDesc": "shortDesc",
+        "storeDesc": "storeDesc",
+        "appNameLimit": "màx. 75 caràcters",
+        "shortDescLimit": "màx. 132 caràcters",
+        "storeDescLimit": "màx. 16.000 caràcters"
+      },
+      "footerNote": "La Chrome Web Store mostra automàticament el nom de la teva extensió i la descripció curta en la configuració regional del visitant. La descripció de la botiga s'ha de pujar per idioma mitjançant el tauler de control de la CWS — LocalePack inclou un script d'automatització per fer-ho en segons."
+    }
+  },
+  "storeListingEstimator": {
+    "badge": "Demo de preus en directe",
+    "title": "Estimador de preus transparent",
+    "description": "Introdueix el text de la teva fitxa, tria idiomes i consulta el preu abans de pagar.",
+    "enterListingTitle": "1. Introdueix la teva fitxa",
+    "selectLanguagesTitle": "2. Selecciona idiomes",
+    "estimateTitle": "3. El teu pressupost",
+    "extensionNameLabel": "Nom de l'extensió",
+    "shortDescLabel": "Descripció curta",
+    "storeDescLabel": "Descripció de la botiga",
+    "extensionNamePlaceholder": "p. ex. Mode fosc",
+    "shortDescPlaceholder": "p. ex. Activa el mode fosc amb un sol clic.",
+    "storeDescPlaceholder": "Descripció completa de la botiga...",
+    "fieldsNote": "3 camps → traduïts a totes les llengües seleccionades",
+    "fields": "Camps",
+    "fieldsValue": "3 (nom, curt, complet)",
+    "finalPriceNote": "El preu final es calcula després de l'enviament a la pàgina de pagament",
+    "selectedCount": "{selected} de {total} idiomes seleccionats",
+    "languagesSelected": "Idiomes seleccionats",
+    "oneTimePaymentNote": "Pagament únic • Sense subscripció"
+  },
+  "server": {
+    "error": {
+      "ORDER_NOT_FOUND": "No s'ha trobat la comanda",
+      "FILE_REQUIRED": "Cal un fitxer",
+      "FILE_NOT_UPLOADED": "Si us plau, primer puja un fitxer",
+      "FILE_UPLOAD_FAILED": "No s'ha pogut pujar el fitxer. Si us plau, torna-ho a provar.",
+      "INVALID_LANGUAGES": "Selecciona com a mínim un idioma de destinació",
+      "PRICE_MISMATCH": "El preu ha canviat. Actualitza i torna-ho a provar.",
+      "ZIP_NOT_READY": "El teu ZIP encara no està llest. Si us plau, espera.",
+      "ORDER_RETRY_AFTER_DOWNLOAD": "No es pot reintentar la comanda després de la descàrrega",
+      "ORDER_ALREADY_PAID": "Aquesta comanda ja s'ha pagat",
+      "ORDER_ALREADY_REFUNDED": "Aquesta comanda ja s'ha reembossat",
+      "NO_PAYMENT_RECORD": "La comanda no té cap registre de pagament",
+      "INVALID_ORDER_STATUS": "La comanda no té l'estat requerit per a aquesta acció",
+      "STRIPE_SESSION_NOT_FOUND": "No s'ha trobat cap sessió de pagament pagada per a aquesta comanda",
+      "RECAPTCHA_REQUIRED": "Cal la verificació de reCAPTCHA",
+      "RECAPTCHA_FAILED": "La verificació de reCAPTCHA ha fallat",
+      "TOKEN_NOT_AUTHORIZED": "No estàs autoritzat a accedir a aquesta comanda",
+      "INVALID_TOKEN": "Token de sessió no vàlid o caducat",
+      "ADMIN_KEY_NOT_CONFIGURED": "L'accés d'administrador no està configurat",
+      "INVALID_ADMIN_KEY": "Credencials d'administrador no vàlides",
+      "MISSING_STRIPE_SIGNATURE": "Falta la signatura de pagament",
+      "MISSING_RAW_BODY": "Sol·licitud de pagament no vàlida",
+      "WEBHOOK_PROCESSING_FAILED": "El processament del pagament ha fallat",
+      "UNKNOWN": "S'ha produït un error inesperat. Si us plau, torna-ho a provar."
+    }
+  }
+}

@@ -1,0 +1,1912 @@
+{
+  "metadata": {
+    "title": "LocalePack - Ujanibishaji wa AI kwa Viendelezi vya Chrome",
+    "description": "Pakia messages.json yako ya chanzo, chagua lugha, lipa mara moja, na pakua ZIP ya _locales iliyo tayari kutumwa. Imetengenezwa mahsusi kwa viendelezi vya Chrome."
+  },
+  "common": {
+    "cookieConsent": {
+      "links": {
+        "privacyPolicy": "Sera ya Faragha",
+        "cookiePolicy": "Sera ya Vidakuzi"
+      },
+      "consentModal": {
+        "title": "Tunatumia vidakuzi",
+        "description": "Tunatumia vidakuzi ili kuboresha matumizi yako ya kuvinjari na kuchanganua trafiki ya tovuti. Kwa kubofya \"Kubali vyote\", unakubali matumizi yetu ya vidakuzi.",
+        "acceptAllBtn": "Kubali yote",
+        "acceptNecessaryBtn": "Kataa yote",
+        "showPreferencesBtn": "Dhibiti mapendeleo"
+      },
+      "preferencesModal": {
+        "title": "Mapendeleo ya vidakuzi",
+        "acceptAllBtn": "Kubali yote",
+        "acceptNecessaryBtn": "Kataa yote",
+        "savePreferencesBtn": "Hifadhi mapendeleo",
+        "closeIconLabel": "Funga",
+        "sections": {
+          "usage": {
+            "title": "Matumizi ya vidakuzi",
+            "description": "Tunatumia vidakuzi ili kuhakikisha utendaji wa msingi wa tovuti na kuboresha matumizi yako mtandaoni. Unaweza kuchagua kukubali au kukataa kila kategoria wakati wowote unapotaka."
+          },
+          "necessary": {
+            "title": "Vidakuzi vinavyohitajika kabisa",
+            "description": "Vidakuzi hivi ni muhimu kwa utendaji sahihi wa tovuti yetu. Bila vidakuzi hivi, tovuti isingefanya kazi ipasavyo."
+          },
+          "analytics": {
+            "title": "Vidakuzi vya uchanganuzi",
+            "description": "Vidakuzi hivi hutusaidia kuelewa jinsi wageni wanavyoingiliana na tovuti yetu kwa kukusanya na kuripoti taarifa bila kutambulisha mtu kupitia Google Analytics."
+          }
+        }
+      }
+    },
+    "brandName": "LocalePack",
+    "tryItNow": "Ijaribu sasa",
+    "seeExample": "Tazama mfano",
+    "continueToCheckout": "Endelea kwenye malipo",
+    "tryLocalePack": "Ijaribu LocalePack",
+    "learnMore": "Jifunze zaidi",
+    "all": "Zote",
+    "clear": "Futa",
+    "searchLanguages": "Tafuta lugha...",
+    "localesCount": "{count} maeneo",
+    "privacyLink": "Faragha",
+    "termsLink": "Masharti",
+    "supportLink": "Msaada",
+    "blogLink": "Miongozo",
+    "devGuidesLink": "Miongozo ya Wasanidi",
+    "successCasesLink": "Visa vya Mafanikio",
+    "browserDropdown": "Kiendelezi cha kivinjari",
+    "chromeLink": "Chrome",
+    "firefoxLink": "Firefox",
+    "edgeLink": "Edge",
+    "operaLink": "Opera",
+    "safariLink": "Safari",
+    "nextjsLink": "Next.js",
+    "i18nextLink": "i18next",
+    "vueLink": "Vue.js",
+    "reactLink": "React",
+    "reactNativeLink": "React Native",
+    "frontEndDropdown": "Upande wa mbele",
+    "cwsListingLink": "Orodha ya CWS",
+    "menuOpen": "Fungua menyu",
+    "menuClose": "Funga menyu",
+    "mainNavLabel": "Urambazaji mkuu",
+    "mobileNavLabel": "Urambazaji wa simu",
+    "toggleTheme": "Badilisha mandhari",
+    "noLanguageFound": "Hakuna lugha iliyopatikana.",
+    "statusLink": "Hali",
+    "copyright": "© {year} LocalePack. Haki zote zimehifadhiwa.",
+    "translatedWith": "Mradi huu ulitafsiriwa kwa",
+    "selectLanguage": "Chagua lugha",
+    "localeLabels": {
+      "en": "Kiingereza"
+    }
+  },
+  "hero": {
+    "badge": "Imeundwa mahsusi kwa viendelezi vya Chrome",
+    "title": "Ujanibishaji wa AI kwa",
+    "titleHighlight": "Viendelezi vya Chrome",
+    "description": "Pakia messages.json yako ya chanzo, chagua lugha lengwa, lipa mara moja, kisha pakua ZIP ya _locales iliyo tayari kutumwa.",
+    "trustBullets": {
+      "placeholderSafe": "Tafsiri salama kwa vishikizo",
+      "browserCompliant": "Inalingana na {browserName} messages.json",
+      "transparentPricing": "Bei iliyo wazi"
+    },
+    "codePreview": {
+      "source": "Lugha ya chanzo (mfano)",
+      "output": "Kijerumani (matokeo)"
+    }
+  },
+  "howItWorks": {
+    "title": "Inavyofanya kazi",
+    "description": "Hatua tatu rahisi za kujanibisha {extensionTermSingular} yako. Tafsiri huanza baada ya malipo—tunaweka kazi kwenye foleni na kutengeneza ZIP ndani ya dakika chache.",
+    "steps": {
+      "upload": {
+        "title": "Pakia",
+        "description": "Dondosha faili yako ya messages.json ya chanzo. Tunaichanganua papo hapo na kuthibitisha umbizo la {extensionTermSingular}."
+      },
+      "selectLanguages": {
+        "title": "Chagua lugha na uone bei",
+        "description": "Chagua kutoka lugha 52. Ona bei iliyo wazi kulingana na ukubwa wa faili yako kabla ya kulipa."
+      },
+      "downloadZip": {
+        "title": "Pakua ZIP",
+        "description": "Lipa mara moja kupitia Stripe. Tunatengeneza faili zote za _locales/'{lang}'/messages.json na kuzikusanya kwenye ZIP."
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Onyesho la bei moja kwa moja",
+    "title": "Kikokotoo cha bei iliyo wazi",
+    "description": "Ona hasa utakacholipa kabla ya kupakia. Nukuu ya mwisho huhesabiwa baada ya kupakia kulingana na urefu wa maandishi na lugha ulizochagua.",
+    "uploadStep": {
+      "title": "1. Pakia faili",
+      "dropzone": "Dondosha messages.json hapa",
+      "clickToBrowse": "au bofya ili kuvinjari",
+      "formatNote": "Muundo wa kiendelezi cha Chrome pekee. Upeo 500KB."
+    },
+    "languageStep": {
+      "title": "2. Chagua lugha",
+      "selectedCount": "{selected} kati ya {total} lugha zimechaguliwa"
+    },
+    "estimateStep": {
+      "title": "3. Makadirio yako",
+      "languagesSelected": "Lugha zilizochaguliwa",
+      "finalPriceNote": "Bei ya mwisho huhesabiwa baada ya kupakia faili kwenye ukurasa wa malipo",
+      "oneTimePayment": "Malipo ya mara moja",
+      "noSubscription": "Hakuna usajili"
+    }
+  },
+  "features": {
+    "title": "Imeundwa kwa ajili ya wasanidi programu",
+    "description": "Imeundwa mahsusi kwa muundo wa eneo wa {extensionTermSingular}. Si zana ya tafsiri ya jumla.",
+    "items": {
+      "chromeFormat": {
+        "title": "Inatambua muundo wa {browserName}",
+        "description": "Imeundwa mahsusi kwa muundo wa messages.json wa {extensionTermSingular} wenye usaidizi wa message, description, na placeholders."
+      },
+      "placeholderProtection": {
+        "title": "Ulinzi wa placeholder",
+        "description": "Huhifadhi sintaksia ya $PLACEHOLDER$ kama ilivyo. Vigeu vyako hubaki salama katika lugha zote."
+      },
+      "descriptionContext": {
+        "title": "Muktadha wa maelezo",
+        "description": "Tunasoma sehemu zako za description na kuzitumia kama vidokezo vya muktadha kwa tafsiri sahihi zaidi za AI."
+      },
+      "zipExport": {
+        "title": "Uhamishaji wa ZIP tayari",
+        "description": "Pakua ZIP yenye muundo sahihi wa folda _locales/'{'lang'}'/messages.json. Iweke kwenye kiendelezi chako."
+      },
+      "parallelProcessing": {
+        "title": "Uchakataji sambamba",
+        "description": "Lugha zote hutafsiriwa kwa wakati mmoja. Kazi nyingi hukamilika ndani ya chini ya dakika 5."
+      },
+      "oneTimePayment": {
+        "title": "Malipo ya mara moja",
+        "description": "Hakuna usajili, hakuna ada za kila mwezi. Lipa mara moja kwa kila kazi, pakua milele."
+      }
+    }
+  },
+  "comparison": {
+    "title": "Kwa nini usitumie tu zana za jumla?",
+    "description": "Zana za tafsiri za matumizi ya jumla hazielewi muundo wa {extensionTermSingular}.",
+    "columns": {
+      "localePack": "LocalePack",
+      "manualTranslation": "Tafsiri ya mkono",
+      "genericTms": "TMS ya jumla"
+    },
+    "rows": {
+      "setupTime": "Muda wa usanidi",
+      "costTransparency": "Uwazi wa gharama",
+      "formatSafety": "Usalama wa muundo wa {browserName}",
+      "placeholderProtection": "Ulinzi wa placeholder",
+      "speed": "Kasi (lugha 52)",
+      "bestFor": "Inafaa zaidi kwa"
+    },
+    "values": {
+      "twoMinutes": "Dakika 2",
+      "hoursPerLanguage": "Saa kwa kila lugha",
+      "thirtyMinutes": "Dakika 30+",
+      "lessThanFiveMin": "< dakika 5",
+      "weeks": "Wiki",
+      "hours": "Saa",
+      "chromeExtensions": "Viendelezi vya Chrome",
+      "smallProjects": "Miradi midogo",
+      "enterpriseWebApps": "Programu za wavuti za makampuni"
+    }
+  },
+  "notFound": {
+    "title": "Ukurasa Haupatikani",
+    "description": "Ukurasa unaoutafuta huenda umeondolewa, umebadilishwa jina, au haupatikani kwa muda.",
+    "backHome": "Rudi Nyumbani"
+  },
+  "successCasesSection": {
+    "title": "Visa vya Mafanikio",
+    "subtitle": "Miradi halisi iliyotumia LocalePack kufikia hadhira ya kimataifa katika hadi lugha 52.",
+    "viewAll": "Tazama visa vyote vya mafanikio"
+  },
+  "testimonials": {
+    "title": "Inaaminiwa na watengenezaji wa viendelezi",
+    "quotes": {
+      "quote1": {
+        "text": "Imeniokoa saa nyingi za kazi ya kuchosha. Nilipakia messages.json yangu, nikapata tafsiri kamili katika muundo uleule niliouhitaji.",
+        "author": "Sarah K.",
+        "role": "Msanidi huru, kiendelezi cha AdBlock"
+      },
+      "quote2": {
+        "text": "Hatimaye zana inayoelewa muundo wa viendelezi vya Chrome. Hakuna tena kurekebisha vishikizo vilivyovunjika baada ya kutafsiri.",
+        "author": "Marcus T.",
+        "role": "Msimamizi wa kiendelezi"
+      },
+      "quote3": {
+        "text": "Bei iliyo wazi ndiyo iliyonishawishi. Nilijua hasa nitakacholipa kabla ya kupakia chochote.",
+        "author": "Dev J.",
+        "role": "Mchangiaji wa chanzo huria"
+      }
+    },
+    "stats": {
+      "localesSupported": "Lugha zinazotumika",
+      "placeholderSafe": "Matokeo salama kwa vishikizo",
+      "readyToShip": "Tayari kusafirisha"
+    }
+  },
+  "faq": {
+    "title": "Maswali yanayoulizwa mara kwa mara",
+    "description": "Kila unachohitaji kujua kuhusu LocalePack.",
+    "items": {
+      "fileFormat": {
+        "question": "Unaunga mkono muundo gani wa faili?",
+        "answer": "Tunaunga mkono muundo wa {extensionTermSingular} messages.json. Pakia kwa lugha yoyote ya chanzo—AI yetu huitambua kiotomatiki. Kila faili inapaswa kuwa na funguo za ujumbe zenye sehemu ya 'message', hiari 'description', na hiari 'placeholders'. Tunathibitisha muundo wakati wa kupakia na tunakataa faili zisizo sahihi."
+      },
+      "placeholders": {
+        "question": "Je, mnatfsiri vishikizo kama $PLACEHOLDER$?",
+        "answer": "Hapana—tunavihifadhi kama vilivyo. AI yetu imefunzwa kutambua sintaksia ya kishikizo cha Chrome ($PLACEHOLDER$) na kuviacha bila kuguswa katika tafsiri zote. Maandishi yanayozunguka hutafsiriwa huku vishikizo vikibaki salama."
+      },
+      "pricing": {
+        "question": "Bei huhesabiwaje?",
+        "answer": "Bei inategemea ada ya chini ya $9.99 pamoja na gharama ya kila lugha inayoongezeka kulingana na idadi ya tokeni za faili yako. Faili kubwa = bei ya juu. Pia tunatoa chaguo la Uchakataji wa Kipaumbele (+$5) kuruka foleni na kukamilisha ndani ya saa 1. Unaona bei kamili baada ya kupakia faili yako."
+      },
+      "translationTime": {
+        "question": "Tafsiri huchukua muda gani?",
+        "answer": "Kazi nyingi hukamilika ndani ya chini ya dakika 5. Tunachakata lugha zote kwa wakati mmoja kwa kutumia GPT-5. Kazi za kipaumbele huchakatwa mbele ya foleni na kwa kawaida hukamilika ndani ya dakika 1-2."
+      },
+      "fileStorage": {
+        "question": "Je, mnahifadhi faili zangu?",
+        "answer": "Tunahifadhi faili yako ya chanzo na tafsiri zilizozalishwa kwa siku 7 ili uweze kuzipakua tena. Baada ya siku 7, faili zote hufutwa kabisa. Hatushiriki maudhui yako na wahusika wengine zaidi ya API ya OpenAI (inayohitajika kwa tafsiri)."
+      },
+      "supportedLanguages": {
+        "question": "Ni lugha gani zinazotumika?",
+        "answer": "Tunaunga mkono maeneo 52 yanayojumuisha lugha zote kuu za {storeName}: Kijerumani, Kifaransa, Kihispania, Kiitaliano, Kireno (Brazili na Ureno), Kijapani, Kikorea, Kichina (Rahisi na Jadi), Kiarabu, Kihindi, Kirusi, na nyingine nyingi. Kila eneo hutumia msimbo sahihi wa eneo (mf., pt_BR, zh_CN)."
+      },
+      "otherBrowsers": {
+        "question": "Je, mnaunga mkono vivinjari vingine mbali na {browserName}?",
+        "answer": "Ndiyo! LocalePack inaunga mkono ujanibishaji wa viendelezi kwa vivinjari vyote vikuu. Muundo wa messages.json unashirikiwa katika majukwaa ya viendelezi vya vivinjari."
+      }
+    },
+    "comingSoon": "Inakuja hivi karibuni"
+  },
+  "finalCta": {
+    "title": "Uko tayari kusambaza {extensionTermSingular} yako duniani kote?",
+    "description": "Lipa mara moja - Pakua ZIP - Sambaza duniani kote"
+  },
+  "exampleModal": {
+    "title": "Matokeo ya mfano",
+    "description": "Ona jinsi LocalePack inavyobadilisha messages.json yako ya chanzo kuwa ZIP iliyo tayari kusambazwa.",
+    "input": "Ingizo",
+    "output": "Tokeo",
+    "inputFile": "messages.json (chanzo)",
+    "outputFile": "de/messages.json (Kijerumani)",
+    "zipStructure": "Muundo wa faili la ZIP",
+    "zipInstruction": "Toa yaliyomo kwenye ZIP moja kwa moja kwenye mzizi wa extension yako. Folda ya _locales iko tayari kutumika.",
+    "moreFolders": "... (folda {count} zaidi)"
+  },
+  "checkout": {
+    "title": "Malipo",
+    "description": "Chagua unachotaka kutafsiri",
+    "tabExtension": "Kiendelezi cha Kivinjari",
+    "tabStoreListing": "Orodha ya Duka",
+    "backToHome": "Rudi nyumbani",
+    "orderType": {
+      "label": "Aina ya agizo",
+      "browser": "Kiendelezi cha Kivinjari",
+      "nextjs": "Next.js (next-intl)",
+      "i18next": "i18next / React Native",
+      "vue": "Vue (vue-i18n)"
+    },
+    "fileUpload": {
+      "dragAndDrop": "Buruta na udondoshe messages.json yako hapa au bofya ili kuvinjari",
+      "dragAndDropMultiple": "Buruta na udondoshe faili zako za namespace za .json hapa au bofya ili kuvinjari",
+      "dragAndDropVue": "Buruta na udondoshe faili lako la locale (.json au .yaml) hapa au bofya ili kuvinjari",
+      "dropHere": "Dondosha faili lako hapa...",
+      "accepted": "Inakubaliwa: faili za .json hadi 50MB",
+      "acceptedMultiple": "Inakubaliwa: faili nyingi za namespace za .json (mf. common.json, auth.json)",
+      "acceptedVue": "Inakubaliwa: faili za locale za .json au .yaml hadi 50MB",
+      "uploading": "Inapakia...",
+      "processing": "Inachakata faili...",
+      "success": "{fileName} - tokeni {tokenCount} zimetambuliwa",
+      "clickToReupload": "Bofya au buruta ili kupakia faili tofauti",
+      "clickToRetry": "Bofya au buruta ili kujaribu tena",
+      "retry": "Jaribu kupakia tena",
+      "errorInvalidJson": "Tafadhali pakia faili la .json",
+      "errorFileTooLarge": "Ukubwa wa faili lazima uwe chini ya 50MB",
+      "errorInvalidFormat": "Muundo wa JSON si sahihi",
+      "errorUploadFailed": "Imeshindwa kupakia faili. Tafadhali jaribu tena.",
+      "errorValidationFailed": "Faili lako lina makosa ya uthibitishaji:",
+      "restoring": "Inarejesha agizo lako...",
+      "restorationFailed": "Haikuweza kurejesha agizo lako la awali. Tafadhali pakia faili lako tena.",
+      "sessionError": "Imeshindwa kuunganisha kwenye seva. Tafadhali jaribu tena au onyesha upya ukurasa."
+    },
+    "sourceLanguage": {
+      "label": "Lugha Chanzo",
+      "placeholder": "Chagua lugha chanzo",
+      "autoDetected": "(Imetambuliwa kiotomatiki na AI)"
+    },
+    "extensionName": {
+      "label": "Jina la Kiendelezi (si lazima)",
+      "projectLabel": "Jina la mradi (si lazima)",
+      "placeholder": "Kiendelezi Changu",
+      "projectPlaceholder": "Jina la mradi wangu",
+      "translateCheckbox": "Tafsiri jina la kiendelezi",
+      "projectTranslateCheckbox": "Tafsiri jina la mradi"
+    },
+    "targetLanguages": {
+      "title": "Lugha Lengwa",
+      "selectedCount": "Zilizochaguliwa: {selected}/{total}",
+      "selectAll": "Chagua Zote",
+      "deselectAll": "Ondoa Uchaguzi wa Zote",
+      "minRequired": "Tafadhali chagua angalau lugha moja lengwa"
+    },
+    "priority": {
+      "label": "Uchakataji wa Kipaumbele +$5.00",
+      "description": "Tafsiri zako zitachakatwa haraka zaidi (ndani ya saa 1)"
+    },
+    "priceSummary": {
+      "title": "Muhtasari wa Bei",
+      "tokensDetected": "Tokeni zilizotambuliwa",
+      "languagesSelected": "Lugha zilizochaguliwa",
+      "pricePerLanguage": "Bei kwa kila lugha",
+      "priorityProcessing": "Uchakataji wa kipaumbele",
+      "total": "Jumla"
+    },
+    "payment": {
+      "emailLabel": "Barua pepe ya uthibitisho wa agizo",
+      "emailPlaceholder": "you@example.com",
+      "emailHelp": "Tutakutumia kiungo chako cha kupakua na masasisho ya agizo kwenye barua pepe hii",
+      "emailError": "Tafadhali weka anwani sahihi ya barua pepe",
+      "payButton": "Lipa kwa Stripe",
+      "payButtonWithPrice": "Lipa kwa Stripe - ${price}",
+      "uploadFirst": "Pakia faili ili kuendelea",
+      "redirecting": "Inaelekeza kwenye Stripe...",
+      "errorPriceMismatch": "Bei imebadilika. Tafadhali onyesha upya na ujaribu tena.",
+      "errorNoOrder": "Hakuna agizo lililopatikana. Tafadhali pakia faili kwanza.",
+      "errorInvalidOrder": "Agizo si halali. Tafadhali jaribu tena.",
+      "errorAlreadyPaid": "Agizo hili tayari limelipwa.",
+      "errorCheckoutFailed": "Imeshindwa kuchakata malipo. Tafadhali jaribu tena.",
+      "retry": "Jaribu tena kulipa"
+    },
+    "detectedFormat": {
+      "label": "Umbizo lililotambuliwa",
+      "chrome": "Kiendelezi cha Chrome",
+      "next-intl": "next-intl",
+      "react-i18next": "react-i18next",
+      "i18next": "i18next",
+      "simple-json": "JSON Rahisi",
+      "vue-i18n": "Vue i18n"
+    },
+    "icuWarning": {
+      "title": "Ujumbe wa wingi wa ICU umegunduliwa",
+      "description": "Ada ya ugumu ya $5 imejumuishwa — sintaksia ya ICU inahifadhiwa katika tafsiri zote."
+    },
+    "outputStructure": {
+      "title": "Muundo wa matokeo",
+      "singleFile": "Faili moja kwa kila lugha",
+      "singleFileDesc": "{locale}.json — weka kwenye folda ya messages/",
+      "localeFolders": "Folda za lugha",
+      "localeFoldersDesc": "{locale}/messages.json"
+    },
+    "reuploadDialog": {
+      "title": "Ungependa kubadilisha faili ya sasa?",
+      "description": "Tayari una faili iliyopakiwa. Kupakia faili mpya kutachukua nafasi ya ya sasa na kuweka upya agizo lako.",
+      "cancel": "Ghairi",
+      "replace": "Badilisha faili"
+    },
+    "storeListing": {
+      "extensionNameLabel": "Jina la Kiendelezi",
+      "extensionNamePlaceholder": "mf. Dark Mode for Chrome",
+      "extensionNameHelper": "Huonyeshwa kwenye Chrome Web Store na kwenye upau wa zana wa kivinjari",
+      "shortDescLabel": "Maelezo Mafupi",
+      "shortDescPlaceholder": "mf. Washa Dark Mode kwa kivinjari cha Chrome kwa kubofya mara moja.",
+      "shortDescHelper": "Huonyeshwa chini ya jina la kiendelezi kwenye matokeo ya utafutaji",
+      "storeDescLabel": "Maelezo ya Duka",
+      "storeDescPlaceholder": "Maelezo kamili ya kiendelezi chako kama yanavyoonyeshwa kwenye ukurasa wa orodha wa Chrome Web Store...",
+      "storeDescHelper": "Maelezo kamili ya orodha yanayoonekana kwenye ukurasa wa duka wa kiendelezi chako",
+      "estimatingPrice": "Inakadiria bei...",
+      "downloadScriptText": "Pakua hati ya uotomatiki hapa.",
+      "readHowToUsePrefix": "Soma jinsi ya kuitumia",
+      "readHowToUseLinkText": "chini"
+    }
+  },
+  "checkoutSuccess": {
+    "title": "Malipo Yamefanikiwa",
+    "heading": "Malipo Yamefanikiwa!",
+    "description": "Malipo yako yamechakatwa kwa mafanikio. Tunakuelekeza kwenye agizo lako...",
+    "redirectingTo": "Tunakupeleka kwenye ukurasa wa agizo...",
+    "manualRedirect": "Ikiwa huelekezwi kiotomatiki, bofya hapa"
+  },
+  "checkoutCancel": {
+    "title": "Malipo Yameghairiwa",
+    "heading": "Malipo Yameghairiwa",
+    "description": "Malipo yako yameghairiwa. Hakuna malipo yaliyokatwa kwenye akaunti yako.",
+    "returnToCheckout": "Rudi kwenye Malipo",
+    "settingsPreserved": "Faili yako na chaguo za lugha zimehifadhiwa."
+  },
+  "order": {
+    "title": "Hali ya Agizo",
+    "description": "Fuatilia maendeleo ya tafsiri yako na upakue localepack yako",
+    "backToHome": "Rudi nyumbani",
+    "status": {
+      "loading": "Inapakia hali ya agizo...",
+      "inProgress": {
+        "title": "Tafsiri Inaendelea",
+        "subtitle": "Tunatafsiri kiendelezi chako katika lugha nyingi"
+      },
+      "preparingZip": {
+        "title": "Inaandaa ZIP yako...",
+        "subtitle": "Karibu tumefika! Tunapakia tafsiri zako"
+      },
+      "complete": {
+        "title": "Tafsiri Imekamilika!",
+        "subtitle": "localepack yako iko tayari kupakuliwa"
+      },
+      "failed": {
+        "title": "Tafsiri Imeshindikana",
+        "subtitle": "Kuna tatizo limetokea kwenye agizo lako",
+        "message": "Kuna tatizo limetokea kwenye agizo lako la tafsiri. Unaweza kujaribu tena tafsiri hapa chini.",
+        "retry": "Jaribu Tena Tafsiri",
+        "retrying": "Inajaribu tena...",
+        "retryError": "Imeshindikana kujaribu tena. Tafadhali jaribu tena baadaye."
+      },
+      "canceled": {
+        "title": "Agizo Limeghairiwa",
+        "subtitle": "Agizo hili limeghairiwa",
+        "message": "Agizo hili la tafsiri limeghairiwa. Ikiwa unaamini huu ni mkanganyiko, tafadhali wasiliana na usaidizi."
+      }
+    },
+    "progress": {
+      "count": "{completed} kati ya {total} lugha zimekamilika"
+    },
+    "languages": {
+      "title": "Maendeleo ya Lugha"
+    },
+    "download": {
+      "preparing": "Inaandaa ZIP yako...",
+      "button": "Pakua localepack.zip",
+      "downloading": "Inapakua...",
+      "error": "Imeshindikana kupakua. Tafadhali jaribu tena.",
+      "zipContains": {
+        "title": "ZIP yako ina:",
+        "files": "• Faili za lugha {count} katika muundo wa _locales/",
+        "ready": "• Tayari kwa uwasilishaji kwenye Chrome Web Store"
+      }
+    },
+    "info": {
+      "canClose": {
+        "title": "Unaweza kufunga ukurasa huu na kurudi baadaye",
+        "description": "Pia tutakutumia barua pepe tafsiri zako zitakapokuwa tayari."
+      }
+    },
+    "orderUrl": {
+      "label": "URL ya agizo lako:"
+    },
+    "error": {
+      "title": "Hitilafu ya Muunganisho",
+      "retry": "Jaribu tena"
+    }
+  },
+  "nextjs": {
+    "hero": {
+      "badge": "Imeundwa mahsusi kwa Next.js i18n",
+      "title": "Ujanibishaji wa AI kwa",
+      "titleHighlight": "Programu za Next.js",
+      "description": "Pakia faili yako ya tafsiri ya JSON, chagua lugha lengwa, lipa mara moja, na upakue faili za locale zilizo tayari kutumika.",
+      "trustBullets": {
+        "icuSafe": "Salama kwa ICU na vishikizo",
+        "formats": "next-intl / react-i18next",
+        "pricing": "Bei iliyo wazi"
+      },
+      "codePreview": {
+        "source": "Chanzo (Kiingereza)",
+        "output": "Kijerumani (matokeo)"
+      }
+    },
+    "howItWorks": {
+      "title": "Inavyofanya kazi",
+      "description": "Hatua tatu rahisi za kuweka ujanibishaji kwenye programu yako ya Next.js. Tafsiri huanza baada ya malipo—tunaweka kazi kwenye foleni na kutengeneza faili ndani ya dakika chache.",
+      "steps": {
+        "upload": {
+          "title": "Pakia",
+          "description": "Dondosha faili yako ya tafsiri ya JSON (next-intl, react-i18next, au JSON rahisi). Tunatambua muundo kiotomatiki."
+        },
+        "selectLanguages": {
+          "title": "Chagua lugha na uone bei",
+          "description": "Chagua kutoka lugha 52. Ona bei iliyo wazi kulingana na ukubwa na ugumu wa faili yako kabla ya kulipa."
+        },
+        "downloadTranslations": {
+          "title": "Pakua tafsiri",
+          "description": "Lipa mara moja kupitia Stripe. Tunatengeneza faili za lugha tukihifadhi muundo wako wa ndani (nested), ujumbe wa ICU, na vihifadhi nafasi."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Onyesho la bei moja kwa moja",
+      "title": "Kikokotoo cha bei iliyo wazi",
+      "description": "Ona hasa utakacholipa kabla ya kupakia. Nukuu ya mwisho huhesabiwa baada ya kupakia kulingana na ugumu wa faili na lugha ulizochagua.",
+      "uploadStep": {
+        "title": "1. Pakia faili",
+        "dropzone": "Dondosha faili ya JSON hapa",
+        "clickToBrowse": "au bofya ili kuvinjari",
+        "formatNote": "next-intl, react-i18next, au JSON tambarare. Upeo 500KB."
+      },
+      "languageStep": {
+        "title": "2. Chagua lugha",
+        "selectedCount": "{selected} kati ya {total} lugha zimechaguliwa"
+      },
+      "estimateStep": {
+        "title": "3. Makadirio yako",
+        "languagesSelected": "Lugha zilizochaguliwa",
+        "finalPriceNote": "Bei ya mwisho huhesabiwa baada ya kupakia faili kwenye ukurasa wa malipo",
+        "oneTimePayment": "Malipo ya mara moja",
+        "noSubscription": "Hakuna usajili"
+      }
+    },
+    "features": {
+      "title": "Imeundwa kwa ajili ya wasanidi wa Next.js",
+      "description": "Imeundwa mahsusi kwa faili za tafsiri za i18n za Next.js. Si zana ya tafsiri ya jumla.",
+      "items": {
+        "multiFormat": {
+          "title": "Msaada wa miundo mingi",
+          "description": "Inasaidia next-intl, react-i18next, i18next, na JSON tambarare rahisi. Tunatambua muundo wako kiotomatiki unapopakia."
+        },
+        "icuSafety": {
+          "title": "Usalama wa ujumbe wa ICU",
+          "description": "Huhifadhi sintaksia ya wingi/uchaguzi ya ICU kama '{count, plural, one {# item} other {# items}}' katika tafsiri zote."
+        },
+        "nestedJson": {
+          "title": "Inatambua JSON yenye viwango vya ndani",
+          "description": "Hushughulikia miundo ya JSON iliyo na viwango vya ndani kwa kina. Mpangilio wako wa hierarkia ya namespace huhifadhiwa kikamilifu kwenye faili za matokeo."
+        },
+        "readyOutput": {
+          "title": "Matokeo tayari kutumika",
+          "description": "Pakua faili za JSON zilizotafsiriwa kwa kila locale. Ziweke kwenye folda yako ya messages/ au locales/ kisha toa."
+        },
+        "parallel": {
+          "title": "Uchakataji sambamba",
+          "description": "Lugha zote hutafsiriwa kwa wakati mmoja. Kazi nyingi hukamilika ndani ya chini ya dakika 5."
+        },
+        "oneTimePayment": {
+          "title": "Malipo ya mara moja",
+          "description": "Hakuna usajili, hakuna ada za kila mwezi. Lipa mara moja kwa kila kazi, pakua milele."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Jinsi i18n ya Next.js inavyofanya kazi",
+      "description": "Programu za Next.js zinazotumia next-intl au react-i18next huhifadhi tafsiri kwenye faili za JSON kwa kila locale. LocalePack huzalisha zote kutoka kwenye faili yako ya chanzo.",
+      "folderTitle": "Muundo wa folda ya messages/",
+      "usageTitle": "Matumizi ya next-intl",
+      "infoCards": {
+        "runtime": "API ya wakati wa utekelezaji",
+        "config": "Faili ya usanidi",
+        "placeholders": "Viashiria",
+        "plurals": "Wingi"
+      }
+    },
+    "comparison": {
+      "title": "Kwa nini usitumie tu zana za jumla?",
+      "description": "Zana za tafsiri za matumizi ya jumla hazielewi umbizo la i18n la Next.js, ujumbe wa ICU, au miundo ya JSON iliyopachikwa.",
+      "rows": {
+        "setupTime": "Muda wa usanidi",
+        "costTransparency": "Uwazi wa gharama",
+        "nestedJson": "Msaada wa JSON iliyopachikwa",
+        "icuSafety": "Usalama wa ujumbe wa ICU",
+        "speed": "Kasi (lugha 52)",
+        "bestFor": "Inafaa zaidi kwa"
+      },
+      "values": {
+        "twoMinutes": "Dakika 2",
+        "hoursPerLanguage": "Saa kwa kila lugha",
+        "thirtyMinutes": "Dakika 30+",
+        "lessThanFiveMin": "< dakika 5",
+        "weeks": "Wiki",
+        "hours": "Saa",
+        "nextjsApps": "Programu za Next.js",
+        "smallProjects": "Miradi midogo",
+        "enterpriseCms": "CMS ya biashara"
+      }
+    },
+    "testimonials": {
+      "title": "Inaaminiwa na wasanidi wa Next.js",
+      "quotes": {
+        "quote1": {
+          "text": "Ilininiokoa siku kadhaa za kazi. Nilipakia JSON yangu ya next-intl, nikarudishiwa tafsiri zenye muundo sahihi kabisa huku wingi wa ICU ukiwa umehifadhiwa.",
+          "author": "Alex R.",
+          "role": "Msanidi wa full-stack, programu ya SaaS"
+        },
+        "quote2": {
+          "text": "Hatimaye zana inayoelewa JSON iliyopachikwa na isiyoharibu ujumbe wangu wa ICU. Matokeo yanaingia moja kwa moja kwenye folda yangu ya messages/.",
+          "author": "Lisa M.",
+          "role": "Msanidi wa Next.js"
+        },
+        "quote3": {
+          "text": "Bei iliyo wazi ndiyo iliyonishawishi. Nilijua hasa nitakacholipa kabla ya kupakia chochote.",
+          "author": "Dev J.",
+          "role": "Mchangiaji wa chanzo huria"
+        }
+      },
+      "stats": {
+        "localesSupported": "Lugha zinazotumika",
+        "icuSafe": "Matokeo salama kwa ICU",
+        "readyToShip": "Tayari kusafirisha"
+      }
+    },
+    "faq": {
+      "title": "Maswali yanayoulizwa mara kwa mara",
+      "description": "Kila unachohitaji kujua kuhusu LocalePack kwa Next.js.",
+      "browserLinksTitle": "Pia inapatikana kwa viendelezi vya kivinjari:",
+      "items": {
+        "formats": {
+          "question": "Unaunga mkono miundo gani ya i18n?",
+          "answer": "Tunaunga mkono next-intl, react-i18next, i18next, na faili rahisi za JSON bapa za funguo-thamani. Pakia kwa lugha yoyote ya chanzo—AI yetu hutambua fomati na lugha ya chanzo kiotomatiki. Tunathibitisha muundo wa faili wakati wa kupakia na tunakataa faili zisizo sahihi."
+        },
+        "icuPlurals": {
+          "question": "Je, mnashughulikia ujumbe wa ICU wa wingi na select?",
+          "answer": "Ndiyo—tunaunga mkono kikamilifu fomati ya ujumbe ya ICU. Sheria za wingi kama '{count, plural, one {# item} other {# items}}' hutafsiriwa kwa usahihi huku sintaksia ya ICU ikihifadhiwa. Tunathibitisha muundo baada ya tafsiri ili kuhakikisha hakuna kinachoharibika."
+        },
+        "nestedJson": {
+          "question": "Vipi kuhusu miundo ya JSON iliyopachikwa?",
+          "answer": "Tunashughulikia objekti za JSON zilizopachikwa kwa kina chochote. Hierarkia ya namespace yako huhifadhiwa kikamilifu kwenye matokeo. Funguo hazitafsiriwi kamwe—ni thamani za maandishi za mwisho pekee."
+        },
+        "placeholders": {
+          "question": "Je, mnahifadhi vishikilia nafasi kama '{name}' na '{{variable}}'?",
+          "answer": "Bila shaka. Tunatambua sintaksia ya vishikilia nafasi ya fomati yako''s ('{name}' kwa next-intl, '{{name}}' kwa react-i18next) na tunavihifadhi kikamilifu kama vilivyo katika tafsiri zote."
+        },
+        "pricing": {
+          "question": "Bei huhesabiwaje?",
+          "answer": "Bei inategemea ada ya chini ya $9.99 pamoja na gharama ya kila lugha inayoongezeka kulingana na idadi ya tokeni za faili yako. Faili kubwa au tata zaidi (ujumbe wa ICU, upachikaji wa kina) zinaweza kugharimu kidogo zaidi. Unaona bei kamili baada ya kupakia faili yako."
+        },
+        "translationTime": {
+          "question": "Tafsiri huchukua muda gani?",
+          "answer": "Kazi nyingi hukamilika ndani ya chini ya dakika 5. Tunachakata lugha zote kwa wakati mmoja kwa kutumia GPT-5. Kazi za kipaumbele huchakatwa mbele ya foleni na kwa kawaida hukamilika ndani ya dakika 1-2."
+        },
+        "outputFormat": {
+          "question": "Muundo wa matokeo ni upi?",
+          "answer": "Unapata faili moja ya JSON kwa kila locale (mf., de.json, fr.json, ja.json) yenye muundo uleule wa upachikaji kama faili yako ya chanzo. Ziweke kwenye folda yako ya messages/ au locales/ na zitakuwa tayari kutumika."
+        },
+        "browserExtensions": {
+          "question": "Je, mnaunga mkono pia viendelezi vya kivinjari?",
+          "answer": "Ndiyo! LocalePack pia inaunga mkono muundo wa messages.json wa viendelezi vya Chrome, Firefox, Edge, Opera, na Safari, ikiwa na ulinzi kamili wa placeholder na matokeo ya ZIP ya _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Uko tayari kusambaza app yako ya Next.js kimataifa?",
+      "description": "Lipa mara moja • Pakua faili za locale • Sambaza kimataifa"
+    },
+    "exampleModal": {
+      "title": "Matokeo ya mfano",
+      "description": "Ona jinsi LocalePack inavyobadilisha JSON yako ya i18n ya Next.js kuwa faili za locale zilizo tayari kutumika.",
+      "inputLabel": "Ingizo",
+      "outputLabel": "Tokeo",
+      "inputFile": "messages/en.json",
+      "outputFile": "messages/de.json",
+      "outputStructure": "Muundo wa faili ya matokeo",
+      "outputNote": "Weka faili za JSON kwenye folda yako ya messages/. Kila faili huhifadhi muundo wako halisi wa upachikaji."
+    }
+  },
+  "i18next": {
+    "hero": {
+      "badge": "Imeundwa mahsusi kwa i18next",
+      "title": "Ujanibishaji wa AI kwa",
+      "titleHighlight": "app za i18next",
+      "description": "Pakia faili zako za JSON za namespace, chagua lugha lengwa, lipa mara moja, kisha pakua ZIP ya locales iliyo tayari kutumika.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & salama kwa wingi",
+        "formats": "Namespace nyingi",
+        "pricing": "Bei iliyo wazi"
+      },
+      "codePreview": {
+        "source": "Chanzo (Kiingereza)",
+        "output": "Kijerumani (matokeo)"
+      }
+    },
+    "howItWorks": {
+      "title": "Inavyofanya kazi",
+      "description": "Hatua tatu rahisi za kuweka ujanibishaji kwenye mradi wako wa i18next. Tafsiri huanza baada ya malipo—tunaweka kazi kwenye foleni na tunazalisha faili za namespace ndani ya dakika chache.",
+      "steps": {
+        "upload": {
+          "title": "Pakia faili za namespace",
+          "description": "Weka namespaces zako za JSON (mf. locales/en/common.json). Tunatambua muundo wa i18next na funguo za wingi kiotomatiki."
+        },
+        "selectLanguages": {
+          "title": "Chagua lugha",
+          "description": "Chagua kutoka lugha 52. Ona bei iliyo wazi kulingana na ukubwa na ugumu wa faili yako kabla ya kulipa."
+        },
+        "downloadTranslations": {
+          "title": "Pakua",
+          "description": "Lipa mara moja kupitia Stripe. Tunarejesha ZIP inayoakisi locales/'{lang}'/ huku viashiria vya mabano-mbili na funguo za _one/_other vikihifadhiwa."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Onyesho la bei moja kwa moja",
+      "title": "Kikokotoo cha bei iliyo wazi",
+      "description": "Ona hasa utakacholipa kabla ya kupakia. Nukuu ya mwisho huhesabiwa baada ya kupakia kulingana na ugumu wa faili na lugha ulizochagua.",
+      "uploadStep": {
+        "title": "1. Pakia faili",
+        "dropzone": "Dondosha faili ya JSON hapa",
+        "clickToBrowse": "au bofya ili kuvinjari",
+        "formatNote": "JSON ya namespace ya i18next (locales/**). Upeo 500KB."
+      },
+      "languageStep": {
+        "title": "2. Chagua lugha",
+        "selectedCount": "{selected} kati ya {total} lugha zimechaguliwa"
+      },
+      "estimateStep": {
+        "title": "3. Makadirio yako",
+        "languagesSelected": "Lugha zilizochaguliwa",
+        "finalPriceNote": "Bei ya mwisho huhesabiwa baada ya kupakia faili kwenye ukurasa wa malipo",
+        "oneTimePayment": "Malipo ya mara moja",
+        "noSubscription": "Hakuna usajili"
+      }
+    },
+    "features": {
+      "title": "Imejengwa kwa watengenezaji wa i18next",
+      "description": "Imeundwa mahsusi kwa namespace za JSON za i18next, viashiria vya mabano-mbili, na funguo za wingi—si zana ya jumla ya kutafsiri.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Msaada wa namespace",
+          "description": "Huweka common.json, auth.json, na namespace zilizopachikwa zikiwa zimepangiliwa sawasawa katika kila locale lengwa ndani ya ZIP yako."
+        },
+        "placeholderSafety": {
+          "title": "Usalama wa '{{placeholder}}'",
+          "description": "Huhifadhi tokeni za uingizaji za i18next kama '{{name}}' na '{{count}}' kama zilivyo—hakuna tungo zinazoharibika baada ya kutafsiri."
+        },
+        "pluralKeys": {
+          "title": "Ushughulikiaji wa funguo za wingi (_one/_other)",
+          "description": "Hushughulikia mgawanyiko wa wingi wa mtindo wa i18next kama key_one na key_other ili sarufi ibaki sahihi kwa kila lugha."
+        },
+        "readyOutput": {
+          "title": "Matokeo tayari (namespace ZIP)",
+          "description": "Pakua mti wa locales/ ulio tayari kwa i18next.init() au react-i18next—njia zilezile, thamani zilizotafsiriwa."
+        },
+        "parallel": {
+          "title": "Tafsiri sambamba",
+          "description": "Lugha zote hutafsiriwa kwa wakati mmoja. Kazi nyingi hukamilika ndani ya chini ya dakika 5."
+        },
+        "oneTimePayment": {
+          "title": "Malipo ya mara moja",
+          "description": "Hakuna usajili, hakuna ada za kila mwezi. Lipa mara moja kwa kila kazi, pakua milele."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Jinsi JSON ya i18next inavyoungana",
+      "description": "Miradi ya i18next mara nyingi hugawanya tungo kwa namespace chini ya locales/'{lang}'/. LocalePack hutengeneza muundo huohuo kwa kila lugha unayochagua.",
+      "folderTitle": "Muundo wa folda ya locales/",
+      "usageTitle": "Matumizi ya i18next.t()",
+      "infoCards": {
+        "runtime": "API ya wakati wa utekelezaji",
+        "config": "Faili ya usanidi",
+        "placeholders": "Viashiria",
+        "plurals": "Wingi"
+      }
+    },
+    "comparison": {
+      "title": "Kwa nini usitumie tu zana za jumla?",
+      "description": "Zana za jumla za kutafsiri mara nyingi huharibu namespace za i18next, viashiria vya mabano-mbili, na kanuni za wingi za _one/_other.",
+      "rows": {
+        "setupTime": "Muda wa usanidi",
+        "costTransparency": "Uwazi wa gharama",
+        "nestedJson": "Msaada wa JSON ya namespace",
+        "icuSafety": "Usalama wa '{{placeholder}}' na wingi",
+        "speed": "Kasi (lugha 52)",
+        "bestFor": "Inafaa zaidi kwa"
+      },
+      "values": {
+        "twoMinutes": "Dakika 2",
+        "hoursPerLanguage": "Saa kwa kila lugha",
+        "thirtyMinutes": "Dakika 30+",
+        "lessThanFiveMin": "< dakika 5",
+        "weeks": "Wiki",
+        "hours": "Saa",
+        "i18nextApps": "i18next & programu za React",
+        "smallProjects": "Miradi midogo",
+        "enterpriseCms": "CMS ya biashara"
+      }
+    },
+    "testimonials": {
+      "title": "Inaaminiwa na watengenezaji wa i18next",
+      "quotes": {
+        "quote1": {
+          "text": "Folda yetu ya locales/en ilipanuka hadi lugha 12 kwa alasiri moja. '{{variables}}' na funguo za wingi zilirudi zikiwa salama.",
+          "author": "Alex R.",
+          "role": "Msanidi wa full-stack, programu ya SaaS"
+        },
+        "quote2": {
+          "text": "Hatimaye bomba la kazi linaloheshimu namespaces. ZIP inaingia moja kwa moja kwenye repo yetu—hakuna kuunganisha kwa mkono.",
+          "author": "Lisa M.",
+          "role": "Mhandisi wa Frontend"
+        },
+        "quote3": {
+          "text": "Bei iliyo wazi ilinifanya niamue. Niliona makadirio kabla ya kupakia common.json hata moja.",
+          "author": "Dev J.",
+          "role": "Mchangiaji wa chanzo huria"
+        }
+      },
+      "stats": {
+        "localesSupported": "Lugha zinazotumika",
+        "placeholderPluralSafe": "Mtindo wa Mustache & salama kwa wingi",
+        "namespaceZip": "ZIP ya namespace"
+      }
+    },
+    "faq": {
+      "title": "Maswali yanayoulizwa mara kwa mara",
+      "description": "Kila kitu unachohitaji kujua kuhusu LocalePack kwa i18next.",
+      "browserLinksTitle": "Pia inapatikana kwa viendelezi vya kivinjari:",
+      "items": {
+        "namespaces": {
+          "question": "Mnawezaje kushughulikia namespaces za i18next?",
+          "answer": "Pakia JSON inayolingana na mpangilio wako wa locales/'{lang}'/—faili moja kwa kila namespace (mf. common.json, auth.json) au eksporti iliyofungashwa. Tunahifadhi majina ya faili na muundo wa folda kwenye ZIP ya matokeo ili i18next iweze kuzipakia kwa njia ile ile kama ilivyo leo."
+        },
+        "plurals": {
+          "question": "Je, mnaunga mkono funguo za wingi za i18next (_one / _other)?",
+          "answer": "Ndiyo. Tunatafsiri key_one, key_other, na viambishi tamati vinavyohusiana kama jozi ili sarufi ibaki sahihi. Sheria changamano za wingi kwa kila lugha hushughulikiwa kwenye hatua ya modeli, na tunathibitisha kuwa seti za viambishi tamati bado zinaendana baada ya tafsiri."
+        },
+        "placeholders": {
+          "question": "Je, vihifadhi nafasi vya mabano mawili vinahifadhiwa?",
+          "answer": "Kabisa. Tokeni za uingizaji kama '{{name}}', '{{count}}', na vifuniko vinavyofanana na HTML unavyoweka ndani ya tungo huhifadhiwa byte-kwa-byte mahali panapopaswa kuonekana kwenye maandishi yaliyotafsiriwa."
+        },
+        "pricing": {
+          "question": "Bei huhesabiwaje?",
+          "answer": "Bei inategemea ada ya chini ya $9.99 pamoja na gharama kwa kila lugha inayoongezeka kulingana na idadi ya tokeni za faili yako. Faili kubwa au changamano zaidi (namespaces nyingi, tungo ndefu) zinaweza kugharimu kidogo zaidi. Unaona bei kamili baada ya kupakia faili yako."
+        },
+        "translationTime": {
+          "question": "Tafsiri huchukua muda gani?",
+          "answer": "Kazi nyingi hukamilika ndani ya chini ya dakika 5. Tunachakata lugha zote kwa wakati mmoja kwa kutumia GPT-5. Kazi za kipaumbele huchakatwa mbele ya foleni na kwa kawaida hukamilika ndani ya dakika 1-2."
+        },
+        "outputFormat": {
+          "question": "Muundo wa matokeo ni upi?",
+          "answer": "Unapata ZIP yenye locales/'{lang}'/** inayolingana na namespaces zako—kwa mfano locales/de/common.json kando ya locales/en/common.json. Weka folda hiyo kwenye mradi wako au hifadhi ya CI artifacts."
+        },
+        "reactI18next": {
+          "question": "Je, hii inafanya kazi na react-i18next?",
+          "answer": "Ndiyo. react-i18next hutumia rasilimali zilezile za JSON. Mradi tu faili zako za chanzo zifuate namespaces unazopitisha kwa useTranslation('ns'), matokeo yetu yanabaki yanalingana na I18nextProvider na backend plugins."
+        },
+        "browserExtensions": {
+          "question": "Je, mnaunga mkono pia viendelezi vya kivinjari?",
+          "answer": "Ndiyo! LocalePack pia inaunga mkono muundo wa messages.json wa viendelezi vya Chrome, Firefox, Edge, Opera, na Safari, ikiwa na ulinzi kamili wa placeholder na matokeo ya ZIP ya _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Uko tayari kusambaza app yako ya i18next kimataifa?",
+      "description": "Lipa mara moja • Pakua namespace ZIP • Sambaza kimataifa"
+    },
+    "exampleModal": {
+      "title": "Matokeo ya mfano",
+      "description": "Ona jinsi LocalePack inavyobadilisha i18next namespace JSON kuwa faili za locale zilizo tayari kutumika.",
+      "inputLabel": "Ingizo",
+      "outputLabel": "Tokeo",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Muundo wa faili ya matokeo",
+      "outputNote": "Fungua ZIP kwenye mzizi wa mradi wako. Kila njia ya locales/'{lang}'/ inalingana na mpangilio wako wa upakiaji."
+    }
+  },
+  "reactI18next": {
+    "hero": {
+      "badge": "Imeundwa mahsusi kwa react-i18next",
+      "title": "Ujanibishaji wa AI kwa",
+      "titleHighlight": "Programu za react-i18next",
+      "description": "Pakia faili zako za namespace JSON, chagua lugha lengwa, lipa mara moja, kisha pakua faili za locale zilizo tayari kwa useTranslation().",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & salama kwa wingi",
+        "formats": "Inaendana na useTranslation()",
+        "pricing": "Bei iliyo wazi"
+      },
+      "codePreview": {
+        "source": "Chanzo (Kiingereza)",
+        "output": "Kijerumani (matokeo)"
+      }
+    },
+    "howItWorks": {
+      "title": "Inavyofanya kazi",
+      "description": "Hatua tatu rahisi za kuweka mradi wako wa react-i18next katika lugha mbalimbali. Pakia namespace JSON, lipa mara moja, kisha pakua faili zilizo tayari kwa I18nextProvider.",
+      "steps": {
+        "upload": {
+          "title": "Pakia namespace JSON",
+          "description": "Weka faili zako za namespaces za locales/ (mf. locales/en/common.json). Tunatambua '{{placeholders}}' na funguo za wingi za _one/_other kiotomatiki."
+        },
+        "selectLanguages": {
+          "title": "Chagua lugha",
+          "description": "Chagua kutoka lugha 52. Ona bei iliyo wazi kulingana na ukubwa na ugumu wa faili yako kabla ya kulipa."
+        },
+        "downloadTranslations": {
+          "title": "Pakua",
+          "description": "Lipa mara moja kupitia Stripe. Pata ZIP ya locales/ iliyo tayari kupitishwa kwa I18nextProvider—muundo uleule wa namespace, thamani zilizotafsiriwa."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Onyesho la bei moja kwa moja",
+      "title": "Kikokotoo cha bei iliyo wazi",
+      "description": "Ona hasa utakacholipa kabla ya kupakia. Nukuu ya mwisho huhesabiwa baada ya kupakia kulingana na ugumu wa faili na lugha ulizochagua.",
+      "uploadStep": {
+        "title": "1. Pakia faili",
+        "dropzone": "Dondosha faili ya JSON hapa",
+        "clickToBrowse": "au bofya ili kuvinjari",
+        "formatNote": "JSON ya namespace ya react-i18next (locales/**). Upeo wa 500KB."
+      },
+      "languageStep": {
+        "title": "2. Chagua lugha",
+        "selectedCount": "{selected} kati ya {total} lugha zimechaguliwa"
+      },
+      "estimateStep": {
+        "title": "3. Makadirio yako",
+        "languagesSelected": "Lugha zilizochaguliwa",
+        "finalPriceNote": "Bei ya mwisho huhesabiwa baada ya kupakia faili kwenye ukurasa wa malipo",
+        "oneTimePayment": "Malipo ya mara moja",
+        "noSubscription": "Hakuna usajili"
+      }
+    },
+    "features": {
+      "title": "Imeundwa kwa ajili ya watengenezaji wa react-i18next",
+      "description": "Imeundwa mahsusi kwa useTranslation(), I18nextProvider, na JSON ya namespace—si zana ya tafsiri ya jumla.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Msaada wa namespace wa useTranslation()",
+          "description": "Huweka common.json, auth.json, na namespace zote zikiwa zimepangiliwa katika kila locale ili useTranslation('ns') ifanye kazi bila mabadiliko."
+        },
+        "placeholderSafety": {
+          "title": "Usalama wa '{{placeholder}}'",
+          "description": "Huhifadhi tokeni za interpolation kama '{{name}}' na '{{count}}' byte-kwa-byte—hakuna stringi zilizovunjika kwenye komponenti zako za React."
+        },
+        "pluralKeys": {
+          "title": "Ushughulikiaji wa funguo za wingi (_one/_other)",
+          "description": "Hushughulikia mgawanyo wa wingi wa react-i18next kama key_one na key_other ili sarufi ibaki sahihi katika lugha zote lengwa."
+        },
+        "readyOutput": {
+          "title": "Tayari kwa I18nextProvider",
+          "description": "Pakua ZIP ya locales/ yenye muundo wa folda uleule—iweke kwenye repo yako na uipitishie moja kwa moja kwa I18nextProvider."
+        },
+        "parallel": {
+          "title": "Tafsiri sambamba",
+          "description": "Lugha zote hutafsiriwa kwa wakati mmoja. Kazi nyingi hukamilika ndani ya chini ya dakika 5."
+        },
+        "oneTimePayment": {
+          "title": "Malipo ya mara moja",
+          "description": "Hakuna usajili, hakuna ada za kila mwezi. Lipa mara moja kwa kila kazi, pakua milele."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Jinsi JSON ya react-i18next inavyoungana",
+      "description": "react-i18next hupakia faili za locale kupitia I18nextProvider. LocalePack hutengeneza faili zote za namespace katika muundo uleule ambao app yako tayari inatarajia.",
+      "folderTitle": "Muundo wa folda ya locales/",
+      "usageTitle": "Matumizi ya hook ya useTranslation()",
+      "infoCards": {
+        "runtime": "API ya Hook",
+        "config": "I18nextProvider",
+        "placeholders": "Viashiria",
+        "plurals": "Wingi"
+      }
+    },
+    "comparison": {
+      "title": "Kwa nini usitumie tu zana za jumla?",
+      "description": "Zana za tafsiri za jumla huvunja JSON ya namespace ya useTranslation(), placeholders za mabano-mbili, na kanuni za wingi za _one/_other.",
+      "rows": {
+        "setupTime": "Muda wa usanidi",
+        "costTransparency": "Uwazi wa gharama",
+        "nestedJson": "Msaada wa JSON ya namespace",
+        "icuSafety": "Usalama wa '{{placeholder}}' na wingi",
+        "speed": "Kasi (lugha 52)",
+        "bestFor": "Inafaa zaidi kwa"
+      },
+      "values": {
+        "twoMinutes": "Dakika 2",
+        "hoursPerLanguage": "Saa kwa kila lugha",
+        "thirtyMinutes": "Dakika 30+",
+        "lessThanFiveMin": "< dakika 5",
+        "weeks": "Wiki",
+        "hours": "Saa",
+        "i18nextApps": "Programu za react-i18next",
+        "smallProjects": "Miradi midogo",
+        "enterpriseCms": "CMS ya biashara"
+      }
+    },
+    "testimonials": {
+      "title": "Inaaminiwa na watengenezaji wa react-i18next",
+      "quotes": {
+        "quote1": {
+          "text": "Programu yetu ya React ilitoka kuwa ya Kiingereza pekee hadi lugha 12 kwa alasiri moja. Namespaces za useTranslation() zilibaki salama kama zilivyokuwa.",
+          "author": "Sam K.",
+          "role": "Msanidi wa React, startup ya SaaS"
+        },
+        "quote2": {
+          "text": "I18nextProvider ilifanya kazi moja kwa moja baada ya kuweka ZIP. Hakukuwa na kuunganisha kwa mkono, wala '{{variables}}' zilizovunjika.",
+          "author": "Priya M.",
+          "role": "Mhandisi wa Frontend"
+        },
+        "quote3": {
+          "text": "Niliona makadirio ya bei kabla sijapakia hata faili moja. Ndicho hasa nilichohitaji kwa kazi ya ujanibishaji ya mara moja.",
+          "author": "Chris D.",
+          "role": "Msanidi huru wa React"
+        }
+      },
+      "stats": {
+        "localesSupported": "Lugha zinazotumika",
+        "placeholderPluralSafe": "'{{placeholder}}' & salama kwa wingi",
+        "namespaceZip": "ZIP ya namespace"
+      }
+    },
+    "faq": {
+      "title": "Maswali yanayoulizwa mara kwa mara",
+      "description": "Kila kitu unachohitaji kujua kuhusu LocalePack kwa react-i18next.",
+      "browserLinksTitle": "Pia inapatikana kwa viendelezi vya kivinjari:",
+      "items": {
+        "namespaces": {
+          "question": "Mnashughulikiaje namespaces za react-i18next?",
+          "answer": "Pakia JSON inayolingana na mpangilio wako wa locales/'{lang}'/—faili moja kwa kila namespace (mf. common.json, auth.json). Tunahifadhi majina ya faili na muundo wa folda kwenye ZIP ya matokeo ili useTranslation('common') na useTranslation('auth') zifanye kazi bila mabadiliko yoyote."
+        },
+        "plurals": {
+          "question": "Je, mnaunga mkono funguo za wingi za react-i18next (_one / _other)?",
+          "answer": "Ndiyo. Tunatafsiri key_one, key_other, na viambishi vinavyohusiana kama jozi ili sarufi ibaki sahihi kwa kila lugha. Seti za viambishi hukaguliwa baada ya tafsiri."
+        },
+        "placeholders": {
+          "question": "Je, '{{placeholders}}' za mabano mawili zinahifadhiwa?",
+          "answer": "Kabisa. Tokeni za interpolation kama '{{name}}', '{{count}}', na vifuniko vyovyote unavyoweka huachwa byte-kwa-byte kwenye matokeo yaliyotafsiriwa—hakuna JSX inayovunjika baada ya tafsiri."
+        },
+        "pricing": {
+          "question": "Bei huhesabiwaje?",
+          "answer": "Bei inategemea ada ya chini ya $9.99 pamoja na gharama ya kila lugha inayoongezeka kulingana na idadi ya tokeni za faili yako. Unaona bei kamili baada ya kupakia faili yako."
+        },
+        "translationTime": {
+          "question": "Tafsiri huchukua muda gani?",
+          "answer": "Kazi nyingi hukamilika ndani ya chini ya dakika 5. Tunachakata lugha zote kwa sambamba kwa kutumia GPT-5. Kazi za kipaumbele kwa kawaida hukamilika ndani ya dakika 1-2."
+        },
+        "outputFormat": {
+          "question": "Muundo wa matokeo ni upi?",
+          "answer": "Unapata ZIP yenye locales/'{lang}'/** inayoakisi namespaces zako—kwa mfano locales/de/common.json kando ya locales/en/common.json. Iweke kwenye mzizi wa mradi wako na uipitishe kwa I18nextProvider."
+        },
+        "reactI18next": {
+          "question": "Je, hii inafanya kazi na hook ya useTranslation?",
+          "answer": "Ndiyo. ZIP ya matokeo huhifadhi muundo halisi wa namespace ambao miito yako ya useTranslation() inatarajia. Sasisha tu usanidi wa rasilimali za i18next ili ujumuisha folda mpya za locale."
+        },
+        "browserExtensions": {
+          "question": "Je, mnaunga mkono pia viendelezi vya kivinjari?",
+          "answer": "Ndiyo! LocalePack pia inaunga mkono muundo wa messages.json wa viendelezi vya Chrome, Firefox, Edge, Opera, na Safari, ikiwa na ulinzi kamili wa placeholder na matokeo ya ZIP ya _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Uko tayari kusafirisha programu yako ya react-i18next kimataifa?",
+      "description": "Lipa mara moja • Pakua namespace ZIP • Sambaza kimataifa"
+    },
+    "exampleModal": {
+      "title": "Matokeo ya mfano",
+      "description": "Ona jinsi LocalePack inavyobadilisha JSON ya namespace ya react-i18next kuwa faili za lugha zilizo tayari kutumika.",
+      "inputLabel": "Ingizo",
+      "outputLabel": "Tokeo",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Muundo wa faili ya matokeo",
+      "outputNote": "Fungua ZIP kwenye mzizi wa mradi wako. Kila njia ya locales/'{lang}'/ inalingana na mpangilio wa upakiaji wako—iko tayari kwa I18nextProvider."
+    }
+  },
+  "reactNative": {
+    "hero": {
+      "badge": "Imeundwa mahsusi kwa React Native i18next",
+      "title": "Ujanibishaji wa AI kwa",
+      "titleHighlight": "Programu za React Native",
+      "description": "Pakia faili zako za i18next locale JSON, chagua lugha lengwa, lipa mara moja, na pakua tafsiri zilizo tayari kwa simu kwa programu yako ya React Native.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & salama kwa wingi",
+        "formats": "Kifurushi cha lugha kilicho tayari kwa simu",
+        "pricing": "Bei iliyo wazi"
+      },
+      "codePreview": {
+        "source": "Chanzo (Kiingereza)",
+        "output": "Kihispania (matokeo)"
+      }
+    },
+    "howItWorks": {
+      "title": "Inavyofanya kazi",
+      "description": "Hatua tatu rahisi za kuweka programu yako ya React Native katika lugha nyingi. Pakia i18next locale JSON, lipa mara moja, na pakua tafsiri zilizo tayari kwa react-native-localize.",
+      "steps": {
+        "upload": {
+          "title": "Pakia locale JSON",
+          "description": "Dondosha faili zako za i18next locale (mf. locales/en.json au locales/en/translation.json). Tunatambua '{{placeholders}}' na funguo za wingi kiotomatiki."
+        },
+        "selectLanguages": {
+          "title": "Chagua lugha",
+          "description": "Chagua kutoka lugha 52. Ona bei iliyo wazi kulingana na ukubwa na ugumu wa faili yako kabla ya kulipa."
+        },
+        "downloadTranslations": {
+          "title": "Pakua",
+          "description": "Lipa mara moja kupitia Stripe. Pata ZIP ya locale iliyo tayari kwa react-native-localize au expo-localization—muundo uleule, thamani zilizotafsiriwa."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Onyesho la bei moja kwa moja",
+      "title": "Kikokotoo cha bei iliyo wazi",
+      "description": "Ona hasa utakacholipa kabla ya kupakia. Nukuu ya mwisho huhesabiwa baada ya kupakia kulingana na ugumu wa faili na lugha ulizochagua.",
+      "uploadStep": {
+        "title": "1. Pakia faili",
+        "dropzone": "Dondosha faili ya JSON hapa",
+        "clickToBrowse": "au bofya ili kuvinjari",
+        "formatNote": "i18next locale JSON kwa React Native. Upeo 500KB."
+      },
+      "languageStep": {
+        "title": "2. Chagua lugha",
+        "selectedCount": "{selected} kati ya {total} lugha zimechaguliwa"
+      },
+      "estimateStep": {
+        "title": "3. Makadirio yako",
+        "languagesSelected": "Lugha zilizochaguliwa",
+        "finalPriceNote": "Bei ya mwisho huhesabiwa baada ya kupakia faili kwenye ukurasa wa malipo",
+        "oneTimePayment": "Malipo ya mara moja",
+        "noSubscription": "Hakuna usajili"
+      }
+    },
+    "features": {
+      "title": "Imeundwa kwa ajili ya wasanidi wa React Native",
+      "description": "Imeundwa mahsusi kwa JSON ya lugha ya i18next kwenye simu—inashughulikia '{{placeholders}}', funguo za wingi, na kutoa faili zilizo tayari kwa react-native-localize na Expo.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Msaada wa namespace na faili moja",
+          "description": "Inafanya kazi na mipangilio ya namespace-kwa-kila-faili na vifurushi vya translation.json vya faili moja. Matokeo yanaakisi kikamilifu kile ambacho programu yako hupakia wakati wa utekelezaji."
+        },
+        "placeholderSafety": {
+          "title": "Usalama wa '{{placeholder}}'",
+          "description": "Huhifadhi tokeni za uingizaji kama '{{name}}' na '{{count}}' byte-kwa-byte—hakuna tungo zilizovunjika kwenye vipengele vyako vya React Native."
+        },
+        "pluralKeys": {
+          "title": "Ushughulikiaji wa funguo za wingi (_one/_other)",
+          "description": "Hushughulikia mgawanyo wa wingi wa mtindo wa i18next ili sarufi ibaki sahihi katika lugha zote lengwa kwenye programu yako ya simu."
+        },
+        "readyOutput": {
+          "title": "Tayari kwa react-native-localize",
+          "description": "Pakua ZIP ya lugha inayooana na react-native-localize, expo-localization, na i18next—muundo wa faili uleule, thamani zilizotafsiriwa."
+        },
+        "parallel": {
+          "title": "Tafsiri sambamba",
+          "description": "Lugha zote hutafsiriwa kwa wakati mmoja. Kazi nyingi hukamilika chini ya dakika 5—toa toleo lako la simu kwa ratiba."
+        },
+        "oneTimePayment": {
+          "title": "Malipo ya mara moja",
+          "description": "Hakuna usajili, hakuna ada za kila mwezi. Lipa mara moja kwa kila kazi, pakua milele."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Jinsi React Native i18next inavyoungana",
+      "description": "Miradi ya React Native i18next hupakia JSON ya lugha wakati wa kuanza kupitia i18next.init(). LocalePack huzalisha faili zote za lugha kwa muundo uleule ambao programu yako tayari inatarajia.",
+      "folderTitle": "Muundo wa folda ya locales/",
+      "usageTitle": "i18next.t() kwenye React Native",
+      "infoCards": {
+        "runtime": "API ya Hook",
+        "config": "i18next.init()",
+        "placeholders": "Viashiria",
+        "plurals": "Wingi"
+      }
+    },
+    "comparison": {
+      "title": "Kwa nini usitumie tu zana za jumla?",
+      "description": "Zana za tafsiri za jumla huharibu JSON ya namespace ya i18next, vihifadhi nafasi vya mabano-mbili, na kanuni za wingi za _one/_other zinazotarajiwa na programu za React Native.",
+      "rows": {
+        "setupTime": "Muda wa usanidi",
+        "costTransparency": "Uwazi wa gharama",
+        "nestedJson": "Msaada wa JSON ya namespace",
+        "icuSafety": "Usalama wa '{{placeholder}}' na wingi",
+        "speed": "Kasi (lugha 52)",
+        "bestFor": "Inafaa zaidi kwa"
+      },
+      "values": {
+        "twoMinutes": "Dakika 2",
+        "hoursPerLanguage": "Saa kwa kila lugha",
+        "thirtyMinutes": "Dakika 30+",
+        "lessThanFiveMin": "< dakika 5",
+        "weeks": "Wiki",
+        "hours": "Saa",
+        "i18nextApps": "Programu za React Native",
+        "smallProjects": "Miradi midogo",
+        "enterpriseCms": "CMS ya biashara"
+      }
+    },
+    "testimonials": {
+      "title": "Inaaminiwa na wasanidi wa React Native",
+      "quotes": {
+        "quote1": {
+          "text": "Programu yetu ya React Native ilitolewa katika lugha 10 kwa alasiri moja. ZIP ya locale iliwekwa moja kwa moja kwenye mradi wetu wa Expo.",
+          "author": "Jordan T.",
+          "role": "Msanidi wa React Native"
+        },
+        "quote2": {
+          "text": "react-native-localize ilichukua faili zilizotafsiriwa bila mabadiliko yoyote ya usanidi. '{{variables}}' na funguo za wingi zilirejea zikiwa salama.",
+          "author": "Mei L.",
+          "role": "Mhandisi wa simu"
+        },
+        "quote3": {
+          "text": "Bei ya kulipa mara moja ni bora kwa utoaji wa programu za indie. Hakuna usajili wa TMS unaohitajika kwa kazi ya ujanibishaji ya mara moja.",
+          "author": "Alex R.",
+          "role": "Msanidi wa programu za simu wa indie"
+        }
+      },
+      "stats": {
+        "localesSupported": "Lugha zinazotumika",
+        "placeholderPluralSafe": "'{{placeholder}}' & salama kwa wingi",
+        "namespaceZip": "ZIP iliyo tayari kwa simu"
+      }
+    },
+    "faq": {
+      "title": "Maswali yanayoulizwa mara kwa mara",
+      "description": "Kila unachohitaji kujua kuhusu LocalePack kwa React Native i18next.",
+      "browserLinksTitle": "Pia inapatikana kwa viendelezi vya kivinjari:",
+      "items": {
+        "namespaces": {
+          "question": "Ni miundo gani ya faili za React Native i18next mnayounga mkono?",
+          "answer": "Tunaunga mkono miundo ya faili moja (locales/en.json) na pia muundo wa namespace-kwa-faili (locales/en/translation.json, locales/en/common.json). Matokeo yanaakisi muundo wa chanzo chako kikamilifu."
+        },
+        "plurals": {
+          "question": "Je, mnaunga mkono funguo za wingi za i18next (_one / _other) kwa simu?",
+          "answer": "Ndiyo. Tunatafsiri key_one, key_other, na viambishi vinavyohusiana kama jozi ili sarufi ibaki sahihi kwa kila lugha lengwa ambayo programu yako inatolewa nayo."
+        },
+        "placeholders": {
+          "question": "Je, '{{placeholders}}' zinahifadhiwa kwenye tungo za React Native?",
+          "answer": "Bila shaka. Tokeni za uingizaji kama '{{name}}', '{{count}}', na tokeni zozote maalum zinahifadhiwa byte-kwa-byte katika faili zote zilizotafsiriwa—hakuna tungo za runtime zinazovunjika."
+        },
+        "pricing": {
+          "question": "Bei huhesabiwaje?",
+          "answer": "Bei inategemea ada ya chini ya $9.99 pamoja na gharama ya kila lugha inayoongezeka kulingana na idadi ya tokeni za faili yako. Unaona bei kamili baada ya kupakia faili yako."
+        },
+        "translationTime": {
+          "question": "Tafsiri huchukua muda gani?",
+          "answer": "Kazi nyingi hukamilika ndani ya chini ya dakika 5. Tunachakata lugha zote kwa wakati mmoja kwa kutumia GPT-5—haraka vya kutosha kuingia kwenye mchakato wako wa utoaji."
+        },
+        "outputFormat": {
+          "question": "Muundo wa matokeo ni upi?",
+          "answer": "Unapata ZIP yenye faili za locale katika muundo uleule kama chanzo chako. Iweke kwenye mradi wako na uipakie kupitia i18next.init() ukitumia react-native-localize au expo-localization."
+        },
+        "reactI18next": {
+          "question": "Je, hii inafanya kazi na Expo?",
+          "answer": "Ndiyo. Faili za locale zinazotolewa ni JSON ya kawaida inayooana na expo-localization na i18next. Hakuna moduli za native zinazohitajika—inafanya kazi na Expo Go na pia bare workflow."
+        },
+        "browserExtensions": {
+          "question": "Je, mnaunga mkono pia viendelezi vya kivinjari?",
+          "answer": "Ndiyo! LocalePack pia inaunga mkono muundo wa messages.json wa viendelezi vya Chrome, Firefox, Edge, Opera, na Safari, ikiwa na ulinzi kamili wa placeholder na matokeo ya ZIP ya _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Uko tayari kutoa programu yako ya React Native kimataifa?",
+      "description": "Lipa mara moja • Pakua ZIP ya locale • Toa kwenye iOS & Android"
+    },
+    "exampleModal": {
+      "title": "Matokeo ya mfano",
+      "description": "Ona jinsi LocalePack inavyobadilisha locale JSON ya React Native i18next kuwa faili za tafsiri zilizo tayari kutumika.",
+      "inputLabel": "Ingizo",
+      "outputLabel": "Tokeo",
+      "inputFile": "locales/en/translation.json",
+      "outputFile": "locales/es/translation.json",
+      "outputStructure": "Muundo wa faili ya matokeo",
+      "outputNote": "Fungua zipu kwenye mzizi wa mradi wako. Kila njia ya locales/'{lang}'/ iko tayari kwa i18next.init() pamoja na react-native-localize."
+    }
+  },
+  "vue": {
+    "hero": {
+      "badge": "Imeundwa mahsusi kwa vue-i18n",
+      "title": "Ujanibishaji wa AI kwa",
+      "titleHighlight": "Programu za Vue.js",
+      "description": "Pakia JSON au YAML yako ya vue-i18n, chagua lugha lengwa, lipa mara moja, kisha pakua faili za locale zilizo tayari kutumika.",
+      "trustBullets": {
+        "icuSafe": "Plurali za pipe na vishikizi '{name}'",
+        "formats": "JSON na YAML za vue-i18n",
+        "pricing": "Bei iliyo wazi"
+      },
+      "codePreview": {
+        "source": "Chanzo (Kiingereza)",
+        "output": "Kijerumani (matokeo)"
+      }
+    },
+    "howItWorks": {
+      "title": "Inavyofanya kazi",
+      "description": "Hatua tatu rahisi za kuweka mradi wako wa Vue.js katika lugha mbalimbali. Tafsiri huendeshwa baada ya malipo—tunaweka kazi kwenye foleni na kutengeneza faili za locale ndani ya dakika chache.",
+      "steps": {
+        "upload": {
+          "title": "Pakia faili ya locale",
+          "description": "Dondosha faili yako ya JSON au YAML ya vue-i18n (mf. locales/en.json). Tunatambua plurali za pipe na tokeni za '{placeholder}' kiotomatiki."
+        },
+        "selectLanguages": {
+          "title": "Chagua lugha",
+          "description": "Chagua kutoka lugha 52. Ona bei iliyo wazi kulingana na ukubwa na ugumu wa faili yako kabla ya kulipa."
+        },
+        "downloadTranslations": {
+          "title": "Pakua",
+          "description": "Lipa mara moja kupitia Stripe. Tunarejesha faili za locale zenye plurali zilizotenganishwa kwa pipe na vishikizi '{variable}' vilivyohifadhiwa."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Onyesho la bei moja kwa moja",
+      "title": "Kikokotoo cha bei iliyo wazi",
+      "description": "Ona hasa utakacholipa kabla ya kupakia. Nukuu ya mwisho huhesabiwa baada ya kupakia kulingana na ugumu wa faili na lugha ulizochagua.",
+      "uploadStep": {
+        "title": "1. Pakia faili",
+        "dropzone": "Dondosha JSON au YAML hapa",
+        "clickToBrowse": "au bofya ili kuvinjari",
+        "formatNote": "Faili za locale za vue-i18n (JSON au YAML). Kiwango cha juu 500KB."
+      },
+      "languageStep": {
+        "title": "2. Chagua lugha",
+        "selectedCount": "{selected} kati ya {total} lugha zimechaguliwa"
+      },
+      "estimateStep": {
+        "title": "3. Makadirio yako",
+        "languagesSelected": "Lugha zilizochaguliwa",
+        "finalPriceNote": "Bei ya mwisho huhesabiwa baada ya kupakia faili kwenye ukurasa wa malipo",
+        "oneTimePayment": "Malipo ya mara moja",
+        "noSubscription": "Hakuna usajili"
+      }
+    },
+    "features": {
+      "title": "Imejengwa kwa ajili ya wasanidi wa vue-i18n",
+      "description": "Imeundwa mahsusi kwa plurali za pipe za vue-i18n, tokeni za '{placeholder}', na vitu vya ujumbe vilivyopachikwa—si zana ya tafsiri ya jumla.",
+      "items": {
+        "pluralPipes": {
+          "title": "Ushughulikiaji wa plurali za pipe",
+          "description": "Hushughulikia plurali zilizotenganishwa kwa pipe za vue-i18n kama \"car | cars\" na \"no items | one item | '{n}' items\" kwa usahihi kulingana na kila lugha lengwa."
+        },
+        "placeholderSafety": {
+          "title": "Usalama wa '{placeholder}'",
+          "description": "Huhifadhi tokeni za uingizaji wa vue-i18n kama '{name}', '{count}', na uundaji wenye majina kwa usahihi—hakuna tungo zinazovunjika baada ya tafsiri."
+        },
+        "jsonYaml": {
+          "title": "Msaada wa JSON na YAML",
+          "description": "Pakia faili za locale za JSON au YAML. Tunatambua muundo na kurejesha tafsiri katika muundo uleule uliopakia."
+        },
+        "readyOutput": {
+          "title": "Matokeo yaliyo tayari",
+          "description": "Pakua faili za lugha zilizotayarishwa kwa createI18n() ya vue-i18n—muundo uleule, thamani zilizotafsiriwa, ziweke kwenye mradi wako."
+        },
+        "parallel": {
+          "title": "Tafsiri sambamba",
+          "description": "Lugha zote hutafsiriwa kwa wakati mmoja. Kazi nyingi hukamilika ndani ya chini ya dakika 5."
+        },
+        "oneTimePayment": {
+          "title": "Malipo ya mara moja",
+          "description": "Hakuna usajili, hakuna ada za kila mwezi. Lipa mara moja kwa kila kazi, pakua milele."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Jinsi faili za lugha za vue-i18n zinavyoungana",
+      "description": "Miradi ya vue-i18n huhifadhi ujumbe wa lugha katika faili za JSON au YAML chini ya locales/. LocalePack hutengeneza muundo uleule kwa kila lugha unayochagua.",
+      "folderTitle": "Muundo wa folda ya locales/",
+      "usageTitle": "Matumizi ya $t() kwenye templeti",
+      "infoCards": {
+        "runtime": "API ya templeti",
+        "config": "Mipangilio",
+        "placeholders": "Viashiria",
+        "plurals": "Wingi"
+      }
+    },
+    "comparison": {
+      "title": "Kwa nini usitumie tu zana za jumla?",
+      "description": "Zana za tafsiri za matumizi ya jumla mara nyingi huharibu wingi wa pipe wa vue-i18n, tokeni za '{placeholder}', na miundo ya ujumbe iliyopachikwa.",
+      "rows": {
+        "setupTime": "Muda wa usanidi",
+        "costTransparency": "Uwazi wa gharama",
+        "nestedJson": "Msaada wa JSON/YAML iliyopachikwa",
+        "pluralSafety": "Usalama wa '{placeholder}' na wingi",
+        "speed": "Kasi (lugha 52)",
+        "bestFor": "Inafaa zaidi kwa"
+      },
+      "values": {
+        "twoMinutes": "Dakika 2",
+        "hoursPerLanguage": "Saa kwa kila lugha",
+        "thirtyMinutes": "Dakika 30+",
+        "lessThanFiveMin": "< dakika 5",
+        "weeks": "Wiki",
+        "hours": "Saa",
+        "vueApps": "Programu za Vue.js na Nuxt",
+        "smallProjects": "Miradi midogo",
+        "enterpriseCms": "CMS ya biashara"
+      }
+    },
+    "testimonials": {
+      "title": "Inaaminiwa na watengenezaji wa Vue.js",
+      "quotes": {
+        "quote1": {
+          "text": "Programu yetu ya Vue ilitoka kuwa ya Kiingereza pekee hadi lugha 12 kwa alasiri moja. Wingi wa pipe na vishikilia nafasi vya '{name}' vilirudi vikiwa salama.",
+          "author": "Marco S.",
+          "role": "Msanidi wa full-stack, Vue SPA"
+        },
+        "quote2": {
+          "text": "Hatimaye zana inayoelewa fomati ya vue-i18n. Matokeo yaliwekwa moja kwa moja kwenye folda yetu ya locales/—hakuna kurekebisha kwa mkono.",
+          "author": "Claire D.",
+          "role": "Mhandisi wa frontend, programu ya Nuxt"
+        },
+        "quote3": {
+          "text": "Bei iliyo wazi ilinivutia. Niliona makadirio kabla ya kupakia hata faili moja ya lugha.",
+          "author": "Jin K.",
+          "role": "Mchangiaji wa chanzo huria"
+        }
+      },
+      "stats": {
+        "localesSupported": "Lugha zinazotumika",
+        "placeholderPluralSafe": "Placeholder na salama kwa wingi",
+        "readyOutput": "Matokeo yaliyo tayari"
+      }
+    },
+    "faq": {
+      "title": "Maswali yanayoulizwa mara kwa mara",
+      "description": "Kila kitu unachohitaji kujua kuhusu LocalePack kwa vue-i18n.",
+      "browserLinksTitle": "Pia inapatikana kwa viendelezi vya kivinjari:",
+      "items": {
+        "plurals": {
+          "question": "Mnawezaje kushughulikia wingi wa vue-i18n wa pipe?",
+          "answer": "Tunachanganua na kutafsiri kila umbo la wingi lililotenganishwa kwa pipe (mf. \"car | cars\" au \"no items | one item | '{n}' items\") kama vitengo vilivyooanishwa ili sarufi ibaki sahihi. Sheria changamano za wingi kwa kila lugha hushughulikiwa katika hatua ya modeli."
+        },
+        "placeholders": {
+          "question": "Je, tokeni za '{placeholder}' zinahifadhiwa?",
+          "answer": "Kabisa. Tokeni za uingizaji kama '{name}', '{count}', na ujumbe wa locale uliounganishwa (@:key) huhifadhiwa byte-kwa-byte pale zinapopaswa kuonekana katika maandishi yaliyotafsiriwa."
+        },
+        "yaml": {
+          "question": "Je, mnaunga mkono faili za locale za YAML?",
+          "answer": "Ndiyo. Pakia ama JSON au YAML—tunatambua fomati kiotomatiki. Matokeo hurudishwa katika fomati ileile uliyopakia ili uweze kuyaweka moja kwa moja kwenye mradi wako."
+        },
+        "pricing": {
+          "question": "Bei huhesabiwaje?",
+          "answer": "Bei inategemea ada ya chini ya $9.99 pamoja na gharama kwa kila lugha inayoongezeka kulingana na idadi ya tokeni za faili lako. Faili kubwa au zilizo changamano zaidi zinaweza kugharimu kidogo zaidi. Unaona bei halisi baada ya kupakia faili lako."
+        },
+        "translationTime": {
+          "question": "Tafsiri huchukua muda gani?",
+          "answer": "Kazi nyingi hukamilika ndani ya chini ya dakika 5. Tunachakata lugha zote kwa wakati mmoja kwa kutumia GPT-5. Kazi za kipaumbele huchakatwa mbele ya foleni na kwa kawaida hukamilika ndani ya dakika 1-2."
+        },
+        "outputFormat": {
+          "question": "Muundo wa matokeo ni upi?",
+          "answer": "Unapata faili za locale zinazolingana na fomati uliyopakia (JSON au YAML). Kila faili ni tafsiri kamili iliyo tayari kwa usanidi wa createI18n() wa vue-i18n."
+        },
+        "nuxt": {
+          "question": "Je, hii inafanya kazi na Nuxt i18n?",
+          "answer": "Ndiyo. Nuxt i18n hutumia vue-i18n chini ya kaputi. Mradi tu faili zako chanzo zinafuata fomati ya ujumbe ya vue-i18n, matokeo yetu yanaendana kikamilifu na usanidi wa moduli ya @nuxtjs/i18n."
+        },
+        "browserExtensions": {
+          "question": "Je, mnaunga mkono pia viendelezi vya kivinjari?",
+          "answer": "Ndiyo! LocalePack pia inaunga mkono muundo wa messages.json wa viendelezi vya Chrome, Firefox, Edge, Opera, na Safari, ikiwa na ulinzi kamili wa placeholder na matokeo ya ZIP ya _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Uko tayari kusambaza app yako ya Vue.js kimataifa?",
+      "description": "Lipa mara moja • Pakua faili za locale • Sambaza kimataifa"
+    },
+    "exampleModal": {
+      "title": "Matokeo ya mfano",
+      "description": "Ona jinsi LocalePack inavyobadilisha faili za locale za vue-i18n kuwa tafsiri zilizo tayari kutumika.",
+      "inputLabel": "Ingizo",
+      "outputLabel": "Tokeo",
+      "inputFile": "locales/en.json",
+      "outputFile": "locales/de.json",
+      "outputStructure": "Muundo wa faili ya matokeo",
+      "outputNote": "Weka faili za locale kwenye saraka ya locales/ ya mradi wako. Kila faili inalingana na muundo wa upakiaji wako."
+    }
+  },
+  "browserTech": {
+    "title": "Jinsi i18n ya kiendelezi cha {browserName} inavyofanya kazi",
+    "folderStructureLabel": "Muundo wa folda ya _locales/",
+    "runtimeApiLabel": "API ya wakati wa utekelezaji",
+    "exampleCallLabel": "Mfano wa mwito",
+    "requiredInManifestLabel": "Inahitajika kwenye manifest"
+  },
+  "browserConfig": {
+    "chrome": {
+      "extensionTerm": "Viendelezi vya Chrome",
+      "extensionTermSingular": "Kiendelezi cha Chrome",
+      "storeName": "Duka la Wavuti la Chrome",
+      "badge": "Imeundwa mahsusi kwa viendelezi vya Chrome",
+      "heroHighlight": "Viendelezi vya Chrome",
+      "bestFor": "Viendelezi vya Chrome",
+      "formatNote": "Muundo wa kiendelezi cha Chrome pekee. Upeo 500KB.",
+      "testimonialQuote": "Hatimaye zana inayoelewa muundo wa viendelezi vya Chrome. Hakuna tena kurekebisha vishikizo vilivyovunjika baada ya kutafsiri.",
+      "techSection": {
+        "formatNote": "Viendelezi vya Chrome hutangaza \"default_locale\" kwenye manifest.json ili kuwezesha i18n. Kisha kivinjari husoma tungo za lugha kutoka _locales/{locale}/messages.json wakati wa utekelezaji. Kila ufunguo una uga wa \"message\", \"description\" ya hiari kwa muktadha, na \"placeholders\" za hiari kwa thamani zinazobadilika — yote ambayo LocalePack inaelewa moja kwa moja.",
+        "storeNote": "Duka la Wavuti la Chrome huonyesha kiotomatiki jina na maelezo ya kiendelezi chako katika lugha ya mgeni wakati _locales/ ina folda ya lugha yao.",
+        "blogLink": {
+          "label": "Jifunze muundo wa _locales →"
+        }
+      }
+    },
+    "firefox": {
+      "extensionTerm": "Viongezi vya Firefox",
+      "extensionTermSingular": "Kiongezi cha Firefox",
+      "storeName": "Viongezi vya Firefox (AMO)",
+      "badge": "Imeundwa mahsusi kwa viongezi vya Firefox",
+      "heroHighlight": "Viongezi vya Firefox",
+      "bestFor": "Viongezi vya Firefox",
+      "formatNote": "Muundo wa Firefox WebExtension pekee. Kiwango cha juu 500KB.",
+      "testimonialQuote": "Hatimaye zana inayoelewa muundo wa kiongezi cha Firefox. Hakuna tena kurekebisha vishikilia nafasi vilivyovunjika baada ya tafsiri.",
+      "techSection": {
+        "formatNote": "Firefox WebExtensions hutumia muundo uleule wa messages.json chini ya _locales/. Uga wa \"default_locale\" kwenye manifest.json unahitajika kila wakati saraka ya _locales/ inapokuwepo — kuiacha kunasababisha kiongezi kukataliwa. API ya browser.i18n husoma tungo za lugha wakati wa utekelezaji, ikiwa na usaidizi kamili wa ubadilishaji wa $PLACEHOLDER$.",
+        "storeNote": "AMO (addons.mozilla.org) huonyesha jina na maelezo ya kiongezi chako katika lugha ya mkaguzi wakati _locales/ ipo. Tafsiri thabiti katika lugha zote huboresha viwango vya kuidhinishwa dukani.",
+        "blogLink": {
+          "label": "Uchambuzi wa kina wa i18n ya Firefox →"
+        }
+      }
+    },
+    "edge": {
+      "extensionTerm": "Viendelezi vya Edge",
+      "extensionTermSingular": "Kiendelezi cha Edge",
+      "storeName": "Viongezi vya Microsoft Edge",
+      "badge": "Imeundwa mahsusi kwa viendelezi vya Edge",
+      "heroHighlight": "Viendelezi vya Edge",
+      "bestFor": "Viendelezi vya Edge",
+      "formatNote": "Muundo wa kiendelezi cha Edge pekee. Kiwango cha juu 500KB.",
+      "testimonialQuote": "Hatimaye zana inayoelewa muundo wa kiendelezi cha Edge. Hakuna tena kurekebisha vishikilia nafasi vilivyovunjika baada ya tafsiri.",
+      "techSection": {
+        "formatNote": "Viendelezi vya Microsoft Edge hutumia muundo wa i18n wa Chromium ulio sawa kabisa — muundo uleule wa _locales/{locale}/messages.json kama Chrome. Ikiwa kiendelezi chako tayari kinalenga Chrome, matokeo ya LocalePack hufanya kazi kwa Edge bila marekebisho yoyote.",
+        "chromiumCompatNote": "Edge imejengwa juu ya Chromium. ZIP yoyote ya _locales inayofanya kazi kwa Chrome itafanya kazi kwa Edge kama ilivyo.",
+        "storeNote": "Duka la Viongezi vya Microsoft Edge husoma _locales/ ili kuonyesha majina na maelezo ya viendelezi yaliyotafsiriwa kwa watumiaji wanaovinjari duka kwa lugha yao.",
+        "blogLink": {
+          "label": "Jifunze muundo wa i18n wa Chromium →"
+        }
+      }
+    },
+    "opera": {
+      "extensionTerm": "Viendelezi vya Opera",
+      "extensionTermSingular": "Kiendelezi cha Opera",
+      "storeName": "Viongezi vya Opera",
+      "badge": "Imeundwa mahsusi kwa viendelezi vya Opera",
+      "heroHighlight": "Viendelezi vya Opera",
+      "bestFor": "Viendelezi vya Opera",
+      "formatNote": "Muundo wa kiendelezi cha Opera pekee. Kiwango cha juu 500KB.",
+      "testimonialQuote": "Hatimaye zana inayoelewa muundo wa kiendelezi cha Opera. Hakuna tena kurekebisha vishikilia nafasi vilivyovunjika baada ya tafsiri.",
+      "techSection": {
+        "formatNote": "Viendelezi vya Opera vinajengwa juu ya jukwaa la Chromium WebExtension — muundo uleule wa _locales/{locale}/messages.json kama Chrome. API ya chrome.i18n inapatikana kwenye Opera bila marekebisho, na matokeo ya ZIP ya LocalePack yanaendana moja kwa moja.",
+        "chromiumCompatNote": "Opera imejengwa juu ya Chromium. ZIP yoyote ya _locales inayofanya kazi kwa Chrome itafanya kazi kwa Opera kama ilivyo.",
+        "storeNote": "Duka la Opera Addons linahudumia watumiaji katika lugha nyingi. Folda kamili ya _locales/ huongeza kwa kiasi kikubwa uwezekano wa kugunduliwa na watumiaji wasiozungumza Kiingereza.",
+        "blogLink": {
+          "label": "Jifunze muundo wa i18n wa Chromium →"
+        }
+      }
+    },
+    "safari": {
+      "extensionTerm": "Viendelezi vya Safari",
+      "extensionTermSingular": "Kiendelezi cha Safari",
+      "storeName": "App Store (Viendelezi vya Safari)",
+      "badge": "Imeundwa mahsusi kwa viendelezi vya Safari",
+      "heroHighlight": "Viendelezi vya Safari",
+      "bestFor": "Viendelezi vya Safari",
+      "formatNote": "Muundo wa Safari WebExtension pekee. Upeo 500KB.",
+      "testimonialQuote": "Hatimaye zana inayoelewa muundo wa kiendelezi cha Safari. Hakuna tena kurekebisha vishikizo vilivyovunjika baada ya kutafsiri.",
+      "techSection": {
+        "formatNote": "Safari Web Extensions hutumia muundo uleule wa WebExtension kama Chrome na Firefox — muundo wa _locales/{locale}/messages.json unaofanana kabisa. Apple ilipitisha muundo wa kiwango ili kurahisisha kuhamisha viendelezi vilivyopo. API ya browser.i18n inapatikana kwenye Safari Web Extensions, na matokeo ya LocalePack yanaendana kikamilifu.",
+        "storeNote": "Mac App Store na iOS App Store huonyesha jina na maelezo ya kiendelezi chako yaliyotafsiriwa wakati _locales/ ina lugha ya mtumiaji. App Store Connect huheshimu misimbo ya lugha iliyo kwenye folda yako ya _locales/.",
+        "blogLink": {
+          "label": "Vidokezo vya i18n vya Safari Web Extensions →"
+        }
+      }
+    },
+    "nextjs": {
+      "extensionTerm": "Programu za Next.js",
+      "extensionTermSingular": "Programu ya Next.js",
+      "storeName": "Vercel / kujihost mwenyewe",
+      "badge": "Imeundwa mahsusi kwa next-intl & react-i18next",
+      "heroHighlight": "Programu za Next.js",
+      "bestFor": "i18n ya Next.js / React",
+      "formatNote": "next-intl, react-i18next, i18next, JSON rahisi. Upeo 500KB.",
+      "testimonialQuote": "Tulipakia messages.json yetu ya next-intl na tukarudishiwa faili za lugha zenye muundo sahihi kabisa ndani ya dakika chache.",
+      "techSection": {
+        "formatNote": "i18n ya Next.js hutumia faili za JSON zilizopangwa kwa viwango chini ya messages/ au locales/. LocalePack hutambua miundo ya next-intl, react-i18next, na i18next kiotomatiki, huhifadhi vishikizo vya '{variable}' na '{{variable}}', na hushughulikia ujumbe wa wingi wa ICU.",
+        "storeNote": "Sambaza faili za lugha kwenye saraka yako ya messages/ au public/locales/. next-intl husoma kutoka messages/{locale}.json kwa chaguomsingi.",
+        "blogLink": {
+          "label": "Elewa muundo wa messages.json →"
+        }
+      }
+    }
+  },
+  "breadcrumbs": {
+    "home": "Nyumbani",
+    "guides": "Miongozo",
+    "successCases": "Visa vya Mafanikio",
+    "browserLabels": {
+      "chrome": "Viendelezi vya Chrome",
+      "firefox": "Viongezi vya Firefox",
+      "edge": "Viendelezi vya Edge",
+      "safari": "Viendelezi vya Safari",
+      "opera": "Viendelezi vya Opera",
+      "nextjs": "Programu za Next.js",
+      "i18next": "Ujanibishaji wa JSON wa i18next",
+      "vue": "Programu za Vue.js",
+      "react-i18next": "Ujanibishaji wa react-i18next",
+      "react-native": "Ujanibishaji wa React Native"
+    }
+  },
+  "privacy": {
+    "title": "Sera ya Faragha"
+  },
+  "terms": {
+    "title": "Masharti ya Huduma"
+  },
+  "support": {
+    "title": "Wasiliana na Msaada",
+    "backToHome": "Rudi nyumbani",
+    "messageSent": "Ujumbe umetumwa!",
+    "messageSentDesc": "Tutakujibu haraka iwezekanavyo.",
+    "sendAnother": "Tuma ujumbe mwingine",
+    "cardDesc": "Una swali au tatizo? Tuko hapa kukusaidia.",
+    "nameLabel": "Jina",
+    "nameOptional": "(si lazima)",
+    "namePlaceholder": "Jina lako",
+    "emailLabel": "Barua pepe",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "Tafadhali weka anwani sahihi ya barua pepe",
+    "orderIdLabel": "Kitambulisho cha Agizo",
+    "orderIdPlaceholder": "mf., abc123-def456",
+    "orderIdHelp": "Ikiwa swali lako linahusu agizo mahususi, tafadhali jumuisha kitambulisho cha agizo",
+    "messageLabel": "Ujumbe",
+    "messagePlaceholder": "Eleza tatizo au swali lako...",
+    "recaptchaRequired": "Tafadhali kamilisha uthibitishaji wa reCAPTCHA.",
+    "sending": "Inatuma...",
+    "sendButton": "Tuma Ujumbe",
+    "directEmailText": "Unaweza pia kututumia barua pepe moja kwa moja kupitia"
+  },
+  "auth": {
+    "signInTitle": "Ingia kwenye akaunti yako",
+    "signUpTitle": "Unda akaunti yako",
+    "emailLabel": "Barua pepe",
+    "emailPlaceholder": "Weka barua pepe yako",
+    "passwordLabel": "Nenosiri",
+    "passwordPlaceholder": "Weka nenosiri lako",
+    "loading": "Inapakia...",
+    "signInButton": "Ingia",
+    "signUpButton": "Jisajili",
+    "orContinueWith": "Au endelea na",
+    "newToPlatform": "Mgeni kwenye jukwaa letu?",
+    "alreadyHaveAccount": "Tayari una akaunti?",
+    "createAccount": "Unda akaunti",
+    "signInToExisting": "Ingia kwenye akaunti iliyopo",
+    "errors": {
+      "authRequired": "Uthibitishaji unahitajika",
+      "invalidCredentials": "Barua pepe au nenosiri si sahihi. Tafadhali jaribu tena.",
+      "signUpFailed": "Imeshindwa kuunda akaunti. Tafadhali jaribu tena.",
+      "googleSignInFailed": "Kuingia kwa Google kumeshindwa. Tafadhali jaribu tena.",
+      "generic": "Hitilafu imetokea. Tafadhali jaribu tena.",
+      "passwordSameAsCurrent": "Nenosiri jipya lazima liwe tofauti na nenosiri la sasa.",
+      "passwordMismatch": "Nenosiri jipya na nenosiri la uthibitisho havilingani.",
+      "updatePasswordFailed": "Imeshindwa kusasisha nenosiri.",
+      "incorrectPasswordDelete": "Nenosiri si sahihi. Kufuta akaunti kumeshindwa.",
+      "deleteAccountFailed": "Imeshindwa kufuta akaunti. Tafadhali jaribu tena.",
+      "updateAccountFailed": "Imeshindwa kusasisha akaunti."
+    },
+    "success": {
+      "passwordUpdated": "Nenosiri limesasishwa kwa mafanikio.",
+      "accountUpdated": "Akaunti imesasishwa kwa mafanikio."
+    }
+  },
+  "dashboard": {
+    "copyToClipboard": "Nakili kwenye ubao wa kunakili",
+    "loading": "Inapakia...",
+    "getStarted": "Anza"
+  },
+  "storeListing": {
+    "hero": {
+      "badge": "Tafsiri ya orodha ya Chrome Web Store",
+      "title": "Tafsiri",
+      "titleHighlight": "orodha yako ya Chrome Web Store",
+      "description": "Weka jina la kiendelezi chako, maelezo mafupi, na maelezo ya dukani. Pata tafsiri za maeneo 52 katika ZIP iliyo tayari kupakiwa.",
+      "tryItNow": "Ijaribu sasa",
+      "trustBullets": {
+        "cwsReady": "Matokeo yaliyo tayari kwa CWS",
+        "charLimits": "Vikomo vya herufi vinatekelezwa",
+        "transparentPricing": "Bei iliyo wazi"
+      },
+      "codePreview": {
+        "source": "Chanzo (Kiingereza)",
+        "output": "Kijerumani (matokeo)"
+      },
+      "localesBadge": "maeneo 52"
+    },
+    "howItWorks": {
+      "title": "Inavyofanya kazi",
+      "description": "Hatua tatu rahisi za kuweka orodha yako ya Chrome Web Store katika lugha za ndani. Hakuna haja ya kupakia faili — andika tu maandishi ya orodha yako.",
+      "steps": {
+        "enterListing": {
+          "title": "Weka orodha yako",
+          "description": "Jaza sehemu 3: Jina la Kiendelezi (herufi 75), Maelezo Mafupi (herufi 132), na Maelezo ya Dukani (herufi 16,000). Tunathibitisha vikomo vya herufi kwa wakati halisi."
+        },
+        "selectLanguages": {
+          "title": "Chagua lugha na uone bei",
+          "description": "Chagua kutoka lugha 52. Ona bei iliyo wazi kulingana na urefu wa maandishi yako kabla ya kulipa."
+        },
+        "downloadZip": {
+          "title": "Pakua ZIP",
+          "description": "Lipa mara moja kupitia Stripe. Tunatengeneza faili za _locales/'{lang}'/messages.json zenye funguo appName, shortDesc, na storeDesc — zikiwa zimefungashwa kwenye ZIP."
+        }
+      }
+    },
+    "features": {
+      "title": "Imeundwa kwa wachapishaji wa CWS",
+      "description": "Imeundwa mahsusi kwa tafsiri ya orodha ya Chrome Web Store. Si zana ya tafsiri ya jumla.",
+      "items": {
+        "cwsFormatAware": {
+          "title": "Inatambua muundo wa CWS",
+          "description": "Imeundwa mahsusi kwa sehemu za orodha ya Chrome Web Store: Jina la Kiendelezi (herufi 75), Maelezo Mafupi (herufi 132), na Maelezo ya Dukani (herufi 16,000)."
+        },
+        "charLimitEnforcement": {
+          "title": "Utekelezaji wa kikomo cha herufi",
+          "description": "Kila tafsiri inathibitishwa dhidi ya vikomo vya herufi vya CWS kwa kila sehemu na kwa kila lugha. Hakuna haja ya kukagua kwa mkono."
+        },
+        "marketingQuality": {
+          "title": "Tafsiri zenye ubora wa masoko",
+          "description": "AI imeboreshwa kwa maandishi ya masoko — tafsiri za asili na zenye mvuto zinazohifadhi emoji, uumbizaji, na majina ya chapa."
+        },
+        "zipExport": {
+          "title": "Uhamishaji wa ZIP + hati ya otomatiki",
+          "description": "Pakua ZIP yenye muundo wa _locales/'{lang}'/messages.json pamoja na hati ya uotomatiki ya kupakia kwa wingi kwenye Dashibodi ya CWS."
+        },
+        "parallelProcessing": {
+          "title": "Uchakataji sambamba",
+          "description": "Lugha zote 52 zinatafsiriwa kwa wakati mmoja. Kazi nyingi hukamilika ndani ya chini ya dakika 5."
+        },
+        "oneTimePayment": {
+          "title": "Malipo ya mara moja",
+          "description": "Hakuna usajili, hakuna ada za kila mwezi. Lipa mara moja kwa kila kazi, pakua milele."
+        }
+      }
+    },
+    "comparison": {
+      "title": "Kwa nini usitafsiri kwa mkono?",
+      "description": "Lugha 52 × sehemu 3 = tafsiri 156 za kibinafsi. LocalePack hufanya ndani ya dakika chache.",
+      "rows": {
+        "setupTime": "Muda wa usanidi",
+        "charLimitEnforcement": "Utekelezaji wa kikomo cha herufi",
+        "cwsFormatOutput": "Matokeo katika umbizo la CWS",
+        "automationScript": "Hati ya uotomatiki imejumuishwa",
+        "speed": "Kasi (lugha 52)",
+        "bestFor": "Inafaa zaidi kwa"
+      },
+      "values": {
+        "twoMinutes": "Dakika 2",
+        "hoursPerLanguage": "Saa kwa kila lugha",
+        "thirtyMinutes": "Dakika 30+",
+        "lessThanFiveMin": "< dakika 5",
+        "weeks": "Wiki",
+        "hours": "Saa",
+        "cwsListings": "Orodha za CWS",
+        "oneToTwoLanguages": "Lugha 1-2",
+        "enterpriseWebApps": "Programu za wavuti za makampuni"
+      }
+    },
+    "faq": {
+      "title": "Maswali yanayoulizwa mara kwa mara",
+      "description": "Kila kitu unachohitaji kujua kuhusu tafsiri ya orodha ya CWS.",
+      "crossLinksTitle": "Pia inapatikana:",
+      "crossLinks": {
+        "chromeExtension": "Kiendelezi cha Chrome",
+        "nextjs": "Next.js"
+      },
+      "items": {
+        "differenceVsExtension": {
+          "question": "Kuna tofauti gani kati ya hii na tafsiri ya kiendelezi cha Chrome?",
+          "answer": "Moduli ya kiendelezi cha Chrome hutafsiri faili yako ya messages.json iliyo ndani ya kiendelezi (misemo ya UI). Moduli hii hutafsiri orodha yako ya Chrome Web Store — jina, maelezo mafupi, na maelezo kamili ya duka ambayo watumiaji huona kwenye ukurasa wa duka. Zote mbili hutoa umbizo lilelile la ZIP la _locales/."
+        },
+        "charLimits": {
+          "question": "Vikomo vya herufi ni vipi?",
+          "answer": "Jina la Kiendelezi: herufi zisizozidi 75, Maelezo Mafupi: herufi zisizozidi 132, Maelezo ya Duka: herufi zisizozidi 16,000. Vikomo hivi vinatekelezwa kwa kila lugha — tunahakikisha kila tafsiri inatoshea ndani ya vikomo vya CWS."
+        },
+        "uploadTranslations": {
+          "question": "Ninapakiaje tafsiri kwenye Chrome Web Store?",
+          "answer": "ZIP yako inajumuisha hati ya uotomatiki (automate.js). Fungua Dashibodi ya Wasanidi ya CWS → kichupo cha Store Listing, bandika hati hiyo kwenye koni ya DevTools, chagua folda ya _locales, na hujaza lugha zote kiotomatiki. Mwongozo wa hatua kwa hatua umejumuishwa."
+        },
+        "storeDescManifest": {
+          "question": "Nini hutokea kwa storeDesc kwenye manifest.json?",
+          "answer": "Ufunguo wa storeDesc HAUtumiwi kwenye manifest.json — ni kwa ajili ya Dashibodi ya CWS pekee. manifest.json yako inarejelea appName na shortDesc kupitia vishikizo __MSG_appName__ na __MSG_shortDesc__. Maelezo ya duka hupakiwa kando kupitia UI ya CWS."
+        },
+        "pricing": {
+          "question": "Bei huhesabiwaje?",
+          "answer": "Bei inategemea ada ya chini ya $9.99 pamoja na gharama ya kila lugha inayopanda kulingana na idadi ya tokeni za maandishi yako. Maelezo marefu ya duka = bei ya juu zaidi. Unaona bei halisi kabla ya kulipa."
+        },
+        "emojiFormatting": {
+          "question": "Je, emoji na uumbizaji vinahifadhiwa?",
+          "answer": "Ndiyo. AI yetu huhifadhi herufi za emoji (🔥, ⭐, n.k.), mapumziko ya mistari, nukta za orodha, orodha zenye nambari, na majina ya chapa kama ulivyoziandika. Ni maandishi yanayoweza kutafsiriwa pekee ndiyo hubadilishwa."
+        },
+        "supportedLanguages": {
+          "question": "Ni lugha gani zinazotumika?",
+          "answer": "Tunaunga mkono maeneo yote 52 ya Chrome Web Store: Kijerumani, Kifaransa, Kihispania, Kijapani, Kikorea, Kichina (Kilichorahisishwa na cha Jadi), Kiarabu, Kihindi, Kirusi, na mengine mengi. Kila eneo hutumia msimbo sahihi wa eneo wa CWS."
+        },
+        "inExtensionStrings": {
+          "question": "Je, ninaweza pia kutafsiri maandishi yangu ya ndani ya kiendelezi?",
+          "answer": "Ndiyo! Tumia moduli yetu ya kiendelezi cha Chrome kutafsiri faili yako ya messages.json kwa maandishi ya UI ya ndani ya kiendelezi. Moduli zote mbili hutoa umbizo lilelile la ZIP la _locales/, hivyo unaweza kuchanganya matokeo."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "Inaaminiwa na wachapishaji wa CWS",
+      "quotes": {
+        "quote1": {
+          "text": "Kutafsiri orodha yangu ya CWS kwa mkono kwa lugha 20 kulinichukua siku nzima. LocalePack ilifanya zote 52 kwa chini ya dakika 5.",
+          "author": "Alex R.",
+          "role": "Msanidi huru, kiendelezi cha Tab Manager"
+        },
+        "quote2": {
+          "text": "Hati ya uotomatiki pekee ilininiokoa saa nyingi za kubofya kupitia kibadilishaji lugha cha Dashibodi ya CWS. Mabadiliko makubwa kabisa.",
+          "author": "Priya M.",
+          "role": "Mchapishaji wa viendelezi"
+        },
+        "quote3": {
+          "text": "Mipaka ya herufi kwenye maandishi yaliyotafsiriwa ilikuwa kero kila wakati. LocalePack hushughulikia hilo kiotomatiki — hakuna tena maelezo ya duka yanayokatwa.",
+          "author": "Jonas K.",
+          "role": "Wakala wa viendelezi vya Chrome"
+        }
+      },
+      "stats": {
+        "localesSupported": "Lugha zinazotumika",
+        "fieldsPerLocale": "Sehemu kwa kila eneo",
+        "readyToUpload": "Tayari kupakia"
+      }
+    },
+    "finalCta": {
+      "title": "Uko tayari kuweka ujanibishaji wa orodha yako ya Chrome Web Store?",
+      "description": "Lipa mara moja • Pakua ZIP • Pakia kwenye CWS kwa sekunde chache",
+      "tryLocalePack": "Ijaribu LocalePack"
+    },
+    "codeExample": {
+      "title": "Jinsi i18n ya orodha ya CWS inavyofanya kazi",
+      "descriptionPart1": "Chrome Web Store hutumia",
+      "descriptionPart2": "muundo wa folda sawa na i18n ya ndani ya kiendelezi. Jina la orodha yako na maelezo mafupi yanarejelewa katika",
+      "descriptionPart3": "kupitia",
+      "descriptionPart4": "vishikizo, ilhali maelezo kamili ya duka hupakiwa moja kwa moja kwenye Dashibodi ya CWS.",
+      "folderStructureLabel": "Muundo wa folda ya _locales/",
+      "messagesJsonLabel": "messages.json (kwa kila eneo)",
+      "manifestJsonLabel": "manifest.json",
+      "charLimits": {
+        "appName": "appName",
+        "shortDesc": "shortDesc",
+        "storeDesc": "storeDesc",
+        "appNameLimit": "upeo wa herufi 75",
+        "shortDescLimit": "upeo wa herufi 132",
+        "storeDescLimit": "upeo wa herufi 16,000"
+      },
+      "footerNote": "Chrome Web Store huonyesha kiotomatiki jina la kiendelezi chako na maelezo mafupi katika eneo la mgeni. Maelezo ya duka lazima yapakwe kwa kila lugha kupitia Dashibodi ya CWS — LocalePack inajumuisha hati ya uotomatiki kufanya hili kwa sekunde chache."
+    }
+  },
+  "storeListingEstimator": {
+    "badge": "Onyesho la bei moja kwa moja",
+    "title": "Kikokotoo cha bei iliyo wazi",
+    "description": "Weka maandishi ya orodha yako, chagua lugha, na uone bei kabla ya kulipa.",
+    "enterListingTitle": "1. Weka orodha yako",
+    "selectLanguagesTitle": "2. Chagua lugha",
+    "estimateTitle": "3. Makadirio yako",
+    "extensionNameLabel": "Jina la Kiendelezi",
+    "shortDescLabel": "Maelezo Mafupi",
+    "storeDescLabel": "Maelezo ya Duka",
+    "extensionNamePlaceholder": "mf. Hali Nyeusi",
+    "shortDescPlaceholder": "mf. Washa Hali Nyeusi kwa kubofya mara moja.",
+    "storeDescPlaceholder": "Maelezo kamili ya duka...",
+    "fieldsNote": "Sehemu 3 → zitat tafsiriwa katika lugha zote zilizochaguliwa",
+    "fields": "Sehemu",
+    "fieldsValue": "3 (jina, fupi, kamili)",
+    "finalPriceNote": "Bei ya mwisho itahesabiwa baada ya kuwasilisha kwenye ukurasa wa malipo",
+    "selectedCount": "{selected} kati ya {total} lugha zimechaguliwa",
+    "languagesSelected": "Lugha zilizochaguliwa",
+    "oneTimePaymentNote": "Malipo ya mara moja • Hakuna usajili"
+  },
+  "server": {
+    "error": {
+      "ORDER_NOT_FOUND": "Agizo halijapatikana",
+      "FILE_REQUIRED": "Faili linahitajika",
+      "FILE_NOT_UPLOADED": "Tafadhali pakia faili kwanza",
+      "FILE_UPLOAD_FAILED": "Imeshindwa kupakia faili. Tafadhali jaribu tena.",
+      "INVALID_LANGUAGES": "Tafadhali chagua angalau lugha moja lengwa",
+      "PRICE_MISMATCH": "Bei imebadilika. Tafadhali onyesha upya na ujaribu tena.",
+      "ZIP_NOT_READY": "ZIP yako bado haijawa tayari. Tafadhali subiri.",
+      "ORDER_RETRY_AFTER_DOWNLOAD": "Agizo haliwezi kujaribiwa tena baada ya kupakua",
+      "ORDER_ALREADY_PAID": "Agizo hili tayari limelipwa",
+      "ORDER_ALREADY_REFUNDED": "Agizo hili tayari limerejeshewa fedha",
+      "NO_PAYMENT_RECORD": "Agizo halina rekodi ya malipo",
+      "INVALID_ORDER_STATUS": "Agizo haliko katika hali inayohitajika kwa kitendo hiki",
+      "STRIPE_SESSION_NOT_FOUND": "Hakuna kipindi cha malipo kilicholipwa kilichopatikana kwa agizo hili",
+      "RECAPTCHA_REQUIRED": "Uthibitishaji wa reCAPTCHA unahitajika",
+      "RECAPTCHA_FAILED": "Uthibitishaji wa reCAPTCHA umeshindikana",
+      "TOKEN_NOT_AUTHORIZED": "Huna ruhusa ya kufikia agizo hili",
+      "INVALID_TOKEN": "Tokeni ya kipindi si halali au imeisha muda",
+      "ADMIN_KEY_NOT_CONFIGURED": "Ufikiaji wa msimamizi haujasanidiwa",
+      "INVALID_ADMIN_KEY": "Kitambulisho cha msimamizi si halali",
+      "MISSING_STRIPE_SIGNATURE": "Sahihi ya malipo haipo",
+      "MISSING_RAW_BODY": "Ombi la malipo si halali",
+      "WEBHOOK_PROCESSING_FAILED": "Uchakataji wa malipo umeshindikana",
+      "UNKNOWN": "Hitilafu isiyotarajiwa imetokea. Tafadhali jaribu tena."
+    }
+  }
+}

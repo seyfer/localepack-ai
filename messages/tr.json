@@ -1,0 +1,1912 @@
+{
+  "metadata": {
+    "title": "LocalePack - Chrome Uzantıları için Yapay Zekâ ile Yerelleştirme",
+    "description": "Kaynak messages.json dosyanızı yükleyin, dilleri seçin, tek sefer ödeme yapın ve yayına hazır bir _locales ZIP indirin. Chrome uzantıları için özel olarak geliştirildi."
+  },
+  "common": {
+    "cookieConsent": {
+      "links": {
+        "privacyPolicy": "Gizlilik Politikası",
+        "cookiePolicy": "Çerez Politikası"
+      },
+      "consentModal": {
+        "title": "Çerez kullanıyoruz",
+        "description": "Gezinme deneyiminizi iyileştirmek ve site trafiğini analiz etmek için çerezleri kullanıyoruz. \"Tümünü kabul et\" seçeneğine tıklayarak çerezleri kullanmamıza onay vermiş olursunuz.",
+        "acceptAllBtn": "Tümünü kabul et",
+        "acceptNecessaryBtn": "Tümünü reddet",
+        "showPreferencesBtn": "Tercihleri yönet"
+      },
+      "preferencesModal": {
+        "title": "Çerez tercihleri",
+        "acceptAllBtn": "Tümünü kabul et",
+        "acceptNecessaryBtn": "Tümünü reddet",
+        "savePreferencesBtn": "Tercihleri kaydet",
+        "closeIconLabel": "Kapat",
+        "sections": {
+          "usage": {
+            "title": "Çerez kullanımı",
+            "description": "Web sitesinin temel işlevlerini sağlamak ve çevrimiçi deneyiminizi geliştirmek için çerezler kullanıyoruz. İstediğiniz zaman her kategori için izin vermeyi veya reddetmeyi seçebilirsiniz."
+          },
+          "necessary": {
+            "title": "Kesinlikle gerekli çerezler",
+            "description": "Bu çerezler, web sitemizin düzgün çalışması için gereklidir. Bu çerezler olmadan web sitesi düzgün çalışmaz."
+          },
+          "analytics": {
+            "title": "Analitik çerezler",
+            "description": "Bu çerezler, Google Analytics aracılığıyla bilgileri anonim olarak toplayıp raporlayarak ziyaretçilerin web sitemizle nasıl etkileşim kurduğunu anlamamıza yardımcı olur."
+          }
+        }
+      }
+    },
+    "brandName": "LocalePack",
+    "tryItNow": "Hemen deneyin",
+    "seeExample": "Örneği gör",
+    "continueToCheckout": "Ödemeye devam et",
+    "tryLocalePack": "LocalePack'i deneyin",
+    "learnMore": "Daha fazla bilgi",
+    "all": "Tümü",
+    "clear": "Temizle",
+    "searchLanguages": "Dilleri ara...",
+    "localesCount": "{count} yerel ayar",
+    "privacyLink": "Gizlilik",
+    "termsLink": "Şartlar",
+    "supportLink": "Destek",
+    "blogLink": "Rehberler",
+    "devGuidesLink": "Geliştirici Rehberleri",
+    "successCasesLink": "Başarı Hikayeleri",
+    "browserDropdown": "Tarayıcı uzantısı",
+    "chromeLink": "Chrome",
+    "firefoxLink": "Firefox",
+    "edgeLink": "Edge",
+    "operaLink": "Opera",
+    "safariLink": "Safari",
+    "nextjsLink": "Next.js",
+    "i18nextLink": "i18next",
+    "vueLink": "Vue.js",
+    "reactLink": "React",
+    "reactNativeLink": "React Native",
+    "frontEndDropdown": "Ön uç",
+    "cwsListingLink": "CWS Listelemesi",
+    "menuOpen": "Menüyü aç",
+    "menuClose": "Menüyü kapat",
+    "mainNavLabel": "Ana gezinme",
+    "mobileNavLabel": "Mobil gezinme",
+    "toggleTheme": "Temayı değiştir",
+    "noLanguageFound": "Dil bulunamadı.",
+    "statusLink": "Durum",
+    "copyright": "© {year} LocalePack. Tüm hakları saklıdır.",
+    "translatedWith": "Bu proje şununla çevrildi:",
+    "selectLanguage": "Dil seçin",
+    "localeLabels": {
+      "en": "İngilizce"
+    }
+  },
+  "hero": {
+    "badge": "Chrome uzantıları için özel olarak geliştirildi",
+    "title": "Şunun için yapay zekâ ile yerelleştirme:",
+    "titleHighlight": "Chrome uzantıları",
+    "description": "Kaynak messages.json dosyanızı yükleyin, hedef dilleri seçin, tek sefer ödeme yapın ve yayına hazır bir _locales ZIP indirin.",
+    "trustBullets": {
+      "placeholderSafe": "Yer tutucu güvenli çeviriler",
+      "browserCompliant": "{browserName} messages.json ile uyumlu",
+      "transparentPricing": "Şeffaf fiyatlandırma"
+    },
+    "codePreview": {
+      "source": "Kaynak dil (örnek)",
+      "output": "Almanca (çıktı)"
+    }
+  },
+  "howItWorks": {
+    "title": "Nasıl çalışır",
+    "description": "{extensionTermSingular} öğenizi yerelleştirmek için üç basit adım. Çeviriler ödeme sonrası çalışır—işleri sıraya alır ve ZIP'i dakikalar içinde oluştururuz.",
+    "steps": {
+      "upload": {
+        "title": "Yükle",
+        "description": "Kaynak messages.json dosyanızı bırakın. Anında ayrıştırır ve {extensionTermSingular} biçimini doğrularız."
+      },
+      "selectLanguages": {
+        "title": "Dilleri seçin ve fiyatı görün",
+        "description": "52 dil arasından seçin. Ödeme yapmadan önce dosya boyutunuza göre şeffaf fiyatlandırmayı görün."
+      },
+      "downloadZip": {
+        "title": "ZIP'i indirin",
+        "description": "Stripe ile tek sefer ödeme yapın. Tüm _locales/'{'lang'}'/messages.json dosyalarını oluşturur ve bir ZIP içinde paketleriz."
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Canlı fiyatlandırma demosu",
+    "title": "Şeffaf fiyatlandırma hesaplayıcısı",
+    "description": "Yüklemeden önce tam olarak ne ödeyeceğinizi görün. Nihai teklif, yükleme sonrası metin uzunluğu ve seçilen dillere göre hesaplanır.",
+    "uploadStep": {
+      "title": "1. Dosyayı yükleyin",
+      "dropzone": "messages.json dosyasını buraya bırakın",
+      "clickToBrowse": "veya göz atmak için tıklayın",
+      "formatNote": "Yalnızca Chrome uzantısı formatı. En fazla 500KB."
+    },
+    "languageStep": {
+      "title": "2. Dilleri seçin",
+      "selectedCount": "{total} dilin {selected} tanesi seçildi"
+    },
+    "estimateStep": {
+      "title": "3. Tahmininiz",
+      "languagesSelected": "Seçilen diller",
+      "finalPriceNote": "Nihai fiyat, ödeme sayfasında dosya yüklendikten sonra hesaplanır",
+      "oneTimePayment": "Tek seferlik ödeme",
+      "noSubscription": "Abonelik yok"
+    }
+  },
+  "features": {
+    "title": "Geliştiriciler için üretildi",
+    "description": "{extensionTermSingular} yerel ayar formatı için özel olarak geliştirildi. Genel amaçlı bir çeviri aracı değil.",
+    "items": {
+      "chromeFormat": {
+        "title": "{browserName} formatını bilir",
+        "description": "message, description ve placeholders desteğiyle {extensionTermSingular} messages.json yapısı için özel olarak geliştirildi."
+      },
+      "placeholderProtection": {
+        "title": "Yer tutucu koruması",
+        "description": "$PLACEHOLDER$ söz dizimini olduğu gibi korur. Değişkenleriniz tüm dillerde bozulmadan kalır."
+      },
+      "descriptionContext": {
+        "title": "Açıklama bağlamı",
+        "description": "description alanlarınızı okur ve daha doğru yapay zekâ çevirileri için bağlam ipuçları olarak kullanırız."
+      },
+      "zipExport": {
+        "title": "ZIP dışa aktarmaya hazır",
+        "description": "Doğru _locales/'{'lang'}'/messages.json klasör yapısıyla bir ZIP indirin. Uzantınıza bırakın."
+      },
+      "parallelProcessing": {
+        "title": "Paralel işleme",
+        "description": "Tüm diller aynı anda çevrilir. Çoğu iş 5 dakikadan kısa sürede tamamlanır."
+      },
+      "oneTimePayment": {
+        "title": "Tek seferlik ödeme",
+        "description": "Abonelik yok, aylık ücret yok. İş başına bir kez ödeyin, sonsuza dek indirin."
+      }
+    }
+  },
+  "comparison": {
+    "title": "Neden genel araçları kullanmayasınız?",
+    "description": "Genel amaçlı çeviri araçları {extensionTermSingular} formatını anlamaz.",
+    "columns": {
+      "localePack": "LocalePack",
+      "manualTranslation": "Manuel çeviri",
+      "genericTms": "Genel TMS"
+    },
+    "rows": {
+      "setupTime": "Kurulum süresi",
+      "costTransparency": "Maliyet şeffaflığı",
+      "formatSafety": "{browserName} format güvenliği",
+      "placeholderProtection": "Yer tutucu koruması",
+      "speed": "Hız (52 dil)",
+      "bestFor": "En uygun olduğu durum"
+    },
+    "values": {
+      "twoMinutes": "2 dakika",
+      "hoursPerLanguage": "Dil başına saatler",
+      "thirtyMinutes": "30+ dakika",
+      "lessThanFiveMin": "< 5 dk",
+      "weeks": "Haftalar",
+      "hours": "Saatler",
+      "chromeExtensions": "Chrome uzantıları",
+      "smallProjects": "Küçük projeler",
+      "enterpriseWebApps": "Kurumsal web uygulamaları"
+    }
+  },
+  "notFound": {
+    "title": "Sayfa Bulunamadı",
+    "description": "Aradığınız sayfa kaldırılmış, adı değiştirilmiş veya geçici olarak kullanılamıyor olabilir.",
+    "backHome": "Ana Sayfaya Dön"
+  },
+  "successCasesSection": {
+    "title": "Başarı Hikayeleri",
+    "subtitle": "LocalePack’i kullanarak 52 dile kadar küresel bir kitleye ulaşan gerçek projeler.",
+    "viewAll": "Tüm başarı hikayelerini görüntüle"
+  },
+  "testimonials": {
+    "title": "Uzantı geliştiricilerinin güvendiği",
+    "quotes": {
+      "quote1": {
+        "text": "Sıkıcı işlerde bana saatler kazandırdı. messages.json dosyamı yükledim, ihtiyacım olan tam formatta kusursuz çeviriler geri geldi.",
+        "author": "Sarah K.",
+        "role": "Bağımsız geliştirici, AdBlock uzantısı"
+      },
+      "quote2": {
+        "text": "Sonunda Chrome uzantı formatını anlayan bir araç. Çeviriden sonra bozulan yer tutucuları düzeltmek yok artık.",
+        "author": "Marcus T.",
+        "role": "Uzantı bakım sorumlusu"
+      },
+      "quote3": {
+        "text": "Şeffaf fiyatlandırma karar vermemi sağladı. Bir şey yüklemeden önce tam olarak ne ödeyeceğimi biliyordum.",
+        "author": "Dev J.",
+        "role": "Açık kaynak katkıcısı"
+      }
+    },
+    "stats": {
+      "localesSupported": "Desteklenen yerel ayarlar",
+      "placeholderSafe": "Yer tutucu güvenli çıktı",
+      "readyToShip": "Yayına hazır"
+    }
+  },
+  "faq": {
+    "title": "Sıkça sorulan sorular",
+    "description": "LocalePack hakkında bilmeniz gereken her şey.",
+    "items": {
+      "fileFormat": {
+        "question": "Hangi dosya formatını destekliyorsunuz?",
+        "answer": "{extensionTermSingular} messages.json formatını destekliyoruz. Herhangi bir kaynak dilde yükleyin—yapay zekâmız bunu otomatik olarak algılar. Her dosya, 'message' anahtarlarını; isteğe bağlı 'description' ve isteğe bağlı 'placeholders' alanlarını içermelidir. Yükleme sırasında formatı doğrular ve geçersiz dosyaları reddederiz."
+      },
+      "placeholders": {
+        "question": "$PLACEHOLDER$ gibi yer tutucuları çeviriyor musunuz?",
+        "answer": "Hayır—onları olduğu gibi aynen koruyoruz. Yapay zekâmız Chrome yer tutucu söz dizimini ($PLACEHOLDER$) tanıyacak ve tüm çevirilerde dokunmadan bırakacak şekilde eğitilmiştir. Çevredeki metin çevrilir, yer tutucular ise olduğu gibi kalır."
+      },
+      "pricing": {
+        "question": "Fiyatlandırma nasıl hesaplanıyor?",
+        "answer": "Fiyatlandırma, $9.99 minimum ücret ile dosyanızın token sayısına göre ölçeklenen dil başına bir maliyete dayanır. Daha büyük dosyalar = daha yüksek fiyatlar. Ayrıca sırayı atlayıp 1 saat içinde tamamlamak için isteğe bağlı Öncelikli İşleme (+$5) sunuyoruz. Dosyanızı yükledikten sonra kesin fiyatı görürsünüz."
+      },
+      "translationTime": {
+        "question": "Çeviri ne kadar sürer?",
+        "answer": "Çoğu iş 5 dakikanın altında tamamlanır. GPT-5 kullanarak tüm dilleri paralel olarak işleriz. Öncelikli işler sıranın önünde işlenir ve genellikle 1-2 dakika içinde biter."
+      },
+      "fileStorage": {
+        "question": "Dosyalarımı saklıyor musunuz?",
+        "answer": "Kaynak dosyanızı ve oluşturulan çevirileri 7 gün boyunca saklarız; böylece yeniden indirebilirsiniz. 7 günün ardından tüm dosyalar kalıcı olarak silinir. İçeriğinizi, çeviri için gerekli olan OpenAI API’si dışında üçüncü taraflarla asla paylaşmayız."
+      },
+      "supportedLanguages": {
+        "question": "Hangi diller destekleniyor?",
+        "answer": "{storeName} için tüm başlıca dilleri kapsayan 52 yerel ayarı destekliyoruz: Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce (Brezilya ve Portekiz), Japonca, Korece, Çince (Basitleştirilmiş ve Geleneksel), Arapça, Hintçe, Rusça ve daha fazlası. Her yerel ayar doğru yerel ayar kodunu kullanır (örn. pt_BR, zh_CN)."
+      },
+      "otherBrowsers": {
+        "question": "{browserName} dışında başka tarayıcıları destekliyor musunuz?",
+        "answer": "Evet! LocalePack, tüm büyük tarayıcılar için uzantı yerelleştirmesini destekler. messages.json formatı, tarayıcı uzantı platformları arasında ortaktır."
+      }
+    },
+    "comingSoon": "Yakında"
+  },
+  "finalCta": {
+    "title": "{extensionTermSingular} ürününüzü dünya çapında yayınlamaya hazır mısınız?",
+    "description": "Tek sefer öde - ZIP indir - Dünya çapında yayınla"
+  },
+  "exampleModal": {
+    "title": "Örnek çıktı",
+    "description": "LocalePack'in kaynak messages.json dosyanızı yayına hazır bir ZIP'e nasıl dönüştürdüğünü görün.",
+    "input": "Girdi",
+    "output": "Çıktı",
+    "inputFile": "messages.json (kaynak)",
+    "outputFile": "de/messages.json (Almanca)",
+    "zipStructure": "ZIP dosya yapısı",
+    "zipInstruction": "ZIP içeriğini doğrudan eklentinizin kök dizinine çıkarın. _locales klasörü kullanıma hazır.",
+    "moreFolders": "... ({count} klasör daha)"
+  },
+  "checkout": {
+    "title": "Ödeme",
+    "description": "Çevirmek istediklerinizi seçin",
+    "tabExtension": "Tarayıcı Eklentisi",
+    "tabStoreListing": "Mağaza Listelemesi",
+    "backToHome": "Ana sayfaya dön",
+    "orderType": {
+      "label": "Sipariş türü",
+      "browser": "Tarayıcı Eklentisi",
+      "nextjs": "Next.js (next-intl)",
+      "i18next": "i18next / React Native",
+      "vue": "Vue (vue-i18n)"
+    },
+    "fileUpload": {
+      "dragAndDrop": "messages.json dosyanızı buraya sürükleyip bırakın veya göz atmak için tıklayın",
+      "dragAndDropMultiple": "Namespace .json dosyalarınızı buraya sürükleyip bırakın veya göz atmak için tıklayın",
+      "dragAndDropVue": "Locale dosyanızı (.json veya .yaml) buraya sürükleyip bırakın veya göz atmak için tıklayın",
+      "dropHere": "Dosyanızı buraya bırakın...",
+      "accepted": "Kabul edilen: 50MB'a kadar .json dosyaları",
+      "acceptedMultiple": "Kabul edilen: birden fazla .json namespace dosyası (örn. common.json, auth.json)",
+      "acceptedVue": "Kabul edilen: 50MB'a kadar .json veya .yaml locale dosyaları",
+      "uploading": "Yükleniyor...",
+      "processing": "Dosya işleniyor...",
+      "success": "{fileName} - {tokenCount} token algılandı",
+      "clickToReupload": "Farklı bir dosya yüklemek için tıklayın veya sürükleyip bırakın",
+      "clickToRetry": "Tekrar denemek için tıklayın veya sürükleyip bırakın",
+      "retry": "Yüklemeyi yeniden dene",
+      "errorInvalidJson": "Lütfen bir .json dosyası yükleyin",
+      "errorFileTooLarge": "Dosya boyutu 50MB'dan küçük olmalıdır",
+      "errorInvalidFormat": "Geçersiz JSON biçimi",
+      "errorUploadFailed": "Dosya yüklenemedi. Lütfen tekrar deneyin.",
+      "errorValidationFailed": "Dosyanızda doğrulama hataları var:",
+      "restoring": "Siparişiniz geri yükleniyor...",
+      "restorationFailed": "Önceki siparişiniz geri yüklenemedi. Lütfen dosyanızı tekrar yükleyin.",
+      "sessionError": "Sunucuya bağlanılamadı. Lütfen yeniden deneyin veya sayfayı yenileyin."
+    },
+    "sourceLanguage": {
+      "label": "Kaynak Dil",
+      "placeholder": "Kaynak dili seçin",
+      "autoDetected": "(AI tarafından otomatik algılandı)"
+    },
+    "extensionName": {
+      "label": "Eklenti Adı (isteğe bağlı)",
+      "projectLabel": "Proje adı (isteğe bağlı)",
+      "placeholder": "Eklentim",
+      "projectPlaceholder": "Proje adım",
+      "translateCheckbox": "Eklenti adını çevir",
+      "projectTranslateCheckbox": "Proje adını çevir"
+    },
+    "targetLanguages": {
+      "title": "Hedef Diller",
+      "selectedCount": "Seçilen: {selected}/{total}",
+      "selectAll": "Tümünü Seç",
+      "deselectAll": "Tüm Seçimi Kaldır",
+      "minRequired": "Lütfen en az bir hedef dil seçin"
+    },
+    "priority": {
+      "label": "Öncelikli İşleme +$5.00",
+      "description": "Çevirileriniz daha hızlı işlenecek (1 saat içinde)"
+    },
+    "priceSummary": {
+      "title": "Fiyat Özeti",
+      "tokensDetected": "Algılanan token sayısı",
+      "languagesSelected": "Seçilen diller",
+      "pricePerLanguage": "Dil başına fiyat",
+      "priorityProcessing": "Öncelikli işleme",
+      "total": "Toplam"
+    },
+    "payment": {
+      "emailLabel": "Sipariş onayı için e-posta",
+      "emailPlaceholder": "you@example.com",
+      "emailHelp": "İndirme bağlantınızı ve sipariş güncellemelerinizi bu e-postaya göndereceğiz",
+      "emailError": "Lütfen geçerli bir e-posta adresi girin",
+      "payButton": "Stripe ile Öde",
+      "payButtonWithPrice": "Stripe ile Öde - ${price}",
+      "uploadFirst": "Devam etmek için bir dosya yükleyin",
+      "redirecting": "Stripe'a yönlendiriliyor...",
+      "errorPriceMismatch": "Fiyat değişti. Lütfen yenileyip tekrar deneyin.",
+      "errorNoOrder": "Sipariş bulunamadı. Lütfen önce bir dosya yükleyin.",
+      "errorInvalidOrder": "Geçersiz sipariş. Lütfen tekrar deneyin.",
+      "errorAlreadyPaid": "Bu siparişin ödemesi zaten yapılmış.",
+      "errorCheckoutFailed": "Ödeme işlemi gerçekleştirilemedi. Lütfen tekrar deneyin.",
+      "retry": "Ödemeyi yeniden dene"
+    },
+    "detectedFormat": {
+      "label": "Algılanan format",
+      "chrome": "Chrome uzantısı",
+      "next-intl": "next-intl",
+      "react-i18next": "react-i18next",
+      "i18next": "i18next",
+      "simple-json": "Basit JSON",
+      "vue-i18n": "Vue i18n"
+    },
+    "icuWarning": {
+      "title": "ICU çoğul mesajları algılandı",
+      "description": "5$ karmaşıklık ücreti dahildir — ICU sözdizimi tüm çevirilerde korunur."
+    },
+    "outputStructure": {
+      "title": "Çıktı yapısı",
+      "singleFile": "Yerel ayar başına tek dosya",
+      "singleFileDesc": "{locale}.json — messages/ klasörüne bırakın",
+      "localeFolders": "Yerel ayar klasörleri",
+      "localeFoldersDesc": "{locale}/messages.json"
+    },
+    "reuploadDialog": {
+      "title": "Mevcut dosya değiştirilsin mi?",
+      "description": "Zaten yüklenmiş bir dosyanız var. Yeni bir dosya yüklemek mevcut dosyanın yerini alır ve siparişinizi sıfırlar.",
+      "cancel": "İptal",
+      "replace": "Dosyayı değiştir"
+    },
+    "storeListing": {
+      "extensionNameLabel": "Uzantı Adı",
+      "extensionNamePlaceholder": "örn. Chrome için Karanlık Mod",
+      "extensionNameHelper": "Chrome Web Mağazası'nda ve tarayıcı araç çubuğunda görüntülenir",
+      "shortDescLabel": "Kısa Açıklama",
+      "shortDescPlaceholder": "örn. Tek tıkla Chrome tarayıcısı için Karanlık Mod'u açın.",
+      "shortDescHelper": "Arama sonuçlarında uzantı adının altında gösterilir",
+      "storeDescLabel": "Mağaza Açıklaması",
+      "storeDescPlaceholder": "Chrome Web Mağazası listeleme sayfasında gösterildiği şekliyle uzantınızın tam açıklaması...",
+      "storeDescHelper": "Uzantınızın mağaza sayfasında görünen tam listeleme açıklaması",
+      "estimatingPrice": "Fiyat hesaplanıyor...",
+      "downloadScriptText": "Otomasyon betiğini buradan indirin.",
+      "readHowToUsePrefix": "Nasıl kullanılacağını okuyun",
+      "readHowToUseLinkText": "aşağıda"
+    }
+  },
+  "checkoutSuccess": {
+    "title": "Ödeme Başarılı",
+    "heading": "Ödeme Başarılı!",
+    "description": "Ödemeniz başarıyla işlendi. Siparişinize yönlendiriliyorsunuz...",
+    "redirectingTo": "Sipariş sayfasına yönlendiriliyor...",
+    "manualRedirect": "Otomatik olarak yönlendirilmezseniz buraya tıklayın"
+  },
+  "checkoutCancel": {
+    "title": "Ödeme İptal Edildi",
+    "heading": "Ödeme İptal Edildi",
+    "description": "Ödemeniz iptal edildi. Hesabınızdan herhangi bir ücret alınmadı.",
+    "returnToCheckout": "Ödemeye Dön",
+    "settingsPreserved": "Dosya ve dil seçimleriniz korunmuştur."
+  },
+  "order": {
+    "title": "Sipariş Durumu",
+    "description": "Çeviri ilerlemenizi takip edin ve localepack'inizi indirin",
+    "backToHome": "Ana sayfaya dön",
+    "status": {
+      "loading": "Sipariş durumu yükleniyor...",
+      "inProgress": {
+        "title": "Çeviri Devam Ediyor",
+        "subtitle": "Eklentinizi birden fazla dile çeviriyoruz"
+      },
+      "preparingZip": {
+        "title": "ZIP'iniz hazırlanıyor...",
+        "subtitle": "Neredeyse bitti! Çevirileriniz paketleniyor"
+      },
+      "complete": {
+        "title": "Çeviri Tamamlandı!",
+        "subtitle": "Localepack'iniz indirilmeye hazır"
+      },
+      "failed": {
+        "title": "Çeviri Başarısız Oldu",
+        "subtitle": "Siparişinizde bir şeyler ters gitti",
+        "message": "Çeviri siparişinizde bir şeyler ters gitti. Aşağıdan çeviriyi yeniden deneyebilirsiniz.",
+        "retry": "Çeviriyi Yeniden Dene",
+        "retrying": "Yeniden deneniyor...",
+        "retryError": "Yeniden deneme başarısız oldu. Lütfen daha sonra tekrar deneyin."
+      },
+      "canceled": {
+        "title": "Sipariş İptal Edildi",
+        "subtitle": "Bu sipariş iptal edildi",
+        "message": "Bu çeviri siparişi iptal edildi. Bunun bir hata olduğunu düşünüyorsanız lütfen destek ekibiyle iletişime geçin."
+      }
+    },
+    "progress": {
+      "count": "{total} dilden {completed} tanesi tamamlandı"
+    },
+    "languages": {
+      "title": "Dil İlerlemesi"
+    },
+    "download": {
+      "preparing": "ZIP'iniz hazırlanıyor...",
+      "button": "localepack.zip'i indir",
+      "downloading": "İndiriliyor...",
+      "error": "İndirme başarısız oldu. Lütfen tekrar deneyin.",
+      "zipContains": {
+        "title": "ZIP'iniz şunları içerir:",
+        "files": "• _locales/ yapısında {count} dil dosyası",
+        "ready": "• Chrome Web Store'a gönderim için hazır"
+      }
+    },
+    "info": {
+      "canClose": {
+        "title": "Bu sayfayı kapatıp daha sonra geri dönebilirsiniz",
+        "description": "Çevirileriniz hazır olduğunda size e-posta da göndereceğiz."
+      }
+    },
+    "orderUrl": {
+      "label": "Sipariş URL'niz:"
+    },
+    "error": {
+      "title": "Bağlantı Hatası",
+      "retry": "Yeniden dene"
+    }
+  },
+  "nextjs": {
+    "hero": {
+      "badge": "Next.js i18n için özel olarak geliştirildi",
+      "title": "Şunun için yapay zekâ ile yerelleştirme:",
+      "titleHighlight": "Next.js uygulamaları",
+      "description": "JSON çeviri dosyanızı yükleyin, hedef dilleri seçin, tek sefer ödeme yapın ve kullanıma hazır locale dosyalarını indirin.",
+      "trustBullets": {
+        "icuSafe": "ICU ve yer tutucu güvenli",
+        "formats": "next-intl / react-i18next",
+        "pricing": "Şeffaf fiyatlandırma"
+      },
+      "codePreview": {
+        "source": "Kaynak (İngilizce)",
+        "output": "Almanca (çıktı)"
+      }
+    },
+    "howItWorks": {
+      "title": "Nasıl çalışır",
+      "description": "Next.js uygulamanızı yerelleştirmek için üç basit adım. Çeviriler ödeme sonrası çalışır—işleri kuyruğa alır ve dosyaları dakikalar içinde oluştururuz.",
+      "steps": {
+        "upload": {
+          "title": "Yükle",
+          "description": "JSON çeviri dosyanızı bırakın (next-intl, react-i18next veya basit JSON). Formatı otomatik olarak algılarız."
+        },
+        "selectLanguages": {
+          "title": "Dilleri seçin ve fiyatı görün",
+          "description": "52 dil arasından seçin. Ödemeden önce dosya boyutunuza ve karmaşıklığınıza göre şeffaf fiyatlandırmayı görün."
+        },
+        "downloadTranslations": {
+          "title": "Çevirileri indir",
+          "description": "Stripe üzerinden tek sefer ödeme yapın. İç içe yapınızı, ICU mesajlarını ve yer tutucuları koruyarak yerel ayar dosyalarını oluştururuz."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Canlı fiyatlandırma demosu",
+      "title": "Şeffaf fiyatlandırma hesaplayıcısı",
+      "description": "Yüklemeden önce tam olarak ne ödeyeceğinizi görün. Nihai fiyat teklifi, dosya karmaşıklığına ve seçilen dillere göre yüklemeden sonra hesaplanır.",
+      "uploadStep": {
+        "title": "1. Dosyayı yükleyin",
+        "dropzone": "JSON dosyasını buraya bırakın",
+        "clickToBrowse": "veya göz atmak için tıklayın",
+        "formatNote": "next-intl, react-i18next veya düz JSON. Maks. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Dilleri seçin",
+        "selectedCount": "{total} dilin {selected} tanesi seçildi"
+      },
+      "estimateStep": {
+        "title": "3. Tahmininiz",
+        "languagesSelected": "Seçilen diller",
+        "finalPriceNote": "Nihai fiyat, ödeme sayfasında dosya yüklendikten sonra hesaplanır",
+        "oneTimePayment": "Tek seferlik ödeme",
+        "noSubscription": "Abonelik yok"
+      }
+    },
+    "features": {
+      "title": "Next.js geliştiricileri için üretildi",
+      "description": "Next.js i18n çeviri dosyaları için özel olarak tasarlandı. Genel amaçlı bir çeviri aracı değil.",
+      "items": {
+        "multiFormat": {
+          "title": "Çoklu format desteği",
+          "description": "next-intl, react-i18next, i18next ve basit düz JSON'u destekler. Yükleme sırasında formatınızı otomatik algılarız."
+        },
+        "icuSafety": {
+          "title": "ICU mesaj güvenliği",
+          "description": "Tüm çevirilerde '{count, plural, one {# item} other {# items}}' gibi ICU çoğul/seçim söz dizimini korur."
+        },
+        "nestedJson": {
+          "title": "İç içe JSON uyumlu",
+          "description": "Derinlemesine iç içe JSON yapılarını işler. Ad alanı hiyerarşiniz çıktı dosyalarında aynen korunur."
+        },
+        "readyOutput": {
+          "title": "Kullanıma hazır çıktı",
+          "description": "Her yerel ayar için çevrilmiş JSON dosyalarını indirin. messages/ veya locales/ klasörünüze bırakın ve yayınlayın."
+        },
+        "parallel": {
+          "title": "Paralel işleme",
+          "description": "Tüm diller aynı anda çevrilir. Çoğu iş 5 dakikadan kısa sürede tamamlanır."
+        },
+        "oneTimePayment": {
+          "title": "Tek seferlik ödeme",
+          "description": "Abonelik yok, aylık ücret yok. İş başına bir kez ödeyin, sonsuza dek indirin."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Next.js i18n nasıl çalışır",
+      "description": "next-intl veya react-i18next kullanan Next.js uygulamaları, çevirileri her yerel ayar için JSON dosyalarında saklar. LocalePack, kaynak dosyanızdan hepsini oluşturur.",
+      "folderTitle": "messages/ klasör yapısı",
+      "usageTitle": "next-intl kullanımı",
+      "infoCards": {
+        "runtime": "Çalışma zamanı API'si",
+        "config": "Yapılandırma dosyası",
+        "placeholders": "Yer tutucular",
+        "plurals": "Çoğullar"
+      }
+    },
+    "comparison": {
+      "title": "Neden genel araçları kullanmayasınız?",
+      "description": "Genel amaçlı çeviri araçları Next.js i18n formatını, ICU mesajlarını veya iç içe JSON yapılarını anlamaz.",
+      "rows": {
+        "setupTime": "Kurulum süresi",
+        "costTransparency": "Maliyet şeffaflığı",
+        "nestedJson": "İç içe JSON desteği",
+        "icuSafety": "ICU mesaj güvenliği",
+        "speed": "Hız (52 dil)",
+        "bestFor": "En uygun olduğu durum"
+      },
+      "values": {
+        "twoMinutes": "2 dakika",
+        "hoursPerLanguage": "Dil başına saatler",
+        "thirtyMinutes": "30+ dakika",
+        "lessThanFiveMin": "< 5 dk",
+        "weeks": "Haftalar",
+        "hours": "Saatler",
+        "nextjsApps": "Next.js uygulamaları",
+        "smallProjects": "Küçük projeler",
+        "enterpriseCms": "Kurumsal CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Next.js geliştiricilerinin güvendiği",
+      "quotes": {
+        "quote1": {
+          "text": "Bana günlerce iş kazandırdı. next-intl JSON'umu yükledim, ICU çoğulları bozulmadan mükemmel yapılandırılmış çeviriler geri geldi.",
+          "author": "Alex R.",
+          "role": "Full-stack geliştirici, SaaS uygulaması"
+        },
+        "quote2": {
+          "text": "Sonunda iç içe JSON'u anlayan ve ICU mesajlarımı bozmayan bir araç. Çıktı doğrudan messages/ klasörüme yerleşiyor.",
+          "author": "Lisa M.",
+          "role": "Next.js geliştiricisi"
+        },
+        "quote3": {
+          "text": "Şeffaf fiyatlandırma karar vermemi sağladı. Bir şey yüklemeden önce tam olarak ne ödeyeceğimi biliyordum.",
+          "author": "Dev J.",
+          "role": "Açık kaynak katkıcısı"
+        }
+      },
+      "stats": {
+        "localesSupported": "Desteklenen yerel ayarlar",
+        "icuSafe": "ICU-güvenli çıktı",
+        "readyToShip": "Yayına hazır"
+      }
+    },
+    "faq": {
+      "title": "Sıkça sorulan sorular",
+      "description": "Next.js için LocalePack hakkında bilmeniz gereken her şey.",
+      "browserLinksTitle": "Tarayıcı eklentileri için de mevcut:",
+      "items": {
+        "formats": {
+          "question": "Hangi i18n formatlarını destekliyorsunuz?",
+          "answer": "next-intl, react-i18next, i18next ve basit düz JSON anahtar-değer dosyalarını destekliyoruz. Herhangi bir kaynak dilde yükleyin—Yapay zekâmız formatı ve kaynak dili otomatik olarak algılar. Yükleme sırasında dosya yapısını doğrular ve geçersiz dosyaları reddederiz."
+        },
+        "icuPlurals": {
+          "question": "ICU çoğul ve seçim (select) mesajlarını yönetiyor musunuz?",
+          "answer": "Evet—ICU mesaj formatını tamamen destekliyoruz. '{count, plural, one {# item} other {# items}}' gibi çoğul kuralları, ICU sözdizimi korunarak doğru şekilde çevrilir. Hiçbir şeyin bozulmadığından emin olmak için çeviriden sonra yapıyı doğrularız."
+        },
+        "nestedJson": {
+          "question": "Peki ya iç içe JSON yapıları?",
+          "answer": "Her derinlikte, çok katmanlı iç içe JSON nesnelerini işleriz. Namespace hiyerarşiniz çıktıda birebir korunur. Anahtarlar asla çevrilmez—yalnızca yaprak (leaf) string değerleri çevrilir."
+        },
+        "placeholders": {
+          "question": "'{name}' ve '{{variable}}' gibi placeholder'ları koruyor musunuz?",
+          "answer": "Kesinlikle. Formatınızın placeholder sözdizimini (next-intl için '{name}', react-i18next için '{{name}}') algılarız ve tüm çevirilerde aynen olduğu gibi koruruz."
+        },
+        "pricing": {
+          "question": "Fiyatlandırma nasıl hesaplanıyor?",
+          "answer": "Fiyatlandırma, minimum 9,99 $ ücretine ek olarak dosyanızın token sayısına göre ölçeklenen dil başına bir maliyete dayanır. Daha büyük veya daha karmaşık dosyalar (ICU mesajları, derin iç içe yapı) biraz daha pahalı olabilir. Dosyanızı yükledikten sonra kesin fiyatı görürsünüz."
+        },
+        "translationTime": {
+          "question": "Çeviri ne kadar sürer?",
+          "answer": "Çoğu iş 5 dakikanın altında tamamlanır. GPT-5 kullanarak tüm dilleri paralel olarak işleriz. Öncelikli işler sıranın önünde işlenir ve genellikle 1-2 dakika içinde biter."
+        },
+        "outputFormat": {
+          "question": "Çıktı formatı nedir?",
+          "answer": "Her yerel ayar (locale) için bir JSON dosyası (örn. de.json, fr.json, ja.json) alırsınız; kaynak dosyanızla birebir aynı iç içe yapıyı korur. Bunları messages/ veya locales/ klasörünüze bırakın, kullanıma hazırdır."
+        },
+        "browserExtensions": {
+          "question": "Tarayıcı eklentilerini de destekliyor musunuz?",
+          "answer": "Evet! LocalePack, tam placeholder koruması ve _locales/ ZIP çıktısı ile Chrome, Firefox, Edge, Opera ve Safari eklentilerinin messages.json formatını da destekler."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Next.js uygulamanızı global olarak yayınlamaya hazır mısınız?",
+      "description": "Bir kez öde • Locale dosyalarını indir • Global olarak yayınla"
+    },
+    "exampleModal": {
+      "title": "Örnek çıktı",
+      "description": "LocalePack'in Next.js i18n JSON'unuzu kullanıma hazır locale dosyalarına nasıl dönüştürdüğünü görün.",
+      "inputLabel": "Girdi",
+      "outputLabel": "Çıktı",
+      "inputFile": "messages/en.json",
+      "outputFile": "messages/de.json",
+      "outputStructure": "Çıktı dosya yapısı",
+      "outputNote": "JSON dosyalarını messages/ klasörünüze bırakın. Her dosya, birebir aynı iç içe yapınızı korur."
+    }
+  },
+  "i18next": {
+    "hero": {
+      "badge": "i18next için özel olarak geliştirildi",
+      "title": "Şunun için yapay zekâ ile yerelleştirme:",
+      "titleHighlight": "i18next uygulamaları",
+      "description": "Namespace JSON dosyalarınızı yükleyin, hedef dilleri seçin, bir kez ödeyin ve kullanıma hazır bir locales ZIP'i indirin.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' ve çoğul-güvenli",
+        "formats": "Birden fazla namespace",
+        "pricing": "Şeffaf fiyatlandırma"
+      },
+      "codePreview": {
+        "source": "Kaynak (İngilizce)",
+        "output": "Almanca (çıktı)"
+      }
+    },
+    "howItWorks": {
+      "title": "Nasıl çalışır",
+      "description": "i18next projenizi yerelleştirmek için üç basit adım. Çeviriler ödeme sonrası çalışır—işleri kuyruğa alır ve namespace dosyalarını dakikalar içinde üretiriz.",
+      "steps": {
+        "upload": {
+          "title": "Namespace dosyalarını yükleyin",
+          "description": "JSON namespace'lerinizi bırakın (örn. locales/en/common.json). i18next yapısını ve çoğul anahtarlarını otomatik olarak algılarız."
+        },
+        "selectLanguages": {
+          "title": "Dilleri seçin",
+          "description": "52 dil arasından seçin. Ödemeden önce dosya boyutunuza ve karmaşıklığınıza göre şeffaf fiyatlandırmayı görün."
+        },
+        "downloadTranslations": {
+          "title": "İndir",
+          "description": "Stripe üzerinden bir kez ödeme yapın. Çift süslü parantez yer tutucuları ile _one/_other anahtarları korunmuş şekilde, locales/'{lang}'/ yapısını yansıtan bir ZIP döndürüyoruz."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Canlı fiyatlandırma demosu",
+      "title": "Şeffaf fiyatlandırma hesaplayıcısı",
+      "description": "Yüklemeden önce tam olarak ne ödeyeceğinizi görün. Nihai fiyat teklifi, dosya karmaşıklığına ve seçilen dillere göre yüklemeden sonra hesaplanır.",
+      "uploadStep": {
+        "title": "1. Dosyayı yükleyin",
+        "dropzone": "JSON dosyasını buraya bırakın",
+        "clickToBrowse": "veya göz atmak için tıklayın",
+        "formatNote": "i18next namespace JSON (locales/**). En fazla 500KB."
+      },
+      "languageStep": {
+        "title": "2. Dilleri seçin",
+        "selectedCount": "{total} dilin {selected} tanesi seçildi"
+      },
+      "estimateStep": {
+        "title": "3. Tahmininiz",
+        "languagesSelected": "Seçilen diller",
+        "finalPriceNote": "Nihai fiyat, ödeme sayfasında dosya yüklendikten sonra hesaplanır",
+        "oneTimePayment": "Tek seferlik ödeme",
+        "noSubscription": "Abonelik yok"
+      }
+    },
+    "features": {
+      "title": "i18next geliştiricileri için üretildi",
+      "description": "i18next JSON namespace'leri, çift süslü parantez yer tutucuları ve çoğul anahtarları için özel olarak tasarlandı—genel amaçlı bir çeviri aracı değil.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Namespace desteği",
+          "description": "ZIP'inizdeki her hedef yerelde common.json, auth.json ve iç içe namespace'leri hizalı tutar."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' güvenliği",
+          "description": "'{{name}}' ve '{{count}}' gibi i18next interpolasyon belirteçlerini aynen korur—çeviriden sonra bozuk string'ler olmaz."
+        },
+        "pluralKeys": {
+          "title": "Çoğul anahtar işleme (_one/_other)",
+          "description": "key_one ve key_other gibi i18next tarzı çoğul ayrımlarını işler; böylece dil başına dilbilgisi doğru kalır."
+        },
+        "readyOutput": {
+          "title": "Hazır çıktı (namespace ZIP)",
+          "description": "i18next.init() veya react-i18next için hazır bir locales/ ağacı indirin—aynı yollar, çevrilmiş değerler."
+        },
+        "parallel": {
+          "title": "Paralel çeviri",
+          "description": "Tüm diller aynı anda çevrilir. Çoğu iş 5 dakikadan kısa sürede tamamlanır."
+        },
+        "oneTimePayment": {
+          "title": "Tek seferlik ödeme",
+          "description": "Abonelik yok, aylık ücret yok. İş başına bir kez ödeyin, sonsuza dek indirin."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "i18next JSON nasıl bir araya gelir",
+      "description": "i18next projeleri genellikle string'leri locales/'{lang}'/ altında namespace'lere göre böler. LocalePack, seçtiğiniz her dil için aynı yapıyı üretir.",
+      "folderTitle": "locales/ klasör yapısı",
+      "usageTitle": "i18next.t() kullanımı",
+      "infoCards": {
+        "runtime": "Çalışma zamanı API'si",
+        "config": "Yapılandırma dosyası",
+        "placeholders": "Yer tutucular",
+        "plurals": "Çoğullar"
+      }
+    },
+    "comparison": {
+      "title": "Neden genel araçları kullanmayasınız?",
+      "description": "Genel amaçlı çeviri araçları, i18next namespace'lerini, çift süslü parantez yer tutucularını ve _one/_other çoğul kurallarını sıkça bozar.",
+      "rows": {
+        "setupTime": "Kurulum süresi",
+        "costTransparency": "Maliyet şeffaflığı",
+        "nestedJson": "Namespace JSON desteği",
+        "icuSafety": "'{{placeholder}}' ve çoğul güvenliği",
+        "speed": "Hız (52 dil)",
+        "bestFor": "En uygun olduğu durum"
+      },
+      "values": {
+        "twoMinutes": "2 dakika",
+        "hoursPerLanguage": "Dil başına saatler",
+        "thirtyMinutes": "30+ dakika",
+        "lessThanFiveMin": "< 5 dk",
+        "weeks": "Haftalar",
+        "hours": "Saatler",
+        "i18nextApps": "i18next ve React uygulamaları",
+        "smallProjects": "Küçük projeler",
+        "enterpriseCms": "Kurumsal CMS"
+      }
+    },
+    "testimonials": {
+      "title": "i18next geliştiricilerinin güvendiği",
+      "quotes": {
+        "quote1": {
+          "text": "locales/en klasörümüz bir öğleden sonra içinde 12 dile çıktı. '{{variables}}' ve çoğul anahtarlar bozulmadan geri geldi.",
+          "author": "Alex R.",
+          "role": "Full-stack geliştirici, SaaS uygulaması"
+        },
+        "quote2": {
+          "text": "Sonunda namespace'lere saygı duyan bir pipeline. ZIP doğrudan repomuza iniyor—manuel birleştirme yok.",
+          "author": "Lisa M.",
+          "role": "Frontend mühendisi"
+        },
+        "quote3": {
+          "text": "Şeffaf fiyatlandırma beni ikna etti. Tek bir common.json yüklemeden önce tahmini gördüm.",
+          "author": "Dev J.",
+          "role": "Açık kaynak katkıcısı"
+        }
+      },
+      "stats": {
+        "localesSupported": "Desteklenen yerel ayarlar",
+        "placeholderPluralSafe": "Bıyık (Mustache) tarzı ve çoğul-güvenli",
+        "namespaceZip": "Namespace ZIP"
+      }
+    },
+    "faq": {
+      "title": "Sıkça sorulan sorular",
+      "description": "i18next için LocalePack hakkında bilmeniz gereken her şey.",
+      "browserLinksTitle": "Tarayıcı eklentileri için de mevcut:",
+      "items": {
+        "namespaces": {
+          "question": "i18next namespace'lerini nasıl ele alıyorsunuz?",
+          "answer": "locales/'{lang}'/ düzeninizle eşleşen JSON'u yükleyin—namespace başına bir dosya (örn. common.json, auth.json) veya paketlenmiş bir dışa aktarma. Çıktı ZIP'inde dosya adlarını ve klasör yapısını koruyoruz; böylece i18next onları bugün olduğu gibi aynı şekilde yükleyebilir."
+        },
+        "plurals": {
+          "question": "i18next çoğul anahtarlarını (_one / _other) destekliyor musunuz?",
+          "answer": "Evet. Dilbilgisi geçerli kalsın diye key_one, key_other ve ilgili sonekleri eşleştirilmiş birimler olarak çeviriyoruz. Dile göre karmaşık çoğul kuralları model aşamasında ele alınır ve çeviriden sonra sonek kümelerinin hâlâ birbiriyle uyumlu olduğunu doğrularız."
+        },
+        "placeholders": {
+          "question": "Çift süslü parantezli placeholder'lar korunuyor mu?",
+          "answer": "Kesinlikle. '{{name}}', '{{count}}' gibi enterpolasyon token'ları ve dizgelerin içine gömdüğünüz HTML benzeri sarmalayıcılar, çevrilmiş metinde görünmeleri gereken yerde byte-for-byte korunur."
+        },
+        "pricing": {
+          "question": "Fiyatlandırma nasıl hesaplanıyor?",
+          "answer": "Fiyatlandırma, $9.99 minimum ücret artı dosyanızın token sayısına göre ölçeklenen dil başına bir maliyete dayanır. Daha büyük veya daha karmaşık dosyalar (çok sayıda namespace, uzun dizgeler) biraz daha pahalı olabilir. Dosyanızı yükledikten sonra tam fiyatı görürsünüz."
+        },
+        "translationTime": {
+          "question": "Çeviri ne kadar sürer?",
+          "answer": "Çoğu iş 5 dakikanın altında tamamlanır. GPT-5 kullanarak tüm dilleri paralel olarak işleriz. Öncelikli işler sıranın önünde işlenir ve genellikle 1-2 dakika içinde biter."
+        },
+        "outputFormat": {
+          "question": "Çıktı formatı nedir?",
+          "answer": "Namespace'lerinizi yansıtan locales/'{lang}'/** yapısıyla bir ZIP alırsınız—örneğin locales/en/common.json dosyasının yanında locales/de/common.json. Klasörü projenize ya da CI artifact deponuza bırakın."
+        },
+        "reactI18next": {
+          "question": "Bu react-i18next ile çalışır mı?",
+          "answer": "Evet. react-i18next aynı JSON kaynaklarını kullanır. Kaynak dosyalarınız useTranslation('ns') ile verdiğiniz namespace'leri takip ettiği sürece, çıktımız I18nextProvider ve backend eklentileriyle uyumlu kalır."
+        },
+        "browserExtensions": {
+          "question": "Tarayıcı eklentilerini de destekliyor musunuz?",
+          "answer": "Evet! LocalePack, tam placeholder koruması ve _locales/ ZIP çıktısı ile Chrome, Firefox, Edge, Opera ve Safari eklentilerinin messages.json formatını da destekler."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "i18next uygulamanızı global olarak yayınlamaya hazır mısınız?",
+      "description": "Bir kez öde • Namespace ZIP indir • Küresel olarak yayınla"
+    },
+    "exampleModal": {
+      "title": "Örnek çıktı",
+      "description": "LocalePack'in i18next namespace JSON'unu kullanıma hazır locale dosyalarına nasıl dönüştürdüğünü görün.",
+      "inputLabel": "Girdi",
+      "outputLabel": "Çıktı",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Çıktı dosya yapısı",
+      "outputNote": "Proje kök dizininize çıkarın. Her locales/'{lang}'/ yolu, yükleme düzeninizle eşleşir."
+    }
+  },
+  "reactI18next": {
+    "hero": {
+      "badge": "react-i18next için özel olarak geliştirildi",
+      "title": "Şunun için yapay zekâ ile yerelleştirme:",
+      "titleHighlight": "react-i18next uygulamaları",
+      "description": "Namespace JSON dosyalarınızı yükleyin, hedef dilleri seçin, tek sefer ödeyin ve useTranslation() için hazır locale dosyalarını indirin.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' ve çoğul-güvenli",
+        "formats": "useTranslation() ile uyumlu",
+        "pricing": "Şeffaf fiyatlandırma"
+      },
+      "codePreview": {
+        "source": "Kaynak (İngilizce)",
+        "output": "Almanca (çıktı)"
+      }
+    },
+    "howItWorks": {
+      "title": "Nasıl çalışır",
+      "description": "react-i18next projenizi yerelleştirmek için üç basit adım. Namespace JSON'u yükleyin, tek sefer ödeyin ve I18nextProvider için hazır dosyaları indirin.",
+      "steps": {
+        "upload": {
+          "title": "Namespace JSON'u yükleyin",
+          "description": "locales/ namespace dosyalarınızı bırakın (örn. locales/en/common.json). '{{placeholders}}' ve _one/_other çoğul anahtarlarını otomatik olarak algılarız."
+        },
+        "selectLanguages": {
+          "title": "Dilleri seçin",
+          "description": "52 dil arasından seçin. Ödemeden önce dosya boyutunuza ve karmaşıklığınıza göre şeffaf fiyatlandırmayı görün."
+        },
+        "downloadTranslations": {
+          "title": "İndir",
+          "description": "Stripe üzerinden tek sefer ödeyin. I18nextProvider'a vermeye hazır bir locales/ ZIP alın—aynı namespace yapısı, çevrilmiş değerler."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Canlı fiyatlandırma demosu",
+      "title": "Şeffaf fiyatlandırma hesaplayıcısı",
+      "description": "Yüklemeden önce tam olarak ne ödeyeceğinizi görün. Nihai fiyat teklifi, dosya karmaşıklığına ve seçilen dillere göre yüklemeden sonra hesaplanır.",
+      "uploadStep": {
+        "title": "1. Dosyayı yükleyin",
+        "dropzone": "JSON dosyasını buraya bırakın",
+        "clickToBrowse": "veya göz atmak için tıklayın",
+        "formatNote": "react-i18next namespace JSON (locales/**). En fazla 500KB."
+      },
+      "languageStep": {
+        "title": "2. Dilleri seçin",
+        "selectedCount": "{total} dilin {selected} tanesi seçildi"
+      },
+      "estimateStep": {
+        "title": "3. Tahmininiz",
+        "languagesSelected": "Seçilen diller",
+        "finalPriceNote": "Nihai fiyat, ödeme sayfasında dosya yüklendikten sonra hesaplanır",
+        "oneTimePayment": "Tek seferlik ödeme",
+        "noSubscription": "Abonelik yok"
+      }
+    },
+    "features": {
+      "title": "react-i18next geliştiricileri için üretildi",
+      "description": "useTranslation(), I18nextProvider ve namespace JSON için özel olarak tasarlandı—genel amaçlı bir çeviri aracı değil.",
+      "items": {
+        "namespaceSupport": {
+          "title": "useTranslation() namespace desteği",
+          "description": "common.json, auth.json ve tüm namespace'leri her yerelde hizalı tutar; böylece useTranslation('ns') değişiklik olmadan çalışır."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' güvenliği",
+          "description": "'{{name}}' ve '{{count}}' gibi interpolasyon belirteçlerini bayt bayt korur—React bileşenlerinizde bozuk string'ler olmaz."
+        },
+        "pluralKeys": {
+          "title": "Çoğul anahtar işleme (_one/_other)",
+          "description": "key_one ve key_other gibi react-i18next çoğul ayrımlarını yönetir; böylece tüm hedef dillerde dilbilgisi doğru kalır."
+        },
+        "readyOutput": {
+          "title": "I18nextProvider için hazır",
+          "description": "Aynı klasör yapısına sahip bir locales/ ZIP'i indirin—reponuza bırakın ve doğrudan I18nextProvider'a verin."
+        },
+        "parallel": {
+          "title": "Paralel çeviri",
+          "description": "Tüm diller aynı anda çevrilir. Çoğu iş 5 dakikadan kısa sürede tamamlanır."
+        },
+        "oneTimePayment": {
+          "title": "Tek seferlik ödeme",
+          "description": "Abonelik yok, aylık ücret yok. İş başına bir kez ödeyin, sonsuza dek indirin."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "react-i18next JSON nasıl bir araya gelir",
+      "description": "react-i18next, I18nextProvider üzerinden yerel dosyalarını yükler. LocalePack, uygulamanızın zaten beklediği aynı yapıda tüm namespace dosyalarını üretir.",
+      "folderTitle": "locales/ klasör yapısı",
+      "usageTitle": "useTranslation() hook kullanımı",
+      "infoCards": {
+        "runtime": "Hook API",
+        "config": "I18nextProvider",
+        "placeholders": "Yer tutucular",
+        "plurals": "Çoğullar"
+      }
+    },
+    "comparison": {
+      "title": "Neden genel araçları kullanmayasınız?",
+      "description": "Genel çeviri araçları useTranslation() namespace JSON'unu, çift süslü parantezli placeholder'ları ve _one/_other çoğul kurallarını bozar.",
+      "rows": {
+        "setupTime": "Kurulum süresi",
+        "costTransparency": "Maliyet şeffaflığı",
+        "nestedJson": "Namespace JSON desteği",
+        "icuSafety": "'{{placeholder}}' ve çoğul güvenliği",
+        "speed": "Hız (52 dil)",
+        "bestFor": "En uygun olduğu durum"
+      },
+      "values": {
+        "twoMinutes": "2 dakika",
+        "hoursPerLanguage": "Dil başına saatler",
+        "thirtyMinutes": "30+ dakika",
+        "lessThanFiveMin": "< 5 dk",
+        "weeks": "Haftalar",
+        "hours": "Saatler",
+        "i18nextApps": "react-i18next uygulamaları",
+        "smallProjects": "Küçük projeler",
+        "enterpriseCms": "Kurumsal CMS"
+      }
+    },
+    "testimonials": {
+      "title": "react-i18next geliştiricilerinin güvendiği",
+      "quotes": {
+        "quote1": {
+          "text": "React uygulamamız bir öğleden sonra yalnızca İngilizceden 12 dile geçti. useTranslation() namespace'leri olduğu gibi korundu.",
+          "author": "Sam K.",
+          "role": "React geliştiricisi, SaaS girişimi"
+        },
+        "quote2": {
+          "text": "ZIP'i ekleyince I18nextProvider sorunsuz çalıştı. Elle birleştirme yok, bozuk '{{variables}}' yok.",
+          "author": "Priya M.",
+          "role": "Frontend mühendisi"
+        },
+        "quote3": {
+          "text": "Tek bir dosya bile yüklemeden önce fiyat tahminini gördüm. Tek seferlik bir yerelleştirme işi için tam da ihtiyacım olan şeydi.",
+          "author": "Chris D.",
+          "role": "Serbest React geliştiricisi"
+        }
+      },
+      "stats": {
+        "localesSupported": "Desteklenen yerel ayarlar",
+        "placeholderPluralSafe": "'{{placeholder}}' ve çoğul-güvenli",
+        "namespaceZip": "Namespace ZIP"
+      }
+    },
+    "faq": {
+      "title": "Sıkça sorulan sorular",
+      "description": "react-i18next için LocalePack hakkında bilmeniz gereken her şey.",
+      "browserLinksTitle": "Tarayıcı eklentileri için de mevcut:",
+      "items": {
+        "namespaces": {
+          "question": "react-i18next namespace'lerini nasıl ele alıyorsunuz?",
+          "answer": "locales/'{lang}'/ düzeninizle eşleşen JSON'u yükleyin—namespace başına bir dosya (örn. common.json, auth.json). Çıktı ZIP'inde dosya adlarını ve klasör yapısını koruruz; böylece useTranslation('common') ve useTranslation('auth') hiçbir değişiklik yapmadan çalışır."
+        },
+        "plurals": {
+          "question": "react-i18next çoğul anahtarlarını (_one / _other) destekliyor musunuz?",
+          "answer": "Evet. Dil başına dilbilgisi kuralları geçerli kalsın diye key_one, key_other ve ilgili sonekleri eşleştirilmiş birimler olarak çeviriyoruz. Sonek kümeleri çeviriden sonra doğrulanır."
+        },
+        "placeholders": {
+          "question": "Çift süslü parantezli '{{placeholders}}' korunuyor mu?",
+          "answer": "Kesinlikle. '{{name}}', '{{count}}' gibi enterpolasyon belirteçleri ve eklediğiniz tüm sarmalayıcılar, çevrilmiş çıktıda byte-for-byte korunur—çeviriden sonra bozuk JSX olmaz."
+        },
+        "pricing": {
+          "question": "Fiyatlandırma nasıl hesaplanıyor?",
+          "answer": "Fiyatlandırma, $9.99 minimum ücret artı dosyanızın token sayısına göre ölçeklenen dil başına bir maliyete dayanır. Dosyanızı yükledikten sonra net fiyatı görürsünüz."
+        },
+        "translationTime": {
+          "question": "Çeviri ne kadar sürer?",
+          "answer": "Çoğu iş 5 dakikanın altında tamamlanır. GPT-5 kullanarak tüm dilleri paralel olarak işleriz. Öncelikli işler genellikle 1-2 dakikada biter."
+        },
+        "outputFormat": {
+          "question": "Çıktı formatı nedir?",
+          "answer": "Namespace'lerinizi yansıtan locales/'{lang}'/** yapısında bir ZIP alırsınız—örneğin locales/de/common.json, locales/en/common.json'un yanında. Proje kök dizininize bırakın ve I18nextProvider'a verin."
+        },
+        "reactI18next": {
+          "question": "Bu, useTranslation hook'u ile çalışır mı?",
+          "answer": "Evet. Çıktı ZIP'i, useTranslation() çağrılarınızın beklediği namespace yapısını birebir korur. Yeni locale klasörlerini içerecek şekilde i18next resources yapılandırmanızı güncellemeniz yeterli."
+        },
+        "browserExtensions": {
+          "question": "Tarayıcı eklentilerini de destekliyor musunuz?",
+          "answer": "Evet! LocalePack, tam placeholder koruması ve _locales/ ZIP çıktısı ile Chrome, Firefox, Edge, Opera ve Safari eklentilerinin messages.json formatını da destekler."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "react-i18next uygulamanızı global olarak yayınlamaya hazır mısınız?",
+      "description": "Bir kez öde • Namespace ZIP indir • Küresel olarak yayınla"
+    },
+    "exampleModal": {
+      "title": "Örnek çıktı",
+      "description": "LocalePack’in react-i18next namespace JSON’unu kullanıma hazır locale dosyalarına nasıl dönüştürdüğünü görün.",
+      "inputLabel": "Girdi",
+      "outputLabel": "Çıktı",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Çıktı dosya yapısı",
+      "outputNote": "Proje kök dizininize çıkarın. Her locales/'{lang}'/ yolu, yükleme düzeninizle eşleşir—I18nextProvider için hazır."
+    }
+  },
+  "reactNative": {
+    "hero": {
+      "badge": "React Native i18next için özel olarak geliştirildi",
+      "title": "Şunun için yapay zekâ ile yerelleştirme:",
+      "titleHighlight": "React Native uygulamaları",
+      "description": "i18next locale JSON dosyalarınızı yükleyin, hedef dilleri seçin, bir kez ödeyin ve React Native uygulamanız için mobil kullanıma hazır çevirileri indirin.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' ve çoğul-güvenli",
+        "formats": "Mobil kullanıma hazır locale paketi",
+        "pricing": "Şeffaf fiyatlandırma"
+      },
+      "codePreview": {
+        "source": "Kaynak (İngilizce)",
+        "output": "İspanyolca (çıktı)"
+      }
+    },
+    "howItWorks": {
+      "title": "Nasıl çalışır",
+      "description": "React Native uygulamanızı yerelleştirmek için üç basit adım. i18next locale JSON’unu yükleyin, bir kez ödeyin ve react-native-localize için hazır çevirileri indirin.",
+      "steps": {
+        "upload": {
+          "title": "Locale JSON yükle",
+          "description": "i18next locale dosyalarınızı bırakın (örn. locales/en.json veya locales/en/translation.json). '{{placeholders}}' ve çoğul anahtarlarını otomatik olarak algılarız."
+        },
+        "selectLanguages": {
+          "title": "Dilleri seçin",
+          "description": "52 dil arasından seçin. Ödemeden önce dosya boyutunuza ve karmaşıklığınıza göre şeffaf fiyatlandırmayı görün."
+        },
+        "downloadTranslations": {
+          "title": "İndir",
+          "description": "Stripe üzerinden bir kez ödeyin. react-native-localize veya expo-localization için hazır bir locale ZIP alın—aynı yapı, çevrilmiş değerler."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Canlı fiyatlandırma demosu",
+      "title": "Şeffaf fiyatlandırma hesaplayıcısı",
+      "description": "Yüklemeden önce tam olarak ne ödeyeceğinizi görün. Nihai fiyat teklifi, dosya karmaşıklığına ve seçilen dillere göre yüklemeden sonra hesaplanır.",
+      "uploadStep": {
+        "title": "1. Dosyayı yükleyin",
+        "dropzone": "JSON dosyasını buraya bırakın",
+        "clickToBrowse": "veya göz atmak için tıklayın",
+        "formatNote": "React Native için i18next locale JSON. Maks. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Dilleri seçin",
+        "selectedCount": "{total} dilin {selected} tanesi seçildi"
+      },
+      "estimateStep": {
+        "title": "3. Tahmininiz",
+        "languagesSelected": "Seçilen diller",
+        "finalPriceNote": "Nihai fiyat, ödeme sayfasında dosya yüklendikten sonra hesaplanır",
+        "oneTimePayment": "Tek seferlik ödeme",
+        "noSubscription": "Abonelik yok"
+      }
+    },
+    "features": {
+      "title": "React Native geliştiricileri için tasarlandı",
+      "description": "Mobilde i18next yerel ayar JSON'u için özel olarak geliştirildi—'{{placeholders}}', çoğul anahtarları yönetir ve react-native-localize ile Expo için hazır dosyalar üretir.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Namespace ve tek dosya desteği",
+          "description": "Hem dosya başına namespace kurulumlarıyla hem de tek bir translation.json paketiyle çalışır. Çıktı, uygulamanızın çalışma zamanında yüklediğiyle birebir aynıdır."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' güvenliği",
+          "description": "'{{name}}' ve '{{count}}' gibi enterpolasyon belirteçlerini bayt bayt korur—React Native bileşenlerinizde bozuk metinler olmaz."
+        },
+        "pluralKeys": {
+          "title": "Çoğul anahtar işleme (_one/_other)",
+          "description": "i18next tarzı çoğul ayrımlarını yönetir; böylece mobil uygulamanızdaki tüm hedef dillerde dilbilgisi doğru kalır."
+        },
+        "readyOutput": {
+          "title": "react-native-localize için hazır",
+          "description": "react-native-localize, expo-localization ve i18next ile uyumlu bir yerel ayar ZIP'i indirin—aynı dosya yapısı, çevrilmiş değerler."
+        },
+        "parallel": {
+          "title": "Paralel çeviri",
+          "description": "Tüm diller eşzamanlı olarak çevrilir. İşlerin çoğu 5 dakikadan kısa sürede tamamlanır—mobil sürümünüzü zamanında yayınlayın."
+        },
+        "oneTimePayment": {
+          "title": "Tek seferlik ödeme",
+          "description": "Abonelik yok, aylık ücret yok. İş başına bir kez ödeyin, sonsuza dek indirin."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "React Native i18next nasıl bir araya gelir",
+      "description": "React Native i18next projeleri, başlangıçta i18next.init() üzerinden yerel ayar JSON'unu yükler. LocalePack, uygulamanızın zaten beklediği aynı yapıda tüm yerel ayar dosyalarını üretir.",
+      "folderTitle": "locales/ klasör yapısı",
+      "usageTitle": "React Native'de i18next.t()",
+      "infoCards": {
+        "runtime": "Hook API",
+        "config": "i18next.init()",
+        "placeholders": "Yer tutucular",
+        "plurals": "Çoğullar"
+      }
+    },
+    "comparison": {
+      "title": "Neden genel araçları kullanmayasınız?",
+      "description": "Genel çeviri araçları, React Native uygulamalarının beklediği i18next namespace JSON'unu, çift süslü parantezli yer tutucuları ve _one/_other çoğul kurallarını bozar.",
+      "rows": {
+        "setupTime": "Kurulum süresi",
+        "costTransparency": "Maliyet şeffaflığı",
+        "nestedJson": "Namespace JSON desteği",
+        "icuSafety": "'{{placeholder}}' ve çoğul güvenliği",
+        "speed": "Hız (52 dil)",
+        "bestFor": "En uygun olduğu durum"
+      },
+      "values": {
+        "twoMinutes": "2 dakika",
+        "hoursPerLanguage": "Dil başına saatler",
+        "thirtyMinutes": "30+ dakika",
+        "lessThanFiveMin": "< 5 dk",
+        "weeks": "Haftalar",
+        "hours": "Saatler",
+        "i18nextApps": "React Native uygulamaları",
+        "smallProjects": "Küçük projeler",
+        "enterpriseCms": "Kurumsal CMS"
+      }
+    },
+    "testimonials": {
+      "title": "React Native geliştiricilerinin güvendiği",
+      "quotes": {
+        "quote1": {
+          "text": "React Native uygulamamızı bir öğleden sonra 10 dilde yayına aldık. Locale ZIP dosyası doğrudan Expo projemize eklendi.",
+          "author": "Jordan T.",
+          "role": "React Native geliştiricisi"
+        },
+        "quote2": {
+          "text": "react-native-localize, hiçbir yapılandırma değişikliği olmadan çevrilmiş dosyaları algıladı. '{{variables}}' ve çoğul anahtarları olduğu gibi geri geldi.",
+          "author": "Mei L.",
+          "role": "Mobil mühendis"
+        },
+        "quote3": {
+          "text": "Tek seferlik ödeme fiyatlandırması, indie uygulama yayınları için mükemmel. Tek seferlik bir yerelleştirme işi için TMS aboneliğine gerek yok.",
+          "author": "Alex R.",
+          "role": "Indie mobil geliştirici"
+        }
+      },
+      "stats": {
+        "localesSupported": "Desteklenen yerel ayarlar",
+        "placeholderPluralSafe": "'{{placeholder}}' ve çoğul-güvenli",
+        "namespaceZip": "Mobil uyumlu ZIP"
+      }
+    },
+    "faq": {
+      "title": "Sıkça sorulan sorular",
+      "description": "React Native i18next için LocalePack hakkında bilmeniz gereken her şey.",
+      "browserLinksTitle": "Tarayıcı eklentileri için de mevcut:",
+      "items": {
+        "namespaces": {
+          "question": "Hangi React Native i18next dosya düzenlerini destekliyorsunuz?",
+          "answer": "Hem tek dosyalı (locales/en.json) hem de dosya başına namespace düzenlerini (locales/en/translation.json, locales/en/common.json) destekliyoruz. Çıktı, kaynak yapınızı birebir yansıtır."
+        },
+        "plurals": {
+          "question": "Mobil için i18next çoğul anahtarlarını (_one / _other) destekliyor musunuz?",
+          "answer": "Evet. key_one, key_other ve ilgili sonekleri eşleştirilmiş birimler olarak çeviriyoruz; böylece uygulamanızın yayınlandığı her hedef dil için dilbilgisi geçerli kalır."
+        },
+        "placeholders": {
+          "question": "React Native string'lerinde '{{placeholders}}' korunuyor mu?",
+          "answer": "Kesinlikle. '{{name}}', '{{count}}' gibi interpolasyon token'ları ve tüm özel token'lar, çevrilmiş tüm dosyalarda byte-for-byte korunur—çalışma zamanında bozuk string'ler olmaz."
+        },
+        "pricing": {
+          "question": "Fiyatlandırma nasıl hesaplanıyor?",
+          "answer": "Fiyatlandırma, $9.99 minimum ücret artı dosyanızın token sayısına göre ölçeklenen dil başına bir maliyete dayanır. Dosyanızı yükledikten sonra net fiyatı görürsünüz."
+        },
+        "translationTime": {
+          "question": "Çeviri ne kadar sürer?",
+          "answer": "Çoğu iş 5 dakikanın altında tamamlanır. GPT-5 kullanarak tüm dilleri paralel işliyoruz—release pipeline'ınıza sığacak kadar hızlı."
+        },
+        "outputFormat": {
+          "question": "Çıktı formatı nedir?",
+          "answer": "Kaynağınızla aynı yapıda locale dosyaları içeren bir ZIP alırsınız. Projenize ekleyin ve react-native-localize veya expo-localization ile i18next.init() üzerinden yükleyin."
+        },
+        "reactI18next": {
+          "question": "Bu, Expo ile çalışır mı?",
+          "answer": "Evet. Çıktı locale dosyaları, expo-localization ve i18next ile uyumlu düz JSON'dur. Native modül gerekmez—hem Expo Go hem de bare workflow ile çalışır."
+        },
+        "browserExtensions": {
+          "question": "Tarayıcı eklentilerini de destekliyor musunuz?",
+          "answer": "Evet! LocalePack, tam placeholder koruması ve _locales/ ZIP çıktısı ile Chrome, Firefox, Edge, Opera ve Safari eklentilerinin messages.json formatını da destekler."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "React Native uygulamanızı global olarak yayınlamaya hazır mısınız?",
+      "description": "Tek sefer öde • Locale ZIP indir • iOS ve Android'de yayınla"
+    },
+    "exampleModal": {
+      "title": "Örnek çıktı",
+      "description": "LocalePack'in React Native i18next locale JSON'unu kullanıma hazır çeviri dosyalarına nasıl dönüştürdüğünü görün.",
+      "inputLabel": "Girdi",
+      "outputLabel": "Çıktı",
+      "inputFile": "locales/en/translation.json",
+      "outputFile": "locales/es/translation.json",
+      "outputStructure": "Çıktı dosya yapısı",
+      "outputNote": "Proje kök dizininize çıkarın. Her locales/'{lang}'/ yolu, react-native-localize ile i18next.init() için hazırdır."
+    }
+  },
+  "vue": {
+    "hero": {
+      "badge": "vue-i18n için özel olarak geliştirildi",
+      "title": "Şunun için yapay zekâ ile yerelleştirme:",
+      "titleHighlight": "Vue.js uygulamaları",
+      "description": "vue-i18n JSON veya YAML dosyanızı yükleyin, hedef dilleri seçin, bir kez ödeme yapın ve kullanıma hazır yerelleştirme dosyalarını indirin.",
+      "trustBullets": {
+        "icuSafe": "Pipe çoğullar ve '{name}' yer tutucuları",
+        "formats": "vue-i18n JSON ve YAML",
+        "pricing": "Şeffaf fiyatlandırma"
+      },
+      "codePreview": {
+        "source": "Kaynak (İngilizce)",
+        "output": "Almanca (çıktı)"
+      }
+    },
+    "howItWorks": {
+      "title": "Nasıl çalışır",
+      "description": "Vue.js projenizi yerelleştirmek için üç basit adım. Çeviriler ödeme sonrası çalışır—işleri sıraya alır ve yerelleştirme dosyalarını dakikalar içinde üretiriz.",
+      "steps": {
+        "upload": {
+          "title": "Yerel dosyayı yükleyin",
+          "description": "vue-i18n JSON veya YAML dosyanızı bırakın (örn. locales/en.json). Pipe çoğulları ve '{placeholder}' belirteçlerini otomatik olarak algılarız."
+        },
+        "selectLanguages": {
+          "title": "Dilleri seçin",
+          "description": "52 dil arasından seçin. Ödemeden önce dosya boyutunuza ve karmaşıklığınıza göre şeffaf fiyatlandırmayı görün."
+        },
+        "downloadTranslations": {
+          "title": "İndir",
+          "description": "Stripe ile bir kez ödeme yapın. Pipe ile ayrılmış çoğullar ve '{variable}' yer tutucuları korunmuş şekilde yerelleştirme dosyalarını geri veririz."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Canlı fiyatlandırma demosu",
+      "title": "Şeffaf fiyatlandırma hesaplayıcısı",
+      "description": "Yüklemeden önce tam olarak ne ödeyeceğinizi görün. Nihai fiyat teklifi, dosya karmaşıklığına ve seçilen dillere göre yüklemeden sonra hesaplanır.",
+      "uploadStep": {
+        "title": "1. Dosyayı yükleyin",
+        "dropzone": "JSON veya YAML'yi buraya bırakın",
+        "clickToBrowse": "veya göz atmak için tıklayın",
+        "formatNote": "vue-i18n yerelleştirme dosyaları (JSON veya YAML). En fazla 500KB."
+      },
+      "languageStep": {
+        "title": "2. Dilleri seçin",
+        "selectedCount": "{total} dilin {selected} tanesi seçildi"
+      },
+      "estimateStep": {
+        "title": "3. Tahmininiz",
+        "languagesSelected": "Seçilen diller",
+        "finalPriceNote": "Nihai fiyat, ödeme sayfasında dosya yüklendikten sonra hesaplanır",
+        "oneTimePayment": "Tek seferlik ödeme",
+        "noSubscription": "Abonelik yok"
+      }
+    },
+    "features": {
+      "title": "vue-i18n geliştiricileri için üretildi",
+      "description": "vue-i18n pipe çoğulları, '{placeholder}' belirteçleri ve iç içe mesaj nesneleri için özel olarak geliştirildi—genel amaçlı bir çeviri aracı değil.",
+      "items": {
+        "pluralPipes": {
+          "title": "Pipe çoğul desteği",
+          "description": "\"car | cars\" ve \"no items | one item | '{n}' items\" gibi vue-i18n pipe ile ayrılmış çoğulları, hedef dile göre doğru şekilde işler."
+        },
+        "placeholderSafety": {
+          "title": "'{placeholder}' güvenliği",
+          "description": "'{name}', '{count}' ve adlandırılmış biçimlendirme gibi vue-i18n enterpolasyon belirteçlerini aynen korur—çeviri sonrası bozuk dizeler olmaz."
+        },
+        "jsonYaml": {
+          "title": "JSON ve YAML desteği",
+          "description": "JSON veya YAML yerelleştirme dosyalarından herhangi birini yükleyin. Biçimi algılarız ve çevirileri yüklediğiniz formatta geri döndürürüz."
+        },
+        "readyOutput": {
+          "title": "Kullanıma hazır çıktı",
+          "description": "vue-i18n'in createI18n() fonksiyonu için hazır yerel ayar dosyalarını indirin—aynı yapı, çevrilmiş değerler; projenize ekleyin."
+        },
+        "parallel": {
+          "title": "Paralel çeviri",
+          "description": "Tüm diller aynı anda çevrilir. Çoğu iş 5 dakikadan kısa sürede tamamlanır."
+        },
+        "oneTimePayment": {
+          "title": "Tek seferlik ödeme",
+          "description": "Abonelik yok, aylık ücret yok. İş başına bir kez ödeyin, sonsuza dek indirin."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "vue-i18n yerel ayar dosyaları nasıl bir araya gelir",
+      "description": "vue-i18n projeleri, yerel ayar mesajlarını locales/ altında JSON veya YAML dosyalarında tutar. LocalePack, seçtiğiniz her dil için aynı yapıyı üretir.",
+      "folderTitle": "locales/ klasör yapısı",
+      "usageTitle": "Şablonlarda $t() kullanımı",
+      "infoCards": {
+        "runtime": "Şablon API'si",
+        "config": "Yapılandırma",
+        "placeholders": "Yer tutucular",
+        "plurals": "Çoğullar"
+      }
+    },
+    "comparison": {
+      "title": "Neden genel araçları kullanmayasınız?",
+      "description": "Genel amaçlı çeviri araçları, vue-i18n pipe çoğullarını, '{placeholder}' belirteçlerini ve iç içe mesaj yapılarını sıkça bozar.",
+      "rows": {
+        "setupTime": "Kurulum süresi",
+        "costTransparency": "Maliyet şeffaflığı",
+        "nestedJson": "İç içe JSON/YAML desteği",
+        "pluralSafety": "'{placeholder}' ve çoğul güvenliği",
+        "speed": "Hız (52 dil)",
+        "bestFor": "En uygun olduğu durum"
+      },
+      "values": {
+        "twoMinutes": "2 dakika",
+        "hoursPerLanguage": "Dil başına saatler",
+        "thirtyMinutes": "30+ dakika",
+        "lessThanFiveMin": "< 5 dk",
+        "weeks": "Haftalar",
+        "hours": "Saatler",
+        "vueApps": "Vue.js ve Nuxt uygulamaları",
+        "smallProjects": "Küçük projeler",
+        "enterpriseCms": "Kurumsal CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Vue.js geliştiricilerinin güvendiği",
+      "quotes": {
+        "quote1": {
+          "text": "Vue uygulamamız bir öğleden sonra sadece İngilizceden 12 dile geçti. Pipe çoğulları ve '{name}' yer tutucuları bozulmadan geri geldi.",
+          "author": "Marco S.",
+          "role": "Full-stack geliştirici, Vue SPA"
+        },
+        "quote2": {
+          "text": "Sonunda vue-i18n formatını anlayan bir araç. Çıktı doğrudan locales/ klasörümüze girdi—elle düzeltme yok.",
+          "author": "Claire D.",
+          "role": "Frontend mühendisi, Nuxt uygulaması"
+        },
+        "quote3": {
+          "text": "Şeffaf fiyatlandırma beni ikna etti. Tek bir yerel ayar dosyası yüklemeden önce tahmini gördüm.",
+          "author": "Jin K.",
+          "role": "Açık kaynak katkıcısı"
+        }
+      },
+      "stats": {
+        "localesSupported": "Desteklenen yerel ayarlar",
+        "placeholderPluralSafe": "Yer tutucu ve çoğul güvenli",
+        "readyOutput": "Kullanıma hazır çıktı"
+      }
+    },
+    "faq": {
+      "title": "Sıkça sorulan sorular",
+      "description": "vue-i18n için LocalePack hakkında bilmeniz gereken her şey.",
+      "browserLinksTitle": "Tarayıcı eklentileri için de mevcut:",
+      "items": {
+        "plurals": {
+          "question": "vue-i18n pipe çoğullarını nasıl ele alıyorsunuz?",
+          "answer": "Pipe ile ayrılmış her çoğul formunu (örn. \"car | cars\" veya \"no items | one item | '{n}' items\") dilbilgisi geçerli kalsın diye eşleştirilmiş birimler olarak ayrıştırır ve çeviririz. Her dil için karmaşık çoğul kuralları model aşamasında ele alınır."
+        },
+        "placeholders": {
+          "question": "'{placeholder}' belirteçleri korunuyor mu?",
+          "answer": "Kesinlikle. '{name}', '{count}' gibi enterpolasyon belirteçleri ve bağlı yerel mesajlar (@:key), çevrilmiş metinde görünmeleri gereken yerde bayt bayt aynı şekilde korunur."
+        },
+        "yaml": {
+          "question": "YAML yerel ayar dosyalarını destekliyor musunuz?",
+          "answer": "Evet. JSON veya YAML yükleyin—formatı otomatik olarak algılarız. Çıktı, yüklediğiniz formatın aynısında döndürülür; böylece doğrudan projenize ekleyebilirsiniz."
+        },
+        "pricing": {
+          "question": "Fiyatlandırma nasıl hesaplanıyor?",
+          "answer": "Fiyatlandırma, 9,99 $ minimum ücretin üzerine dosyanızın belirteç sayısına göre ölçeklenen dil başına bir maliyete dayanır. Daha büyük veya daha karmaşık dosyalar biraz daha pahalı olabilir. Dosyanızı yükledikten sonra kesin fiyatı görürsünüz."
+        },
+        "translationTime": {
+          "question": "Çeviri ne kadar sürer?",
+          "answer": "Çoğu iş 5 dakikanın altında tamamlanır. GPT-5 kullanarak tüm dilleri paralel olarak işleriz. Öncelikli işler sıranın önünde işlenir ve genellikle 1-2 dakika içinde biter."
+        },
+        "outputFormat": {
+          "question": "Çıktı formatı nedir?",
+          "answer": "Yükleme formatınızla (JSON veya YAML) eşleşen yerel ayar dosyaları alırsınız. Her dosya, vue-i18n'in createI18n() yapılandırması için hazır, eksiksiz bir çeviridir."
+        },
+        "nuxt": {
+          "question": "Bu, Nuxt i18n ile çalışır mı?",
+          "answer": "Evet. Nuxt i18n, altyapıda vue-i18n kullanır. Kaynak dosyalarınız vue-i18n mesaj formatını takip ettiği sürece, çıktımız @nuxtjs/i18n modülü yapılandırmasıyla tamamen uyumludur."
+        },
+        "browserExtensions": {
+          "question": "Tarayıcı eklentilerini de destekliyor musunuz?",
+          "answer": "Evet! LocalePack, tam placeholder koruması ve _locales/ ZIP çıktısı ile Chrome, Firefox, Edge, Opera ve Safari eklentilerinin messages.json formatını da destekler."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Vue.js uygulamanızı küresel olarak yayınlamaya hazır mısınız?",
+      "description": "Bir kez öde • Locale dosyalarını indir • Global olarak yayınla"
+    },
+    "exampleModal": {
+      "title": "Örnek çıktı",
+      "description": "LocalePack'in vue-i18n yerel ayar dosyalarını kullanıma hazır çevirilere nasıl dönüştürdüğünü görün.",
+      "inputLabel": "Girdi",
+      "outputLabel": "Çıktı",
+      "inputFile": "locales/en.json",
+      "outputFile": "locales/de.json",
+      "outputStructure": "Çıktı dosya yapısı",
+      "outputNote": "Yerel ayar dosyalarını projenizin locales/ dizinine bırakın. Her dosya, yükleme yapınızla eşleşir."
+    }
+  },
+  "browserTech": {
+    "title": "{browserName} uzantısı i18n nasıl çalışır",
+    "folderStructureLabel": "_locales/ klasör yapısı",
+    "runtimeApiLabel": "Çalışma zamanı API'si",
+    "exampleCallLabel": "Örnek çağrı",
+    "requiredInManifestLabel": "Manifestte gerekli"
+  },
+  "browserConfig": {
+    "chrome": {
+      "extensionTerm": "Chrome uzantıları",
+      "extensionTermSingular": "Chrome uzantısı",
+      "storeName": "Chrome Web Mağazası",
+      "badge": "Chrome uzantıları için özel olarak geliştirildi",
+      "heroHighlight": "Chrome uzantıları",
+      "bestFor": "Chrome uzantıları",
+      "formatNote": "Yalnızca Chrome uzantısı formatı. En fazla 500KB.",
+      "testimonialQuote": "Sonunda Chrome uzantı formatını anlayan bir araç. Çeviriden sonra bozulan yer tutucuları düzeltmek yok artık.",
+      "techSection": {
+        "formatNote": "Chrome uzantıları, i18n’i etkinleştirmek için manifest.json içinde \"default_locale\" bildirir. Tarayıcı daha sonra çalışma zamanında yerel ayar dizelerini _locales/{locale}/messages.json konumundan okur. Her anahtarın bir \"message\" alanı, bağlam için isteğe bağlı bir \"description\" ve dinamik değerler için isteğe bağlı \"placeholders\" alanı vardır — bunların tümünü LocalePack yerel olarak destekler.",
+        "storeNote": "Chrome Web Mağazası, _locales/ içinde ziyaretçinin dil klasörü bulunduğunda uzantı adınızı ve açıklamanızı otomatik olarak ziyaretçinin yerel ayarında gösterir.",
+        "blogLink": {
+          "label": "_locales biçimini öğrenin →"
+        }
+      }
+    },
+    "firefox": {
+      "extensionTerm": "Firefox eklentileri",
+      "extensionTermSingular": "Firefox eklentisi",
+      "storeName": "Firefox Eklentileri (AMO)",
+      "badge": "Firefox eklentileri için özel olarak geliştirildi",
+      "heroHighlight": "Firefox eklentileri",
+      "bestFor": "Firefox eklentileri",
+      "formatNote": "Yalnızca Firefox WebExtension biçimi. En fazla 500KB.",
+      "testimonialQuote": "Sonunda Firefox eklenti biçimini anlayan bir araç. Çeviriden sonra bozulan yer tutucuları düzeltmek yok.",
+      "techSection": {
+        "formatNote": "Firefox WebExtensions, _locales/ altında aynı messages.json biçimini kullanır. _locales/ dizini mevcut olduğunda manifest.json içindeki \"default_locale\" alanı zorunludur — bunu atlamak eklentinin reddedilmesine neden olur. browser.i18n API’si yerel ayar dizelerini çalışma zamanında okur ve $PLACEHOLDER$ ikamesini tam olarak destekler.",
+        "storeNote": "AMO (addons.mozilla.org), _locales/ mevcut olduğunda eklenti adınızı ve açıklamanızı inceleyenin yerel ayarında gösterir. Tüm yerel ayarlarda tutarlı çeviriler, mağaza onay oranlarını artırır.",
+        "blogLink": {
+          "label": "Firefox i18n derinlemesine inceleme →"
+        }
+      }
+    },
+    "edge": {
+      "extensionTerm": "Edge uzantıları",
+      "extensionTermSingular": "Edge uzantısı",
+      "storeName": "Microsoft Edge Eklentileri",
+      "badge": "Edge uzantıları için özel olarak geliştirildi",
+      "heroHighlight": "Edge uzantıları",
+      "bestFor": "Edge uzantıları",
+      "formatNote": "Yalnızca Edge uzantı biçimi. En fazla 500KB.",
+      "testimonialQuote": "Sonunda Edge uzantı biçimini anlayan bir araç. Çeviriden sonra bozulan yer tutucuları düzeltmek yok.",
+      "techSection": {
+        "formatNote": "Microsoft Edge uzantıları, aynı Chromium i18n biçimini kullanır — Chrome ile aynı _locales/{locale}/messages.json yapısı. Uzantınız zaten Chrome’u hedefliyorsa, LocalePack çıktısı Edge için hiçbir değişiklik olmadan çalışır.",
+        "chromiumCompatNote": "Edge, Chromium üzerine inşa edilmiştir. Chrome için çalışan herhangi bir _locales ZIP’i Edge’de de olduğu gibi çalışır.",
+        "storeNote": "Microsoft Edge Eklentileri mağazası, mağazayı kendi dillerinde gezen kullanıcılara yerelleştirilmiş uzantı adlarını ve açıklamalarını göstermek için _locales/ içeriğini okur.",
+        "blogLink": {
+          "label": "Chromium i18n biçimini öğrenin →"
+        }
+      }
+    },
+    "opera": {
+      "extensionTerm": "Opera uzantıları",
+      "extensionTermSingular": "Opera uzantısı",
+      "storeName": "Opera Eklentileri",
+      "badge": "Opera uzantıları için özel olarak geliştirildi",
+      "heroHighlight": "Opera uzantıları",
+      "bestFor": "Opera uzantıları",
+      "formatNote": "Yalnızca Opera uzantı biçimi. En fazla 500KB.",
+      "testimonialQuote": "Sonunda Opera uzantı biçimini anlayan bir araç. Çeviriden sonra bozulan yer tutucuları düzeltmek yok.",
+      "techSection": {
+        "formatNote": "Opera eklentileri, Chrome ile aynı _locales/{locale}/messages.json yapısına sahip Chromium WebExtension platformu üzerine inşa edilmiştir. chrome.i18n API'si Opera'da değişiklik gerektirmeden kullanılabilir ve LocalePack'in ZIP çıktısı doğrudan uyumludur.",
+        "chromiumCompatNote": "Opera, Chromium üzerine kuruludur. Chrome için çalışan herhangi bir _locales ZIP'i, olduğu gibi Opera'da da çalışır.",
+        "storeNote": "Opera Addons mağazası, birçok yereldeki kullanıcılara hizmet verir. Eksiksiz bir _locales/ klasörü, İngilizce konuşmayan kullanıcılar için keşfedilebilirliği önemli ölçüde artırır.",
+        "blogLink": {
+          "label": "Chromium i18n biçimini öğrenin →"
+        }
+      }
+    },
+    "safari": {
+      "extensionTerm": "Safari eklentileri",
+      "extensionTermSingular": "Safari eklentisi",
+      "storeName": "App Store (Safari Eklentileri)",
+      "badge": "Safari eklentileri için özel olarak geliştirildi",
+      "heroHighlight": "Safari eklentileri",
+      "bestFor": "Safari eklentileri",
+      "formatNote": "Yalnızca Safari WebExtension biçimi. En fazla 500KB.",
+      "testimonialQuote": "Sonunda Safari eklenti biçimini anlayan bir araç. Çeviriden sonra bozulan yer tutucuları düzeltmeye son.",
+      "techSection": {
+        "formatNote": "Safari Web Extensions, Chrome ve Firefox ile aynı WebExtension biçimini kullanır — _locales/{locale}/messages.json yapısı birebir aynıdır. Apple, mevcut eklentileri taşımayı kolaylaştırmak için standart biçimi benimsedi. browser.i18n API'si Safari Web Extensions'ta kullanılabilir ve LocalePack'in çıktısı tamamen uyumludur.",
+        "storeNote": "Mac App Store ve iOS App Store, _locales/ kullanıcının dilini içerdiğinde eklentinizin yerelleştirilmiş adını ve açıklamasını gösterir. App Store Connect, _locales/ klasörünüzdeki yerel kodlarına saygı duyar.",
+        "blogLink": {
+          "label": "Safari Web Extensions i18n notları →"
+        }
+      }
+    },
+    "nextjs": {
+      "extensionTerm": "Next.js uygulamaları",
+      "extensionTermSingular": "Next.js uygulaması",
+      "storeName": "Vercel / kendi sunucunuz",
+      "badge": "next-intl ve react-i18next için özel olarak geliştirildi",
+      "heroHighlight": "Next.js uygulamaları",
+      "bestFor": "Next.js / React i18n",
+      "formatNote": "next-intl, react-i18next, i18next, basit JSON. En fazla 500KB.",
+      "testimonialQuote": "next-intl messages.json dosyamızı yükledik ve dakikalar içinde kusursuz yapılandırılmış yerel dosyaları geri aldık.",
+      "techSection": {
+        "formatNote": "Next.js i18n, messages/ veya locales/ altında iç içe geçmiş JSON dosyaları kullanır. LocalePack, next-intl, react-i18next ve i18next biçimlerini otomatik olarak algılar, '{variable}' ve '{{variable}}' yer tutucularını korur ve ICU çoğul mesajlarını işler.",
+        "storeNote": "Yerel dosyalarını messages/ veya public/locales/ dizininize dağıtın. next-intl varsayılan olarak messages/{locale}.json dosyasından okur.",
+        "blogLink": {
+          "label": "messages.json biçimini anlayın →"
+        }
+      }
+    }
+  },
+  "breadcrumbs": {
+    "home": "Ana Sayfa",
+    "guides": "Rehberler",
+    "successCases": "Başarı Hikayeleri",
+    "browserLabels": {
+      "chrome": "Chrome Eklentileri",
+      "firefox": "Firefox Eklentileri",
+      "edge": "Edge Eklentileri",
+      "safari": "Safari Eklentileri",
+      "opera": "Opera Eklentileri",
+      "nextjs": "Next.js Uygulamaları",
+      "i18next": "i18next JSON Yerelleştirme",
+      "vue": "Vue.js Uygulamaları",
+      "react-i18next": "react-i18next Yerelleştirme",
+      "react-native": "React Native Yerelleştirme"
+    }
+  },
+  "privacy": {
+    "title": "Gizlilik Politikası"
+  },
+  "terms": {
+    "title": "Hizmet Şartları"
+  },
+  "support": {
+    "title": "Destek ile İletişime Geçin",
+    "backToHome": "Ana sayfaya dön",
+    "messageSent": "Mesaj gönderildi!",
+    "messageSentDesc": "Size en kısa sürede geri dönüş yapacağız.",
+    "sendAnother": "Başka bir mesaj gönder",
+    "cardDesc": "Bir sorunuz veya sorununuz mu var? Yardım etmek için buradayız.",
+    "nameLabel": "Ad",
+    "nameOptional": "(isteğe bağlı)",
+    "namePlaceholder": "Adınız",
+    "emailLabel": "E-posta",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "Lütfen geçerli bir e-posta adresi girin",
+    "orderIdLabel": "Sipariş Kimliği",
+    "orderIdPlaceholder": "örn., abc123-def456",
+    "orderIdHelp": "Talebiniz belirli bir siparişle ilgiliyse lütfen sipariş kimliğini ekleyin",
+    "messageLabel": "Mesaj",
+    "messagePlaceholder": "Sorununuzu veya sorunuzu açıklayın...",
+    "recaptchaRequired": "Lütfen reCAPTCHA doğrulamasını tamamlayın.",
+    "sending": "Gönderiliyor...",
+    "sendButton": "Mesaj Gönder",
+    "directEmailText": "Bize doğrudan şu adresten e-posta da gönderebilirsiniz:"
+  },
+  "auth": {
+    "signInTitle": "Hesabınıza giriş yapın",
+    "signUpTitle": "Hesabınızı oluşturun",
+    "emailLabel": "E-posta",
+    "emailPlaceholder": "E-postanızı girin",
+    "passwordLabel": "Parola",
+    "passwordPlaceholder": "Şifrenizi girin",
+    "loading": "Yükleniyor...",
+    "signInButton": "Giriş yap",
+    "signUpButton": "Kayıt ol",
+    "orContinueWith": "Veya şununla devam edin",
+    "newToPlatform": "Platformumuzda yeni misiniz?",
+    "alreadyHaveAccount": "Zaten bir hesabınız var mı?",
+    "createAccount": "Hesap oluştur",
+    "signInToExisting": "Mevcut hesaba giriş yap",
+    "errors": {
+      "authRequired": "Kimlik doğrulama gerekli",
+      "invalidCredentials": "Geçersiz e-posta veya şifre. Lütfen tekrar deneyin.",
+      "signUpFailed": "Hesap oluşturulamadı. Lütfen tekrar deneyin.",
+      "googleSignInFailed": "Google ile giriş başarısız oldu. Lütfen tekrar deneyin.",
+      "generic": "Bir hata oluştu. Lütfen tekrar deneyin.",
+      "passwordSameAsCurrent": "Yeni parola, mevcut paroladan farklı olmalıdır.",
+      "passwordMismatch": "Yeni parola ile doğrulama parolası eşleşmiyor.",
+      "updatePasswordFailed": "Parola güncellenemedi.",
+      "incorrectPasswordDelete": "Yanlış parola. Hesap silme işlemi başarısız oldu.",
+      "deleteAccountFailed": "Hesap silinemedi. Lütfen tekrar deneyin.",
+      "updateAccountFailed": "Hesap güncellenemedi."
+    },
+    "success": {
+      "passwordUpdated": "Parola başarıyla güncellendi.",
+      "accountUpdated": "Hesap başarıyla güncellendi."
+    }
+  },
+  "dashboard": {
+    "copyToClipboard": "Panoya kopyala",
+    "loading": "Yükleniyor...",
+    "getStarted": "Başlayın"
+  },
+  "storeListing": {
+    "hero": {
+      "badge": "Chrome Web Store listeleme çevirisi",
+      "title": "Şunu çevirin:",
+      "titleHighlight": "Chrome Web Store listelemeniz",
+      "description": "Uzantı adınızı, kısa açıklamanızı ve mağaza açıklamanızı girin. 52 yerel ayar için, yüklemeye hazır bir ZIP içinde çeviriler alın.",
+      "tryItNow": "Hemen deneyin",
+      "trustBullets": {
+        "cwsReady": "CWS'ye hazır çıktı",
+        "charLimits": "Karakter sınırları uygulanır",
+        "transparentPricing": "Şeffaf fiyatlandırma"
+      },
+      "codePreview": {
+        "source": "Kaynak (İngilizce)",
+        "output": "Almanca (çıktı)"
+      },
+      "localesBadge": "52 yerel ayar"
+    },
+    "howItWorks": {
+      "title": "Nasıl çalışır",
+      "description": "Chrome Web Store listelemenizi yerelleştirmek için üç basit adım. Dosya yüklemeniz gerekmez — sadece listeleme metninizi yazın.",
+      "steps": {
+        "enterListing": {
+          "title": "Listelemenizi girin",
+          "description": "3 alanı doldurun: Uzantı Adı (75 karakter), Kısa Açıklama (132 karakter) ve Mağaza Açıklaması (16.000 karakter). Karakter sınırlarını gerçek zamanlı olarak doğrularız."
+        },
+        "selectLanguages": {
+          "title": "Dilleri seçin ve fiyatı görün",
+          "description": "52 dil arasından seçin. Ödeme yapmadan önce metin uzunluğunuza göre şeffaf fiyatlandırmayı görün."
+        },
+        "downloadZip": {
+          "title": "ZIP'i indirin",
+          "description": "Stripe ile tek sefer ödeme yapın. appName, shortDesc ve storeDesc anahtarlarına sahip _locales/'{lang}'/messages.json dosyalarını oluştururuz — ZIP olarak paketlenmiş halde."
+        }
+      }
+    },
+    "features": {
+      "title": "CWS yayıncıları için geliştirildi",
+      "description": "Chrome Web Store listeleme çevirisi için özel olarak tasarlandı. Genel amaçlı bir çeviri aracı değil.",
+      "items": {
+        "cwsFormatAware": {
+          "title": "CWS formatına uygun",
+          "description": "Chrome Web Store listeleme alanları için özel olarak geliştirildi: Uzantı Adı (75 karakter), Kısa Açıklama (132 karakter) ve Mağaza Açıklaması (16.000 karakter)."
+        },
+        "charLimitEnforcement": {
+          "title": "Karakter sınırı uygulaması",
+          "description": "Her çeviri, her alan ve her dil için CWS karakter sınırlarına göre doğrulanır. Manuel kontrol gerekmez."
+        },
+        "marketingQuality": {
+          "title": "Pazarlama kalitesinde çeviriler",
+          "description": "Yapay zekâ pazarlama metinleri için ayarlanmıştır — emojileri, biçimlendirmeyi ve marka adlarını koruyan doğal, etkileyici çeviriler."
+        },
+        "zipExport": {
+          "title": "ZIP dışa aktarma + otomasyon betiği",
+          "description": "CWS Dashboard’a toplu yükleme için _locales/'{lang}'/messages.json yapısına sahip bir ZIP ve bir otomasyon betiği indirin."
+        },
+        "parallelProcessing": {
+          "title": "Paralel işleme",
+          "description": "Tüm 52 dil aynı anda çevrilir. Çoğu iş 5 dakikadan kısa sürede tamamlanır."
+        },
+        "oneTimePayment": {
+          "title": "Tek seferlik ödeme",
+          "description": "Abonelik yok, aylık ücret yok. İş başına bir kez ödeyin, sonsuza dek indirin."
+        }
+      }
+    },
+    "comparison": {
+      "title": "Neden manuel çevirmeyesiniz?",
+      "description": "52 dil × 3 alan = 156 ayrı çeviri. LocalePack bunu dakikalar içinde yapar.",
+      "rows": {
+        "setupTime": "Kurulum süresi",
+        "charLimitEnforcement": "Karakter sınırı uygulaması",
+        "cwsFormatOutput": "CWS formatında çıktı",
+        "automationScript": "Otomasyon betiği dahil",
+        "speed": "Hız (52 dil)",
+        "bestFor": "En uygun olduğu durum"
+      },
+      "values": {
+        "twoMinutes": "2 dakika",
+        "hoursPerLanguage": "Dil başına saatler",
+        "thirtyMinutes": "30+ dakika",
+        "lessThanFiveMin": "< 5 dk",
+        "weeks": "Haftalar",
+        "hours": "Saatler",
+        "cwsListings": "CWS listelemeleri",
+        "oneToTwoLanguages": "1-2 dil",
+        "enterpriseWebApps": "Kurumsal web uygulamaları"
+      }
+    },
+    "faq": {
+      "title": "Sıkça sorulan sorular",
+      "description": "CWS listeleme çevirisi hakkında bilmeniz gereken her şey.",
+      "crossLinksTitle": "Ayrıca mevcut:",
+      "crossLinks": {
+        "chromeExtension": "Chrome Uzantısı",
+        "nextjs": "Next.js"
+      },
+      "items": {
+        "differenceVsExtension": {
+          "question": "Bununla Chrome uzantısı çevirisi arasındaki fark nedir?",
+          "answer": "Chrome uzantısı modülü, uzantı içindeki messages.json dosyanızı (UI metinlerini) çevirir. Bu modül ise Chrome Web Store listelemenizi — mağaza sayfasında kullanıcıların gördüğü ad, kısa açıklama ve tam mağaza açıklamasını — çevirir. Her ikisi de aynı _locales/ ZIP formatını üretir."
+        },
+        "charLimits": {
+          "question": "Karakter sınırları nelerdir?",
+          "answer": "Uzantı Adı: en fazla 75 karakter, Kısa Açıklama: en fazla 132 karakter, Mağaza Açıklaması: en fazla 16.000 karakter. Bu sınırlar dil bazında uygulanır — her çevirinin CWS sınırları içinde kalmasını sağlarız."
+        },
+        "uploadTranslations": {
+          "question": "Çevirileri Chrome Web Store’a nasıl yüklerim?",
+          "answer": "ZIP’iniz bir otomasyon betiği (automate.js) içerir. CWS Developer Dashboard → Store Listing sekmesini açın, betiği DevTools konsoluna yapıştırın, _locales klasörünü seçin ve tüm dilleri otomatik olarak doldurur. Adım adım kılavuz dahildir."
+        },
+        "storeDescManifest": {
+          "question": "manifest.json içindeki storeDesc’e ne olur?",
+          "answer": "storeDesc anahtarı manifest.json içinde KULLANILMAZ — yalnızca CWS Dashboard içindir. manifest.json dosyanız appName ve shortDesc’e __MSG_appName__ ve __MSG_shortDesc__ yer tutucuları üzerinden referans verir. Mağaza açıklaması CWS arayüzü üzerinden ayrı olarak yüklenir."
+        },
+        "pricing": {
+          "question": "Fiyatlandırma nasıl hesaplanıyor?",
+          "answer": "Fiyatlandırma, minimum 9,99 $ ücretin üzerine metninizin token sayısına göre ölçeklenen dil başına bir maliyete dayanır. Daha uzun mağaza açıklamaları = daha yüksek fiyatlar. Ödemeden önce tam fiyatı görürsünüz."
+        },
+        "emojiFormatting": {
+          "question": "Emoji ve biçimlendirme korunuyor mu?",
+          "answer": "Evet. Yapay zekâmız emoji karakterlerini (🔥, ⭐, vb.), satır sonlarını, madde işaretlerini, numaralı listeleri ve marka adlarını yazdığınız şekilde aynen korur. Yalnızca çevrilebilir metin dönüştürülür."
+        },
+        "supportedLanguages": {
+          "question": "Hangi diller destekleniyor?",
+          "answer": "Chrome Web Store'un 52 yerel ayarının tamamını destekliyoruz: Almanca, Fransızca, İspanyolca, Japonca, Korece, Çince (Basitleştirilmiş ve Geleneksel), Arapça, Hintçe, Rusça ve daha fazlası. Her yerel ayar doğru CWS yerel ayar kodunu kullanır."
+        },
+        "inExtensionStrings": {
+          "question": "Eklenti içi metinlerimi de çevirebilir miyim?",
+          "answer": "Evet! Eklenti içi arayüz metinleri için messages.json dosyanızı çevirmek üzere Chrome eklenti modülümüzü kullanın. Her iki modül de aynı _locales/ ZIP formatını üretir; bu sayede çıktıları birleştirebilirsiniz."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "CWS yayıncılarının güvendiği",
+      "quotes": {
+        "quote1": {
+          "text": "CWS listelememi 20 dil için manuel olarak çevirmek tüm günümü alıyordu. LocalePack 52'sini 5 dakikadan kısa sürede yaptı.",
+          "author": "Alex R.",
+          "role": "Bağımsız geliştirici, Tab Manager eklentisi"
+        },
+        "quote2": {
+          "text": "Otomasyon betiği tek başına, CWS Dashboard dil değiştiricisinde tıklayarak geçirdiğim saatleri kurtardı. Tam anlamıyla oyunun kurallarını değiştirdi.",
+          "author": "Priya M.",
+          "role": "Eklenti yayıncısı"
+        },
+        "quote3": {
+          "text": "Çevrilmiş metinlerdeki karakter sınırları her zaman baş ağrısıydı. LocalePack bunu otomatik olarak hallediyor — artık kırpılmış mağaza açıklamaları yok.",
+          "author": "Jonas K.",
+          "role": "Chrome eklenti ajansı"
+        }
+      },
+      "stats": {
+        "localesSupported": "Desteklenen yerel ayarlar",
+        "fieldsPerLocale": "Yerel ayar başına alan",
+        "readyToUpload": "Yüklemeye hazır"
+      }
+    },
+    "finalCta": {
+      "title": "Chrome Web Store listelemenizi yerelleştirmeye hazır mısınız?",
+      "description": "Tek sefer öde • ZIP indir • Saniyeler içinde CWS'ye yükle",
+      "tryLocalePack": "LocalePack'i deneyin"
+    },
+    "codeExample": {
+      "title": "CWS listeleme i18n nasıl çalışır",
+      "descriptionPart1": "Chrome Web Store aynı",
+      "descriptionPart2": "klasör yapısını eklenti içi i18n ile kullanır. Listelemenizin adı ve kısa açıklaması",
+      "descriptionPart3": "içinde",
+      "descriptionPart4": "yer tutucuları aracılığıyla referanslanır; tam mağaza açıklaması ise doğrudan CWS Dashboard'a yüklenir.",
+      "folderStructureLabel": "_locales/ klasör yapısı",
+      "messagesJsonLabel": "messages.json (yerel ayar başına)",
+      "manifestJsonLabel": "manifest.json",
+      "charLimits": {
+        "appName": "appName",
+        "shortDesc": "shortDesc",
+        "storeDesc": "storeDesc",
+        "appNameLimit": "en fazla 75 karakter",
+        "shortDescLimit": "en fazla 132 karakter",
+        "storeDescLimit": "en fazla 16.000 karakter"
+      },
+      "footerNote": "Chrome Web Store, eklenti adınızı ve kısa açıklamanızı ziyaretçinin yerel ayarında otomatik olarak gösterir. Mağaza açıklaması CWS Dashboard üzerinden dil başına yüklenmelidir — LocalePack bunu saniyeler içinde yapmak için bir otomasyon betiği içerir."
+    }
+  },
+  "storeListingEstimator": {
+    "badge": "Canlı fiyatlandırma demosu",
+    "title": "Şeffaf fiyatlandırma hesaplayıcısı",
+    "description": "Listeleme metninizi girin, dilleri seçin ve ödeme yapmadan önce fiyatı görün.",
+    "enterListingTitle": "1. Listelemenizi girin",
+    "selectLanguagesTitle": "2. Dilleri seçin",
+    "estimateTitle": "3. Tahmininiz",
+    "extensionNameLabel": "Uzantı Adı",
+    "shortDescLabel": "Kısa Açıklama",
+    "storeDescLabel": "Mağaza Açıklaması",
+    "extensionNamePlaceholder": "örn. Karanlık Mod",
+    "shortDescPlaceholder": "örn. Tek tıkla Karanlık Modu açın.",
+    "storeDescPlaceholder": "Tam mağaza açıklaması...",
+    "fieldsNote": "3 alan → seçilen tüm dillere çevrilir",
+    "fields": "Alanlar",
+    "fieldsValue": "3 (ad, kısa, tam)",
+    "finalPriceNote": "Nihai fiyat, ödeme sayfasında gönderimden sonra hesaplanır",
+    "selectedCount": "{total} dilin {selected} tanesi seçildi",
+    "languagesSelected": "Seçilen diller",
+    "oneTimePaymentNote": "Tek seferlik ödeme • Abonelik yok"
+  },
+  "server": {
+    "error": {
+      "ORDER_NOT_FOUND": "Sipariş bulunamadı",
+      "FILE_REQUIRED": "Dosya gerekli",
+      "FILE_NOT_UPLOADED": "Lütfen önce bir dosya yükleyin",
+      "FILE_UPLOAD_FAILED": "Dosya yüklenemedi. Lütfen tekrar deneyin.",
+      "INVALID_LANGUAGES": "Lütfen en az bir hedef dil seçin",
+      "PRICE_MISMATCH": "Fiyat değişti. Lütfen yenileyip tekrar deneyin.",
+      "ZIP_NOT_READY": "ZIP dosyanız henüz hazır değil. Lütfen bekleyin.",
+      "ORDER_RETRY_AFTER_DOWNLOAD": "İndirmeden sonra sipariş yeniden denenemez",
+      "ORDER_ALREADY_PAID": "Bu siparişin ödemesi zaten yapılmış",
+      "ORDER_ALREADY_REFUNDED": "Bu siparişin iadesi zaten yapılmış",
+      "NO_PAYMENT_RECORD": "Siparişin ödeme kaydı yok",
+      "INVALID_ORDER_STATUS": "Sipariş, bu işlem için gerekli durumda değil",
+      "STRIPE_SESSION_NOT_FOUND": "Bu sipariş için ödenmiş bir ödeme oturumu bulunamadı",
+      "RECAPTCHA_REQUIRED": "reCAPTCHA doğrulaması gerekli",
+      "RECAPTCHA_FAILED": "reCAPTCHA doğrulaması başarısız oldu",
+      "TOKEN_NOT_AUTHORIZED": "Bu siparişe erişim yetkiniz yok",
+      "INVALID_TOKEN": "Geçersiz veya süresi dolmuş oturum belirteci",
+      "ADMIN_KEY_NOT_CONFIGURED": "Yönetici erişimi yapılandırılmamış",
+      "INVALID_ADMIN_KEY": "Geçersiz yönetici kimlik bilgileri",
+      "MISSING_STRIPE_SIGNATURE": "Ödeme imzası eksik",
+      "MISSING_RAW_BODY": "Geçersiz ödeme isteği",
+      "WEBHOOK_PROCESSING_FAILED": "Ödeme işleme başarısız oldu",
+      "UNKNOWN": "Beklenmeyen bir hata oluştu. Lütfen tekrar deneyin."
+    }
+  }
+}

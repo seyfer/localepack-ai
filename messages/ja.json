@@ -1,0 +1,1912 @@
+{
+  "metadata": {
+    "title": "LocalePack - Chrome拡張機能向けAIローカライズ",
+    "description": "元のmessages.jsonをアップロードし、言語を選び、1回支払うだけで、すぐにリリースできる_localesのZIPをダウンロードできます。Chrome拡張機能のために特化して作られています。"
+  },
+  "common": {
+    "cookieConsent": {
+      "links": {
+        "privacyPolicy": "プライバシーポリシー",
+        "cookiePolicy": "Cookieポリシー"
+      },
+      "consentModal": {
+        "title": "当サイトではCookieを使用しています",
+        "description": "当社は、閲覧体験の向上とサイトトラフィックの分析のためにCookieを使用します。「すべて許可」をクリックすると、Cookieの使用に同意したことになります。",
+        "acceptAllBtn": "すべて許可",
+        "acceptNecessaryBtn": "すべて拒否",
+        "showPreferencesBtn": "設定を管理"
+      },
+      "preferencesModal": {
+        "title": "Cookieの設定",
+        "acceptAllBtn": "すべて許可",
+        "acceptNecessaryBtn": "すべて拒否",
+        "savePreferencesBtn": "設定を保存",
+        "closeIconLabel": "閉じる",
+        "sections": {
+          "usage": {
+            "title": "Cookieの利用",
+            "description": "当社は、ウェブサイトの基本機能を確保し、オンライン体験を向上させるためにCookieを使用しています。各カテゴリについて、いつでも同意（オプトイン）または拒否（オプトアウト）を選択できます。"
+          },
+          "necessary": {
+            "title": "必須Cookie",
+            "description": "これらのCookieは、当社ウェブサイトを適切に機能させるために不可欠です。これらのCookieがないと、ウェブサイトは正しく動作しません。"
+          },
+          "analytics": {
+            "title": "分析Cookie",
+            "description": "これらのCookieは、Google Analyticsを通じて匿名で情報を収集・報告することで、訪問者が当社ウェブサイトとどのようにやり取りしているかを把握するのに役立ちます。"
+          }
+        }
+      }
+    },
+    "brandName": "LocalePack",
+    "tryItNow": "今すぐ試す",
+    "seeExample": "例を見る",
+    "continueToCheckout": "購入手続きへ進む",
+    "tryLocalePack": "LocalePackを試す",
+    "learnMore": "詳しく見る",
+    "all": "すべて",
+    "clear": "クリア",
+    "searchLanguages": "言語を検索...",
+    "localesCount": "{count} ロケール",
+    "privacyLink": "プライバシー",
+    "termsLink": "利用規約",
+    "supportLink": "サポート",
+    "blogLink": "ガイド",
+    "devGuidesLink": "開発者向けガイド",
+    "successCasesLink": "導入事例",
+    "browserDropdown": "ブラウザ拡張機能",
+    "chromeLink": "Chrome",
+    "firefoxLink": "Firefox",
+    "edgeLink": "Edge",
+    "operaLink": "Opera",
+    "safariLink": "Safari",
+    "nextjsLink": "Next.js",
+    "i18nextLink": "i18next",
+    "vueLink": "Vue.js",
+    "reactLink": "React",
+    "reactNativeLink": "React Native",
+    "frontEndDropdown": "フロントエンド",
+    "cwsListingLink": "CWS 掲載ページ",
+    "menuOpen": "メニューを開く",
+    "menuClose": "メニューを閉じる",
+    "mainNavLabel": "メインナビゲーション",
+    "mobileNavLabel": "モバイルナビゲーション",
+    "toggleTheme": "テーマを切り替える",
+    "noLanguageFound": "言語が見つかりません。",
+    "statusLink": "ステータス",
+    "copyright": "© {year} LocalePack. All rights reserved.",
+    "translatedWith": "このプロジェクトは次を使用して翻訳されました",
+    "selectLanguage": "言語を選択",
+    "localeLabels": {
+      "en": "英語"
+    }
+  },
+  "hero": {
+    "badge": "Chrome 拡張機能のために設計",
+    "title": "AI ローカリゼーションで",
+    "titleHighlight": "Chrome 拡張機能",
+    "description": "元の messages.json をアップロードし、対象言語を選び、1回の支払いで、すぐに公開できる _locales の ZIP をダウンロードできます。",
+    "trustBullets": {
+      "placeholderSafe": "プレースホルダー安全な翻訳",
+      "browserCompliant": "{browserName} の messages.json に準拠",
+      "transparentPricing": "明確な料金体系"
+    },
+    "codePreview": {
+      "source": "ソース言語（例）",
+      "output": "ドイツ語（出力）"
+    }
+  },
+  "howItWorks": {
+    "title": "仕組み",
+    "description": "{extensionTermSingular} をローカライズするための簡単な3ステップ。翻訳は支払い後に実行され、ジョブをキューに入れて数分で ZIP を生成します。",
+    "steps": {
+      "upload": {
+        "title": "アップロード",
+        "description": "元の messages.json ファイルをドロップしてください。すぐに解析し、{extensionTermSingular} の形式を検証します。"
+      },
+      "selectLanguages": {
+        "title": "言語を選択して料金を確認",
+        "description": "52言語から選べます。支払い前に、ファイルサイズに基づく明確な料金を確認できます。"
+      },
+      "downloadZip": {
+        "title": "ZIP をダウンロード",
+        "description": "Stripe で1回だけ支払います。すべての _locales/'{lang}'/messages.json ファイルを生成し、ZIP にまとめます。"
+      }
+    }
+  },
+  "pricing": {
+    "badge": "リアルタイム料金デモ",
+    "title": "明確な料金見積もり",
+    "description": "アップロード前に支払い金額を正確に確認できます。最終見積もりは、アップロード後に文字列の長さと選択した言語に基づいて算出されます。",
+    "uploadStep": {
+      "title": "1. ファイルをアップロード",
+      "dropzone": "ここにmessages.jsonをドロップ",
+      "clickToBrowse": "またはクリックして参照",
+      "formatNote": "Chrome拡張機能形式のみ。最大500KB。"
+    },
+    "languageStep": {
+      "title": "2. 言語を選択",
+      "selectedCount": "{total}言語中{selected}言語を選択"
+    },
+    "estimateStep": {
+      "title": "3. お見積もり",
+      "languagesSelected": "選択した言語数",
+      "finalPriceNote": "最終価格は、チェックアウトページでファイルをアップロード後に算出されます",
+      "oneTimePayment": "一括払い",
+      "noSubscription": "サブスクリプションなし"
+    }
+  },
+  "features": {
+    "title": "開発者のために設計",
+    "description": "{extensionTermSingular}のロケール形式に特化。汎用的な翻訳ツールではありません。",
+    "items": {
+      "chromeFormat": {
+        "title": "{browserName}形式に対応",
+        "description": "{extensionTermSingular}のmessages.json構造（message、description、placeholders）に特化して構築されています。"
+      },
+      "placeholderProtection": {
+        "title": "プレースホルダー保護",
+        "description": "$PLACEHOLDER$構文をそのまま正確に保持します。変数はすべての言語でそのまま維持されます。"
+      },
+      "descriptionContext": {
+        "title": "説明のコンテキスト",
+        "description": "descriptionフィールドを読み取り、より正確なAI翻訳のためのコンテキストヒントとして活用します。"
+      },
+      "zipExport": {
+        "title": "ZIPでエクスポート可能",
+        "description": "正しい_locales/'{'lang'}'/messages.jsonのフォルダ構成でZIPをダウンロードできます。拡張機能にそのまま入れるだけです。"
+      },
+      "parallelProcessing": {
+        "title": "並列処理",
+        "description": "すべての言語を同時に翻訳します。ほとんどのジョブは5分以内に完了します。"
+      },
+      "oneTimePayment": {
+        "title": "一括払い",
+        "description": "サブスクなし、月額料金なし。ジョブごとに一度支払えば、いつでもダウンロードできます。"
+      }
+    }
+  },
+  "comparison": {
+    "title": "なぜ汎用ツールではダメなのか？",
+    "description": "汎用の翻訳ツールは{extensionTermSingular}形式を理解しません。",
+    "columns": {
+      "localePack": "LocalePack",
+      "manualTranslation": "手動翻訳",
+      "genericTms": "汎用TMS"
+    },
+    "rows": {
+      "setupTime": "セットアップ時間",
+      "costTransparency": "料金の透明性",
+      "formatSafety": "{browserName}形式の安全性",
+      "placeholderProtection": "プレースホルダー保護",
+      "speed": "速度（52言語）",
+      "bestFor": "最適な用途"
+    },
+    "values": {
+      "twoMinutes": "2分",
+      "hoursPerLanguage": "言語ごとに数時間",
+      "thirtyMinutes": "30分以上",
+      "lessThanFiveMin": "5分未満",
+      "weeks": "週",
+      "hours": "時間",
+      "chromeExtensions": "Chrome 拡張機能",
+      "smallProjects": "小規模プロジェクト",
+      "enterpriseWebApps": "エンタープライズ向け Web アプリ"
+    }
+  },
+  "notFound": {
+    "title": "ページが見つかりません",
+    "description": "お探しのページは削除された、名前が変更された、または一時的に利用できない可能性があります。",
+    "backHome": "ホームに戻る"
+  },
+  "successCasesSection": {
+    "title": "導入事例",
+    "subtitle": "LocalePack を使って、最大 52 言語でグローバルなユーザーに届けた実際のプロジェクト。",
+    "viewAll": "成功事例をすべて見る"
+  },
+  "testimonials": {
+    "title": "拡張機能開発者に信頼されています",
+    "quotes": {
+      "quote1": {
+        "text": "面倒な作業を何時間も節約できました。messages.json をアップロードしたら、必要な形式そのままで完璧な翻訳が返ってきました。",
+        "author": "Sarah K.",
+        "role": "個人開発者、AdBlock 拡張機能"
+      },
+      "quote2": {
+        "text": "ついに Chrome 拡張機能の形式を理解してくれるツールが登場。翻訳後に壊れたプレースホルダーを直す必要がなくなりました。",
+        "author": "Marcus T.",
+        "role": "拡張機能メンテナー"
+      },
+      "quote3": {
+        "text": "透明な料金体系が決め手でした。何かをアップロードする前に、支払う金額が正確に分かりました。",
+        "author": "Dev J.",
+        "role": "オープンソース貢献者"
+      }
+    },
+    "stats": {
+      "localesSupported": "対応ロケール",
+      "placeholderSafe": "プレースホルダーを安全に保持",
+      "readyToShip": "すぐにリリース可能"
+    }
+  },
+  "faq": {
+    "title": "よくある質問",
+    "description": "LocalePack について知っておくべきことをまとめました。",
+    "items": {
+      "fileFormat": {
+        "question": "どのファイル形式に対応していますか？",
+        "answer": "{extensionTermSingular} の messages.json 形式に対応しています。ソース言語は何でもアップロード可能で、AI が自動的に検出します。各ファイルには message キーが含まれ、'message'、任意の 'description'、任意の 'placeholders' フィールドを持つ必要があります。アップロード時に形式を検証し、無効なファイルは受け付けません。"
+      },
+      "placeholders": {
+        "question": "$PLACEHOLDER$ のようなプレースホルダーも翻訳しますか？",
+        "answer": "いいえ。元のまま正確に保持します。AI は Chrome のプレースホルダー構文（$PLACEHOLDER$）を認識し、すべての翻訳で手を加えずに維持するよう学習されています。周囲のテキストは翻訳されますが、プレースホルダーはそのまま残ります。"
+      },
+      "pricing": {
+        "question": "料金はどのように計算されますか？",
+        "answer": "料金は最低料金 $9.99 に加え、ファイルのトークン数に応じて増減する言語ごとの費用で決まります。ファイルが大きいほど料金は高くなります。また、キューをスキップして 1 時間以内に完了するオプションの優先処理（+$5）も提供しています。ファイルをアップロードすると正確な料金が表示されます。"
+      },
+      "translationTime": {
+        "question": "翻訳にはどれくらい時間がかかりますか？",
+        "answer": "ほとんどのジョブは 5 分未満で完了します。GPT-5 を使用して、すべての言語を並列で処理します。優先ジョブはキューより先に処理され、通常 1〜2 分で完了します。"
+      },
+      "fileStorage": {
+        "question": "ファイルは保存されますか？",
+        "answer": "再ダウンロードできるよう、ソースファイルと生成された翻訳を 7 日間保存します。7 日後、すべてのファイルは完全に削除されます。翻訳に必要な OpenAI の API を除き、第三者とコンテンツを共有することはありません。"
+      },
+      "supportedLanguages": {
+        "question": "対応言語は何ですか？",
+        "answer": "主要な {storeName} 言語を網羅する 52 のロケールに対応しています。ドイツ語、フランス語、スペイン語、イタリア語、ポルトガル語（ブラジル／ポルトガル）、日本語、韓国語、中国語（簡体字／繁体字）、アラビア語、ヒンディー語、ロシア語など、ほかにも多数あります。各ロケールは正しいロケールコード（例: pt_BR、zh_CN）を使用します。"
+      },
+      "otherBrowsers": {
+        "question": "{browserName} 以外のブラウザにも対応していますか？",
+        "answer": "はい。LocalePack は主要なすべてのブラウザの拡張機能ローカライズに対応しています。messages.json 形式は、ブラウザ拡張機能プラットフォーム間で共通です。"
+      }
+    },
+    "comingSoon": "近日公開"
+  },
+  "finalCta": {
+    "title": "{extensionTermSingular} を世界中にリリースする準備はできましたか？",
+    "description": "一度支払い - ZIP をダウンロード - 世界中にリリース"
+  },
+  "exampleModal": {
+    "title": "出力例",
+    "description": "LocalePack がソースの messages.json を、すぐにリリースできる ZIP に変換する様子をご覧ください。",
+    "input": "入力",
+    "output": "出力",
+    "inputFile": "messages.json（ソース）",
+    "outputFile": "de/messages.json（ドイツ語）",
+    "zipStructure": "ZIP ファイル構成",
+    "zipInstruction": "ZIP の内容を拡張機能のルートに直接展開してください。_locales フォルダはすぐに使えます。",
+    "moreFolders": "...（他 {count} フォルダ）"
+  },
+  "checkout": {
+    "title": "チェックアウト",
+    "description": "翻訳したい内容を選択してください",
+    "tabExtension": "ブラウザ拡張機能",
+    "tabStoreListing": "ストア掲載情報",
+    "backToHome": "ホームに戻る",
+    "orderType": {
+      "label": "注文タイプ",
+      "browser": "ブラウザ拡張機能",
+      "nextjs": "Next.js（next-intl）",
+      "i18next": "i18next / React Native",
+      "vue": "Vue（vue-i18n）"
+    },
+    "fileUpload": {
+      "dragAndDrop": "ここに messages.json をドラッグ＆ドロップするか、クリックして参照してください",
+      "dragAndDropMultiple": "ここに名前空間の .json ファイルをドラッグ＆ドロップするか、クリックして参照してください",
+      "dragAndDropVue": "ここにロケールファイル（.json または .yaml）をドラッグ＆ドロップするか、クリックして参照してください",
+      "dropHere": "ここにファイルをドロップ...",
+      "accepted": "対応形式：最大 50MB の .json ファイル",
+      "acceptedMultiple": "対応形式：複数の .json 名前空間ファイル（例：common.json、auth.json）",
+      "acceptedVue": "対応形式：最大 50MB の .json または .yaml ロケールファイル",
+      "uploading": "アップロード中...",
+      "processing": "ファイルを処理中...",
+      "success": "{fileName} - {tokenCount} トークンを検出しました",
+      "clickToReupload": "クリックまたはドラッグして別のファイルをアップロード",
+      "clickToRetry": "クリックまたはドラッグして再試行",
+      "retry": "アップロードを再試行",
+      "errorInvalidJson": ".json ファイルをアップロードしてください",
+      "errorFileTooLarge": "ファイルサイズは 50MB 未満である必要があります",
+      "errorInvalidFormat": "JSON 形式が無効です",
+      "errorUploadFailed": "ファイルのアップロードに失敗しました。もう一度お試しください。",
+      "errorValidationFailed": "ファイルに検証エラーがあります：",
+      "restoring": "注文を復元しています...",
+      "restorationFailed": "前回の注文を復元できませんでした。もう一度ファイルをアップロードしてください。",
+      "sessionError": "サーバーに接続できませんでした。再試行するか、ページを更新してください。"
+    },
+    "sourceLanguage": {
+      "label": "ソース言語",
+      "placeholder": "ソース言語を選択",
+      "autoDetected": "（AIによる自動検出）"
+    },
+    "extensionName": {
+      "label": "拡張機能名（任意）",
+      "projectLabel": "プロジェクト名（任意）",
+      "placeholder": "マイ拡張機能",
+      "projectPlaceholder": "プロジェクト名",
+      "translateCheckbox": "拡張機能名を翻訳する",
+      "projectTranslateCheckbox": "プロジェクト名を翻訳する"
+    },
+    "targetLanguages": {
+      "title": "ターゲット言語",
+      "selectedCount": "選択済み: {selected}/{total}",
+      "selectAll": "すべて選択",
+      "deselectAll": "すべて解除",
+      "minRequired": "少なくとも1つのターゲット言語を選択してください"
+    },
+    "priority": {
+      "label": "優先処理 +$5.00",
+      "description": "翻訳がより早く処理されます（1時間以内）"
+    },
+    "priceSummary": {
+      "title": "料金概要",
+      "tokensDetected": "検出されたトークン数",
+      "languagesSelected": "選択した言語数",
+      "pricePerLanguage": "言語あたりの料金",
+      "priorityProcessing": "優先処理",
+      "total": "合計"
+    },
+    "payment": {
+      "emailLabel": "注文確認用メールアドレス",
+      "emailPlaceholder": "you@example.com",
+      "emailHelp": "このメールアドレスにダウンロードリンクと注文状況の更新をお送りします",
+      "emailError": "有効なメールアドレスを入力してください",
+      "payButton": "Stripeで支払う",
+      "payButtonWithPrice": "Stripeで支払う - ${price}",
+      "uploadFirst": "続行するにはファイルをアップロードしてください",
+      "redirecting": "Stripeにリダイレクトしています...",
+      "errorPriceMismatch": "価格が変更されました。更新してもう一度お試しください。",
+      "errorNoOrder": "注文が見つかりません。まずファイルをアップロードしてください。",
+      "errorInvalidOrder": "無効な注文です。もう一度お試しください。",
+      "errorAlreadyPaid": "この注文はすでに支払い済みです。",
+      "errorCheckoutFailed": "チェックアウトの処理に失敗しました。もう一度お試しください。",
+      "retry": "支払いを再試行"
+    },
+    "detectedFormat": {
+      "label": "検出された形式",
+      "chrome": "Chrome 拡張機能",
+      "next-intl": "next-intl",
+      "react-i18next": "react-i18next",
+      "i18next": "i18next",
+      "simple-json": "シンプル JSON",
+      "vue-i18n": "Vue i18n"
+    },
+    "icuWarning": {
+      "title": "ICU 複数形メッセージが検出されました",
+      "description": "複雑性手数料 $5 を含みます — ICU 構文はすべての翻訳で保持されます。"
+    },
+    "outputStructure": {
+      "title": "出力構造",
+      "singleFile": "ロケールごとに単一ファイル",
+      "singleFileDesc": "{locale}.json — messages/ フォルダに配置",
+      "localeFolders": "ロケールフォルダ",
+      "localeFoldersDesc": "{locale}/messages.json"
+    },
+    "reuploadDialog": {
+      "title": "現在のファイルを置き換えますか？",
+      "description": "すでにファイルがアップロードされています。新しいファイルをアップロードすると現在のファイルが置き換えられ、注文がリセットされます。",
+      "cancel": "キャンセル",
+      "replace": "ファイルを置き換える"
+    },
+    "storeListing": {
+      "extensionNameLabel": "拡張機能名",
+      "extensionNamePlaceholder": "例: Chrome 用ダークモード",
+      "extensionNameHelper": "Chrome ウェブストアとブラウザのツールバーに表示されます",
+      "shortDescLabel": "短い説明",
+      "shortDescPlaceholder": "例: ワンクリックで Chrome ブラウザのダークモードをオンにします。",
+      "shortDescHelper": "検索結果で拡張機能名の下に表示されます",
+      "storeDescLabel": "ストアの説明",
+      "storeDescPlaceholder": "Chrome ウェブストアの掲載ページに表示される拡張機能の詳細説明...",
+      "storeDescHelper": "拡張機能のストアページに表示される掲載説明の全文",
+      "estimatingPrice": "価格を見積もり中...",
+      "downloadScriptText": "自動化スクリプトはこちらからダウンロードできます。",
+      "readHowToUsePrefix": "使い方は",
+      "readHowToUseLinkText": "下記"
+    }
+  },
+  "checkoutSuccess": {
+    "title": "お支払いが完了しました",
+    "heading": "お支払いが完了しました！",
+    "description": "お支払いは正常に処理されました。注文ページへリダイレクトしています...",
+    "redirectingTo": "注文ページへリダイレクトしています...",
+    "manualRedirect": "自動的にリダイレクトされない場合は、こちらをクリックしてください"
+  },
+  "checkoutCancel": {
+    "title": "お支払いがキャンセルされました",
+    "heading": "お支払いがキャンセルされました",
+    "description": "お支払いはキャンセルされました。アカウントに請求は発生していません。",
+    "returnToCheckout": "チェックアウトに戻る",
+    "settingsPreserved": "ファイルと言語の選択は保持されています。"
+  },
+  "order": {
+    "title": "注文ステータス",
+    "description": "翻訳の進捗を追跡し、localepack をダウンロードできます",
+    "backToHome": "ホームに戻る",
+    "status": {
+      "loading": "注文ステータスを読み込み中...",
+      "inProgress": {
+        "title": "翻訳中",
+        "subtitle": "拡張機能を複数の言語に翻訳しています"
+      },
+      "preparingZip": {
+        "title": "ZIP を準備中...",
+        "subtitle": "もうすぐ完了です！翻訳をパッケージングしています"
+      },
+      "complete": {
+        "title": "翻訳が完了しました！",
+        "subtitle": "localepack のダウンロード準備ができました"
+      },
+      "failed": {
+        "title": "翻訳に失敗しました",
+        "subtitle": "注文の処理中に問題が発生しました",
+        "message": "翻訳注文の処理中に問題が発生しました。以下から翻訳を再試行できます。",
+        "retry": "翻訳を再試行",
+        "retrying": "再試行中...",
+        "retryError": "再試行に失敗しました。しばらくしてからもう一度お試しください。"
+      },
+      "canceled": {
+        "title": "注文がキャンセルされました",
+        "subtitle": "この注文はキャンセルされました",
+        "message": "この翻訳注文はキャンセルされました。誤りだと思われる場合は、サポートまでお問い合わせください。"
+      }
+    },
+    "progress": {
+      "count": "{total} 言語中 {completed} 言語が完了"
+    },
+    "languages": {
+      "title": "言語別の進捗"
+    },
+    "download": {
+      "preparing": "ZIP を準備中...",
+      "button": "localepack.zip をダウンロード",
+      "downloading": "ダウンロード中...",
+      "error": "ダウンロードに失敗しました。もう一度お試しください。",
+      "zipContains": {
+        "title": "ZIP の内容:",
+        "files": "• _locales/ 構成の言語ファイル {count} 件",
+        "ready": "• Chrome Web Store への提出にすぐ使えます"
+      }
+    },
+    "info": {
+      "canClose": {
+        "title": "このページは閉じて、後で戻ってきても大丈夫です",
+        "description": "翻訳の準備ができ次第、メールでもお知らせします。"
+      }
+    },
+    "orderUrl": {
+      "label": "注文 URL:"
+    },
+    "error": {
+      "title": "接続エラー",
+      "retry": "再試行"
+    }
+  },
+  "nextjs": {
+    "hero": {
+      "badge": "Next.js i18n のために設計",
+      "title": "AI ローカリゼーションで",
+      "titleHighlight": "Next.js アプリ",
+      "description": "JSON 翻訳ファイルをアップロードし、対象言語を選んで一度支払うだけで、すぐに使えるロケールファイルをダウンロードできます。",
+      "trustBullets": {
+        "icuSafe": "ICU とプレースホルダーに安全",
+        "formats": "next-intl / react-i18next",
+        "pricing": "明確な料金体系"
+      },
+      "codePreview": {
+        "source": "ソース（英語）",
+        "output": "ドイツ語（出力）"
+      }
+    },
+    "howItWorks": {
+      "title": "仕組み",
+      "description": "Next.js アプリをローカライズするためのシンプルな3ステップ。翻訳は支払い後に実行され、ジョブをキューに入れて数分でファイルを生成します。",
+      "steps": {
+        "upload": {
+          "title": "アップロード",
+          "description": "JSON 翻訳ファイル（next-intl、react-i18next、またはシンプルな JSON）をドロップしてください。形式は自動で判別します。"
+        },
+        "selectLanguages": {
+          "title": "言語を選択して料金を確認",
+          "description": "52言語から選べます。支払い前に、ファイルサイズと複雑さに基づく明確な料金を確認できます。"
+        },
+        "downloadTranslations": {
+          "title": "翻訳をダウンロード",
+          "description": "Stripe で一度だけ支払い。ネスト構造、ICU メッセージ、プレースホルダーを保持したままロケールファイルを生成します。"
+        }
+      }
+    },
+    "pricing": {
+      "badge": "リアルタイム料金デモ",
+      "title": "明確な料金見積もり",
+      "description": "アップロード前に支払い額を正確に確認できます。最終見積もりは、アップロード後にファイルの複雑さと選択した言語に基づいて算出されます。",
+      "uploadStep": {
+        "title": "1. ファイルをアップロード",
+        "dropzone": "ここにJSONファイルをドロップ",
+        "clickToBrowse": "またはクリックして参照",
+        "formatNote": "next-intl、react-i18next、またはフラットな JSON。最大 500KB。"
+      },
+      "languageStep": {
+        "title": "2. 言語を選択",
+        "selectedCount": "{total}言語中{selected}言語を選択"
+      },
+      "estimateStep": {
+        "title": "3. お見積もり",
+        "languagesSelected": "選択した言語数",
+        "finalPriceNote": "最終価格は、チェックアウトページでファイルをアップロード後に算出されます",
+        "oneTimePayment": "一括払い",
+        "noSubscription": "サブスクリプションなし"
+      }
+    },
+    "features": {
+      "title": "Next.js 開発者のために設計",
+      "description": "Next.js の i18n 翻訳ファイルのために特化して作られています。汎用的な翻訳ツールではありません。",
+      "items": {
+        "multiFormat": {
+          "title": "マルチフォーマット対応",
+          "description": "next-intl、react-i18next、i18next、そしてシンプルなフラット JSON に対応。アップロード時に形式を自動判別します。"
+        },
+        "icuSafety": {
+          "title": "ICU メッセージの安全性",
+          "description": "'{count, plural, one {# item} other {# items}}' のような ICU の複数形/選択構文を、すべての翻訳で保持します。"
+        },
+        "nestedJson": {
+          "title": "ネスト JSON 対応",
+          "description": "深くネストした JSON 構造を扱えます。名前空間の階層は出力ファイルで正確に保持されます。"
+        },
+        "readyOutput": {
+          "title": "すぐ使える出力",
+          "description": "ロケールごとの翻訳済み JSON ファイルをダウンロード。messages/ または locales/ フォルダに入れて公開できます。"
+        },
+        "parallel": {
+          "title": "並列処理",
+          "description": "すべての言語を同時に翻訳します。ほとんどのジョブは5分以内に完了します。"
+        },
+        "oneTimePayment": {
+          "title": "一括払い",
+          "description": "サブスクなし、月額料金なし。ジョブごとに一度支払えば、いつでもダウンロードできます。"
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Next.js i18n の仕組み",
+      "description": "next-intl または react-i18next を使う Next.js アプリでは、ロケールごとに JSON ファイルへ翻訳を保存します。LocalePack はソースファイルからそれらすべてを生成します。",
+      "folderTitle": "messages/ フォルダ構成",
+      "usageTitle": "next-intl の使い方",
+      "infoCards": {
+        "runtime": "ランタイムAPI",
+        "config": "設定ファイル",
+        "placeholders": "プレースホルダー",
+        "plurals": "複数形"
+      }
+    },
+    "comparison": {
+      "title": "なぜ汎用ツールではダメなのか？",
+      "description": "汎用の翻訳ツールは、Next.js の i18n 形式、ICU メッセージ、またはネストされた JSON 構造を理解できません。",
+      "rows": {
+        "setupTime": "セットアップ時間",
+        "costTransparency": "料金の透明性",
+        "nestedJson": "ネストされた JSON のサポート",
+        "icuSafety": "ICU メッセージの安全性",
+        "speed": "速度（52言語）",
+        "bestFor": "最適な用途"
+      },
+      "values": {
+        "twoMinutes": "2分",
+        "hoursPerLanguage": "言語ごとに数時間",
+        "thirtyMinutes": "30分以上",
+        "lessThanFiveMin": "5分未満",
+        "weeks": "週",
+        "hours": "時間",
+        "nextjsApps": "Next.js アプリ",
+        "smallProjects": "小規模プロジェクト",
+        "enterpriseCms": "エンタープライズCMS"
+      }
+    },
+    "testimonials": {
+      "title": "Next.js 開発者に信頼されています",
+      "quotes": {
+        "quote1": {
+          "text": "数日分の作業が節約できました。next-intl の JSON をアップロードしたら、ICU の複数形を保ったまま、完璧な構造の翻訳が返ってきました。",
+          "author": "Alex R.",
+          "role": "フルスタック開発者、SaaSアプリ"
+        },
+        "quote2": {
+          "text": "ついに、ネストされた JSON を理解して ICU メッセージを壊さないツールが出ました。出力はそのまま messages/ フォルダに入れられます。",
+          "author": "Lisa M.",
+          "role": "Next.js 開発者"
+        },
+        "quote3": {
+          "text": "透明な料金体系が決め手でした。何かをアップロードする前に、支払う金額が正確に分かりました。",
+          "author": "Dev J.",
+          "role": "オープンソース貢献者"
+        }
+      },
+      "stats": {
+        "localesSupported": "対応ロケール",
+        "icuSafe": "ICU 安全な出力",
+        "readyToShip": "すぐにリリース可能"
+      }
+    },
+    "faq": {
+      "title": "よくある質問",
+      "description": "Next.js 向け LocalePack について知っておくべきことをすべてまとめました。",
+      "browserLinksTitle": "ブラウザ拡張機能版もあります:",
+      "items": {
+        "formats": {
+          "question": "どの i18n 形式に対応していますか？",
+          "answer": "next-intl、react-i18next、i18next、そしてシンプルなフラットJSONのキー・バリューファイルに対応しています。どのソース言語でもアップロード可能で、AIが形式とソース言語を自動検出します。アップロード時にファイル構造を検証し、無効なファイルは拒否します。"
+        },
+        "icuPlurals": {
+          "question": "ICUの複数形・selectメッセージにも対応していますか？",
+          "answer": "はい。ICUメッセージ形式に完全対応しています。'{count, plural, one {# item} other {# items}}' のような複数形ルールも、ICU構文を保持したまま正しく翻訳されます。翻訳後に構造を検証し、壊れていないことを確認します。"
+        },
+        "nestedJson": {
+          "question": "ネストされたJSON構造はどうですか？",
+          "answer": "深いネストを含むJSONオブジェクトにも、深さに制限なく対応します。出力では名前空間の階層をそのまま厳密に保持します。キーは決して翻訳せず、末端の文字列値のみを翻訳します。"
+        },
+        "placeholders": {
+          "question": "'{name}' や '{{variable}}' のようなプレースホルダーは保持されますか？",
+          "answer": "もちろんです。形式ごとのプレースホルダー構文（next-intlは '{name}'、react-i18nextは '{{name}}'）を検出し、すべての翻訳でそのまま厳密に保持します。"
+        },
+        "pricing": {
+          "question": "料金はどのように計算されますか？",
+          "answer": "料金は最低料金$9.99に加え、ファイルのトークン数に応じてスケールする言語ごとの費用で決まります。大きい、またはより複雑なファイル（ICUメッセージ、深いネストなど）は、わずかに高くなる場合があります。ファイルをアップロードすると正確な価格が表示されます。"
+        },
+        "translationTime": {
+          "question": "翻訳にはどれくらい時間がかかりますか？",
+          "answer": "ほとんどのジョブは 5 分未満で完了します。GPT-5 を使用して、すべての言語を並列で処理します。優先ジョブはキューより先に処理され、通常 1〜2 分で完了します。"
+        },
+        "outputFormat": {
+          "question": "出力形式は何ですか？",
+          "answer": "ロケールごとに1つのJSONファイル（例: de.json、fr.json、ja.json）を、ソースファイルとまったく同じネスト構造のまま提供します。messages/ または locales/ フォルダに入れるだけで、すぐに使えます。"
+        },
+        "browserExtensions": {
+          "question": "ブラウザ拡張機能にも対応していますか？",
+          "answer": "はい！LocalePack は Chrome、Firefox、Edge、Opera、Safari の拡張機能向け messages.json 形式にも対応しており、プレースホルダーを完全に保護したうえで _locales/ の ZIP を出力します。"
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Next.jsアプリを世界向けにリリースする準備はできましたか？",
+      "description": "一度支払い • ロケールファイルをダウンロード • 世界へリリース"
+    },
+    "exampleModal": {
+      "title": "出力例",
+      "description": "LocalePackがNext.jsのi18n JSONを、すぐに使えるロケールファイルへ変換する様子をご覧ください。",
+      "inputLabel": "入力",
+      "outputLabel": "出力",
+      "inputFile": "messages/en.json",
+      "outputFile": "messages/de.json",
+      "outputStructure": "出力ファイル構成",
+      "outputNote": "JSONファイルを messages/ フォルダに入れてください。各ファイルは、元のネスト構造をそのまま保持します。"
+    }
+  },
+  "i18next": {
+    "hero": {
+      "badge": "i18nextのために設計",
+      "title": "AI ローカリゼーションで",
+      "titleHighlight": "i18nextアプリ",
+      "description": "名前空間JSONファイルをアップロードし、対象言語を選び、一度支払って、すぐに使えるlocalesのZIPをダウンロードできます。",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & 複数形対応で安全",
+        "formats": "複数の名前空間",
+        "pricing": "明確な料金体系"
+      },
+      "codePreview": {
+        "source": "ソース（英語）",
+        "output": "ドイツ語（出力）"
+      }
+    },
+    "howItWorks": {
+      "title": "仕組み",
+      "description": "i18nextプロジェクトをローカライズするためのシンプルな3ステップ。翻訳は支払い後に実行され、ジョブをキューに入れて数分で名前空間ファイルを生成します。",
+      "steps": {
+        "upload": {
+          "title": "名前空間ファイルをアップロード",
+          "description": "JSONの名前空間（例: locales/en/common.json）を追加してください。i18nextの構造と複数形キーを自動で検出します。"
+        },
+        "selectLanguages": {
+          "title": "言語を選択",
+          "description": "52言語から選べます。支払い前に、ファイルサイズと複雑さに基づく明確な料金を確認できます。"
+        },
+        "downloadTranslations": {
+          "title": "ダウンロード",
+          "description": "Stripeで一度だけお支払い。double-braceプレースホルダーと_one/_otherキーを保持したまま、locales/'{lang}'/をミラーしたZIPを返します。"
+        }
+      }
+    },
+    "pricing": {
+      "badge": "リアルタイム料金デモ",
+      "title": "明確な料金見積もり",
+      "description": "アップロード前に支払い額を正確に確認できます。最終見積もりは、アップロード後にファイルの複雑さと選択した言語に基づいて算出されます。",
+      "uploadStep": {
+        "title": "1. ファイルをアップロード",
+        "dropzone": "ここにJSONファイルをドロップ",
+        "clickToBrowse": "またはクリックして参照",
+        "formatNote": "i18nextの名前空間JSON（locales/**）。最大500KB。"
+      },
+      "languageStep": {
+        "title": "2. 言語を選択",
+        "selectedCount": "{total}言語中{selected}言語を選択"
+      },
+      "estimateStep": {
+        "title": "3. お見積もり",
+        "languagesSelected": "選択した言語数",
+        "finalPriceNote": "最終価格は、チェックアウトページでファイルをアップロード後に算出されます",
+        "oneTimePayment": "一括払い",
+        "noSubscription": "サブスクリプションなし"
+      }
+    },
+    "features": {
+      "title": "i18next開発者のために設計",
+      "description": "i18nextのJSON名前空間、double-braceプレースホルダー、複数形キーに特化—汎用の翻訳ツールではありません。",
+      "items": {
+        "namespaceSupport": {
+          "title": "名前空間サポート",
+          "description": "ZIP内のすべての対象ロケールで、common.json、auth.json、そしてネストされた名前空間の整合性を保ちます。"
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' の安全性",
+          "description": "'{{name}}' や '{{count}}' のようなi18nextの補間トークンをそのまま保持—翻訳後に文字列が壊れません。"
+        },
+        "pluralKeys": {
+          "title": "複数形キーの扱い（_one/_other）",
+          "description": "key_one や key_other のようなi18next形式の複数形分割を処理し、言語ごとに文法が正しく保たれます。"
+        },
+        "readyOutput": {
+          "title": "すぐ使える出力（名前空間ZIP）",
+          "description": "i18next.init() や react-i18next ですぐ使える locales/ ツリーをダウンロード—同じパスで、値だけ翻訳済み。"
+        },
+        "parallel": {
+          "title": "並列翻訳",
+          "description": "すべての言語を同時に翻訳します。ほとんどのジョブは5分以内に完了します。"
+        },
+        "oneTimePayment": {
+          "title": "一括払い",
+          "description": "サブスクなし、月額料金なし。ジョブごとに一度支払えば、いつでもダウンロードできます。"
+        }
+      }
+    },
+    "codeExample": {
+      "title": "i18next JSONの構成",
+      "description": "i18nextプロジェクトでは、locales/'{lang}'/配下で名前空間ごとに文字列を分割することがよくあります。LocalePackは、選択したすべての言語に対して同じ構造を生成します。",
+      "folderTitle": "locales/ のフォルダ構成",
+      "usageTitle": "i18next.t() の使い方",
+      "infoCards": {
+        "runtime": "ランタイムAPI",
+        "config": "設定ファイル",
+        "placeholders": "プレースホルダー",
+        "plurals": "複数形"
+      }
+    },
+    "comparison": {
+      "title": "なぜ汎用ツールではダメなのか？",
+      "description": "汎用の翻訳ツールは、i18nextの名前空間、double-braceプレースホルダー、そして_one/_otherの複数形規約を壊してしまうことがよくあります。",
+      "rows": {
+        "setupTime": "セットアップ時間",
+        "costTransparency": "料金の透明性",
+        "nestedJson": "名前空間JSONのサポート",
+        "icuSafety": "'{{placeholder}}' と複数形の安全性",
+        "speed": "速度（52言語）",
+        "bestFor": "最適な用途"
+      },
+      "values": {
+        "twoMinutes": "2分",
+        "hoursPerLanguage": "言語ごとに数時間",
+        "thirtyMinutes": "30分以上",
+        "lessThanFiveMin": "5分未満",
+        "weeks": "週",
+        "hours": "時間",
+        "i18nextApps": "i18next と React アプリ",
+        "smallProjects": "小規模プロジェクト",
+        "enterpriseCms": "エンタープライズCMS"
+      }
+    },
+    "testimonials": {
+      "title": "i18next開発者に信頼されています",
+      "quotes": {
+        "quote1": {
+          "text": "locales/en フォルダを、午後のうちに12言語に展開できました。'{{variables}}' と複数形キーもそのまま戻ってきました。",
+          "author": "Alex R.",
+          "role": "フルスタック開発者、SaaSアプリ"
+        },
+        "quote2": {
+          "text": "ついに、名前空間を尊重するパイプラインができました。ZIPをそのままリポジトリに入れられます—手動でのマージは不要です。",
+          "author": "Lisa M.",
+          "role": "フロントエンドエンジニア"
+        },
+        "quote3": {
+          "text": "透明な料金体系に納得しました。common.json を1つもアップロードする前に見積もりを確認できました。",
+          "author": "Dev J.",
+          "role": "オープンソース貢献者"
+        }
+      },
+      "stats": {
+        "localesSupported": "対応ロケール",
+        "placeholderPluralSafe": "Mustache形式 & 複数形セーフ",
+        "namespaceZip": "名前空間 ZIP"
+      }
+    },
+    "faq": {
+      "title": "よくある質問",
+      "description": "i18next向けLocalePackについて知っておくべきことをすべてまとめました。",
+      "browserLinksTitle": "ブラウザ拡張機能版もあります:",
+      "items": {
+        "namespaces": {
+          "question": "i18nextの名前空間はどのように扱いますか？",
+          "answer": "locales/'{lang}'/ のレイアウトに一致するJSONをアップロードしてください—名前空間ごとに1ファイル（例: common.json, auth.json）またはバンドルされたエクスポートでも構いません。出力ZIPではファイル名とフォルダ構成を保持するため、i18nextは現在と同じ方法で読み込めます。"
+        },
+        "plurals": {
+          "question": "i18nextの複数形キー（_one / _other）に対応していますか？",
+          "answer": "はい。key_one、key_other、および関連するサフィックスはペアの単位として翻訳し、文法が有効なまま保たれるようにします。言語ごとの複雑な複数形ルールはモデル処理で対応し、翻訳後もサフィックスのセットが整合していることを検証します。"
+        },
+        "placeholders": {
+          "question": "二重波括弧のプレースホルダーは保持されますか？",
+          "answer": "もちろんです。'{{name}}'、'{{count}}' のような補間トークンや、文字列内に埋め込んだHTML風のラッパーは、翻訳文中の適切な位置にバイト単位でそのまま保持されます。"
+        },
+        "pricing": {
+          "question": "料金はどのように計算されますか？",
+          "answer": "料金は最低料金 $9.99 に加え、ファイルのトークン数に応じて言語ごとの費用が増減します。より大きい、または複雑なファイル（名前空間が多い、文字列が長いなど）は、わずかに高くなる場合があります。ファイルをアップロードすると正確な価格が表示されます。"
+        },
+        "translationTime": {
+          "question": "翻訳にはどれくらい時間がかかりますか？",
+          "answer": "ほとんどのジョブは 5 分未満で完了します。GPT-5 を使用して、すべての言語を並列で処理します。優先ジョブはキューより先に処理され、通常 1〜2 分で完了します。"
+        },
+        "outputFormat": {
+          "question": "出力形式は何ですか？",
+          "answer": "namespaces を反映した locales/'{lang}'/** 構成の ZIP を受け取れます。たとえば locales/en/common.json の隣に locales/de/common.json が生成されます。フォルダをプロジェクトまたは CI のアーティファクトストアに配置してください。"
+        },
+        "reactI18next": {
+          "question": "react-i18next でも動作しますか？",
+          "answer": "はい。react-i18next は同じ JSON リソースを利用します。ソースファイルが useTranslation('ns') に渡す namespaces に沿っていれば、出力は I18nextProvider とバックエンドプラグインと互換性を保ちます。"
+        },
+        "browserExtensions": {
+          "question": "ブラウザ拡張機能にも対応していますか？",
+          "answer": "はい！LocalePack は Chrome、Firefox、Edge、Opera、Safari の拡張機能向け messages.json 形式にも対応しており、プレースホルダーを完全に保護したうえで _locales/ の ZIP を出力します。"
+        }
+      }
+    },
+    "finalCta": {
+      "title": "i18next アプリを世界に向けてリリースする準備はできましたか？",
+      "description": "一度の支払い • namespace ZIPをダウンロード • グローバルにリリース"
+    },
+    "exampleModal": {
+      "title": "出力例",
+      "description": "LocalePack が i18next の namespace JSON を、すぐ使えるロケールファイルに変換する様子をご覧ください。",
+      "inputLabel": "入力",
+      "outputLabel": "出力",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "出力ファイル構成",
+      "outputNote": "プロジェクトルートに解凍してください。各 locales/'{lang}'/ のパスは、アップロード時のレイアウトと一致します。"
+    }
+  },
+  "reactI18next": {
+    "hero": {
+      "badge": "react-i18next のために設計",
+      "title": "AI ローカリゼーションで",
+      "titleHighlight": "react-i18next アプリ",
+      "description": "namespace の JSON ファイルをアップロードし、対象言語を選び、一度支払って、useTranslation() ですぐ使えるロケールファイルをダウンロードできます。",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & 複数形対応で安全",
+        "formats": "useTranslation() 互換",
+        "pricing": "明確な料金体系"
+      },
+      "codePreview": {
+        "source": "ソース（英語）",
+        "output": "ドイツ語（出力）"
+      }
+    },
+    "howItWorks": {
+      "title": "仕組み",
+      "description": "react-i18next プロジェクトをローカライズするためのシンプルな 3 ステップ。namespace JSON をアップロードし、一度支払って、I18nextProvider ですぐ使えるファイルをダウンロードできます。",
+      "steps": {
+        "upload": {
+          "title": "namespace JSON をアップロード",
+          "description": "locales/ 配下の namespace ファイル（例: locales/en/common.json）を追加してください。'{{placeholders}}' と _one/_other の複数形キーを自動で検出します。"
+        },
+        "selectLanguages": {
+          "title": "言語を選択",
+          "description": "52言語から選べます。支払い前に、ファイルサイズと複雑さに基づく明確な料金を確認できます。"
+        },
+        "downloadTranslations": {
+          "title": "ダウンロード",
+          "description": "Stripe で一度お支払いください。I18nextProvider に渡せる locales/ の ZIP を取得できます。namespace 構造はそのまま、値は翻訳済みです。"
+        }
+      }
+    },
+    "pricing": {
+      "badge": "リアルタイム料金デモ",
+      "title": "明確な料金見積もり",
+      "description": "アップロード前に支払い額を正確に確認できます。最終見積もりは、アップロード後にファイルの複雑さと選択した言語に基づいて算出されます。",
+      "uploadStep": {
+        "title": "1. ファイルをアップロード",
+        "dropzone": "ここにJSONファイルをドロップ",
+        "clickToBrowse": "またはクリックして参照",
+        "formatNote": "react-i18next の名前空間 JSON（locales/**）。最大 500KB。"
+      },
+      "languageStep": {
+        "title": "2. 言語を選択",
+        "selectedCount": "{total}言語中{selected}言語を選択"
+      },
+      "estimateStep": {
+        "title": "3. お見積もり",
+        "languagesSelected": "選択した言語数",
+        "finalPriceNote": "最終価格は、チェックアウトページでファイルをアップロード後に算出されます",
+        "oneTimePayment": "一括払い",
+        "noSubscription": "サブスクリプションなし"
+      }
+    },
+    "features": {
+      "title": "react-i18next 開発者のために設計",
+      "description": "useTranslation()、I18nextProvider、名前空間 JSON のために特化して設計。汎用的な翻訳ツールではありません。",
+      "items": {
+        "namespaceSupport": {
+          "title": "useTranslation() の名前空間サポート",
+          "description": "common.json、auth.json などすべての名前空間を全ロケールで揃え、useTranslation('ns') が変更なしで動作するようにします。"
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' の安全性",
+          "description": "'{{name}}' や '{{count}}' のような補間トークンをバイト単位でそのまま保持し、React コンポーネント内の文字列が壊れるのを防ぎます。"
+        },
+        "pluralKeys": {
+          "title": "複数形キーの扱い（_one/_other）",
+          "description": "key_one や key_other のような react-i18next の複数形分割を処理し、すべてのターゲット言語で文法が正しく保たれるようにします。"
+        },
+        "readyOutput": {
+          "title": "I18nextProvider にそのまま対応",
+          "description": "同じフォルダ構成の locales/ ZIP をダウンロード可能。リポジトリに入れて、そのまま I18nextProvider に渡せます。"
+        },
+        "parallel": {
+          "title": "並列翻訳",
+          "description": "すべての言語を同時に翻訳します。ほとんどのジョブは5分以内に完了します。"
+        },
+        "oneTimePayment": {
+          "title": "一括払い",
+          "description": "サブスクなし、月額料金なし。ジョブごとに一度支払えば、いつでもダウンロードできます。"
+        }
+      }
+    },
+    "codeExample": {
+      "title": "react-i18next の JSON がどう組み合わさるか",
+      "description": "react-i18next は I18nextProvider 経由でロケールファイルを読み込みます。LocalePack は、アプリがすでに期待しているのと同じ構造で、すべての名前空間ファイルを生成します。",
+      "folderTitle": "locales/ のフォルダ構成",
+      "usageTitle": "useTranslation() フックの使い方",
+      "infoCards": {
+        "runtime": "フックAPI",
+        "config": "I18nextProvider",
+        "placeholders": "プレースホルダー",
+        "plurals": "複数形"
+      }
+    },
+    "comparison": {
+      "title": "なぜ汎用ツールではダメなのか？",
+      "description": "汎用的な翻訳ツールは、useTranslation() の名前空間 JSON、二重波括弧のプレースホルダー、そして _one/_other の複数形規約を壊してしまいます。",
+      "rows": {
+        "setupTime": "セットアップ時間",
+        "costTransparency": "料金の透明性",
+        "nestedJson": "名前空間JSONのサポート",
+        "icuSafety": "'{{placeholder}}' と複数形の安全性",
+        "speed": "速度（52言語）",
+        "bestFor": "最適な用途"
+      },
+      "values": {
+        "twoMinutes": "2分",
+        "hoursPerLanguage": "言語ごとに数時間",
+        "thirtyMinutes": "30分以上",
+        "lessThanFiveMin": "5分未満",
+        "weeks": "週",
+        "hours": "時間",
+        "i18nextApps": "react-i18next アプリ",
+        "smallProjects": "小規模プロジェクト",
+        "enterpriseCms": "エンタープライズCMS"
+      }
+    },
+    "testimonials": {
+      "title": "react-i18next 開発者に信頼されています",
+      "quotes": {
+        "quote1": {
+          "text": "私たちの React アプリは、英語のみから、たった半日で 12 言語対応になりました。useTranslation() の名前空間もそのまま維持されました。",
+          "author": "サム・K.",
+          "role": "React 開発者、SaaS スタートアップ"
+        },
+        "quote2": {
+          "text": "ZIP を入れるだけで I18nextProvider がそのまま動きました。手動マージ不要で、'{{variables}}' も壊れませんでした。",
+          "author": "プリヤ・M.",
+          "role": "フロントエンドエンジニア"
+        },
+        "quote3": {
+          "text": "ファイルを 1 つもアップロードする前に料金見積もりが見られました。単発のローカライズ案件にまさに必要なものでした。",
+          "author": "クリス・D.",
+          "role": "フリーランスの React 開発者"
+        }
+      },
+      "stats": {
+        "localesSupported": "対応ロケール",
+        "placeholderPluralSafe": "'{{placeholder}}' & 複数形対応で安全",
+        "namespaceZip": "名前空間 ZIP"
+      }
+    },
+    "faq": {
+      "title": "よくある質問",
+      "description": "react-i18next 向け LocalePack について知っておくべきことをすべてまとめました。",
+      "browserLinksTitle": "ブラウザ拡張機能版もあります:",
+      "items": {
+        "namespaces": {
+          "question": "react-i18next の名前空間はどのように扱いますか？",
+          "answer": "locales/'{lang}'/ の構成に一致する JSON をアップロードしてください。名前空間ごとに 1 ファイル（例: common.json、auth.json）です。出力 ZIP ではファイル名とフォルダ構成をそのまま保持するため、useTranslation('common') と useTranslation('auth') は変更なしで動作します。"
+        },
+        "plurals": {
+          "question": "react-i18next の複数形キー（_one / _other）に対応していますか？",
+          "answer": "はい。key_one、key_other、および関連するサフィックスをペアの単位で翻訳し、言語ごとの文法が有効なまま保たれるようにします。サフィックスのセットは翻訳後に検証されます。"
+        },
+        "placeholders": {
+          "question": "二重波括弧の '{{placeholders}}' は保持されますか？",
+          "answer": "もちろんです。'{{name}}'、'{{count}}' のような補間トークンや、埋め込んだラッパーは翻訳後の出力でもバイト単位でそのまま保持されます。翻訳後に JSX が壊れることはありません。"
+        },
+        "pricing": {
+          "question": "料金はどのように計算されますか？",
+          "answer": "料金は最低$9.99に加え、ファイルのトークン数に応じて言語ごとの費用がスケールします。ファイルをアップロードすると正確な価格が表示されます。"
+        },
+        "translationTime": {
+          "question": "翻訳にはどれくらい時間がかかりますか？",
+          "answer": "ほとんどの作業は 5 分未満で完了します。GPT-5 を使用してすべての言語を並列処理します。優先ジョブは通常 1〜2 分で完了します。"
+        },
+        "outputFormat": {
+          "question": "出力形式は何ですか？",
+          "answer": "名前空間構成を反映した locales/'{lang}'/** の ZIP を受け取れます。たとえば locales/de/common.json が locales/en/common.json の隣に配置されます。プロジェクトのルートに入れて I18nextProvider に渡してください。"
+        },
+        "reactI18next": {
+          "question": "useTranslation フックでも動作しますか？",
+          "answer": "はい。出力 ZIP は useTranslation() 呼び出しが期待する名前空間構造を正確に保持します。新しいロケールフォルダを含めるように i18next の resources 設定を更新するだけです。"
+        },
+        "browserExtensions": {
+          "question": "ブラウザ拡張機能にも対応していますか？",
+          "answer": "はい！LocalePack は Chrome、Firefox、Edge、Opera、Safari の拡張機能向け messages.json 形式にも対応しており、プレースホルダーを完全に保護したうえで _locales/ の ZIP を出力します。"
+        }
+      }
+    },
+    "finalCta": {
+      "title": "react-i18next アプリを世界に向けてリリースする準備はできましたか？",
+      "description": "一度の支払い • namespace ZIPをダウンロード • グローバルにリリース"
+    },
+    "exampleModal": {
+      "title": "出力例",
+      "description": "LocalePack が react-i18next の namespace JSON を、すぐに使えるロケールファイルへ変換する様子をご覧ください。",
+      "inputLabel": "入力",
+      "outputLabel": "出力",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "出力ファイル構成",
+      "outputNote": "プロジェクトルートに解凍してください。各 locales/'{lang}'/ パスはアップロード時のレイアウトに一致し、I18nextProvider ですぐに使えます。"
+    }
+  },
+  "reactNative": {
+    "hero": {
+      "badge": "React Native i18next 向けに最適化",
+      "title": "AI ローカリゼーションで",
+      "titleHighlight": "React Nativeアプリ",
+      "description": "i18next のロケール JSON ファイルをアップロードし、対象言語を選び、一度だけ支払って、React Native アプリ向けのモバイル対応翻訳をダウンロードできます。",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & 複数形対応で安全",
+        "formats": "モバイル対応ロケールバンドル",
+        "pricing": "明確な料金体系"
+      },
+      "codePreview": {
+        "source": "ソース（英語）",
+        "output": "スペイン語（出力）"
+      }
+    },
+    "howItWorks": {
+      "title": "仕組み",
+      "description": "React Native アプリをローカライズするためのシンプルな3ステップ。i18next のロケール JSON をアップロードし、一度だけ支払い、react-native-localize ですぐ使える翻訳をダウンロード。",
+      "steps": {
+        "upload": {
+          "title": "ロケール JSON をアップロード",
+          "description": "i18next のロケールファイル（例: locales/en.json または locales/en/translation.json）をドロップしてください。'{{placeholders}}' と複数形キーを自動検出します。"
+        },
+        "selectLanguages": {
+          "title": "言語を選択",
+          "description": "52言語から選べます。支払い前に、ファイルサイズと複雑さに基づく明確な料金を確認できます。"
+        },
+        "downloadTranslations": {
+          "title": "ダウンロード",
+          "description": "Stripe で一度だけお支払い。react-native-localize または expo-localization 用に、同じ構造で値だけ翻訳されたロケール ZIP を取得できます。"
+        }
+      }
+    },
+    "pricing": {
+      "badge": "リアルタイム料金デモ",
+      "title": "明確な料金見積もり",
+      "description": "アップロード前に支払い額を正確に確認できます。最終見積もりは、アップロード後にファイルの複雑さと選択した言語に基づいて算出されます。",
+      "uploadStep": {
+        "title": "1. ファイルをアップロード",
+        "dropzone": "ここにJSONファイルをドロップ",
+        "clickToBrowse": "またはクリックして参照",
+        "formatNote": "React Native 用の i18next ロケール JSON。最大 500KB。"
+      },
+      "languageStep": {
+        "title": "2. 言語を選択",
+        "selectedCount": "{total}言語中{selected}言語を選択"
+      },
+      "estimateStep": {
+        "title": "3. お見積もり",
+        "languagesSelected": "選択した言語数",
+        "finalPriceNote": "最終価格は、チェックアウトページでファイルをアップロード後に算出されます",
+        "oneTimePayment": "一括払い",
+        "noSubscription": "サブスクリプションなし"
+      }
+    },
+    "features": {
+      "title": "React Native開発者のために設計",
+      "description": "モバイル向けのi18nextロケールJSONに特化—'{{placeholders}}'、複数形キーを扱い、react-native-localizeとExpoですぐ使えるファイルを出力します。",
+      "items": {
+        "namespaceSupport": {
+          "title": "名前空間＆単一ファイル対応",
+          "description": "ファイルごとの名前空間構成にも、単一のtranslation.jsonバンドルにも対応。出力は実行時にアプリが読み込む内容を正確に反映します。"
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' の安全性",
+          "description": "'{{name}}' や '{{count}}' のような補間トークンをバイト単位でそのまま保持—React Nativeコンポーネント内で文字列が壊れません。"
+        },
+        "pluralKeys": {
+          "title": "複数形キーの扱い（_one/_other）",
+          "description": "i18next形式の複数形分割に対応し、モバイルアプリのすべての対象言語で文法を正しく保ちます。"
+        },
+        "readyOutput": {
+          "title": "react-native-localizeですぐ使える",
+          "description": "react-native-localize、expo-localization、i18nextに対応したロケールZIPをダウンロード—同じファイル構造で、値だけ翻訳済み。"
+        },
+        "parallel": {
+          "title": "並列翻訳",
+          "description": "すべての言語を同時に翻訳。ほとんどのジョブは5分以内に完了—予定どおりにモバイル版をリリースできます。"
+        },
+        "oneTimePayment": {
+          "title": "一括払い",
+          "description": "サブスクなし、月額料金なし。ジョブごとに一度支払えば、いつでもダウンロードできます。"
+        }
+      }
+    },
+    "codeExample": {
+      "title": "React Native i18nextの仕組み",
+      "description": "React Nativeのi18nextプロジェクトは起動時にi18next.init()でロケールJSONを読み込みます。LocalePackは、アプリがすでに想定しているのと同じ構造で全ロケールファイルを生成します。",
+      "folderTitle": "locales/ のフォルダ構成",
+      "usageTitle": "React Nativeでのi18next.t()",
+      "infoCards": {
+        "runtime": "フックAPI",
+        "config": "i18next.init()",
+        "placeholders": "プレースホルダー",
+        "plurals": "複数形"
+      }
+    },
+    "comparison": {
+      "title": "なぜ汎用ツールではダメなのか？",
+      "description": "汎用の翻訳ツールは、React Nativeアプリが想定するi18nextの名前空間JSON、二重ブレースのプレースホルダー、_one/_otherの複数形規約を壊してしまいます。",
+      "rows": {
+        "setupTime": "セットアップ時間",
+        "costTransparency": "料金の透明性",
+        "nestedJson": "名前空間JSONのサポート",
+        "icuSafety": "'{{placeholder}}' と複数形の安全性",
+        "speed": "速度（52言語）",
+        "bestFor": "最適な用途"
+      },
+      "values": {
+        "twoMinutes": "2分",
+        "hoursPerLanguage": "言語ごとに数時間",
+        "thirtyMinutes": "30分以上",
+        "lessThanFiveMin": "5分未満",
+        "weeks": "週",
+        "hours": "時間",
+        "i18nextApps": "React Nativeアプリ",
+        "smallProjects": "小規模プロジェクト",
+        "enterpriseCms": "エンタープライズCMS"
+      }
+    },
+    "testimonials": {
+      "title": "React Native開発者に信頼されています",
+      "quotes": {
+        "quote1": {
+          "text": "React Nativeアプリを10言語で、たった半日でリリースできました。ロケールZIPをそのままExpoプロジェクトに入れるだけでした。",
+          "author": "Jordan T.",
+          "role": "React Native開発者"
+        },
+        "quote2": {
+          "text": "react-native-localizeが、設定変更なしで翻訳ファイルを読み込んでくれました。'{{variables}}'や複数形キーもそのまま保たれていました。",
+          "author": "Mei L.",
+          "role": "モバイルエンジニア"
+        },
+        "quote3": {
+          "text": "買い切り価格はインディーのアプリ公開にぴったりです。単発のローカライズ作業にTMSのサブスクは不要でした。",
+          "author": "Alex R.",
+          "role": "インディーのモバイル開発者"
+        }
+      },
+      "stats": {
+        "localesSupported": "対応ロケール",
+        "placeholderPluralSafe": "'{{placeholder}}' & 複数形対応で安全",
+        "namespaceZip": "モバイル対応ZIP"
+      }
+    },
+    "faq": {
+      "title": "よくある質問",
+      "description": "React Native i18next向けLocalePackについて知っておくべきことをすべてまとめました。",
+      "browserLinksTitle": "ブラウザ拡張機能版もあります:",
+      "items": {
+        "namespaces": {
+          "question": "どのReact Native i18nextのファイル構成に対応していますか？",
+          "answer": "単一ファイル（locales/en.json）と、ファイルごとの名前空間構成（locales/en/translation.json、locales/en/common.json）の両方に対応しています。出力はソースの構造を正確に反映します。"
+        },
+        "plurals": {
+          "question": "モバイル向けにi18nextの複数形キー（_one / _other）に対応していますか？",
+          "answer": "はい。key_one、key_other、および関連するサフィックスをペアとして翻訳するため、アプリが提供するすべてのターゲット言語で文法が正しく保たれます。"
+        },
+        "placeholders": {
+          "question": "React Nativeの文字列でも'{{placeholders}}'は保持されますか？",
+          "answer": "もちろんです。'{{name}}'、'{{count}}'のような補間トークンや任意のカスタムトークンは、すべての翻訳ファイルでバイト単位でそのまま保持されます。実行時の文字列が壊れることはありません。"
+        },
+        "pricing": {
+          "question": "料金はどのように計算されますか？",
+          "answer": "料金は最低$9.99に加え、ファイルのトークン数に応じて言語ごとの費用がスケールします。ファイルをアップロードすると正確な価格が表示されます。"
+        },
+        "translationTime": {
+          "question": "翻訳にはどれくらい時間がかかりますか？",
+          "answer": "ほとんどのジョブは5分以内に完了します。GPT-5で全言語を並列処理するため、リリースパイプラインに組み込める速さです。"
+        },
+        "outputFormat": {
+          "question": "出力形式は何ですか？",
+          "answer": "ソースと同じ構造のロケールファイルを含むZIPを受け取れます。プロジェクトに入れて、react-native-localizeまたはexpo-localizationと一緒にi18next.init()で読み込むだけです。"
+        },
+        "reactI18next": {
+          "question": "Expoでも使えますか？",
+          "answer": "はい。出力されるロケールファイルは、expo-localizationとi18nextに対応したプレーンなJSONです。ネイティブモジュールは不要で、Expo Goとbare workflowの両方で動作します。"
+        },
+        "browserExtensions": {
+          "question": "ブラウザ拡張機能にも対応していますか？",
+          "answer": "はい！LocalePack は Chrome、Firefox、Edge、Opera、Safari の拡張機能向け messages.json 形式にも対応しており、プレースホルダーを完全に保護したうえで _locales/ の ZIP を出力します。"
+        }
+      }
+    },
+    "finalCta": {
+      "title": "React Nativeアプリを世界向けにリリースする準備はできましたか？",
+      "description": "買い切り • ロケールZIPをダウンロード • iOS & Androidでリリース"
+    },
+    "exampleModal": {
+      "title": "出力例",
+      "description": "LocalePackがReact Native i18nextのロケールJSONを、すぐに使える翻訳ファイルへ変換する様子をご覧ください。",
+      "inputLabel": "入力",
+      "outputLabel": "出力",
+      "inputFile": "locales/en/translation.json",
+      "outputFile": "locales/es/translation.json",
+      "outputStructure": "出力ファイル構成",
+      "outputNote": "プロジェクトのルートに解凍してください。各 locales/'{lang}'/ パスは、react-native-localize と併用する i18next.init() 用にそのまま使える状態です。"
+    }
+  },
+  "vue": {
+    "hero": {
+      "badge": "vue-i18n のために設計",
+      "title": "AI ローカリゼーションで",
+      "titleHighlight": "Vue.js アプリ",
+      "description": "vue-i18n の JSON または YAML をアップロードし、対象言語を選び、1回支払うだけで、すぐ使えるロケールファイルをダウンロードできます。",
+      "trustBullets": {
+        "icuSafe": "パイプ区切りの複数形 & '{name}' プレースホルダー",
+        "formats": "vue-i18n の JSON & YAML",
+        "pricing": "明確な料金体系"
+      },
+      "codePreview": {
+        "source": "ソース（英語）",
+        "output": "ドイツ語（出力）"
+      }
+    },
+    "howItWorks": {
+      "title": "仕組み",
+      "description": "Vue.js プロジェクトをローカライズするためのシンプルな3ステップ。翻訳は支払い後に実行され、ジョブをキューに入れて数分でロケールファイルを生成します。",
+      "steps": {
+        "upload": {
+          "title": "ロケールファイルをアップロード",
+          "description": "vue-i18n の JSON または YAML ファイル（例: locales/en.json）をドロップしてください。パイプ区切りの複数形と '{placeholder}' トークンを自動で検出します。"
+        },
+        "selectLanguages": {
+          "title": "言語を選択",
+          "description": "52言語から選べます。支払い前に、ファイルサイズと複雑さに基づく明確な料金を確認できます。"
+        },
+        "downloadTranslations": {
+          "title": "ダウンロード",
+          "description": "Stripe で1回だけ支払い。パイプ区切りの複数形と '{variable}' プレースホルダーを保持したロケールファイルを返します。"
+        }
+      }
+    },
+    "pricing": {
+      "badge": "リアルタイム料金デモ",
+      "title": "明確な料金見積もり",
+      "description": "アップロード前に支払い額を正確に確認できます。最終見積もりは、アップロード後にファイルの複雑さと選択した言語に基づいて算出されます。",
+      "uploadStep": {
+        "title": "1. ファイルをアップロード",
+        "dropzone": "ここに JSON または YAML をドロップ",
+        "clickToBrowse": "またはクリックして参照",
+        "formatNote": "vue-i18n のロケールファイル（JSON または YAML）。最大 500KB。"
+      },
+      "languageStep": {
+        "title": "2. 言語を選択",
+        "selectedCount": "{total}言語中{selected}言語を選択"
+      },
+      "estimateStep": {
+        "title": "3. お見積もり",
+        "languagesSelected": "選択した言語数",
+        "finalPriceNote": "最終価格は、チェックアウトページでファイルをアップロード後に算出されます",
+        "oneTimePayment": "一括払い",
+        "noSubscription": "サブスクリプションなし"
+      }
+    },
+    "features": {
+      "title": "vue-i18n 開発者のために",
+      "description": "vue-i18n のパイプ区切り複数形、'{placeholder}' トークン、ネストしたメッセージオブジェクト向けに特化—汎用の翻訳ツールではありません。",
+      "items": {
+        "pluralPipes": {
+          "title": "パイプ複数形の処理",
+          "description": "\"car | cars\" や \"no items | one item | '{n}' items\" のような vue-i18n のパイプ区切り複数形を、対象言語ごとに正しく処理します。"
+        },
+        "placeholderSafety": {
+          "title": "'{placeholder}' の安全性",
+          "description": "'{name}'、'{count}'、および名前付きフォーマットなどの vue-i18n 補間トークンを正確に保持し、翻訳後に文字列が壊れるのを防ぎます。"
+        },
+        "jsonYaml": {
+          "title": "JSON & YAML 対応",
+          "description": "JSON または YAML のロケールファイルをアップロードできます。形式を検出し、アップロードしたのと同じ形式で翻訳を返します。"
+        },
+        "readyOutput": {
+          "title": "すぐに使える出力",
+          "description": "vue-i18n の createI18n() 用に整えたロケールファイルをダウンロードできます。同じ構造で、値は翻訳済み。プロジェクトにそのまま追加できます。"
+        },
+        "parallel": {
+          "title": "並列翻訳",
+          "description": "すべての言語を同時に翻訳します。ほとんどのジョブは5分以内に完了します。"
+        },
+        "oneTimePayment": {
+          "title": "一括払い",
+          "description": "サブスクなし、月額料金なし。ジョブごとに一度支払えば、いつでもダウンロードできます。"
+        }
+      }
+    },
+    "codeExample": {
+      "title": "vue-i18n のロケールファイルがどう組み合わさるか",
+      "description": "vue-i18n プロジェクトでは、ロケールメッセージを locales/ 配下の JSON または YAML ファイルで管理します。LocalePack は、選択したすべての言語で同じ構造を生成します。",
+      "folderTitle": "locales/ のフォルダ構成",
+      "usageTitle": "テンプレートでの $t() の使い方",
+      "infoCards": {
+        "runtime": "テンプレート API",
+        "config": "設定",
+        "placeholders": "プレースホルダー",
+        "plurals": "複数形"
+      }
+    },
+    "comparison": {
+      "title": "なぜ汎用ツールではダメなのか？",
+      "description": "汎用の翻訳ツールは、vue-i18n のパイプ形式の複数形、'{placeholder}' トークン、入れ子のメッセージ構造を壊してしまうことがよくあります。",
+      "rows": {
+        "setupTime": "セットアップ時間",
+        "costTransparency": "料金の透明性",
+        "nestedJson": "入れ子の JSON/YAML に対応",
+        "pluralSafety": "'{placeholder}' と複数形の安全性",
+        "speed": "速度（52言語）",
+        "bestFor": "最適な用途"
+      },
+      "values": {
+        "twoMinutes": "2分",
+        "hoursPerLanguage": "言語ごとに数時間",
+        "thirtyMinutes": "30分以上",
+        "lessThanFiveMin": "5分未満",
+        "weeks": "週",
+        "hours": "時間",
+        "vueApps": "Vue.js & Nuxt アプリ",
+        "smallProjects": "小規模プロジェクト",
+        "enterpriseCms": "エンタープライズCMS"
+      }
+    },
+    "testimonials": {
+      "title": "Vue.js 開発者に信頼されています",
+      "quotes": {
+        "quote1": {
+          "text": "私たちの Vue アプリは、英語のみから半日で 12 言語対応になりました。パイプ形式の複数形や '{name}' プレースホルダーもそのまま戻ってきました。",
+          "author": "Marco S.",
+          "role": "フルスタック開発者、Vue SPA"
+        },
+        "quote2": {
+          "text": "ついに vue-i18n 形式を理解するツールが出ました。出力は locales/ フォルダにそのまま入れられて、手作業での修正は不要でした。",
+          "author": "Claire D.",
+          "role": "フロントエンドエンジニア、Nuxt アプリ"
+        },
+        "quote3": {
+          "text": "透明な料金体系に惹かれました。ロケールファイルを 1 つもアップロードする前に見積もりが確認できました。",
+          "author": "Jin K.",
+          "role": "オープンソース貢献者"
+        }
+      },
+      "stats": {
+        "localesSupported": "対応ロケール",
+        "placeholderPluralSafe": "プレースホルダー＆複数形に安全",
+        "readyOutput": "すぐに使える出力"
+      }
+    },
+    "faq": {
+      "title": "よくある質問",
+      "description": "vue-i18n 向け LocalePack について知っておくべきことをすべてまとめました。",
+      "browserLinksTitle": "ブラウザ拡張機能版もあります:",
+      "items": {
+        "plurals": {
+          "question": "vue-i18n のパイプ区切り複数形はどのように扱いますか？",
+          "answer": "パイプで区切られた各複数形（例: \"car | cars\" や \"no items | one item | '{n}' items\"）を、文法が崩れないように対応する単位として解析・翻訳します。言語ごとの複雑な複数形ルールは、モデル処理の段階で対応します。"
+        },
+        "placeholders": {
+          "question": "'{placeholder}' トークンは保持されますか？",
+          "answer": "もちろんです。'{name}'、'{count}' のような補間トークンや、リンクされたロケールメッセージ（@:key）は、翻訳文中の適切な位置にバイト単位でそのまま保持されます。"
+        },
+        "yaml": {
+          "question": "YAML のロケールファイルに対応していますか？",
+          "answer": "はい。JSON または YAML のどちらでもアップロードでき、形式は自動検出します。出力はアップロードしたのと同じ形式で返されるため、そのままプロジェクトに追加できます。"
+        },
+        "pricing": {
+          "question": "料金はどのように計算されますか？",
+          "answer": "料金は最低 $9.99 に加え、ファイルのトークン数に応じて言語ごとの費用がスケールします。より大きい、または複雑なファイルは、わずかに高くなる場合があります。ファイルをアップロードすると正確な価格が表示されます。"
+        },
+        "translationTime": {
+          "question": "翻訳にはどれくらい時間がかかりますか？",
+          "answer": "ほとんどのジョブは 5 分未満で完了します。GPT-5 を使用して、すべての言語を並列で処理します。優先ジョブはキューより先に処理され、通常 1〜2 分で完了します。"
+        },
+        "outputFormat": {
+          "question": "出力形式は何ですか？",
+          "answer": "アップロード形式（JSON または YAML）に一致するロケールファイルを受け取れます。各ファイルは、vue-i18n の createI18n() 設定ですぐに使える完全な翻訳です。"
+        },
+        "nuxt": {
+          "question": "Nuxt i18n でも動作しますか？",
+          "answer": "はい。Nuxt i18n は内部で vue-i18n を使用しています。ソースファイルが vue-i18n のメッセージ形式に従っている限り、出力は @nuxtjs/i18n モジュールの設定と完全に互換性があります。"
+        },
+        "browserExtensions": {
+          "question": "ブラウザ拡張機能にも対応していますか？",
+          "answer": "はい！LocalePack は Chrome、Firefox、Edge、Opera、Safari の拡張機能向け messages.json 形式にも対応しており、プレースホルダーを完全に保護したうえで _locales/ の ZIP を出力します。"
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Vue.js アプリを世界向けにリリースする準備はできましたか？",
+      "description": "一度支払い • ロケールファイルをダウンロード • 世界へリリース"
+    },
+    "exampleModal": {
+      "title": "出力例",
+      "description": "LocalePack が vue-i18n のロケールファイルを、すぐに使える翻訳へ変換する様子をご覧ください。",
+      "inputLabel": "入力",
+      "outputLabel": "出力",
+      "inputFile": "locales/en.json",
+      "outputFile": "locales/de.json",
+      "outputStructure": "出力ファイル構成",
+      "outputNote": "ロケールファイルをプロジェクトの locales/ ディレクトリに配置してください。各ファイルはアップロードした構造に一致します。"
+    }
+  },
+  "browserTech": {
+    "title": "{browserName} 拡張機能の i18n の仕組み",
+    "folderStructureLabel": "_locales/ フォルダー構成",
+    "runtimeApiLabel": "ランタイムAPI",
+    "exampleCallLabel": "呼び出し例",
+    "requiredInManifestLabel": "マニフェストで必須"
+  },
+  "browserConfig": {
+    "chrome": {
+      "extensionTerm": "Chrome 拡張機能",
+      "extensionTermSingular": "Chrome 拡張機能",
+      "storeName": "Chrome ウェブストア",
+      "badge": "Chrome 拡張機能のために設計",
+      "heroHighlight": "Chrome 拡張機能",
+      "bestFor": "Chrome 拡張機能",
+      "formatNote": "Chrome拡張機能形式のみ。最大500KB。",
+      "testimonialQuote": "ついに Chrome 拡張機能の形式を理解してくれるツールが登場。翻訳後に壊れたプレースホルダーを直す必要がなくなりました。",
+      "techSection": {
+        "formatNote": "Chrome 拡張機能は、i18n を有効にするために manifest.json で \"default_locale\" を宣言します。ブラウザは実行時に _locales/{locale}/messages.json からロケール文字列を読み込みます。各キーには \"message\" フィールド、文脈のための任意の \"description\"、動的値のための任意の \"placeholders\" があり、これらはすべて LocalePack がネイティブに理解します。",
+        "storeNote": "_locales/ に訪問者の言語フォルダが含まれている場合、Chrome ウェブストアは拡張機能名と説明を訪問者のロケールで自動的に表示します。",
+        "blogLink": {
+          "label": "_locales 形式を学ぶ →"
+        }
+      }
+    },
+    "firefox": {
+      "extensionTerm": "Firefox アドオン",
+      "extensionTermSingular": "Firefox アドオン",
+      "storeName": "Firefox Add-ons（AMO）",
+      "badge": "Firefox アドオン向けに最適化",
+      "heroHighlight": "Firefox アドオン",
+      "bestFor": "Firefox アドオン",
+      "formatNote": "Firefox WebExtension 形式のみ。最大 500KB。",
+      "testimonialQuote": "ついに Firefox アドオン形式を理解するツールが登場。翻訳後に壊れたプレースホルダーを直す必要はもうありません。",
+      "techSection": {
+        "formatNote": "Firefox WebExtensions は _locales/ 配下で同じ messages.json 形式を使用します。_locales/ ディレクトリが存在する場合、manifest.json の \"default_locale\" フィールドは必須で、省略するとアドオンは却下されます。browser.i18n API は実行時にロケール文字列を読み込み、$PLACEHOLDER$ の置換を完全にサポートします。",
+        "storeNote": "_locales/ が存在する場合、AMO（addons.mozilla.org）はレビュー担当者のロケールでアドオン名と説明を表示します。すべてのロケールで一貫した翻訳は、ストア承認率の向上につながります。",
+        "blogLink": {
+          "label": "Firefox i18n を深掘り →"
+        }
+      }
+    },
+    "edge": {
+      "extensionTerm": "Edge 拡張機能",
+      "extensionTermSingular": "Edge 拡張機能",
+      "storeName": "Microsoft Edge アドオン",
+      "badge": "Edge 拡張機能向けに最適化",
+      "heroHighlight": "Edge 拡張機能",
+      "bestFor": "Edge 拡張機能",
+      "formatNote": "Edge 拡張機能形式のみ。最大 500KB。",
+      "testimonialQuote": "ついに Edge 拡張機能形式を理解するツールが登場。翻訳後に壊れたプレースホルダーを直す必要はもうありません。",
+      "techSection": {
+        "formatNote": "Microsoft Edge 拡張機能は、Chrome と同じ _locales/{locale}/messages.json 構造の、同一の Chromium i18n 形式を使用します。拡張機能がすでに Chrome を対象としている場合、LocalePack の出力は一切の変更なしで Edge でも動作します。",
+        "chromiumCompatNote": "Edge は Chromium ベースです。Chrome で動作する _locales ZIP は、そのまま Edge でも動作します。",
+        "storeNote": "Microsoft Edge Add-ons ストアは _locales/ を読み取り、ストアを自分の言語で閲覧しているユーザーに、ローカライズされた拡張機能名と説明を表示します。",
+        "blogLink": {
+          "label": "Chromium の i18n 形式を学ぶ →"
+        }
+      }
+    },
+    "opera": {
+      "extensionTerm": "Opera 拡張機能",
+      "extensionTermSingular": "Opera 拡張機能",
+      "storeName": "Opera アドオン",
+      "badge": "Opera 拡張機能向けに最適化",
+      "heroHighlight": "Opera 拡張機能",
+      "bestFor": "Opera 拡張機能",
+      "formatNote": "Opera 拡張機能形式のみ。最大 500KB。",
+      "testimonialQuote": "ついに Opera 拡張機能形式を理解するツールが登場。翻訳後に壊れたプレースホルダーを直す必要はもうありません。",
+      "techSection": {
+        "formatNote": "Opera 拡張機能は Chromium の WebExtension プラットフォーム上に構築されており、Chrome と同じ _locales/{locale}/messages.json 構造です。chrome.i18n API は Opera でも変更なしで利用でき、LocalePack の ZIP 出力はそのままドロップインで互換です。",
+        "chromiumCompatNote": "Opera は Chromium ベースです。Chrome で動作する _locales ZIP は、Opera でもそのまま動作します。",
+        "storeNote": "Opera Addons ストアは多くのロケールのユーザーに提供されています。完全な _locales/ フォルダは、英語以外のユーザーに対する見つけやすさを大幅に向上させます。",
+        "blogLink": {
+          "label": "Chromium の i18n 形式を学ぶ →"
+        }
+      }
+    },
+    "safari": {
+      "extensionTerm": "Safari 拡張機能",
+      "extensionTermSingular": "Safari 拡張機能",
+      "storeName": "App Store（Safari 拡張機能）",
+      "badge": "Safari 拡張機能のために最適化",
+      "heroHighlight": "Safari 拡張機能",
+      "bestFor": "Safari 拡張機能",
+      "formatNote": "Safari WebExtension 形式のみ。最大 500KB。",
+      "testimonialQuote": "ついに Safari 拡張機能の形式を理解してくれるツールが登場。翻訳後に壊れたプレースホルダーを直す必要がなくなりました。",
+      "techSection": {
+        "formatNote": "Safari Web Extensions は Chrome や Firefox と同じ WebExtension 形式を使用しており、_locales/{locale}/messages.json 構造も完全に同一です。Apple は既存の拡張機能を簡単に移植できるよう、標準形式を採用しました。browser.i18n API は Safari Web Extensions で利用でき、LocalePack の出力は完全に互換です。",
+        "storeNote": "Mac App Store と iOS App Store は、_locales/ にユーザーの言語が含まれている場合、拡張機能のローカライズされた名前と説明を表示します。App Store Connect は _locales/ フォルダ内のロケールコードを尊重します。",
+        "blogLink": {
+          "label": "Safari Web Extensions の i18n メモ →"
+        }
+      }
+    },
+    "nextjs": {
+      "extensionTerm": "Next.js アプリ",
+      "extensionTermSingular": "Next.js アプリ",
+      "storeName": "Vercel / セルフホスト",
+      "badge": "next-intl & react-i18next 向けに最適化",
+      "heroHighlight": "Next.js アプリ",
+      "bestFor": "Next.js / React の i18n",
+      "formatNote": "next-intl、react-i18next、i18next、シンプル JSON。最大 500KB。",
+      "testimonialQuote": "next-intl の messages.json をアップロードしたら、数分で完璧に構造化されたロケールファイルが返ってきました。",
+      "techSection": {
+        "formatNote": "Next.js の i18n は、messages/ または locales/ 配下のネストされた JSON ファイルを使用します。LocalePack は next-intl、react-i18next、i18next の形式を自動検出し、'{variable}' と '{{variable}}' のプレースホルダーを保持し、ICU の複数形メッセージにも対応します。",
+        "storeNote": "ロケールファイルを messages/ または public/locales/ ディレクトリにデプロイしてください。next-intl はデフォルトで messages/{locale}.json から読み込みます。",
+        "blogLink": {
+          "label": "messages.json 形式を理解する →"
+        }
+      }
+    }
+  },
+  "breadcrumbs": {
+    "home": "ホーム",
+    "guides": "ガイド",
+    "successCases": "導入事例",
+    "browserLabels": {
+      "chrome": "Chrome 拡張機能",
+      "firefox": "Firefox アドオン",
+      "edge": "Edge 拡張機能",
+      "safari": "Safari 拡張機能",
+      "opera": "Opera 拡張機能",
+      "nextjs": "Next.js アプリ",
+      "i18next": "i18next JSON ローカリゼーション",
+      "vue": "Vue.js アプリ",
+      "react-i18next": "react-i18next ローカリゼーション",
+      "react-native": "React Native ローカリゼーション"
+    }
+  },
+  "privacy": {
+    "title": "プライバシーポリシー"
+  },
+  "terms": {
+    "title": "利用規約"
+  },
+  "support": {
+    "title": "サポートに問い合わせ",
+    "backToHome": "ホームに戻る",
+    "messageSent": "送信しました！",
+    "messageSentDesc": "できるだけ早くご連絡いたします。",
+    "sendAnother": "別のメッセージを送信",
+    "cardDesc": "ご質問や問題がありますか？サポートいたします。",
+    "nameLabel": "名前",
+    "nameOptional": "（任意）",
+    "namePlaceholder": "お名前",
+    "emailLabel": "メールアドレス",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "有効なメールアドレスを入力してください",
+    "orderIdLabel": "注文ID",
+    "orderIdPlaceholder": "例：abc123-def456",
+    "orderIdHelp": "特定の注文に関するお問い合わせの場合は、注文IDを記載してください",
+    "messageLabel": "メッセージ",
+    "messagePlaceholder": "問題やご質問の内容を入力してください...",
+    "recaptchaRequired": "reCAPTCHA認証を完了してください。",
+    "sending": "送信中...",
+    "sendButton": "メッセージを送信",
+    "directEmailText": "また、次の宛先に直接メールでお問い合わせいただくこともできます："
+  },
+  "auth": {
+    "signInTitle": "アカウントにサインイン",
+    "signUpTitle": "アカウントを作成",
+    "emailLabel": "メールアドレス",
+    "emailPlaceholder": "メールアドレスを入力",
+    "passwordLabel": "パスワード",
+    "passwordPlaceholder": "パスワードを入力",
+    "loading": "読み込み中...",
+    "signInButton": "サインイン",
+    "signUpButton": "サインアップ",
+    "orContinueWith": "または次で続行",
+    "newToPlatform": "当プラットフォームのご利用は初めてですか？",
+    "alreadyHaveAccount": "すでにアカウントをお持ちですか？",
+    "createAccount": "アカウントを作成",
+    "signInToExisting": "既存のアカウントにサインイン",
+    "errors": {
+      "authRequired": "認証が必要です",
+      "invalidCredentials": "メールアドレスまたはパスワードが正しくありません。もう一度お試しください。",
+      "signUpFailed": "アカウントの作成に失敗しました。もう一度お試しください。",
+      "googleSignInFailed": "Googleでのサインインに失敗しました。もう一度お試しください。",
+      "generic": "エラーが発生しました。もう一度お試しください。",
+      "passwordSameAsCurrent": "新しいパスワードは現在のパスワードと異なる必要があります。",
+      "passwordMismatch": "新しいパスワードと確認用パスワードが一致しません。",
+      "updatePasswordFailed": "パスワードの更新に失敗しました。",
+      "incorrectPasswordDelete": "パスワードが正しくありません。アカウントの削除に失敗しました。",
+      "deleteAccountFailed": "アカウントの削除に失敗しました。もう一度お試しください。",
+      "updateAccountFailed": "アカウントの更新に失敗しました。"
+    },
+    "success": {
+      "passwordUpdated": "パスワードを更新しました。",
+      "accountUpdated": "アカウントを更新しました。"
+    }
+  },
+  "dashboard": {
+    "copyToClipboard": "クリップボードにコピー",
+    "loading": "読み込み中...",
+    "getStarted": "始める"
+  },
+  "storeListing": {
+    "hero": {
+      "badge": "Chrome ウェブストア掲載情報の翻訳",
+      "title": "あなたの",
+      "titleHighlight": "Chrome ウェブストア掲載情報",
+      "description": "拡張機能名、短い説明、ストアの説明を入力するだけ。52 ロケール分の翻訳を、アップロード可能な ZIP 形式で取得できます。",
+      "tryItNow": "今すぐ試す",
+      "trustBullets": {
+        "cwsReady": "CWS 対応の出力",
+        "charLimits": "文字数制限を適用",
+        "transparentPricing": "明確な料金体系"
+      },
+      "codePreview": {
+        "source": "ソース（英語）",
+        "output": "ドイツ語（出力）"
+      },
+      "localesBadge": "52 ロケール"
+    },
+    "howItWorks": {
+      "title": "仕組み",
+      "description": "Chrome ウェブストアの掲載情報をローカライズするための、シンプルな 3 ステップ。ファイルのアップロードは不要 — 掲載文を入力するだけです。",
+      "steps": {
+        "enterListing": {
+          "title": "掲載情報を入力",
+          "description": "3 つの項目を入力します：拡張機能名（75 文字）、短い説明（132 文字）、ストアの説明（16,000 文字）。文字数制限はリアルタイムで検証します。"
+        },
+        "selectLanguages": {
+          "title": "言語を選択して料金を確認",
+          "description": "52 言語から選択。支払い前に、テキストの長さに基づく明確な料金を確認できます。"
+        },
+        "downloadZip": {
+          "title": "ZIP をダウンロード",
+          "description": "Stripe で一度だけお支払い。_locales/'{lang}'/messages.json ファイル（appName、shortDesc、storeDesc キー）を生成し、ZIP にまとめます。"
+        }
+      }
+    },
+    "features": {
+      "title": "CWS パブリッシャー向けに設計",
+      "description": "Chrome ウェブストア掲載情報の翻訳に特化。汎用の翻訳ツールではありません。",
+      "items": {
+        "cwsFormatAware": {
+          "title": "CWS 形式に対応",
+          "description": "Chrome ウェブストアの掲載項目に特化して構築：拡張機能名（75 文字）、短い説明（132 文字）、ストアの説明（16,000 文字）。"
+        },
+        "charLimitEnforcement": {
+          "title": "文字数制限の適用",
+          "description": "各翻訳は、項目ごと・言語ごとの CWS 文字数制限に対して検証されます。手動での確認は不要です。"
+        },
+        "marketingQuality": {
+          "title": "マーケティング品質の翻訳",
+          "description": "AI をマーケティングコピー向けに調整 — 絵文字、書式、ブランド名を保ちながら、自然で訴求力のある翻訳を提供します。"
+        },
+        "zipExport": {
+          "title": "ZIP エクスポート + 自動化スクリプト",
+          "description": "_locales/'{lang}'/messages.json 構造のZIPに加え、CWS ダッシュボードへ一括アップロードするための自動化スクリプトをダウンロードできます。"
+        },
+        "parallelProcessing": {
+          "title": "並列処理",
+          "description": "52言語すべてを同時に翻訳します。ほとんどのジョブは5分以内に完了します。"
+        },
+        "oneTimePayment": {
+          "title": "一括払い",
+          "description": "サブスクなし、月額料金なし。ジョブごとに一度支払えば、いつでもダウンロードできます。"
+        }
+      }
+    },
+    "comparison": {
+      "title": "手動で翻訳しない理由は？",
+      "description": "52言語 × 3項目 = 156件の個別翻訳。LocalePackなら数分で完了します。",
+      "rows": {
+        "setupTime": "セットアップ時間",
+        "charLimitEnforcement": "文字数制限の適用",
+        "cwsFormatOutput": "CWS形式で出力",
+        "automationScript": "自動化スクリプト付き",
+        "speed": "速度（52言語）",
+        "bestFor": "最適な用途"
+      },
+      "values": {
+        "twoMinutes": "2分",
+        "hoursPerLanguage": "言語ごとに数時間",
+        "thirtyMinutes": "30分以上",
+        "lessThanFiveMin": "5分未満",
+        "weeks": "週",
+        "hours": "時間",
+        "cwsListings": "CWSのストア掲載情報",
+        "oneToTwoLanguages": "1〜2言語",
+        "enterpriseWebApps": "エンタープライズ向け Web アプリ"
+      }
+    },
+    "faq": {
+      "title": "よくある質問",
+      "description": "CWSのストア掲載情報の翻訳について知っておくべきことをまとめました。",
+      "crossLinksTitle": "こちらも利用できます：",
+      "crossLinks": {
+        "chromeExtension": "Chrome拡張機能",
+        "nextjs": "Next.js"
+      },
+      "items": {
+        "differenceVsExtension": {
+          "question": "これはChrome拡張機能の翻訳と何が違いますか？",
+          "answer": "Chrome拡張機能モジュールは、拡張機能内の messages.json ファイル（UI文字列）を翻訳します。このモジュールは、Chrome Web Store のストア掲載情報（ストアページでユーザーに表示される名前、短い説明、ストア説明文）を翻訳します。どちらも同じ _locales/ のZIP形式を出力します。"
+        },
+        "charLimits": {
+          "question": "文字数制限はどれくらいですか？",
+          "answer": "拡張機能名：最大75文字、短い説明：最大132文字、ストア説明文：最大16,000文字。これらの制限は言語ごとに適用され、すべての翻訳がCWSの制限内に収まるように保証します。"
+        },
+        "uploadTranslations": {
+          "question": "Chrome Web Storeに翻訳をアップロードするにはどうすればいいですか？",
+          "answer": "ZIPには自動化スクリプト（automate.js）が含まれています。CWS Developer Dashboard → Store Listing タブを開き、DevToolsコンソールにスクリプトを貼り付け、_locales フォルダを選択すると、すべての言語が自動で入力されます。手順ガイドも付属しています。"
+        },
+        "storeDescManifest": {
+          "question": "manifest.json の storeDesc はどうなりますか？",
+          "answer": "storeDesc キーは manifest.json では使用されません。CWS ダッシュボード専用です。manifest.json は __MSG_appName__ と __MSG_shortDesc__ プレースホルダーを介して appName と shortDesc を参照します。ストア説明文はCWSのUIから別途アップロードします。"
+        },
+        "pricing": {
+          "question": "料金はどのように計算されますか？",
+          "answer": "料金は最低料金$9.99に加え、テキストのトークン数に応じて言語ごとの費用が加算されます。ストア説明文が長いほど価格は高くなります。支払い前に正確な価格を確認できます。"
+        },
+        "emojiFormatting": {
+          "question": "絵文字や書式は保持されますか？",
+          "answer": "はい。当社のAIは、絵文字（🔥、⭐など）、改行、箇条書き、番号付きリスト、ブランド名を、あなたが書いたとおりに正確に保持します。翻訳対象のテキストのみが変換されます。"
+        },
+        "supportedLanguages": {
+          "question": "対応言語は何ですか？",
+          "answer": "Chrome Web Store の全 52 ロケールに対応しています：ドイツ語、フランス語、スペイン語、日本語、韓国語、中国語（簡体字・繁体字）、アラビア語、ヒンディー語、ロシア語など多数。各ロケールでは正しい CWS ロケールコードを使用します。"
+        },
+        "inExtensionStrings": {
+          "question": "拡張機能内の文字列も翻訳できますか？",
+          "answer": "はい！Chrome 拡張機能モジュールを使って、拡張機能内 UI 文字列用の messages.json ファイルを翻訳できます。どちらのモジュールも同じ _locales/ の ZIP 形式を生成するため、出力を組み合わせられます。"
+        }
+      }
+    },
+    "testimonials": {
+      "title": "CWS パブリッシャーに信頼されています",
+      "quotes": {
+        "quote1": {
+          "text": "CWS の掲載情報を 20 言語に手作業で翻訳するのに丸 1 日かかりました。LocalePack なら 52 言語すべてが 5 分未満で終わりました。",
+          "author": "Alex R.",
+          "role": "インディー開発者、Tab Manager 拡張機能"
+        },
+        "quote2": {
+          "text": "自動化スクリプトだけで、CWS ダッシュボードの言語切り替えをクリックし続ける時間を何時間も節約できました。まさにゲームチェンジャーです。",
+          "author": "プリヤ・M.",
+          "role": "拡張機能パブリッシャー"
+        },
+        "quote3": {
+          "text": "翻訳テキストの文字数制限はいつも悩みの種でした。LocalePack が自動で対応してくれるので、ストア説明が途中で切れることもありません。",
+          "author": "Jonas K.",
+          "role": "Chrome 拡張機能エージェンシー"
+        }
+      },
+      "stats": {
+        "localesSupported": "対応ロケール",
+        "fieldsPerLocale": "ロケールあたりの項目数",
+        "readyToUpload": "アップロード準備完了"
+      }
+    },
+    "finalCta": {
+      "title": "Chrome Web Store の掲載情報をローカライズする準備はできましたか？",
+      "description": "一度支払い • ZIP をダウンロード • 数秒で CWS にアップロード",
+      "tryLocalePack": "LocalePackを試す"
+    },
+    "codeExample": {
+      "title": "CWS 掲載情報の i18n の仕組み",
+      "descriptionPart1": "Chrome Web Store は拡張機能内の i18n と同じ",
+      "descriptionPart2": "フォルダー構成を使用します。掲載情報の名前と短い説明は",
+      "descriptionPart3": "で",
+      "descriptionPart4": "プレースホルダーを介して参照され、ストアの全文説明は CWS ダッシュボードに直接アップロードします。",
+      "folderStructureLabel": "_locales/ フォルダー構成",
+      "messagesJsonLabel": "messages.json（ロケールごと）",
+      "manifestJsonLabel": "manifest.json",
+      "charLimits": {
+        "appName": "appName",
+        "shortDesc": "shortDesc",
+        "storeDesc": "storeDesc",
+        "appNameLimit": "最大 75 文字",
+        "shortDescLimit": "最大 132 文字",
+        "storeDescLimit": "最大 16,000 文字"
+      },
+      "footerNote": "Chrome Web Store は、訪問者のロケールに合わせて拡張機能名と短い説明を自動的に表示します。ストアの説明は CWS ダッシュボードから言語ごとにアップロードする必要がありますが、LocalePack にはこれを数秒で行える自動化スクリプトが含まれています。"
+    }
+  },
+  "storeListingEstimator": {
+    "badge": "リアルタイム料金デモ",
+    "title": "明確な料金見積もり",
+    "description": "掲載テキストを入力し、言語を選んで、支払い前に料金を確認できます。",
+    "enterListingTitle": "1. 掲載情報を入力",
+    "selectLanguagesTitle": "2. 言語を選択",
+    "estimateTitle": "3. お見積もり",
+    "extensionNameLabel": "拡張機能名",
+    "shortDescLabel": "短い説明",
+    "storeDescLabel": "ストアの説明",
+    "extensionNamePlaceholder": "例：ダークモード",
+    "shortDescPlaceholder": "例：ワンクリックでダークモードを有効にします。",
+    "storeDescPlaceholder": "ストアの説明（全文）...",
+    "fieldsNote": "3項目 → 選択したすべての言語に翻訳されます",
+    "fields": "フィールド",
+    "fieldsValue": "3（名前、短文、全文）",
+    "finalPriceNote": "最終価格はチェックアウトページで送信後に計算されます",
+    "selectedCount": "{total}言語中{selected}言語を選択",
+    "languagesSelected": "選択した言語数",
+    "oneTimePaymentNote": "一括払い • サブスクリプションなし"
+  },
+  "server": {
+    "error": {
+      "ORDER_NOT_FOUND": "注文が見つかりません",
+      "FILE_REQUIRED": "ファイルが必要です",
+      "FILE_NOT_UPLOADED": "先にファイルをアップロードしてください",
+      "FILE_UPLOAD_FAILED": "ファイルのアップロードに失敗しました。もう一度お試しください。",
+      "INVALID_LANGUAGES": "少なくとも1つのターゲット言語を選択してください",
+      "PRICE_MISMATCH": "価格が変更されました。更新してもう一度お試しください。",
+      "ZIP_NOT_READY": "ZIPはまだ準備できていません。しばらくお待ちください。",
+      "ORDER_RETRY_AFTER_DOWNLOAD": "ダウンロード後は注文を再試行できません",
+      "ORDER_ALREADY_PAID": "この注文はすでに支払い済みです",
+      "ORDER_ALREADY_REFUNDED": "この注文はすでに返金済みです",
+      "NO_PAYMENT_RECORD": "この注文には支払い記録がありません",
+      "INVALID_ORDER_STATUS": "この操作に必要なステータスではありません",
+      "STRIPE_SESSION_NOT_FOUND": "この注文の支払い済み決済セッションが見つかりません",
+      "RECAPTCHA_REQUIRED": "reCAPTCHAの検証が必要です",
+      "RECAPTCHA_FAILED": "reCAPTCHAの検証に失敗しました",
+      "TOKEN_NOT_AUTHORIZED": "この注文にアクセスする権限がありません",
+      "INVALID_TOKEN": "セッショントークンが無効、または期限切れです",
+      "ADMIN_KEY_NOT_CONFIGURED": "管理者アクセスが設定されていません",
+      "INVALID_ADMIN_KEY": "管理者認証情報が無効です",
+      "MISSING_STRIPE_SIGNATURE": "決済署名がありません",
+      "MISSING_RAW_BODY": "無効な決済リクエストです",
+      "WEBHOOK_PROCESSING_FAILED": "決済処理に失敗しました",
+      "UNKNOWN": "予期しないエラーが発生しました。もう一度お試しください。"
+    }
+  }
+}

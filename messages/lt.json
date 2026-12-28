@@ -1,0 +1,1912 @@
+{
+  "metadata": {
+    "title": "LocalePack – DI lokalizacija „Chrome“ plėtiniams",
+    "description": "Įkelkite savo pradinį messages.json, pasirinkite kalbas, sumokėkite vieną kartą ir atsisiųskite paruoštą išleidimui _locales ZIP. Sukurta specialiai „Chrome“ plėtiniams."
+  },
+  "common": {
+    "cookieConsent": {
+      "links": {
+        "privacyPolicy": "Privatumo politika",
+        "cookiePolicy": "Slapukų politika"
+      },
+      "consentModal": {
+        "title": "Naudojame slapukus",
+        "description": "Naudojame slapukus, kad pagerintume naršymo patirtį ir analizuotume svetainės srautą. Spustelėdami „Priimti visus“, sutinkate, kad naudotume slapukus.",
+        "acceptAllBtn": "Priimti visus",
+        "acceptNecessaryBtn": "Atmesti visus",
+        "showPreferencesBtn": "Tvarkyti nuostatas"
+      },
+      "preferencesModal": {
+        "title": "Slapukų nuostatos",
+        "acceptAllBtn": "Priimti visus",
+        "acceptNecessaryBtn": "Atmesti visus",
+        "savePreferencesBtn": "Išsaugoti nuostatas",
+        "closeIconLabel": "Uždaryti",
+        "sections": {
+          "usage": {
+            "title": "Slapukų naudojimas",
+            "description": "Naudojame slapukus, kad užtikrintume pagrindines svetainės funkcijas ir pagerintume jūsų patirtį internete. Galite bet kada pasirinkti sutikti arba nesutikti su kiekviena kategorija."
+          },
+          "necessary": {
+            "title": "Būtinieji slapukai",
+            "description": "Šie slapukai yra būtini tinkamam mūsų svetainės veikimui. Be šių slapukų svetainė neveiktų tinkamai."
+          },
+          "analytics": {
+            "title": "Analitikos slapukai",
+            "description": "Šie slapukai padeda mums suprasti, kaip lankytojai sąveikauja su mūsų svetaine, anonimiškai rinkdami ir teikdami informaciją per „Google Analytics“."
+          }
+        }
+      }
+    },
+    "brandName": "LocalePack",
+    "tryItNow": "Išbandykite dabar",
+    "seeExample": "Žiūrėti pavyzdį",
+    "continueToCheckout": "Tęsti apmokėjimą",
+    "tryLocalePack": "Išbandykite LocalePack",
+    "learnMore": "Sužinoti daugiau",
+    "all": "Visi",
+    "clear": "Išvalyti",
+    "searchLanguages": "Ieškoti kalbų...",
+    "localesCount": "{count} lokalės",
+    "privacyLink": "Privatumas",
+    "termsLink": "Sąlygos",
+    "supportLink": "Pagalba",
+    "blogLink": "Gidai",
+    "devGuidesLink": "Kūrėjų gidai",
+    "successCasesLink": "Sėkmės istorijos",
+    "browserDropdown": "Naršyklės plėtinys",
+    "chromeLink": "Chrome",
+    "firefoxLink": "Firefox",
+    "edgeLink": "Edge",
+    "operaLink": "Opera",
+    "safariLink": "Safari",
+    "nextjsLink": "Next.js",
+    "i18nextLink": "i18next",
+    "vueLink": "Vue.js",
+    "reactLink": "React",
+    "reactNativeLink": "React Native",
+    "frontEndDropdown": "Front-end",
+    "cwsListingLink": "CWS sąrašas",
+    "menuOpen": "Atidaryti meniu",
+    "menuClose": "Uždaryti meniu",
+    "mainNavLabel": "Pagrindinė navigacija",
+    "mobileNavLabel": "Mobilioji navigacija",
+    "toggleTheme": "Perjungti temą",
+    "noLanguageFound": "Kalba nerasta.",
+    "statusLink": "Būsena",
+    "copyright": "© {year} LocalePack. Visos teisės saugomos.",
+    "translatedWith": "Šis projektas buvo išverstas naudojant",
+    "selectLanguage": "Pasirinkti kalbą",
+    "localeLabels": {
+      "en": "Anglų"
+    }
+  },
+  "hero": {
+    "badge": "Sukurta specialiai „Chrome“ plėtiniams",
+    "title": "DI lokalizacija",
+    "titleHighlight": "Chrome plėtiniai",
+    "description": "Įkelkite savo pradinį messages.json, pasirinkite tikslines kalbas, sumokėkite vieną kartą ir atsisiųskite paruoštą pristatymui _locales ZIP.",
+    "trustBullets": {
+      "placeholderSafe": "Saugūs vertimai su vietos rezervavimo ženklais",
+      "browserCompliant": "Suderinama su {browserName} messages.json",
+      "transparentPricing": "Skaidri kainodara"
+    },
+    "codePreview": {
+      "source": "Pradinė kalba (pavyzdys)",
+      "output": "Vokiečių (rezultatas)"
+    }
+  },
+  "howItWorks": {
+    "title": "Kaip tai veikia",
+    "description": "Trys paprasti žingsniai, kad lokalizuotumėte savo {extensionTermSingular}. Vertimai vykdomi po apmokėjimo — mes sudedame užduotis į eilę ir per kelias minutes sugeneruojame ZIP.",
+    "steps": {
+      "upload": {
+        "title": "Įkelti",
+        "description": "Įmeskite savo pradinį messages.json failą. Mes jį iškart apdorojame ir patikriname {extensionTermSingular} formato atitiktį."
+      },
+      "selectLanguages": {
+        "title": "Pasirinkite kalbas ir pamatykite kainą",
+        "description": "Rinkitės iš 52 kalbų. Prieš mokėdami matykite skaidrią kainodarą pagal failo dydį."
+      },
+      "downloadZip": {
+        "title": "Atsisiųskite ZIP",
+        "description": "Sumokėkite vieną kartą per „Stripe“. Mes sugeneruojame visus _locales/'{lang}'/messages.json failus ir supakuojame juos į ZIP."
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Tiesioginė kainodaros demonstracija",
+    "title": "Skaidrios kainodaros skaičiuoklė",
+    "description": "Tiksliai pamatykite, kiek mokėsite prieš įkeldami. Galutinė kaina apskaičiuojama po įkėlimo pagal eilučių ilgį ir pasirinktas kalbas.",
+    "uploadStep": {
+      "title": "1. Įkelkite failą",
+      "dropzone": "Nuvilkite messages.json čia",
+      "clickToBrowse": "arba spustelėkite, kad naršytumėte",
+      "formatNote": "Tik Chrome plėtinio formatas. Maks. 500 KB."
+    },
+    "languageStep": {
+      "title": "2. Pasirinkite kalbas",
+      "selectedCount": "Pasirinkta {selected} iš {total} kalbų"
+    },
+    "estimateStep": {
+      "title": "3. Jūsų įkainis",
+      "languagesSelected": "Pasirinktos kalbos",
+      "finalPriceNote": "Galutinė kaina apskaičiuojama po failo įkėlimo atsiskaitymo puslapyje",
+      "oneTimePayment": "Vienkartinis mokėjimas",
+      "noSubscription": "Be prenumeratos"
+    }
+  },
+  "features": {
+    "title": "Sukurta programuotojams",
+    "description": "Sukurta specialiai {extensionTermSingular} lokalės formatui. Ne bendro pobūdžio vertimo įrankis.",
+    "items": {
+      "chromeFormat": {
+        "title": "Pritaikyta {browserName} formatui",
+        "description": "Sukurta specialiai {extensionTermSingular} messages.json struktūrai su message, description ir placeholders palaikymu."
+      },
+      "placeholderProtection": {
+        "title": "Vietos rezervavimo žymų apsauga",
+        "description": "Tiksliai išsaugo $PLACEHOLDER$ sintaksę. Jūsų kintamieji išlieka nepakitę visomis kalbomis."
+      },
+      "descriptionContext": {
+        "title": "Aprašymo kontekstas",
+        "description": "Skaitome jūsų description laukus ir naudojame juos kaip konteksto užuominas tikslesniems DI vertimams."
+      },
+      "zipExport": {
+        "title": "Paruoštas ZIP eksportas",
+        "description": "Atsisiųskite ZIP su teisinga _locales/'{'lang'}'/messages.json aplankų struktūra. Įkelkite jį į savo plėtinį."
+      },
+      "parallelProcessing": {
+        "title": "Lygiagretus apdorojimas",
+        "description": "Visos kalbos verčiamos vienu metu. Dauguma užduočių užbaigiamos per mažiau nei 5 minutes."
+      },
+      "oneTimePayment": {
+        "title": "Vienkartinis mokėjimas",
+        "description": "Jokių prenumeratų, jokių mėnesinių mokesčių. Mokėkite vieną kartą už užduotį, atsisiųskite visam laikui."
+      }
+    }
+  },
+  "comparison": {
+    "title": "Kodėl tiesiog nenaudoti bendrinių įrankių?",
+    "description": "Bendro pobūdžio vertimo įrankiai nesupranta {extensionTermSingular} formato.",
+    "columns": {
+      "localePack": "LocalePack",
+      "manualTranslation": "Rankinis vertimas",
+      "genericTms": "Bendro pobūdžio TMS"
+    },
+    "rows": {
+      "setupTime": "Diegimo laikas",
+      "costTransparency": "Kainos skaidrumas",
+      "formatSafety": "{browserName} formato saugumas",
+      "placeholderProtection": "Vietos rezervavimo žymų apsauga",
+      "speed": "Greitis (52 kalbos)",
+      "bestFor": "Geriausiai tinka"
+    },
+    "values": {
+      "twoMinutes": "2 minutės",
+      "hoursPerLanguage": "Valandos vienai kalbai",
+      "thirtyMinutes": "30+ minučių",
+      "lessThanFiveMin": "< 5 min.",
+      "weeks": "Savaitės",
+      "hours": "Valandos",
+      "chromeExtensions": "Chrome plėtiniai",
+      "smallProjects": "Maži projektai",
+      "enterpriseWebApps": "Įmonių žiniatinklio programos"
+    }
+  },
+  "notFound": {
+    "title": "Puslapis nerastas",
+    "description": "Puslapis, kurio ieškote, galėjo būti pašalintas, jo pavadinimas pakeistas arba jis laikinai nepasiekiamas.",
+    "backHome": "Grįžti į pradžią"
+  },
+  "successCasesSection": {
+    "title": "Sėkmės istorijos",
+    "subtitle": "Tikri projektai, kurie naudojo LocalePack, kad pasiektų pasaulinę auditoriją iki 52 kalbomis.",
+    "viewAll": "Peržiūrėti visus sėkmės atvejus"
+  },
+  "testimonials": {
+    "title": "Plėtinių kūrėjų pasitikėjimas",
+    "quotes": {
+      "quote1": {
+        "text": "Sutaupė man valandų nuobodaus darbo. Įkėliau savo messages.json ir gavau nepriekaištingus vertimus tiksliai tokiu formatu, kokio man reikėjo.",
+        "author": "Sarah K.",
+        "role": "Nepriklausoma kūrėja, AdBlock plėtinys"
+      },
+      "quote2": {
+        "text": "Pagaliau įrankis, kuris supranta Chrome plėtinių formatą. Daugiau nebereikia taisyti sugadintų vietaženklių po vertimo.",
+        "author": "Marcus T.",
+        "role": "Plėtinio prižiūrėtojas"
+      },
+      "quote3": {
+        "text": "Skaidri kainodara buvo lemiamas argumentas. Tiksliai žinojau, kiek mokėsiu, dar prieš ką nors įkeldamas.",
+        "author": "Dev J.",
+        "role": "Atvirojo kodo bendraautoris"
+      }
+    },
+    "stats": {
+      "localesSupported": "Palaikomos lokalės",
+      "placeholderSafe": "Vietaženkliams saugus rezultatas",
+      "readyToShip": "Paruošta išleisti"
+    }
+  },
+  "faq": {
+    "title": "Dažniausiai užduodami klausimai",
+    "description": "Viskas, ką reikia žinoti apie LocalePack.",
+    "items": {
+      "fileFormat": {
+        "question": "Kokį failo formatą palaikote?",
+        "answer": "Palaikome {extensionTermSingular} messages.json formatą. Įkelkite bet kuria šaltinio kalba — mūsų DI ją automatiškai atpažįsta. Kiekviename faile turi būti pranešimų raktai su 'message', pasirenkamu 'description' ir pasirenkamu 'placeholders' laukais. Įkėlimo metu patikriname formatą ir atmetame netinkamus failus."
+      },
+      "placeholders": {
+        "question": "Ar verčiate vietaženklius, pvz., $PLACEHOLDER$?",
+        "answer": "Ne — juos išsaugome tiksliai tokius, kokie yra. Mūsų DI apmokytas atpažinti Chrome vietaženklių sintaksę ($PLACEHOLDER$) ir palikti ją nepakeistą visuose vertimuose. Aplinkinis tekstas išverčiamas, o vietaženkliai lieka nepakitę."
+      },
+      "pricing": {
+        "question": "Kaip apskaičiuojama kaina?",
+        "answer": "Kaina skaičiuojama pagal minimalų $9.99 mokestį ir papildomą kainą už kiekvieną kalbą, kuri didėja priklausomai nuo jūsų failo žetonų skaičiaus. Didesni failai = didesnės kainos. Taip pat siūlome pasirenkamą prioritetinį apdorojimą (+$5), kad praleistumėte eilę ir užbaigtumėte per 1 valandą. Tikslią kainą matysite įkėlę failą."
+      },
+      "translationTime": {
+        "question": "Kiek laiko trunka vertimas?",
+        "answer": "Dauguma užduočių užbaigiamos per mažiau nei 5 minutes. Visas kalbas apdorojame lygiagrečiai naudodami GPT-5. Prioritetinės užduotys apdorojamos prieš eilę ir paprastai baigiamos per 1–2 minutes."
+      },
+      "fileStorage": {
+        "question": "Ar saugote mano failus?",
+        "answer": "Jūsų šaltinio failą ir sugeneruotus vertimus saugome 7 dienas, kad galėtumėte juos atsisiųsti dar kartą. Po 7 dienų visi failai visam laikui ištrinami. Mes niekada nesidalijame jūsų turiniu su trečiosiomis šalimis, išskyrus OpenAI API (kuris reikalingas vertimui)."
+      },
+      "supportedLanguages": {
+        "question": "Kokios kalbos palaikomos?",
+        "answer": "Palaikome 52 lokales, apimančias visas pagrindines {storeName} kalbas: vokiečių, prancūzų, ispanų, italų, portugalų (Brazilijos ir Portugalijos), japonų, korėjiečių, kinų (supaprastintą ir tradicinę), arabų, hindi, rusų ir daugelį kitų. Kiekviena lokalė naudoja teisingą lokalės kodą (pvz., pt_BR, zh_CN)."
+      },
+      "otherBrowsers": {
+        "question": "Ar palaikote kitas naršykles, be {browserName}?",
+        "answer": "Taip! LocalePack palaiko plėtinių lokalizavimą visose pagrindinėse naršyklėse. messages.json formatas yra bendras visoms naršyklių plėtinių platformoms."
+      }
+    },
+    "comingSoon": "Netrukus"
+  },
+  "finalCta": {
+    "title": "Pasiruošę išleisti savo {extensionTermSingular} visame pasaulyje?",
+    "description": "Sumokėkite vieną kartą – Atsisiųskite ZIP – Išleiskite visame pasaulyje"
+  },
+  "exampleModal": {
+    "title": "Pavyzdinė išvestis",
+    "description": "Pažiūrėkite, kaip LocalePack paverčia jūsų pradinį messages.json į paruoštą išleidimui ZIP.",
+    "input": "Įvestis",
+    "output": "Išvestis",
+    "inputFile": "messages.json (šaltinis)",
+    "outputFile": "de/messages.json (vokiečių)",
+    "zipStructure": "ZIP failo struktūra",
+    "zipInstruction": "Išskleiskite ZIP turinį tiesiai į plėtinio šakninį aplanką. Aplankas _locales paruoštas naudoti.",
+    "moreFolders": "... (dar {count} aplankų)"
+  },
+  "checkout": {
+    "title": "Apmokėjimas",
+    "description": "Pasirinkite, ką norėtumėte išversti",
+    "tabExtension": "Naršyklės plėtinys",
+    "tabStoreListing": "Parduotuvės įrašas",
+    "backToHome": "Atgal į pradžią",
+    "orderType": {
+      "label": "Užsakymo tipas",
+      "browser": "Naršyklės plėtinys",
+      "nextjs": "Next.js (next-intl)",
+      "i18next": "i18next / React Native",
+      "vue": "Vue (vue-i18n)"
+    },
+    "fileUpload": {
+      "dragAndDrop": "Vilkite ir numeskite savo messages.json čia arba spustelėkite, kad naršytumėte",
+      "dragAndDropMultiple": "Vilkite ir numeskite savo vardų sričių .json failus čia arba spustelėkite, kad naršytumėte",
+      "dragAndDropVue": "Vilkite ir numeskite savo lokalės failą (.json arba .yaml) čia arba spustelėkite, kad naršytumėte",
+      "dropHere": "Numeskite savo failą čia...",
+      "accepted": "Priimama: .json failai iki 50MB",
+      "acceptedMultiple": "Priimama: keli .json vardų sričių failai (pvz., common.json, auth.json)",
+      "acceptedVue": "Priimama: .json arba .yaml lokalės failai iki 50MB",
+      "uploading": "Įkeliama...",
+      "processing": "Apdorojamas failas...",
+      "success": "{fileName} – aptikta {tokenCount} žetonų",
+      "clickToReupload": "Spustelėkite arba vilkite, kad įkeltumėte kitą failą",
+      "clickToRetry": "Spustelėkite arba vilkite, kad bandytumėte dar kartą",
+      "retry": "Bandyti įkelti dar kartą",
+      "errorInvalidJson": "Įkelkite .json failą",
+      "errorFileTooLarge": "Failo dydis turi būti mažesnis nei 50MB",
+      "errorInvalidFormat": "Netinkamas JSON formatas",
+      "errorUploadFailed": "Nepavyko įkelti failo. Bandykite dar kartą.",
+      "errorValidationFailed": "Jūsų faile yra validavimo klaidų:",
+      "restoring": "Atkuriamas jūsų užsakymas...",
+      "restorationFailed": "Nepavyko atkurti jūsų ankstesnio užsakymo. Įkelkite failą dar kartą.",
+      "sessionError": "Nepavyko prisijungti prie serverio. Bandykite dar kartą arba atnaujinkite puslapį."
+    },
+    "sourceLanguage": {
+      "label": "Šaltinio kalba",
+      "placeholder": "Pasirinkite šaltinio kalbą",
+      "autoDetected": "(Automatiškai aptikta naudojant DI)"
+    },
+    "extensionName": {
+      "label": "Plėtinio pavadinimas (nebūtina)",
+      "projectLabel": "Projekto pavadinimas (nebūtina)",
+      "placeholder": "Mano plėtinys",
+      "projectPlaceholder": "Mano projekto pavadinimas",
+      "translateCheckbox": "Versti plėtinio pavadinimą",
+      "projectTranslateCheckbox": "Versti projekto pavadinimą"
+    },
+    "targetLanguages": {
+      "title": "Tikslinės kalbos",
+      "selectedCount": "Pasirinkta: {selected}/{total}",
+      "selectAll": "Pasirinkti viską",
+      "deselectAll": "Atžymėti viską",
+      "minRequired": "Pasirinkite bent vieną tikslinę kalbą"
+    },
+    "priority": {
+      "label": "Prioritetinis apdorojimas +$5.00",
+      "description": "Jūsų vertimai bus apdoroti greičiau (per 1 valandą)"
+    },
+    "priceSummary": {
+      "title": "Kainos suvestinė",
+      "tokensDetected": "Aptikta žetonų",
+      "languagesSelected": "Pasirinktos kalbos",
+      "pricePerLanguage": "Kaina už kalbą",
+      "priorityProcessing": "Prioritetinis apdorojimas",
+      "total": "Iš viso"
+    },
+    "payment": {
+      "emailLabel": "El. paštas užsakymo patvirtinimui",
+      "emailPlaceholder": "you@example.com",
+      "emailHelp": "Į šį el. paštą atsiųsime atsisiuntimo nuorodą ir užsakymo atnaujinimus",
+      "emailError": "Įveskite galiojantį el. pašto adresą",
+      "payButton": "Mokėti su Stripe",
+      "payButtonWithPrice": "Mokėti su Stripe – ${price}",
+      "uploadFirst": "Norėdami tęsti, įkelkite failą",
+      "redirecting": "Nukreipiama į Stripe...",
+      "errorPriceMismatch": "Kaina pasikeitė. Atnaujinkite puslapį ir bandykite dar kartą.",
+      "errorNoOrder": "Užsakymas nerastas. Pirmiausia įkelkite failą.",
+      "errorInvalidOrder": "Netinkamas užsakymas. Bandykite dar kartą.",
+      "errorAlreadyPaid": "Šis užsakymas jau apmokėtas.",
+      "errorCheckoutFailed": "Nepavyko apdoroti apmokėjimo. Bandykite dar kartą.",
+      "retry": "Bandyti apmokėti dar kartą"
+    },
+    "detectedFormat": {
+      "label": "Aptiktas formatas",
+      "chrome": "Chrome plėtinys",
+      "next-intl": "next-intl",
+      "react-i18next": "react-i18next",
+      "i18next": "i18next",
+      "simple-json": "Paprastas JSON",
+      "vue-i18n": "Vue i18n"
+    },
+    "icuWarning": {
+      "title": "Aptikti ICU daugiskaitos pranešimai",
+      "description": "Įskaičiuotas 5 $ sudėtingumo mokestis — ICU sintaksė išsaugoma visuose vertimuose."
+    },
+    "outputStructure": {
+      "title": "Išvesties struktūra",
+      "singleFile": "Vienas failas kiekvienai lokalei",
+      "singleFileDesc": "{locale}.json — įkelkite į messages/ aplanką",
+      "localeFolders": "Lokalių aplankai",
+      "localeFoldersDesc": "{locale}/messages.json"
+    },
+    "reuploadDialog": {
+      "title": "Pakeisti dabartinį failą?",
+      "description": "Jau turite įkeltą failą. Įkėlus naują failą, jis pakeis dabartinį ir bus iš naujo nustatytas jūsų užsakymas.",
+      "cancel": "Atšaukti",
+      "replace": "Pakeisti failą"
+    },
+    "storeListing": {
+      "extensionNameLabel": "Plėtinio pavadinimas",
+      "extensionNamePlaceholder": "pvz., Tamsus režimas „Chrome“",
+      "extensionNameHelper": "Rodoma „Chrome“ internetinėje parduotuvėje ir naršyklės įrankių juostoje",
+      "shortDescLabel": "Trumpas aprašymas",
+      "shortDescPlaceholder": "pvz., Įjunkite tamsų režimą „Chrome“ naršyklėje vienu paspaudimu.",
+      "shortDescHelper": "Rodoma po plėtinio pavadinimu paieškos rezultatuose",
+      "storeDescLabel": "Parduotuvės aprašymas",
+      "storeDescPlaceholder": "Išsamus jūsų plėtinio aprašymas, rodomas „Chrome“ internetinės parduotuvės sąrašo puslapyje...",
+      "storeDescHelper": "Visas sąrašo aprašymas, matomas jūsų plėtinio parduotuvės puslapyje",
+      "estimatingPrice": "Skaičiuojama kaina...",
+      "downloadScriptText": "Atsisiųskite automatizavimo scenarijų čia.",
+      "readHowToUsePrefix": "Perskaitykite, kaip jį naudoti",
+      "readHowToUseLinkText": "žemiau"
+    }
+  },
+  "checkoutSuccess": {
+    "title": "Mokėjimas sėkmingas",
+    "heading": "Mokėjimas sėkmingas!",
+    "description": "Jūsų mokėjimas sėkmingai apdorotas. Nukreipiame jus į jūsų užsakymą...",
+    "redirectingTo": "Nukreipiama į užsakymo puslapį...",
+    "manualRedirect": "Jei nebūsite nukreipti automatiškai, spustelėkite čia"
+  },
+  "checkoutCancel": {
+    "title": "Mokėjimas atšauktas",
+    "heading": "Mokėjimas atšauktas",
+    "description": "Jūsų mokėjimas buvo atšauktas. Iš jūsų paskyros nebuvo nuskaičiuota jokių mokesčių.",
+    "returnToCheckout": "Grįžti į atsiskaitymą",
+    "settingsPreserved": "Jūsų failo ir kalbos pasirinkimai buvo išsaugoti."
+  },
+  "order": {
+    "title": "Užsakymo būsena",
+    "description": "Sekite vertimo eigą ir atsisiųskite savo localepack",
+    "backToHome": "Atgal į pradžią",
+    "status": {
+      "loading": "Įkeliama užsakymo būsena...",
+      "inProgress": {
+        "title": "Vertimas vyksta",
+        "subtitle": "Verčiame jūsų plėtinį į kelias kalbas"
+      },
+      "preparingZip": {
+        "title": "Ruošiamas jūsų ZIP...",
+        "subtitle": "Beveik baigta! Pakuojame jūsų vertimus"
+      },
+      "complete": {
+        "title": "Vertimas baigtas!",
+        "subtitle": "Jūsų localepack paruoštas atsisiųsti"
+      },
+      "failed": {
+        "title": "Vertimas nepavyko",
+        "subtitle": "Kažkas nutiko su jūsų užsakymu",
+        "message": "Kažkas nutiko su jūsų vertimo užsakymu. Žemiau galite bandyti vertimą dar kartą.",
+        "retry": "Bandyti vertimą dar kartą",
+        "retrying": "Bandoma dar kartą...",
+        "retryError": "Nepavyko bandyti dar kartą. Bandykite vėliau."
+      },
+      "canceled": {
+        "title": "Užsakymas atšauktas",
+        "subtitle": "Šis užsakymas buvo atšauktas",
+        "message": "Šis vertimo užsakymas buvo atšauktas. Jei manote, kad tai klaida, susisiekite su palaikymo komanda."
+      }
+    },
+    "progress": {
+      "count": "Užbaigta {completed} iš {total} kalbų"
+    },
+    "languages": {
+      "title": "Kalbų eiga"
+    },
+    "download": {
+      "preparing": "Ruošiamas jūsų ZIP...",
+      "button": "Atsisiųsti localepack.zip",
+      "downloading": "Atsisiunčiama...",
+      "error": "Nepavyko atsisiųsti. Bandykite dar kartą.",
+      "zipContains": {
+        "title": "Jūsų ZIP faile yra:",
+        "files": "• {count} kalbų failai _locales/ struktūroje",
+        "ready": "• Paruošta pateikimui į Chrome Web Store"
+      }
+    },
+    "info": {
+      "canClose": {
+        "title": "Galite uždaryti šį puslapį ir grįžti vėliau",
+        "description": "Taip pat atsiųsime jums el. laišką, kai vertimai bus paruošti."
+      }
+    },
+    "orderUrl": {
+      "label": "Jūsų užsakymo URL:"
+    },
+    "error": {
+      "title": "Ryšio klaida",
+      "retry": "Bandyti dar kartą"
+    }
+  },
+  "nextjs": {
+    "hero": {
+      "badge": "Sukurta specialiai Next.js i18n",
+      "title": "DI lokalizacija",
+      "titleHighlight": "Next.js programėlėms",
+      "description": "Įkelkite savo JSON vertimo failą, pasirinkite tikslines kalbas, sumokėkite vieną kartą ir atsisiųskite paruoštus naudoti lokalės failus.",
+      "trustBullets": {
+        "icuSafe": "Suderinama su ICU ir saugi vietaženklėms",
+        "formats": "next-intl / react-i18next",
+        "pricing": "Skaidri kainodara"
+      },
+      "codePreview": {
+        "source": "Šaltinis (anglų)",
+        "output": "Vokiečių (rezultatas)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kaip tai veikia",
+      "description": "Trys paprasti žingsniai, kaip lokalizuoti jūsų Next.js programą. Vertimai atliekami po apmokėjimo — mes sudarome užduočių eilę ir per kelias minutes sugeneruojame failus.",
+      "steps": {
+        "upload": {
+          "title": "Įkelti",
+          "description": "Įkelkite savo JSON vertimų failą (next-intl, react-i18next arba paprastą JSON). Formatą aptinkame automatiškai."
+        },
+        "selectLanguages": {
+          "title": "Pasirinkite kalbas ir pamatykite kainą",
+          "description": "Rinkitės iš 52 kalbų. Prieš mokėdami matykite skaidrią kainodarą, pagrįstą jūsų failo dydžiu ir sudėtingumu."
+        },
+        "downloadTranslations": {
+          "title": "Atsisiųskite vertimus",
+          "description": "Mokėkite vieną kartą per Stripe. Sugeneruojame lokalės failus, išsaugodami jūsų įdėtą struktūrą, ICU pranešimus ir vietos rezervavimo ženklus."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Tiesioginė kainodaros demonstracija",
+      "title": "Skaidrios kainodaros skaičiuoklė",
+      "description": "Prieš įkeldami tiksliai matykite, kiek mokėsite. Galutinė kaina apskaičiuojama po įkėlimo pagal failo sudėtingumą ir pasirinktas kalbas.",
+      "uploadStep": {
+        "title": "1. Įkelkite failą",
+        "dropzone": "Nuvilkite JSON failą čia",
+        "clickToBrowse": "arba spustelėkite, kad naršytumėte",
+        "formatNote": "next-intl, react-i18next arba plokščias JSON. Maks. 500 KB."
+      },
+      "languageStep": {
+        "title": "2. Pasirinkite kalbas",
+        "selectedCount": "Pasirinkta {selected} iš {total} kalbų"
+      },
+      "estimateStep": {
+        "title": "3. Jūsų įkainis",
+        "languagesSelected": "Pasirinktos kalbos",
+        "finalPriceNote": "Galutinė kaina apskaičiuojama po failo įkėlimo atsiskaitymo puslapyje",
+        "oneTimePayment": "Vienkartinis mokėjimas",
+        "noSubscription": "Be prenumeratos"
+      }
+    },
+    "features": {
+      "title": "Sukurta Next.js kūrėjams",
+      "description": "Sukurta specialiai Next.js i18n vertimų failams. Ne bendrinis vertimo įrankis.",
+      "items": {
+        "multiFormat": {
+          "title": "Kelių formatų palaikymas",
+          "description": "Palaiko next-intl, react-i18next, i18next ir paprastą plokščią JSON. Įkeliant formatą aptinkame automatiškai."
+        },
+        "icuSafety": {
+          "title": "ICU pranešimų saugumas",
+          "description": "Išsaugo ICU daugiskaitos / pasirinkimo sintaksę, pvz. '{count, plural, one {# item} other {# items}}', visuose vertimuose."
+        },
+        "nestedJson": {
+          "title": "Supranta įdėtą JSON",
+          "description": "Tvarko giliai įdėtas JSON struktūras. Jūsų vardų sričių hierarchija išsaugoma tiksliai išvesties failuose."
+        },
+        "readyOutput": {
+          "title": "Paruošta naudoti išvestis",
+          "description": "Atsisiųskite išverstus JSON failus kiekvienai lokalei. Įkelkite juos į savo messages/ arba locales/ aplanką ir paleiskite."
+        },
+        "parallel": {
+          "title": "Lygiagretus apdorojimas",
+          "description": "Visos kalbos verčiamos vienu metu. Dauguma užduočių užbaigiamos per mažiau nei 5 minutes."
+        },
+        "oneTimePayment": {
+          "title": "Vienkartinis mokėjimas",
+          "description": "Jokių prenumeratų, jokių mėnesinių mokesčių. Mokėkite vieną kartą už užduotį, atsisiųskite visam laikui."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kaip veikia Next.js i18n",
+      "description": "Next.js programos, naudojančios next-intl arba react-i18next, saugo vertimus JSON failuose kiekvienai lokalei. LocalePack sugeneruoja visus juos iš jūsų šaltinio failo.",
+      "folderTitle": "messages/ aplankų struktūra",
+      "usageTitle": "next-intl naudojimas",
+      "infoCards": {
+        "runtime": "Vykdymo laiko API",
+        "config": "Konfigūracijos failas",
+        "placeholders": "Vietaženkliai",
+        "plurals": "Daugiskaita"
+      }
+    },
+    "comparison": {
+      "title": "Kodėl tiesiog nenaudoti bendrinių įrankių?",
+      "description": "Bendros paskirties vertimo įrankiai nesupranta Next.js i18n formato, ICU pranešimų ar įdėtų JSON struktūrų.",
+      "rows": {
+        "setupTime": "Diegimo laikas",
+        "costTransparency": "Kainos skaidrumas",
+        "nestedJson": "Įdėto JSON palaikymas",
+        "icuSafety": "ICU pranešimų saugumas",
+        "speed": "Greitis (52 kalbos)",
+        "bestFor": "Geriausiai tinka"
+      },
+      "values": {
+        "twoMinutes": "2 minutės",
+        "hoursPerLanguage": "Valandos vienai kalbai",
+        "thirtyMinutes": "30+ minučių",
+        "lessThanFiveMin": "< 5 min.",
+        "weeks": "Savaitės",
+        "hours": "Valandos",
+        "nextjsApps": "Next.js programėlėms",
+        "smallProjects": "Maži projektai",
+        "enterpriseCms": "Įmonių lygio TVS"
+      }
+    },
+    "testimonials": {
+      "title": "Next.js kūrėjų pasitikėjimas",
+      "quotes": {
+        "quote1": {
+          "text": "Sutaupė man kelias darbo dienas. Įkėliau savo next-intl JSON ir gavau nepriekaištingai sustruktūruotus vertimus su išlaikyta ICU daugiskaita.",
+          "author": "Alex R.",
+          "role": "Pilnojo ciklo programuotojas, SaaS programėlė"
+        },
+        "quote2": {
+          "text": "Pagaliau įrankis, kuris supranta įdėtą JSON ir nesugadina mano ICU pranešimų. Rezultatas iškart tinka į mano messages/ aplanką.",
+          "author": "Lisa M.",
+          "role": "Next.js kūrėja"
+        },
+        "quote3": {
+          "text": "Skaidri kainodara buvo lemiamas argumentas. Tiksliai žinojau, kiek mokėsiu, dar prieš ką nors įkeldamas.",
+          "author": "Dev J.",
+          "role": "Atvirojo kodo bendraautoris"
+        }
+      },
+      "stats": {
+        "localesSupported": "Palaikomos lokalės",
+        "icuSafe": "ICU-saugus rezultatas",
+        "readyToShip": "Paruošta išleisti"
+      }
+    },
+    "faq": {
+      "title": "Dažniausiai užduodami klausimai",
+      "description": "Viskas, ką reikia žinoti apie LocalePack, skirtą Next.js.",
+      "browserLinksTitle": "Taip pat prieinama naršyklės plėtiniams:",
+      "items": {
+        "formats": {
+          "question": "Kokius i18n formatus palaikote?",
+          "answer": "Palaikome next-intl, react-i18next, i18next ir paprastus plokščius JSON raktų–reikšmių failus. Įkelkite bet kuria šaltinio kalba — mūsų DI automatiškai aptinka formatą ir šaltinio kalbą. Įkėlimo metu patikriname failo struktūrą ir atmetame neteisingus failus."
+        },
+        "icuPlurals": {
+          "question": "Ar tvarkote ICU daugiskaitos ir pasirinkimo (select) pranešimus?",
+          "answer": "Taip — pilnai palaikome ICU pranešimų formatą. Daugiskaitos taisyklės, tokios kaip '{count, plural, one {# item} other {# items}}', išverčiamos teisingai, išlaikant ICU sintaksę. Po vertimo patikriname struktūrą, kad įsitikintume, jog niekas nesugadinta."
+        },
+        "nestedJson": {
+          "question": "O kaip dėl įdėtų (nested) JSON struktūrų?",
+          "answer": "Tvarkome bet kokio gylio giliai įdėtus JSON objektus. Išvestyje tiksliai išsaugoma jūsų vardų sričių hierarchija. Raktai niekada neverčiami — tik galutinės (leaf) eilutinių reikšmių reikšmės."
+        },
+        "placeholders": {
+          "question": "Ar išsaugote vietos rezervavimo ženklus, tokius kaip '{name}' ir '{{variable}}'?",
+          "answer": "Žinoma. Aptinkame jūsų formato vietos rezervavimo sintaksę ('{name}' next-intl, '{{name}}' react-i18next) ir visose vertimuose išsaugome ją tiksliai tokią, kokia yra."
+        },
+        "pricing": {
+          "question": "Kaip apskaičiuojama kaina?",
+          "answer": "Kainodara pagrįsta minimaliu 9,99 $ mokesčiu ir papildoma kaina už kiekvieną kalbą, kuri didėja pagal jūsų failo žetonų (token) skaičių. Didesni ar sudėtingesni failai (ICU pranešimai, gilus įdėjimas) gali kainuoti šiek tiek daugiau. Tikslią kainą matysite įkėlę failą."
+        },
+        "translationTime": {
+          "question": "Kiek laiko trunka vertimas?",
+          "answer": "Dauguma užduočių užbaigiamos per mažiau nei 5 minutes. Visas kalbas apdorojame lygiagrečiai naudodami GPT-5. Prioritetinės užduotys apdorojamos prieš eilę ir paprastai baigiamos per 1–2 minutes."
+        },
+        "outputFormat": {
+          "question": "Koks yra išvesties formatas?",
+          "answer": "Gausite po vieną JSON failą kiekvienai lokalei (pvz., de.json, fr.json, ja.json) su lygiai tokia pačia įdėta struktūra kaip jūsų šaltinio faile. Įdėkite juos į savo messages/ arba locales/ aplanką — ir jie paruošti naudoti."
+        },
+        "browserExtensions": {
+          "question": "Ar taip pat palaikote naršyklės plėtinius?",
+          "answer": "Taip! LocalePack taip pat palaiko Chrome, Firefox, Edge, Opera ir Safari plėtinių messages.json formatą su pilna pakaitalų apsauga ir _locales/ ZIP išvestimi."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Pasiruošę išleisti savo Next.js programą visame pasaulyje?",
+      "description": "Sumokėkite vieną kartą • Atsisiųskite lokalės failus • Išleiskite globaliai"
+    },
+    "exampleModal": {
+      "title": "Pavyzdinė išvestis",
+      "description": "Pamatykite, kaip LocalePack paverčia jūsų Next.js i18n JSON į paruoštus naudoti lokalės failus.",
+      "inputLabel": "Įvestis",
+      "outputLabel": "Išvestis",
+      "inputFile": "messages/en.json",
+      "outputFile": "messages/de.json",
+      "outputStructure": "Išvesties failų struktūra",
+      "outputNote": "Įdėkite JSON failus į savo messages/ aplanką. Kiekvienas failas išsaugo jūsų tikslią įdėtą struktūrą."
+    }
+  },
+  "i18next": {
+    "hero": {
+      "badge": "Sukurta specialiai i18next",
+      "title": "DI lokalizacija",
+      "titleHighlight": "i18next programoms",
+      "description": "Įkelkite savo vardų sričių JSON failus, pasirinkite tikslines kalbas, sumokėkite vieną kartą ir atsisiųskite paruoštą naudoti locales ZIP.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' ir saugu daugiskaitai",
+        "formats": "Kelios vardų sritys",
+        "pricing": "Skaidri kainodara"
+      },
+      "codePreview": {
+        "source": "Šaltinis (anglų)",
+        "output": "Vokiečių (rezultatas)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kaip tai veikia",
+      "description": "Trys paprasti žingsniai, kad lokalizuotumėte savo i18next projektą. Vertimai vykdomi po apmokėjimo — eilėje rikiuojame užduotis ir per kelias minutes sugeneruojame vardų sričių failus.",
+      "steps": {
+        "upload": {
+          "title": "Įkelkite vardų sričių failus",
+          "description": "Įkelkite savo JSON vardų sritis (pvz. locales/en/common.json). Automatiškai aptinkame i18next struktūrą ir daugiskaitos raktus."
+        },
+        "selectLanguages": {
+          "title": "Pasirinkite kalbas",
+          "description": "Rinkitės iš 52 kalbų. Prieš mokėdami matykite skaidrią kainodarą, pagrįstą jūsų failo dydžiu ir sudėtingumu."
+        },
+        "downloadTranslations": {
+          "title": "Atsisiųsti",
+          "description": "Sumokėkite vieną kartą per Stripe. Grąžiname ZIP, atkartojantį locales/'{lang}'/ struktūrą, išsaugant dvigubų riestinių skliaustų vietaženklius ir _one/_other raktus."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Tiesioginė kainodaros demonstracija",
+      "title": "Skaidrios kainodaros skaičiuoklė",
+      "description": "Prieš įkeldami tiksliai matykite, kiek mokėsite. Galutinė kaina apskaičiuojama po įkėlimo pagal failo sudėtingumą ir pasirinktas kalbas.",
+      "uploadStep": {
+        "title": "1. Įkelkite failą",
+        "dropzone": "Nuvilkite JSON failą čia",
+        "clickToBrowse": "arba spustelėkite, kad naršytumėte",
+        "formatNote": "i18next vardų sričių JSON (locales/**). Maks. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Pasirinkite kalbas",
+        "selectedCount": "Pasirinkta {selected} iš {total} kalbų"
+      },
+      "estimateStep": {
+        "title": "3. Jūsų įkainis",
+        "languagesSelected": "Pasirinktos kalbos",
+        "finalPriceNote": "Galutinė kaina apskaičiuojama po failo įkėlimo atsiskaitymo puslapyje",
+        "oneTimePayment": "Vienkartinis mokėjimas",
+        "noSubscription": "Be prenumeratos"
+      }
+    },
+    "features": {
+      "title": "Sukurta i18next kūrėjams",
+      "description": "Sukurta specialiai i18next JSON vardų sritims, dvigubų riestinių skliaustų vietaženkliams ir daugiskaitos raktams—ne bendro pobūdžio vertimo įrankis.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Vardų sričių palaikymas",
+          "description": "Išlaiko common.json, auth.json ir įdėtas vardų sritis suderintas kiekvienoje tikslinėje lokalėje jūsų ZIP faile."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' saugumas",
+          "description": "Tiksliai išsaugo i18next interpolacijos žetonus, pvz., '{{name}}' ir '{{count}}'—po vertimo nelieka sugadintų eilučių."
+        },
+        "pluralKeys": {
+          "title": "Daugiskaitos raktų tvarkymas (_one/_other)",
+          "description": "Apdoroja i18next stiliaus daugiskaitos skaidymą, pvz., key_one ir key_other, kad gramatika kiekvienoje kalboje išliktų teisinga."
+        },
+        "readyOutput": {
+          "title": "Paruoštas rezultatas (vardų sričių ZIP)",
+          "description": "Atsisiųskite locales/ medį, paruoštą i18next.init() arba react-i18next—tie patys keliai, išverstos reikšmės."
+        },
+        "parallel": {
+          "title": "Lygiagretis vertimas",
+          "description": "Visos kalbos verčiamos vienu metu. Dauguma užduočių užbaigiamos per mažiau nei 5 minutes."
+        },
+        "oneTimePayment": {
+          "title": "Vienkartinis mokėjimas",
+          "description": "Jokių prenumeratų, jokių mėnesinių mokesčių. Mokėkite vieną kartą už užduotį, atsisiųskite visam laikui."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kaip sudėliojamas i18next JSON",
+      "description": "i18next projektuose eilutės dažnai skaidomos pagal vardų sritis po locales/'{lang}'/. LocalePack sugeneruoja tą pačią struktūrą kiekvienai jūsų pasirinktai kalbai.",
+      "folderTitle": "locales/ aplankų struktūra",
+      "usageTitle": "i18next.t() naudojimas",
+      "infoCards": {
+        "runtime": "Vykdymo laiko API",
+        "config": "Konfigūracijos failas",
+        "placeholders": "Vietaženkliai",
+        "plurals": "Daugiskaita"
+      }
+    },
+    "comparison": {
+      "title": "Kodėl tiesiog nenaudoti bendrinių įrankių?",
+      "description": "Bendros paskirties vertimo įrankiai dažnai sugadina i18next vardų sritis, dvigubų riestinių skliaustų vietaženklius ir _one/_other daugiskaitos konvencijas.",
+      "rows": {
+        "setupTime": "Diegimo laikas",
+        "costTransparency": "Kainos skaidrumas",
+        "nestedJson": "Vardų sričių JSON palaikymas",
+        "icuSafety": "'{{placeholder}}' ir daugiskaitos saugumas",
+        "speed": "Greitis (52 kalbos)",
+        "bestFor": "Geriausiai tinka"
+      },
+      "values": {
+        "twoMinutes": "2 minutės",
+        "hoursPerLanguage": "Valandos vienai kalbai",
+        "thirtyMinutes": "30+ minučių",
+        "lessThanFiveMin": "< 5 min.",
+        "weeks": "Savaitės",
+        "hours": "Valandos",
+        "i18nextApps": "i18next ir React programėlės",
+        "smallProjects": "Maži projektai",
+        "enterpriseCms": "Įmonių lygio TVS"
+      }
+    },
+    "testimonials": {
+      "title": "i18next kūrėjų pasitikėjimas",
+      "quotes": {
+        "quote1": {
+          "text": "Mūsų locales/en aplankas per vieną popietę tapo 12 kalbų. '{{variables}}' ir daugiskaitos raktai grįžo nepakitę.",
+          "author": "Alex R.",
+          "role": "Pilnojo ciklo programuotojas, SaaS programėlė"
+        },
+        "quote2": {
+          "text": "Pagaliau – procesas, kuris gerbia vardų sritis. ZIP failas įkrenta tiesiai į mūsų repozitoriją – be rankinio sujungimo.",
+          "author": "Lisa M.",
+          "role": "Frontend inžinierė"
+        },
+        "quote3": {
+          "text": "Skaidri kainodara mane įtikino. Mačiau įkainį dar prieš įkeldamas bent vieną common.json.",
+          "author": "Dev J.",
+          "role": "Atvirojo kodo bendraautoris"
+        }
+      },
+      "stats": {
+        "localesSupported": "Palaikomos lokalės",
+        "placeholderPluralSafe": "Mustache stiliaus ir saugu daugiskaitai",
+        "namespaceZip": "Vardų sričių ZIP"
+      }
+    },
+    "faq": {
+      "title": "Dažniausiai užduodami klausimai",
+      "description": "Viskas, ką reikia žinoti apie LocalePack, skirtą i18next.",
+      "browserLinksTitle": "Taip pat prieinama naršyklės plėtiniams:",
+      "items": {
+        "namespaces": {
+          "question": "Kaip tvarkote i18next vardų sritis?",
+          "answer": "Įkelkite JSON, atitinkantį jūsų locales/'{lang}'/ struktūrą – po vieną failą kiekvienai vardų sričiai (pvz., common.json, auth.json) arba sujungtą eksportą. Išvesties ZIP faile išsaugome failų pavadinimus ir aplankų struktūrą, kad i18next galėtų juos įkelti taip pat, kaip ir šiandien."
+        },
+        "plurals": {
+          "question": "Ar palaikote i18next daugiskaitos raktus (_one / _other)?",
+          "answer": "Taip. Verčiame key_one, key_other ir susijusias priesagas kaip suporuotus vienetus, kad gramatika išliktų teisinga. Sudėtingos daugiskaitos taisyklės kiekvienai kalbai apdorojamos modelio etape, o po vertimo patikriname, kad priesagų rinkiniai vis dar sutaptų."
+        },
+        "placeholders": {
+          "question": "Ar išsaugomi dvigubų riestinių skliaustų vietaženkliai?",
+          "answer": "Be abejo. Interpoliacijos žymos, tokios kaip '{{name}}', '{{count}}', ir HTML tipo apgaubimai, kuriuos įterpiate į eilutes, išsaugomi baitas į baitą ten, kur jie turi atsirasti išverstame tekste."
+        },
+        "pricing": {
+          "question": "Kaip apskaičiuojama kaina?",
+          "answer": "Kainodara pagrįsta minimaliu $9.99 mokesčiu ir kaina už kiekvieną kalbą, kuri didėja pagal jūsų failo žetonų skaičių. Didesni ar sudėtingesni failai (daug vardų sričių, ilgos eilutės) gali kainuoti šiek tiek daugiau. Tikslią kainą matote įkėlę failą."
+        },
+        "translationTime": {
+          "question": "Kiek laiko trunka vertimas?",
+          "answer": "Dauguma užduočių užbaigiamos per mažiau nei 5 minutes. Visas kalbas apdorojame lygiagrečiai naudodami GPT-5. Prioritetinės užduotys apdorojamos prieš eilę ir paprastai baigiamos per 1–2 minutes."
+        },
+        "outputFormat": {
+          "question": "Koks yra išvesties formatas?",
+          "answer": "Gausite ZIP su locales/'{lang}'/**, atkartojantį jūsų vardų sritis—pavyzdžiui, locales/de/common.json šalia locales/en/common.json. Įkelkite aplanką į savo projektą arba CI artefaktų saugyklą."
+        },
+        "reactI18next": {
+          "question": "Ar tai veikia su react-i18next?",
+          "answer": "Taip. react-i18next naudoja tuos pačius JSON išteklius. Kol jūsų šaltinio failai atitinka vardų sritis, kurias perduodate į useTranslation('ns'), mūsų išvestis išlieka suderinama su I18nextProvider ir backend įskiepiais."
+        },
+        "browserExtensions": {
+          "question": "Ar taip pat palaikote naršyklės plėtinius?",
+          "answer": "Taip! LocalePack taip pat palaiko Chrome, Firefox, Edge, Opera ir Safari plėtinių messages.json formatą su pilna pakaitalų apsauga ir _locales/ ZIP išvestimi."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Pasiruošę išleisti savo i18next programą visame pasaulyje?",
+      "description": "Mokėkite vieną kartą • Atsisiųskite vardų srities ZIP • Išleiskite visame pasaulyje"
+    },
+    "exampleModal": {
+      "title": "Pavyzdinė išvestis",
+      "description": "Pažiūrėkite, kaip LocalePack paverčia i18next vardų sričių JSON į paruoštus naudoti lokalės failus.",
+      "inputLabel": "Įvestis",
+      "outputLabel": "Išvestis",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Išvesties failų struktūra",
+      "outputNote": "Išarchyvuokite į savo projekto šakninį katalogą. Kiekvienas locales/'{lang}'/ kelias atitinka jūsų įkėlimo išdėstymą."
+    }
+  },
+  "reactI18next": {
+    "hero": {
+      "badge": "Sukurta specialiai react-i18next",
+      "title": "DI lokalizacija",
+      "titleHighlight": "react-i18next programėlės",
+      "description": "Įkelkite savo vardų sričių JSON failus, pasirinkite tikslines kalbas, sumokėkite vieną kartą ir atsisiųskite lokalės failus, paruoštus naudoti su useTranslation().",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' ir saugu daugiskaitai",
+        "formats": "Suderinama su useTranslation()",
+        "pricing": "Skaidri kainodara"
+      },
+      "codePreview": {
+        "source": "Šaltinis (anglų)",
+        "output": "Vokiečių (rezultatas)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kaip tai veikia",
+      "description": "Trys paprasti žingsniai, kaip lokalizuoti savo react-i18next projektą. Įkelkite vardų sričių JSON, sumokėkite vieną kartą ir atsisiųskite failus, paruoštus I18nextProvider.",
+      "steps": {
+        "upload": {
+          "title": "Įkelkite vardų sričių JSON",
+          "description": "Įkelkite savo locales/ vardų sričių failus (pvz., locales/en/common.json). Automatiškai aptinkame '{{placeholders}}' ir _one/_other daugiskaitos raktus."
+        },
+        "selectLanguages": {
+          "title": "Pasirinkite kalbas",
+          "description": "Rinkitės iš 52 kalbų. Prieš mokėdami matykite skaidrią kainodarą, pagrįstą jūsų failo dydžiu ir sudėtingumu."
+        },
+        "downloadTranslations": {
+          "title": "Atsisiųsti",
+          "description": "Sumokėkite vieną kartą per Stripe. Gaukite locales/ ZIP, paruoštą perduoti į I18nextProvider—ta pati vardų sričių struktūra, išverstos reikšmės."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Tiesioginė kainodaros demonstracija",
+      "title": "Skaidrios kainodaros skaičiuoklė",
+      "description": "Prieš įkeldami tiksliai matykite, kiek mokėsite. Galutinė kaina apskaičiuojama po įkėlimo pagal failo sudėtingumą ir pasirinktas kalbas.",
+      "uploadStep": {
+        "title": "1. Įkelkite failą",
+        "dropzone": "Nuvilkite JSON failą čia",
+        "clickToBrowse": "arba spustelėkite, kad naršytumėte",
+        "formatNote": "react-i18next vardų sričių JSON (locales/**). Maks. 500 KB."
+      },
+      "languageStep": {
+        "title": "2. Pasirinkite kalbas",
+        "selectedCount": "Pasirinkta {selected} iš {total} kalbų"
+      },
+      "estimateStep": {
+        "title": "3. Jūsų įkainis",
+        "languagesSelected": "Pasirinktos kalbos",
+        "finalPriceNote": "Galutinė kaina apskaičiuojama po failo įkėlimo atsiskaitymo puslapyje",
+        "oneTimePayment": "Vienkartinis mokėjimas",
+        "noSubscription": "Be prenumeratos"
+      }
+    },
+    "features": {
+      "title": "Sukurta react-i18next kūrėjams",
+      "description": "Sukurta specialiai useTranslation(), I18nextProvider ir vardų sričių JSON—tai ne bendrinis vertimo įrankis.",
+      "items": {
+        "namespaceSupport": {
+          "title": "useTranslation() vardų sričių palaikymas",
+          "description": "Išlaiko common.json, auth.json ir visas vardų sritis suderintas visose lokalėse, kad useTranslation('ns') veiktų be pakeitimų."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' saugumas",
+          "description": "Išsaugo interpolacijos žetonus, pvz., '{{name}}' ir '{{count}}', baitas į baitą—jokių sugadintų eilučių jūsų React komponentuose."
+        },
+        "pluralKeys": {
+          "title": "Daugiskaitos raktų tvarkymas (_one/_other)",
+          "description": "Tvarko react-i18next daugiskaitos skaidymą, pvz., key_one ir key_other, kad gramatika išliktų taisyklinga visose tikslinėse kalbose."
+        },
+        "readyOutput": {
+          "title": "Paruošta I18nextProvider",
+          "description": "Atsisiųskite locales/ ZIP su tokia pačia aplankų struktūra—įkelkite jį į savo repozitoriją ir perduokite tiesiai į I18nextProvider."
+        },
+        "parallel": {
+          "title": "Lygiagretis vertimas",
+          "description": "Visos kalbos verčiamos vienu metu. Dauguma užduočių užbaigiamos per mažiau nei 5 minutes."
+        },
+        "oneTimePayment": {
+          "title": "Vienkartinis mokėjimas",
+          "description": "Jokių prenumeratų, jokių mėnesinių mokesčių. Mokėkite vieną kartą už užduotį, atsisiųskite visam laikui."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kaip dera react-i18next JSON",
+      "description": "react-i18next įkelia lokalės failus per I18nextProvider. LocalePack sugeneruoja visus vardų sričių failus toje pačioje struktūroje, kurios jūsų programa jau tikisi.",
+      "folderTitle": "locales/ aplankų struktūra",
+      "usageTitle": "useTranslation() kablio naudojimas",
+      "infoCards": {
+        "runtime": "Kablio API",
+        "config": "I18nextProvider",
+        "placeholders": "Vietaženkliai",
+        "plurals": "Daugiskaita"
+      }
+    },
+    "comparison": {
+      "title": "Kodėl tiesiog nenaudoti bendrinių įrankių?",
+      "description": "Bendriniai vertimo įrankiai sugadina useTranslation() vardų sričių JSON, dvigubų riestinių skliaustų vietaženklius ir _one/_other daugiskaitos konvencijas.",
+      "rows": {
+        "setupTime": "Diegimo laikas",
+        "costTransparency": "Kainos skaidrumas",
+        "nestedJson": "Vardų sričių JSON palaikymas",
+        "icuSafety": "'{{placeholder}}' ir daugiskaitos saugumas",
+        "speed": "Greitis (52 kalbos)",
+        "bestFor": "Geriausiai tinka"
+      },
+      "values": {
+        "twoMinutes": "2 minutės",
+        "hoursPerLanguage": "Valandos vienai kalbai",
+        "thirtyMinutes": "30+ minučių",
+        "lessThanFiveMin": "< 5 min.",
+        "weeks": "Savaitės",
+        "hours": "Valandos",
+        "i18nextApps": "react-i18next programėlės",
+        "smallProjects": "Maži projektai",
+        "enterpriseCms": "Įmonių lygio TVS"
+      }
+    },
+    "testimonials": {
+      "title": "Juo pasitiki react-i18next kūrėjai",
+      "quotes": {
+        "quote1": {
+          "text": "Mūsų React programėlė per vieną popietę iš tik anglų kalbos tapo prieinama 12 kalbų. useTranslation() vardų sritys liko nepakitusios.",
+          "author": "Sam K.",
+          "role": "React kūrėjas, SaaS startuolis"
+        },
+        "quote2": {
+          "text": "I18nextProvider tiesiog veikė įkėlus ZIP. Jokio rankinio sujungimo, jokių sugadintų '{{variables}}'.",
+          "author": "Priya M.",
+          "role": "Frontend inžinierė"
+        },
+        "quote3": {
+          "text": "Pamačiau kainos įvertį dar prieš įkeldamas(-a) bent vieną failą. Būtent to man reikėjo vienkartiniam lokalizavimo darbui.",
+          "author": "Chris D.",
+          "role": "Laisvai samdomas React kūrėjas"
+        }
+      },
+      "stats": {
+        "localesSupported": "Palaikomos lokalės",
+        "placeholderPluralSafe": "'{{placeholder}}' ir saugu daugiskaitai",
+        "namespaceZip": "Vardų sričių ZIP"
+      }
+    },
+    "faq": {
+      "title": "Dažniausiai užduodami klausimai",
+      "description": "Viskas, ką reikia žinoti apie LocalePack, skirtą react-i18next.",
+      "browserLinksTitle": "Taip pat prieinama naršyklės plėtiniams:",
+      "items": {
+        "namespaces": {
+          "question": "Kaip tvarkote react-i18next vardų sritis?",
+          "answer": "Įkelkite JSON, kuris atitinka jūsų locales/'{lang}'/ išdėstymą—po vieną failą kiekvienai vardų sričiai (pvz., common.json, auth.json). Išvesties ZIP faile išsaugome failų pavadinimus ir aplankų struktūrą, todėl useTranslation('common') ir useTranslation('auth') veikia be jokių pakeitimų."
+        },
+        "plurals": {
+          "question": "Ar palaikote react-i18next daugiskaitos raktus (_one / _other)?",
+          "answer": "Taip. Verčiame key_one, key_other ir susijusius sufiksus kaip suporuotus vienetus, kad kiekvienos kalbos gramatika išliktų teisinga. Sufiksų rinkiniai po vertimo yra patikrinami."
+        },
+        "placeholders": {
+          "question": "Ar išsaugomi dvigubų riestinių skliaustų '{{placeholders}}' pakaitalai?",
+          "answer": "Be abejo. Interpoliacijos žymos, tokios kaip '{{name}}', '{{count}}', ir bet kokie jūsų įterpti apvalkalai, išverstoje išvestyje išlaikomi baitas į baitą—po vertimo nebus sugadinto JSX."
+        },
+        "pricing": {
+          "question": "Kaip apskaičiuojama kaina?",
+          "answer": "Kainodara pagrįsta minimaliu 9,99 $ mokesčiu ir papildoma kaina už kiekvieną kalbą, kuri didėja pagal jūsų failo žetonų skaičių. Tikslią kainą matysite įkėlę failą."
+        },
+        "translationTime": {
+          "question": "Kiek laiko trunka vertimas?",
+          "answer": "Dauguma darbų užbaigiami per mažiau nei 5 minutes. Visas kalbas apdorojame lygiagrečiai naudodami GPT-5. Prioritetiniai darbai paprastai baigiami per 1–2 minutes."
+        },
+        "outputFormat": {
+          "question": "Koks yra išvesties formatas?",
+          "answer": "Gausite ZIP su locales/'{lang}'/**, atkartojančiu jūsų vardų sritis—pavyzdžiui, locales/de/common.json šalia locales/en/common.json. Įkelkite jį į projekto šaknį ir perduokite I18nextProvider."
+        },
+        "reactI18next": {
+          "question": "Ar tai veikia su useTranslation kabliu?",
+          "answer": "Taip. Išvesties ZIP išsaugo tikslią vardų sričių struktūrą, kurios tikisi jūsų useTranslation() iškvietimai. Tiesiog atnaujinkite savo i18next resources konfigūraciją, kad įtrauktumėte naujus lokalės aplankus."
+        },
+        "browserExtensions": {
+          "question": "Ar taip pat palaikote naršyklės plėtinius?",
+          "answer": "Taip! LocalePack taip pat palaiko Chrome, Firefox, Edge, Opera ir Safari plėtinių messages.json formatą su pilna pakaitalų apsauga ir _locales/ ZIP išvestimi."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Pasiruošę išleisti savo react-i18next programėlę visame pasaulyje?",
+      "description": "Mokėkite vieną kartą • Atsisiųskite vardų srities ZIP • Išleiskite visame pasaulyje"
+    },
+    "exampleModal": {
+      "title": "Pavyzdinė išvestis",
+      "description": "Pamatykite, kaip LocalePack paverčia react-i18next vardų srities JSON į paruoštus naudoti lokalės failus.",
+      "inputLabel": "Įvestis",
+      "outputLabel": "Išvestis",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Išvesties failų struktūra",
+      "outputNote": "Išarchyvuokite į savo projekto šakninį katalogą. Kiekvienas locales/'{lang}'/ kelias atitinka jūsų įkėlimo išdėstymą—paruošta naudoti su I18nextProvider."
+    }
+  },
+  "reactNative": {
+    "hero": {
+      "badge": "Sukurta specialiai React Native i18next",
+      "title": "DI lokalizacija",
+      "titleHighlight": "React Native programėlės",
+      "description": "Įkelkite savo i18next lokalės JSON failus, pasirinkite tikslines kalbas, sumokėkite vieną kartą ir atsisiųskite mobiliesiems paruoštus vertimus savo React Native programėlei.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' ir saugu daugiskaitai",
+        "formats": "Mobiliesiems paruoštas lokalės paketas",
+        "pricing": "Skaidri kainodara"
+      },
+      "codePreview": {
+        "source": "Šaltinis (anglų)",
+        "output": "Ispanų (išvestis)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kaip tai veikia",
+      "description": "Trys paprasti žingsniai, kad lokalizuotumėte savo React Native programėlę. Įkelkite i18next lokalės JSON, sumokėkite vieną kartą ir atsisiųskite vertimus, paruoštus naudoti su react-native-localize.",
+      "steps": {
+        "upload": {
+          "title": "Įkelkite lokalės JSON",
+          "description": "Įmeskite savo i18next lokalės failus (pvz., locales/en.json arba locales/en/translation.json). Mes automatiškai aptinkame '{{placeholders}}' ir daugiskaitos raktus."
+        },
+        "selectLanguages": {
+          "title": "Pasirinkite kalbas",
+          "description": "Rinkitės iš 52 kalbų. Prieš mokėdami matykite skaidrią kainodarą, pagrįstą jūsų failo dydžiu ir sudėtingumu."
+        },
+        "downloadTranslations": {
+          "title": "Atsisiųsti",
+          "description": "Sumokėkite vieną kartą per Stripe. Gaukite lokalės ZIP, paruoštą naudoti su react-native-localize arba expo-localization—ta pati struktūra, išverstos reikšmės."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Tiesioginė kainodaros demonstracija",
+      "title": "Skaidrios kainodaros skaičiuoklė",
+      "description": "Prieš įkeldami tiksliai matykite, kiek mokėsite. Galutinė kaina apskaičiuojama po įkėlimo pagal failo sudėtingumą ir pasirinktas kalbas.",
+      "uploadStep": {
+        "title": "1. Įkelkite failą",
+        "dropzone": "Nuvilkite JSON failą čia",
+        "clickToBrowse": "arba spustelėkite, kad naršytumėte",
+        "formatNote": "i18next lokalės JSON, skirtas React Native. Maks. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Pasirinkite kalbas",
+        "selectedCount": "Pasirinkta {selected} iš {total} kalbų"
+      },
+      "estimateStep": {
+        "title": "3. Jūsų įkainis",
+        "languagesSelected": "Pasirinktos kalbos",
+        "finalPriceNote": "Galutinė kaina apskaičiuojama po failo įkėlimo atsiskaitymo puslapyje",
+        "oneTimePayment": "Vienkartinis mokėjimas",
+        "noSubscription": "Be prenumeratos"
+      }
+    },
+    "features": {
+      "title": "Sukurta React Native kūrėjams",
+      "description": "Specialiai pritaikyta i18next lokalės JSON mobiliesiems—apdoroja '{{placeholders}}', daugiskaitos raktus ir sugeneruoja failus, paruoštus react-native-localize ir Expo.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Vardų sričių ir vieno failo palaikymas",
+          "description": "Veikia tiek su vardų sritis pagal failą naudojančiomis struktūromis, tiek su vienu translation.json paketu. Išvestis tiksliai atspindi tai, ką jūsų programėlė įkelia vykdymo metu."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' saugumas",
+          "description": "Išsaugo interpoliacijos žymenis, tokius kaip '{{name}}' ir '{{count}}', baitas į baitą—jokių sugadintų eilučių jūsų React Native komponentuose."
+        },
+        "pluralKeys": {
+          "title": "Daugiskaitos raktų tvarkymas (_one/_other)",
+          "description": "Apdoroja i18next stiliaus daugiskaitos skaidymą, kad gramatika išliktų taisyklinga visomis tikslinėmis kalbomis jūsų mobiliojoje programėlėje."
+        },
+        "readyOutput": {
+          "title": "Paruošta react-native-localize",
+          "description": "Atsisiųskite lokalės ZIP, suderinamą su react-native-localize, expo-localization ir i18next—ta pati failų struktūra, išverstos reikšmės."
+        },
+        "parallel": {
+          "title": "Lygiagretis vertimas",
+          "description": "Visos kalbos verčiamos vienu metu. Dauguma užduočių užbaigiamos per mažiau nei 5 minutes—išleiskite mobilųjį leidimą pagal grafiką."
+        },
+        "oneTimePayment": {
+          "title": "Vienkartinis mokėjimas",
+          "description": "Jokių prenumeratų, jokių mėnesinių mokesčių. Mokėkite vieną kartą už užduotį, atsisiųskite visam laikui."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kaip susijungia React Native i18next",
+      "description": "React Native i18next projektai paleidimo metu įkelia lokalės JSON per i18next.init(). LocalePack sugeneruoja visus lokalės failus tokia pačia struktūra, kokios jūsų programėlė jau tikisi.",
+      "folderTitle": "locales/ aplankų struktūra",
+      "usageTitle": "i18next.t() React Native aplinkoje",
+      "infoCards": {
+        "runtime": "Kablio API",
+        "config": "i18next.init()",
+        "placeholders": "Vietaženkliai",
+        "plurals": "Daugiskaita"
+      }
+    },
+    "comparison": {
+      "title": "Kodėl tiesiog nenaudoti bendrinių įrankių?",
+      "description": "Bendriniai vertimo įrankiai sugadina i18next vardų sričių JSON, dvigubų riestinių skliaustų vietaženklius ir _one/_other daugiskaitos konvencijas, kurių tikisi React Native programėlės.",
+      "rows": {
+        "setupTime": "Diegimo laikas",
+        "costTransparency": "Kainos skaidrumas",
+        "nestedJson": "Vardų sričių JSON palaikymas",
+        "icuSafety": "'{{placeholder}}' ir daugiskaitos saugumas",
+        "speed": "Greitis (52 kalbos)",
+        "bestFor": "Geriausiai tinka"
+      },
+      "values": {
+        "twoMinutes": "2 minutės",
+        "hoursPerLanguage": "Valandos vienai kalbai",
+        "thirtyMinutes": "30+ minučių",
+        "lessThanFiveMin": "< 5 min.",
+        "weeks": "Savaitės",
+        "hours": "Valandos",
+        "i18nextApps": "React Native programėlės",
+        "smallProjects": "Maži projektai",
+        "enterpriseCms": "Įmonių lygio TVS"
+      }
+    },
+    "testimonials": {
+      "title": "React Native kūrėjų pasitikėjimas",
+      "quotes": {
+        "quote1": {
+          "text": "Mūsų React Native programėlė per vieną popietę buvo išleista 10 kalbų. Lokalės ZIP buvo tiesiog įkeltas tiesiai į mūsų Expo projektą.",
+          "author": "Jordan T.",
+          "role": "React Native programuotojas"
+        },
+        "quote2": {
+          "text": "react-native-localize aptiko išverstus failus be jokių konfigūracijos pakeitimų. '{{variables}}' ir daugiskaitos raktai grįžo nepakitę.",
+          "author": "Mei L.",
+          "role": "Mobiliųjų sprendimų inžinierė"
+        },
+        "quote3": {
+          "text": "Vienkartinis kainodaros modelis puikiai tinka indie programėlių leidimams. Vienkartiniam lokalizavimo darbui nereikia TMS prenumeratos.",
+          "author": "Alex R.",
+          "role": "Indie mobiliųjų programėlių programuotojas"
+        }
+      },
+      "stats": {
+        "localesSupported": "Palaikomos lokalės",
+        "placeholderPluralSafe": "'{{placeholder}}' ir saugu daugiskaitai",
+        "namespaceZip": "Mobiliesiems paruoštas ZIP"
+      }
+    },
+    "faq": {
+      "title": "Dažniausiai užduodami klausimai",
+      "description": "Viskas, ką reikia žinoti apie LocalePack, skirtą React Native i18next.",
+      "browserLinksTitle": "Taip pat prieinama naršyklės plėtiniams:",
+      "items": {
+        "namespaces": {
+          "question": "Kokius React Native i18next failų išdėstymus palaikote?",
+          "answer": "Palaikome tiek vieno failo (locales/en.json), tiek vardų srities kiekviename faile išdėstymą (locales/en/translation.json, locales/en/common.json). Išvestis tiksliai atspindi jūsų šaltinio struktūrą."
+        },
+        "plurals": {
+          "question": "Ar palaikote i18next daugiskaitos raktus (_one / _other) mobiliesiems?",
+          "answer": "Taip. Verčiame key_one, key_other ir susijusias priesagas kaip suporuotus vienetus, kad gramatika išliktų taisyklinga kiekvienai tikslinei kalbai, į kurią išleidžiate savo programėlę."
+        },
+        "placeholders": {
+          "question": "Ar '{{placeholders}}' išsaugomi React Native eilutėse?",
+          "answer": "Žinoma. Interpoliacijos žymos, tokios kaip '{{name}}', '{{count}}' ir bet kokios pasirinktinės žymos, visuose išverstuose failuose išlaikomos baitas į baitą—jokių sugadintų vykdymo metu rodomų eilučių."
+        },
+        "pricing": {
+          "question": "Kaip apskaičiuojama kaina?",
+          "answer": "Kainodara pagrįsta minimaliu 9,99 $ mokesčiu ir papildoma kaina už kiekvieną kalbą, kuri didėja pagal jūsų failo žetonų skaičių. Tikslią kainą matysite įkėlę failą."
+        },
+        "translationTime": {
+          "question": "Kiek laiko trunka vertimas?",
+          "answer": "Dauguma darbų užbaigiami per mažiau nei 5 minutes. Visas kalbas apdorojame lygiagrečiai naudodami GPT-5—pakankamai greitai, kad tilptų į jūsų leidimo procesą."
+        },
+        "outputFormat": {
+          "question": "Koks yra išvesties formatas?",
+          "answer": "Gausite ZIP su lokalės failais tokia pačia struktūra kaip jūsų šaltinis. Įkelkite jį į projektą ir įkraukite per i18next.init() su react-native-localize arba expo-localization."
+        },
+        "reactI18next": {
+          "question": "Ar tai veikia su Expo?",
+          "answer": "Taip. Išvesties lokalės failai yra paprastas JSON, suderinamas su expo-localization ir i18next. Nereikia jokių native modulių—veikia tiek su Expo Go, tiek su bare workflow."
+        },
+        "browserExtensions": {
+          "question": "Ar taip pat palaikote naršyklės plėtinius?",
+          "answer": "Taip! LocalePack taip pat palaiko Chrome, Firefox, Edge, Opera ir Safari plėtinių messages.json formatą su pilna pakaitalų apsauga ir _locales/ ZIP išvestimi."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Pasiruošę išleisti savo React Native programėlę visame pasaulyje?",
+      "description": "Mokėkite vieną kartą • Atsisiųskite lokalės ZIP • Išleiskite iOS ir Android"
+    },
+    "exampleModal": {
+      "title": "Pavyzdinė išvestis",
+      "description": "Pažiūrėkite, kaip LocalePack paverčia React Native i18next lokalės JSON į paruoštus naudoti vertimo failus.",
+      "inputLabel": "Įvestis",
+      "outputLabel": "Išvestis",
+      "inputFile": "locales/en/translation.json",
+      "outputFile": "locales/es/translation.json",
+      "outputStructure": "Išvesties failų struktūra",
+      "outputNote": "Išarchyvuokite į savo projekto šakninį katalogą. Kiekvienas locales/'{lang}'/ kelias yra paruoštas i18next.init() su react-native-localize."
+    }
+  },
+  "vue": {
+    "hero": {
+      "badge": "Sukurta specialiai vue-i18n",
+      "title": "DI lokalizacija",
+      "titleHighlight": "Vue.js programėlės",
+      "description": "Įkelkite savo vue-i18n JSON arba YAML, pasirinkite tikslines kalbas, sumokėkite vieną kartą ir atsisiųskite paruoštus naudoti lokalės failus.",
+      "trustBullets": {
+        "icuSafe": "Pipe daugiskaitos formos ir '{name}' vietaženkliai",
+        "formats": "vue-i18n JSON ir YAML",
+        "pricing": "Skaidri kainodara"
+      },
+      "codePreview": {
+        "source": "Šaltinis (anglų)",
+        "output": "Vokiečių (rezultatas)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kaip tai veikia",
+      "description": "Trys paprasti žingsniai, kad lokalizuotumėte savo Vue.js projektą. Vertimai vykdomi po apmokėjimo — mes sudedame užduotis į eilę ir per kelias minutes sugeneruojame lokalės failus.",
+      "steps": {
+        "upload": {
+          "title": "Įkelkite lokalės failą",
+          "description": "Įmeskite savo vue-i18n JSON arba YAML failą (pvz., locales/en.json). Automatiškai aptinkame pipe daugiskaitos formas ir '{placeholder}' žetonus."
+        },
+        "selectLanguages": {
+          "title": "Pasirinkite kalbas",
+          "description": "Rinkitės iš 52 kalbų. Prieš mokėdami matykite skaidrią kainodarą, pagrįstą jūsų failo dydžiu ir sudėtingumu."
+        },
+        "downloadTranslations": {
+          "title": "Atsisiųsti",
+          "description": "Sumokėkite vieną kartą per Stripe. Grąžiname lokalės failus su išsaugotomis pipe atskirtomis daugiskaitos formomis ir '{variable}' vietaženkliais."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Tiesioginė kainodaros demonstracija",
+      "title": "Skaidrios kainodaros skaičiuoklė",
+      "description": "Prieš įkeldami tiksliai matykite, kiek mokėsite. Galutinė kaina apskaičiuojama po įkėlimo pagal failo sudėtingumą ir pasirinktas kalbas.",
+      "uploadStep": {
+        "title": "1. Įkelkite failą",
+        "dropzone": "Įmeskite JSON arba YAML čia",
+        "clickToBrowse": "arba spustelėkite, kad naršytumėte",
+        "formatNote": "vue-i18n lokalės failai (JSON arba YAML). Maks. 500 KB."
+      },
+      "languageStep": {
+        "title": "2. Pasirinkite kalbas",
+        "selectedCount": "Pasirinkta {selected} iš {total} kalbų"
+      },
+      "estimateStep": {
+        "title": "3. Jūsų įkainis",
+        "languagesSelected": "Pasirinktos kalbos",
+        "finalPriceNote": "Galutinė kaina apskaičiuojama po failo įkėlimo atsiskaitymo puslapyje",
+        "oneTimePayment": "Vienkartinis mokėjimas",
+        "noSubscription": "Be prenumeratos"
+      }
+    },
+    "features": {
+      "title": "Sukurta vue-i18n kūrėjams",
+      "description": "Sukurta specialiai vue-i18n pipe daugiskaitos formoms, '{placeholder}' žetonams ir įdėtiems pranešimų objektams — ne bendras vertimo įrankis.",
+      "items": {
+        "pluralPipes": {
+          "title": "Pipe daugiskaitos formų apdorojimas",
+          "description": "Teisingai apdoroja vue-i18n pipe atskirtas daugiskaitos formas, pvz., \"car | cars\" ir \"no items | one item | '{n}' items\", pagal tikslinę kalbą."
+        },
+        "placeholderSafety": {
+          "title": "'{placeholder}' sauga",
+          "description": "Tiksliai išsaugo vue-i18n interpoliacijos žetonus, pvz., '{name}', '{count}', ir vardinį formatavimą — po vertimo nelieka sugadintų eilučių."
+        },
+        "jsonYaml": {
+          "title": "JSON ir YAML palaikymas",
+          "description": "Įkelkite JSON arba YAML lokalės failus. Aptinkame formatą ir grąžiname vertimus tuo pačiu formatu, kurį įkėlėte."
+        },
+        "readyOutput": {
+          "title": "Paruoštas rezultatas",
+          "description": "Atsisiųskite lokalės failus, paruoštus vue-i18n createI18n()—ta pati struktūra, išverstos reikšmės, įkelkite tiesiai į savo projektą."
+        },
+        "parallel": {
+          "title": "Lygiagretis vertimas",
+          "description": "Visos kalbos verčiamos vienu metu. Dauguma užduočių užbaigiamos per mažiau nei 5 minutes."
+        },
+        "oneTimePayment": {
+          "title": "Vienkartinis mokėjimas",
+          "description": "Jokių prenumeratų, jokių mėnesinių mokesčių. Mokėkite vieną kartą už užduotį, atsisiųskite visam laikui."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kaip dera vue-i18n lokalės failai",
+      "description": "vue-i18n projektuose lokalės pranešimai laikomi JSON arba YAML failuose kataloge locales/. LocalePack sugeneruoja tą pačią struktūrą kiekvienai pasirinktai kalbai.",
+      "folderTitle": "locales/ aplankų struktūra",
+      "usageTitle": "$t() naudojimas šablonuose",
+      "infoCards": {
+        "runtime": "Šablonų API",
+        "config": "Konfigūracija",
+        "placeholders": "Vietaženkliai",
+        "plurals": "Daugiskaita"
+      }
+    },
+    "comparison": {
+      "title": "Kodėl tiesiog nenaudoti bendrinių įrankių?",
+      "description": "Bendros paskirties vertimo įrankiai dažnai sugadina vue-i18n pipe daugiskaitas, '{placeholder}' žetonus ir įdėtas pranešimų struktūras.",
+      "rows": {
+        "setupTime": "Diegimo laikas",
+        "costTransparency": "Kainos skaidrumas",
+        "nestedJson": "Įdėto JSON/YAML palaikymas",
+        "pluralSafety": "'{placeholder}' ir daugiskaitos saugumas",
+        "speed": "Greitis (52 kalbos)",
+        "bestFor": "Geriausiai tinka"
+      },
+      "values": {
+        "twoMinutes": "2 minutės",
+        "hoursPerLanguage": "Valandos vienai kalbai",
+        "thirtyMinutes": "30+ minučių",
+        "lessThanFiveMin": "< 5 min.",
+        "weeks": "Savaitės",
+        "hours": "Valandos",
+        "vueApps": "Vue.js ir Nuxt programos",
+        "smallProjects": "Maži projektai",
+        "enterpriseCms": "Įmonių lygio TVS"
+      }
+    },
+    "testimonials": {
+      "title": "Vue.js kūrėjų pasitikėjimas",
+      "quotes": {
+        "quote1": {
+          "text": "Mūsų Vue programa per vieną popietę iš tik anglų kalbos tapo prieinama 12 kalbų. Pipe daugiskaitos ir '{name}' vietaženkliai grįžo nepažeisti.",
+          "author": "Marco S.",
+          "role": "Full-stack kūrėjas, Vue SPA"
+        },
+        "quote2": {
+          "text": "Pagaliau įrankis, kuris supranta vue-i18n formatą. Išvestį įkėlėme tiesiai į mūsų locales/ aplanką—be jokio rankinio taisymo.",
+          "author": "Claire D.",
+          "role": "Frontend inžinierė, Nuxt programa"
+        },
+        "quote3": {
+          "text": "Skaidri kainodara mane įtikino. Mačiau įvertį dar prieš įkeldamas nors vieną lokalės failą.",
+          "author": "Jin K.",
+          "role": "Atvirojo kodo bendraautoris"
+        }
+      },
+      "stats": {
+        "localesSupported": "Palaikomos lokalės",
+        "placeholderPluralSafe": "Suderinama su vietaženklių ir daugiskaitos formomis",
+        "readyOutput": "Paruoštas rezultatas"
+      }
+    },
+    "faq": {
+      "title": "Dažniausiai užduodami klausimai",
+      "description": "Viskas, ką reikia žinoti apie LocalePack, skirtą vue-i18n.",
+      "browserLinksTitle": "Taip pat prieinama naršyklės plėtiniams:",
+      "items": {
+        "plurals": {
+          "question": "Kaip tvarkote vue-i18n daugiskaitą su vertikaliu brūkšniu (pipe)?",
+          "answer": "Išanalizuojame ir išverčiame kiekvieną daugiskaitos formą, atskirtą vertikaliu brūkšniu (pvz., \"car | cars\" arba \"no items | one item | '{n}' items\"), kaip suporuotus vienetus, kad gramatika išliktų taisyklinga. Sudėtingesnės daugiskaitos taisyklės kiekvienai kalbai apdorojamos modelio etape."
+        },
+        "placeholders": {
+          "question": "Ar išsaugomi '{placeholder}' žetonai?",
+          "answer": "Žinoma. Interpoliacijos žetonai, tokie kaip '{name}', '{count}', ir susietos lokalės žinutės (@:key), paliekami baitas į baitą ten, kur jie turi būti išverstame tekste."
+        },
+        "yaml": {
+          "question": "Ar palaikote YAML lokalės failus?",
+          "answer": "Taip. Įkelkite JSON arba YAML — formatą aptinkame automatiškai. Rezultatas grąžinamas tuo pačiu formatu, kurį įkėlėte, todėl galite iškart įkelti jį į savo projektą."
+        },
+        "pricing": {
+          "question": "Kaip apskaičiuojama kaina?",
+          "answer": "Kaina skaičiuojama pagal mažiausią $9.99 mokestį ir papildomą mokestį už kiekvieną kalbą, kuris priklauso nuo jūsų failo žetonų skaičiaus. Didesni ar sudėtingesni failai gali kainuoti šiek tiek daugiau. Tikslią kainą matysite įkėlę failą."
+        },
+        "translationTime": {
+          "question": "Kiek laiko trunka vertimas?",
+          "answer": "Dauguma užduočių užbaigiamos per mažiau nei 5 minutes. Visas kalbas apdorojame lygiagrečiai naudodami GPT-5. Prioritetinės užduotys apdorojamos prieš eilę ir paprastai baigiamos per 1–2 minutes."
+        },
+        "outputFormat": {
+          "question": "Koks yra išvesties formatas?",
+          "answer": "Gausite lokalės failus, atitinkančius jūsų įkėlimo formatą (JSON arba YAML). Kiekvienas failas yra pilnas vertimas, paruoštas vue-i18n createI18n() konfigūracijai."
+        },
+        "nuxt": {
+          "question": "Ar tai veikia su Nuxt i18n?",
+          "answer": "Taip. Nuxt i18n naudoja vue-i18n kaip pagrindą. Kol jūsų šaltinio failai atitinka vue-i18n žinučių formatą, mūsų rezultatas yra visiškai suderinamas su @nuxtjs/i18n modulio konfigūracija."
+        },
+        "browserExtensions": {
+          "question": "Ar taip pat palaikote naršyklės plėtinius?",
+          "answer": "Taip! LocalePack taip pat palaiko Chrome, Firefox, Edge, Opera ir Safari plėtinių messages.json formatą su pilna pakaitalų apsauga ir _locales/ ZIP išvestimi."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Pasiruošę išleisti savo Vue.js programą visame pasaulyje?",
+      "description": "Sumokėkite vieną kartą • Atsisiųskite lokalės failus • Išleiskite globaliai"
+    },
+    "exampleModal": {
+      "title": "Pavyzdinė išvestis",
+      "description": "Pamatykite, kaip LocalePack paverčia vue-i18n lokalės failus į paruoštus naudoti vertimus.",
+      "inputLabel": "Įvestis",
+      "outputLabel": "Išvestis",
+      "inputFile": "locales/en.json",
+      "outputFile": "locales/de.json",
+      "outputStructure": "Išvesties failų struktūra",
+      "outputNote": "Įdėkite lokalės failus į savo projekto locales/ katalogą. Kiekvienas failas atitinka jūsų įkėlimo struktūrą."
+    }
+  },
+  "browserTech": {
+    "title": "Kaip veikia {browserName} plėtinio i18n",
+    "folderStructureLabel": "_locales/ aplankų struktūra",
+    "runtimeApiLabel": "Vykdymo laiko API",
+    "exampleCallLabel": "Pavyzdinis iškvietimas",
+    "requiredInManifestLabel": "Privaloma manifeste"
+  },
+  "browserConfig": {
+    "chrome": {
+      "extensionTerm": "Chrome plėtiniai",
+      "extensionTermSingular": "Chrome plėtinys",
+      "storeName": "„Chrome“ internetinė parduotuvė",
+      "badge": "Sukurta specialiai „Chrome“ plėtiniams",
+      "heroHighlight": "Chrome plėtiniai",
+      "bestFor": "Chrome plėtiniai",
+      "formatNote": "Tik Chrome plėtinio formatas. Maks. 500 KB.",
+      "testimonialQuote": "Pagaliau įrankis, kuris supranta Chrome plėtinių formatą. Daugiau nebereikia taisyti sugadintų vietaženklių po vertimo.",
+      "techSection": {
+        "formatNote": "„Chrome“ plėtiniai manifest.json faile nurodo „default_locale“, kad įjungtų i18n. Tuomet naršyklė vykdymo metu nuskaito lokalės eilutes iš _locales/{locale}/messages.json. Kiekvienas raktas turi lauką „message“, pasirenkamą „description“ kontekstui ir pasirenkamus „placeholders“ dinaminiams reikšmėms — visa tai „LocalePack“ supranta natūraliai.",
+        "storeNote": "„Chrome“ internetinė parduotuvė automatiškai rodo jūsų plėtinio pavadinimą ir aprašą lankytojo lokale, kai _locales/ yra jų kalbos aplankas.",
+        "blogLink": {
+          "label": "Sužinokite apie _locales formatą →"
+        }
+      }
+    },
+    "firefox": {
+      "extensionTerm": "„Firefox“ priedai",
+      "extensionTermSingular": "„Firefox“ priedas",
+      "storeName": "„Firefox“ priedai (AMO)",
+      "badge": "Sukurta specialiai „Firefox“ priedams",
+      "heroHighlight": "„Firefox“ priedai",
+      "bestFor": "„Firefox“ priedai",
+      "formatNote": "Tik „Firefox“ WebExtension formatas. Maks. 500 KB.",
+      "testimonialQuote": "Pagaliau įrankis, kuris supranta „Firefox“ priedų formatą. Daugiau nebereikia taisyti sugadintų vietaženklių po vertimo.",
+      "techSection": {
+        "formatNote": "„Firefox“ WebExtensions naudoja tą patį messages.json formatą kataloge _locales/. Laukas „default_locale“ manifest.json faile yra privalomas, kai tik egzistuoja _locales/ katalogas — jo nenurodžius priedas bus atmestas. browser.i18n API vykdymo metu nuskaito lokalės eilutes, pilnai palaikydama $PLACEHOLDER$ pakeitimą.",
+        "storeNote": "AMO (addons.mozilla.org) rodo jūsų priedo pavadinimą ir aprašą peržiūrėtojo lokale, kai yra _locales/. Nuoseklūs vertimai visose lokalėse didina patvirtinimo parduotuvėje tikimybę.",
+        "blogLink": {
+          "label": "Išsamiau apie „Firefox“ i18n →"
+        }
+      }
+    },
+    "edge": {
+      "extensionTerm": "„Edge“ plėtiniai",
+      "extensionTermSingular": "„Edge“ plėtinys",
+      "storeName": "„Microsoft Edge“ priedai",
+      "badge": "Sukurta specialiai „Edge“ plėtiniams",
+      "heroHighlight": "„Edge“ plėtiniai",
+      "bestFor": "„Edge“ plėtiniai",
+      "formatNote": "Tik „Edge“ plėtinio formatas. Maks. 500 KB.",
+      "testimonialQuote": "Pagaliau įrankis, kuris supranta „Edge“ plėtinių formatą. Daugiau nebereikia taisyti sugadintų vietaženklių po vertimo.",
+      "techSection": {
+        "formatNote": "„Microsoft Edge“ plėtiniai naudoja identišką „Chromium“ i18n formatą — tą pačią _locales/{locale}/messages.json struktūrą kaip „Chrome“. Jei jūsų plėtinys jau skirtas „Chrome“, „LocalePack“ išvestis veiks „Edge“ be jokių pakeitimų.",
+        "chromiumCompatNote": "„Edge“ sukurtas „Chromium“ pagrindu. Bet kuris _locales ZIP, veikiantis „Chrome“, veiks ir „Edge“ be jokių pakeitimų.",
+        "storeNote": "„Microsoft Edge“ priedų parduotuvė nuskaito _locales/, kad rodytų lokalizuotus plėtinių pavadinimus ir aprašus naudotojams, naršantiems parduotuvę savo kalba.",
+        "blogLink": {
+          "label": "Sužinokite Chromium i18n formatą →"
+        }
+      }
+    },
+    "opera": {
+      "extensionTerm": "„Opera“ plėtiniai",
+      "extensionTermSingular": "„Opera“ plėtinys",
+      "storeName": "„Opera“ priedai",
+      "badge": "Sukurta specialiai „Opera“ plėtiniams",
+      "heroHighlight": "„Opera“ plėtiniai",
+      "bestFor": "„Opera“ plėtiniai",
+      "formatNote": "Tik „Opera“ plėtinio formatas. Maks. 500 KB.",
+      "testimonialQuote": "Pagaliau įrankis, kuris supranta „Opera“ plėtinių formatą. Daugiau nebereikia taisyti sugadintų vietaženklių po vertimo.",
+      "techSection": {
+        "formatNote": "Opera plėtiniai kuriami naudojant Chromium WebExtension platformą — tą pačią _locales/{locale}/messages.json struktūrą kaip ir Chrome. chrome.i18n API Opera naršyklėje veikia be jokių pakeitimų, o LocalePack ZIP išvestis yra suderinama „drop-in“ principu.",
+        "chromiumCompatNote": "Opera sukurta Chromium pagrindu. Bet kuris _locales ZIP, veikiantis Chrome, veiks ir Opera be jokių pakeitimų.",
+        "storeNote": "Opera Addons parduotuvė aptarnauja naudotojus daugelyje lokalizacijų. Pilnas _locales/ aplankas reikšmingai pagerina randamumą ne angliškai kalbantiems naudotojams.",
+        "blogLink": {
+          "label": "Sužinokite Chromium i18n formatą →"
+        }
+      }
+    },
+    "safari": {
+      "extensionTerm": "Safari plėtiniai",
+      "extensionTermSingular": "Safari plėtinys",
+      "storeName": "App Store (Safari plėtiniai)",
+      "badge": "Sukurta specialiai Safari plėtiniams",
+      "heroHighlight": "Safari plėtiniai",
+      "bestFor": "Safari plėtiniai",
+      "formatNote": "Tik Safari WebExtension formatas. Maks. 500 KB.",
+      "testimonialQuote": "Pagaliau įrankis, kuris supranta Safari plėtinių formatą. Daugiau nebereikia taisyti sugadintų vietaženklių po vertimo.",
+      "techSection": {
+        "formatNote": "Safari Web Extensions naudoja tą patį WebExtension formatą kaip Chrome ir Firefox — identišką _locales/{locale}/messages.json struktūrą. Apple perėmė standartinį formatą, kad būtų lengva perkelti esamus plėtinius. browser.i18n API yra prieinamas Safari Web Extensions, o LocalePack išvestis yra visiškai suderinama.",
+        "storeNote": "Mac App Store ir iOS App Store rodo jūsų plėtinio lokalizuotą pavadinimą ir aprašą, kai _locales/ turi naudotojo kalbą. App Store Connect laikosi lokalės kodų, esančių jūsų _locales/ aplanke.",
+        "blogLink": {
+          "label": "Safari Web Extensions i18n pastabos →"
+        }
+      }
+    },
+    "nextjs": {
+      "extensionTerm": "Next.js programėlėms",
+      "extensionTermSingular": "Next.js programa",
+      "storeName": "Vercel / savarankiškas talpinimas",
+      "badge": "Sukurta specialiai next-intl ir react-i18next",
+      "heroHighlight": "Next.js programėlėms",
+      "bestFor": "Next.js / React i18n",
+      "formatNote": "next-intl, react-i18next, i18next, paprastas JSON. Maks. 500 KB.",
+      "testimonialQuote": "Įkėlėme savo next-intl messages.json ir per kelias minutes gavome nepriekaištingai suformuotus lokalės failus.",
+      "techSection": {
+        "formatNote": "Next.js i18n naudoja įdėtinius JSON failus messages/ arba locales/ kataloguose. LocalePack automatiškai atpažįsta next-intl, react-i18next ir i18next formatus, išsaugo '{variable}' ir '{{variable}}' vietaženklius bei apdoroja ICU daugiskaitos pranešimus.",
+        "storeNote": "Įdiekite lokalės failus į savo messages/ arba public/locales/ katalogą. next-intl pagal numatytuosius nustatymus skaito iš messages/{locale}.json.",
+        "blogLink": {
+          "label": "Supraskite messages.json formatą →"
+        }
+      }
+    }
+  },
+  "breadcrumbs": {
+    "home": "Pagrindinis",
+    "guides": "Gidai",
+    "successCases": "Sėkmės istorijos",
+    "browserLabels": {
+      "chrome": "Chrome plėtiniai",
+      "firefox": "Firefox priedai",
+      "edge": "Edge plėtiniai",
+      "safari": "Safari plėtiniai",
+      "opera": "Opera plėtiniai",
+      "nextjs": "Next.js programos",
+      "i18next": "i18next JSON lokalizavimas",
+      "vue": "Vue.js programos",
+      "react-i18next": "react-i18next lokalizavimas",
+      "react-native": "React Native lokalizavimas"
+    }
+  },
+  "privacy": {
+    "title": "Privatumo politika"
+  },
+  "terms": {
+    "title": "Paslaugų teikimo sąlygos"
+  },
+  "support": {
+    "title": "Susisiekti su palaikymo komanda",
+    "backToHome": "Atgal į pradžią",
+    "messageSent": "Žinutė išsiųsta!",
+    "messageSentDesc": "Atsakysime jums kuo greičiau.",
+    "sendAnother": "Siųsti kitą žinutę",
+    "cardDesc": "Turite klausimą ar problemą? Esame čia, kad padėtume.",
+    "nameLabel": "Pavadinimas",
+    "nameOptional": "(nebūtina)",
+    "namePlaceholder": "Jūsų vardas",
+    "emailLabel": "El. paštas",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "Įveskite galiojantį el. pašto adresą",
+    "orderIdLabel": "Užsakymo ID",
+    "orderIdPlaceholder": "pvz., abc123-def456",
+    "orderIdHelp": "Jei jūsų užklausa susijusi su konkrečiu užsakymu, nurodykite užsakymo ID",
+    "messageLabel": "Pranešimas",
+    "messagePlaceholder": "Aprašykite savo problemą ar klausimą...",
+    "recaptchaRequired": "Prašome atlikti reCAPTCHA patvirtinimą.",
+    "sending": "Siunčiama...",
+    "sendButton": "Siųsti žinutę",
+    "directEmailText": "Taip pat galite parašyti mums tiesiogiai el. paštu"
+  },
+  "auth": {
+    "signInTitle": "Prisijunkite prie savo paskyros",
+    "signUpTitle": "Sukurkite savo paskyrą",
+    "emailLabel": "El. paštas",
+    "emailPlaceholder": "Įveskite savo el. paštą",
+    "passwordLabel": "Slaptažodis",
+    "passwordPlaceholder": "Įveskite savo slaptažodį",
+    "loading": "Įkeliama...",
+    "signInButton": "Prisijungti",
+    "signUpButton": "Registruotis",
+    "orContinueWith": "Arba tęskite su",
+    "newToPlatform": "Naujas mūsų platformoje?",
+    "alreadyHaveAccount": "Jau turite paskyrą?",
+    "createAccount": "Sukurti paskyrą",
+    "signInToExisting": "Prisijungti prie esamos paskyros",
+    "errors": {
+      "authRequired": "Reikalingas autentifikavimas",
+      "invalidCredentials": "Neteisingas el. paštas arba slaptažodis. Bandykite dar kartą.",
+      "signUpFailed": "Nepavyko sukurti paskyros. Bandykite dar kartą.",
+      "googleSignInFailed": "Nepavyko prisijungti per „Google“. Bandykite dar kartą.",
+      "generic": "Įvyko klaida. Bandykite dar kartą.",
+      "passwordSameAsCurrent": "Naujas slaptažodis turi skirtis nuo dabartinio slaptažodžio.",
+      "passwordMismatch": "Naujas slaptažodis ir patvirtinimo slaptažodis nesutampa.",
+      "updatePasswordFailed": "Nepavyko atnaujinti slaptažodžio.",
+      "incorrectPasswordDelete": "Neteisingas slaptažodis. Paskyros ištrinti nepavyko.",
+      "deleteAccountFailed": "Nepavyko ištrinti paskyros. Bandykite dar kartą.",
+      "updateAccountFailed": "Nepavyko atnaujinti paskyros."
+    },
+    "success": {
+      "passwordUpdated": "Slaptažodis sėkmingai atnaujintas.",
+      "accountUpdated": "Paskyra sėkmingai atnaujinta."
+    }
+  },
+  "dashboard": {
+    "copyToClipboard": "Kopijuoti į iškarpinę",
+    "loading": "Įkeliama...",
+    "getStarted": "Pradėti"
+  },
+  "storeListing": {
+    "hero": {
+      "badge": "Chrome Web Store įrašo vertimas",
+      "title": "Išverskite savo",
+      "titleHighlight": "Chrome Web Store įrašą",
+      "description": "Įveskite plėtinio pavadinimą, trumpą aprašą ir parduotuvės aprašą. Gaukite vertimus į 52 lokalizacijas paruoštame įkelti ZIP faile.",
+      "tryItNow": "Išbandykite dabar",
+      "trustBullets": {
+        "cwsReady": "CWS paruošta išvestis",
+        "charLimits": "Taikomi simbolių limitai",
+        "transparentPricing": "Skaidri kainodara"
+      },
+      "codePreview": {
+        "source": "Šaltinis (anglų)",
+        "output": "Vokiečių (rezultatas)"
+      },
+      "localesBadge": "52 lokalizacijos"
+    },
+    "howItWorks": {
+      "title": "Kaip tai veikia",
+      "description": "Trys paprasti žingsniai, kaip lokalizuoti savo Chrome Web Store įrašą. Failų įkelti nereikia — tiesiog įveskite įrašo tekstą.",
+      "steps": {
+        "enterListing": {
+          "title": "Įveskite savo įrašą",
+          "description": "Užpildykite 3 laukus: plėtinio pavadinimas (75 simboliai), trumpas aprašas (132 simboliai) ir parduotuvės aprašas (16 000 simbolių). Simbolių limitus tikriname realiuoju laiku."
+        },
+        "selectLanguages": {
+          "title": "Pasirinkite kalbas ir pamatykite kainą",
+          "description": "Rinkitės iš 52 kalbų. Prieš mokėdami matykite skaidrią kainodarą pagal teksto ilgį."
+        },
+        "downloadZip": {
+          "title": "Atsisiųskite ZIP",
+          "description": "Sumokėkite vieną kartą per Stripe. Sugeneruojame _locales/'{lang}'/messages.json failus su appName, shortDesc ir storeDesc raktais — supakuotus į ZIP."
+        }
+      }
+    },
+    "features": {
+      "title": "Sukurta CWS leidėjams",
+      "description": "Sukurta specialiai Chrome Web Store įrašų vertimui. Ne bendrinis vertimo įrankis.",
+      "items": {
+        "cwsFormatAware": {
+          "title": "Pritaikyta CWS formatui",
+          "description": "Sukurta specialiai Chrome Web Store įrašo laukams: plėtinio pavadinimas (75 simboliai), trumpas aprašas (132 simboliai) ir parduotuvės aprašas (16 000 simbolių)."
+        },
+        "charLimitEnforcement": {
+          "title": "Simbolių limito laikymosi užtikrinimas",
+          "description": "Kiekvienas vertimas tikrinamas pagal CWS simbolių limitus kiekvienam laukui ir kiekvienai kalbai. Nereikia tikrinti rankiniu būdu."
+        },
+        "marketingQuality": {
+          "title": "Rinkodaros lygio vertimai",
+          "description": "DI pritaikytas rinkodaros tekstams — natūralūs, įtikinami vertimai, išsaugantys jaustukus, formatavimą ir prekės ženklų pavadinimus."
+        },
+        "zipExport": {
+          "title": "ZIP eksportas + automatizavimo scenarijus",
+          "description": "Atsisiųskite ZIP su _locales/'{lang}'/messages.json struktūra ir automatizavimo scenarijumi masiniam įkėlimui į CWS Dashboard."
+        },
+        "parallelProcessing": {
+          "title": "Lygiagretus apdorojimas",
+          "description": "Visos 52 kalbos verčiamos vienu metu. Dauguma užduočių užbaigiamos per mažiau nei 5 minutes."
+        },
+        "oneTimePayment": {
+          "title": "Vienkartinis mokėjimas",
+          "description": "Jokių prenumeratų, jokių mėnesinių mokesčių. Mokėkite vieną kartą už užduotį, atsisiųskite visam laikui."
+        }
+      }
+    },
+    "comparison": {
+      "title": "Kodėl neversti rankiniu būdu?",
+      "description": "52 kalbos × 3 laukai = 156 atskiri vertimai. LocalePack tai padaro per kelias minutes.",
+      "rows": {
+        "setupTime": "Diegimo laikas",
+        "charLimitEnforcement": "Simbolių limito laikymosi užtikrinimas",
+        "cwsFormatOutput": "CWS formato išvestis",
+        "automationScript": "Įtrauktas automatizavimo scenarijus",
+        "speed": "Greitis (52 kalbos)",
+        "bestFor": "Geriausiai tinka"
+      },
+      "values": {
+        "twoMinutes": "2 minutės",
+        "hoursPerLanguage": "Valandos vienai kalbai",
+        "thirtyMinutes": "30+ minučių",
+        "lessThanFiveMin": "< 5 min.",
+        "weeks": "Savaitės",
+        "hours": "Valandos",
+        "cwsListings": "CWS įrašai",
+        "oneToTwoLanguages": "1–2 kalbos",
+        "enterpriseWebApps": "Įmonių žiniatinklio programos"
+      }
+    },
+    "faq": {
+      "title": "Dažniausiai užduodami klausimai",
+      "description": "Viskas, ką reikia žinoti apie CWS įrašo vertimą.",
+      "crossLinksTitle": "Taip pat prieinama:",
+      "crossLinks": {
+        "chromeExtension": "Chrome plėtinys",
+        "nextjs": "Next.js"
+      },
+      "items": {
+        "differenceVsExtension": {
+          "question": "Kuo tai skiriasi nuo vertimo per Chrome plėtinį?",
+          "answer": "Chrome plėtinio modulis verčia jūsų plėtinio messages.json failą (UI tekstus). Šis modulis verčia jūsų Chrome Web Store įrašą — pavadinimą, trumpą aprašą ir pilną parduotuvės aprašą, kurį naudotojai mato parduotuvės puslapyje. Abu pateikia tą patį _locales/ ZIP formatą."
+        },
+        "charLimits": {
+          "question": "Kokie yra simbolių limitai?",
+          "answer": "Plėtinio pavadinimas: maks. 75 simboliai, Trumpas aprašymas: maks. 132 simboliai, Parduotuvės aprašymas: maks. 16 000 simbolių. Šie limitai taikomi kiekvienai kalbai atskirai — užtikriname, kad kiekvienas vertimas tilptų į CWS limitus."
+        },
+        "uploadTranslations": {
+          "question": "Kaip įkelti vertimus į Chrome Web Store?",
+          "answer": "Jūsų ZIP faile yra automatizavimo scenarijus (automate.js). Atidarykite CWS Developer Dashboard → Store Listing skirtuką, įklijuokite scenarijų į DevTools konsolę, pasirinkite aplanką _locales, ir jis automatiškai užpildo visas kalbas. Pridėtas nuoseklus vadovas."
+        },
+        "storeDescManifest": {
+          "question": "Kas nutinka storeDesc manifest.json faile?",
+          "answer": "Raktas storeDesc NĖRA naudojamas manifest.json faile — jis skirtas tik CWS Dashboard. Jūsų manifest.json nurodo appName ir shortDesc per __MSG_appName__ ir __MSG_shortDesc__ vietos rezervavimo žymes. Parduotuvės aprašymas įkeliamas atskirai per CWS sąsają."
+        },
+        "pricing": {
+          "question": "Kaip apskaičiuojama kaina?",
+          "answer": "Kaina nustatoma pagal mažiausią $9.99 mokestį ir papildomą kainą už kiekvieną kalbą, kuri didėja pagal jūsų teksto žetonų (token) skaičių. Ilgesni parduotuvės aprašymai = didesnės kainos. Tikslią kainą matote prieš apmokėdami."
+        },
+        "emojiFormatting": {
+          "question": "Ar išsaugomi jaustukai ir formatavimas?",
+          "answer": "Taip. Mūsų DI tiksliai išsaugo jaustukus (🔥, ⭐ ir kt.), eilučių lūžius, punktus, numeruotus sąrašus ir prekių ženklų pavadinimus taip, kaip juos parašėte. Konvertuojamas tik verčiamas tekstas."
+        },
+        "supportedLanguages": {
+          "question": "Kokios kalbos palaikomos?",
+          "answer": "Palaikome visas 52 „Chrome Web Store“ lokalizacijas: vokiečių, prancūzų, ispanų, japonų, korėjiečių, kinų (supaprastintą ir tradicinę), arabų, hindi, rusų ir daugelį kitų. Kiekviena lokalizacija naudoja teisingą CWS lokalės kodą."
+        },
+        "inExtensionStrings": {
+          "question": "Ar galiu taip pat išversti savo plėtinio vidines eilutes?",
+          "answer": "Taip! Naudokite mūsų „Chrome“ plėtinio modulį, kad išverstumėte savo messages.json failą plėtinio UI eilutėms. Abu moduliai sukuria tą patį _locales/ ZIP formatą, todėl galite sujungti rezultatus."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "Patikima CWS leidėjų",
+      "quotes": {
+        "quote1": {
+          "text": "Rankiniu būdu išversti savo CWS įrašą į 20 kalbų man užtruko visą dieną. „LocalePack“ visas 52 padarė per mažiau nei 5 minutes.",
+          "author": "Alex R.",
+          "role": "Nepriklausomas kūrėjas, „Tab Manager“ plėtinys"
+        },
+        "quote2": {
+          "text": "Vien automatizavimo scenarijus sutaupė man valandų valandas spaudinėjant per CWS valdymo skydelio kalbų perjungiklį. Tikras žaidimo taisyklių keitiklis.",
+          "author": "Priya M.",
+          "role": "Plėtinio leidėjas"
+        },
+        "quote3": {
+          "text": "Išversto teksto simbolių limitai visada buvo galvos skausmas. „LocalePack“ tuo pasirūpina automatiškai — daugiau jokių sutrumpintų parduotuvės aprašymų.",
+          "author": "Jonas K.",
+          "role": "„Chrome“ plėtinių agentūra"
+        }
+      },
+      "stats": {
+        "localesSupported": "Palaikomos lokalės",
+        "fieldsPerLocale": "Laukų skaičius vienai lokalei",
+        "readyToUpload": "Paruošta įkelti"
+      }
+    },
+    "finalCta": {
+      "title": "Pasiruošę lokalizuoti savo „Chrome Web Store“ įrašą?",
+      "description": "Mokėkite vieną kartą • Atsisiųskite ZIP • Įkelkite į CWS per kelias sekundes",
+      "tryLocalePack": "Išbandykite LocalePack"
+    },
+    "codeExample": {
+      "title": "Kaip veikia CWS įrašo i18n",
+      "descriptionPart1": "„Chrome Web Store“ naudoja tą pačią",
+      "descriptionPart2": "aplankų struktūrą kaip ir plėtinio i18n. Jūsų įrašo pavadinimas ir trumpas aprašymas yra nurodomi",
+      "descriptionPart3": "per",
+      "descriptionPart4": "vietos rezervavimo ženklus, o pilnas parduotuvės aprašymas įkeliamas tiesiai į CWS valdymo skydelį.",
+      "folderStructureLabel": "_locales/ aplankų struktūra",
+      "messagesJsonLabel": "messages.json (kiekvienai lokalei)",
+      "manifestJsonLabel": "manifest.json",
+      "charLimits": {
+        "appName": "appName",
+        "shortDesc": "shortDesc",
+        "storeDesc": "storeDesc",
+        "appNameLimit": "maks. 75 simboliai",
+        "shortDescLimit": "maks. 132 simboliai",
+        "storeDescLimit": "maks. 16 000 simbolių"
+      },
+      "footerNote": "„Chrome Web Store“ automatiškai rodo jūsų plėtinio pavadinimą ir trumpą aprašymą lankytojo lokale. Parduotuvės aprašymas turi būti įkeliamas kiekviena kalba per CWS valdymo skydelį — „LocalePack“ įtraukia automatizavimo scenarijų, kad tai atliktumėte per kelias sekundes."
+    }
+  },
+  "storeListingEstimator": {
+    "badge": "Tiesioginė kainodaros demonstracija",
+    "title": "Skaidrios kainodaros skaičiuoklė",
+    "description": "Įveskite savo įrašo tekstą, pasirinkite kalbas ir pamatykite kainą prieš mokėdami.",
+    "enterListingTitle": "1. Įveskite savo įrašą",
+    "selectLanguagesTitle": "2. Pasirinkite kalbas",
+    "estimateTitle": "3. Jūsų įkainis",
+    "extensionNameLabel": "Plėtinio pavadinimas",
+    "shortDescLabel": "Trumpas aprašymas",
+    "storeDescLabel": "Parduotuvės aprašymas",
+    "extensionNamePlaceholder": "pvz., Tamsusis režimas",
+    "shortDescPlaceholder": "pvz., Įjunkite tamsųjį režimą vienu paspaudimu.",
+    "storeDescPlaceholder": "Pilnas parduotuvės aprašymas...",
+    "fieldsNote": "3 laukai → išverčiami į visas pasirinktas kalbas",
+    "fields": "Laukai",
+    "fieldsValue": "3 (pavadinimas, trumpas, pilnas)",
+    "finalPriceNote": "Galutinė kaina apskaičiuojama po pateikimo atsiskaitymo puslapyje",
+    "selectedCount": "Pasirinkta {selected} iš {total} kalbų",
+    "languagesSelected": "Pasirinktos kalbos",
+    "oneTimePaymentNote": "Vienkartinis mokėjimas • Be prenumeratos"
+  },
+  "server": {
+    "error": {
+      "ORDER_NOT_FOUND": "Užsakymas nerastas",
+      "FILE_REQUIRED": "Failas yra privalomas",
+      "FILE_NOT_UPLOADED": "Pirmiausia įkelkite failą",
+      "FILE_UPLOAD_FAILED": "Nepavyko įkelti failo. Bandykite dar kartą.",
+      "INVALID_LANGUAGES": "Pasirinkite bent vieną tikslinę kalbą",
+      "PRICE_MISMATCH": "Kaina pasikeitė. Atnaujinkite puslapį ir bandykite dar kartą.",
+      "ZIP_NOT_READY": "Jūsų ZIP dar neparuoštas. Palaukite.",
+      "ORDER_RETRY_AFTER_DOWNLOAD": "Po atsisiuntimo užsakymo pakartoti negalima",
+      "ORDER_ALREADY_PAID": "Šis užsakymas jau apmokėtas",
+      "ORDER_ALREADY_REFUNDED": "Šis užsakymas jau grąžintas",
+      "NO_PAYMENT_RECORD": "Užsakymas neturi mokėjimo įrašo",
+      "INVALID_ORDER_STATUS": "Užsakymas nėra reikiamos būsenos šiam veiksmui",
+      "STRIPE_SESSION_NOT_FOUND": "Šiam užsakymui nerasta apmokėta mokėjimo sesija",
+      "RECAPTCHA_REQUIRED": "Būtinas reCAPTCHA patvirtinimas",
+      "RECAPTCHA_FAILED": "reCAPTCHA patvirtinimas nepavyko",
+      "TOKEN_NOT_AUTHORIZED": "Neturite teisės pasiekti šio užsakymo",
+      "INVALID_TOKEN": "Neteisingas arba pasibaigęs sesijos prieigos raktas",
+      "ADMIN_KEY_NOT_CONFIGURED": "Administratoriaus prieiga nesukonfigūruota",
+      "INVALID_ADMIN_KEY": "Neteisingi administratoriaus prisijungimo duomenys",
+      "MISSING_STRIPE_SIGNATURE": "Trūksta mokėjimo parašo",
+      "MISSING_RAW_BODY": "Neteisinga mokėjimo užklausa",
+      "WEBHOOK_PROCESSING_FAILED": "Mokėjimo apdorojimas nepavyko",
+      "UNKNOWN": "Įvyko netikėta klaida. Bandykite dar kartą."
+    }
+  }
+}

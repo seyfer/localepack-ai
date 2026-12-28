@@ -1,0 +1,34 @@
+{
+  "ignoreFiles": ["out/**", "node_modules/**", ".next/**", "dist/**", "tmp/**"],
+  "extends": ["stylelint-config-standard", "stylelint-config-recess-order"],
+  "rules": {
+    "no-invalid-position-at-import-rule": null,
+    "import-notation": "string",
+    "alpha-value-notation": null,
+    "at-rule-empty-line-before": null,
+    "color-function-notation": "legacy",
+    "function-no-unknown": [
+      true,
+      {
+        "ignoreFunctions": ["theme", "calc", "var", "hsl", "rgb"]
+      }
+    ],
+    "media-query-no-invalid": null,
+    "no-descending-specificity": null,
+    "no-empty-source": null,
+    "selector-pseudo-element-no-unknown": [
+      true,
+      {
+        "ignorePseudoElements": ["deep"]
+      }
+    ],
+    "selector-class-pattern": null,
+    "value-keyword-case": null,
+    "at-rule-no-unknown": [
+      true,
+      {
+        "ignoreAtRules": ["tailwind", "apply", "layer", "plugin", "theme", "custom-variant"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+# LocalePack
+
+> LocalePack (https://localepack.app) is a format-aware AI localization service for browser extensions and JSON locale files. Upload your messages.json, choose languages, and download a ready-to-ship _locales ZIP — placeholder-safe, format-compliant translations into 52 languages. No subscription, no TMS setup: pay once per translation order (from $9.99).
+
+LocalePack preserves placeholders, plurals, and file structure across all locales, and works for Chrome, Firefox, Edge, Safari, and Opera extensions as well as Next.js, i18next, react-i18next, React Native, and Vue apps. Chrome Web Store listing translation is also supported.
+
+## Product
+
+- [Chrome extension localization](https://localepack.app/): Translate chrome.i18n messages.json and download a _locales ZIP
+- [messages.json translator](https://localepack.app/messages-json-translator): Upload any messages.json and get it translated into 52 languages
+- [WebExtension localization](https://localepack.app/webextension-localization): Cross-browser WebExtension i18n translation
+- [Store listing translation](https://localepack.app/store-listing): Localize your Chrome Web Store listing copy
+- [Firefox add-on localization](https://localepack.app/firefox)
+- [Edge extension localization](https://localepack.app/edge)
+- [Safari web extension localization](https://localepack.app/safari)
+- [Opera extension localization](https://localepack.app/opera)
+- [Next.js localization](https://localepack.app/nextjs): Translate next-intl / Next.js JSON message files
+- [i18next localization](https://localepack.app/i18next): Translate i18next JSON resources with namespaces and plurals
+- [react-i18next localization](https://localepack.app/react-i18next)
+- [React Native localization](https://localepack.app/react-native)
+- [Vue localization](https://localepack.app/vue): Translate vue-i18n locale files
+
+## Guides
+
+- [All guides](https://localepack.app/guides): Practical guides on browser-extension and JSON i18n
+- [messages.json format explained](https://localepack.app/guides/messages-json-format-explained)
+- [How to localize a Chrome extension](https://localepack.app/guides/how-to-localize-chrome-extension)
+- [Chrome extension _locales structure](https://localepack.app/guides/chrome-extension-i18n-locales-structure)
+- [default_locale rules and errors](https://localepack.app/guides/default-locale-rules-and-errors)
+- [Validate messages.json](https://localepack.app/guides/validate-messages-json)
+- [__MSG_ keys in manifest.json](https://localepack.app/guides/msg-key-manifest-json)
+- [Firefox WebExtensions i18n](https://localepack.app/guides/firefox-webextensions-i18n-messages-json)
+- [Safari web extensions localization](https://localepack.app/guides/safari-web-extensions-localization)
+- [Store listing vs in-extension i18n](https://localepack.app/guides/store-listing-vs-in-extension-i18n)
+- [Chrome listing automation](https://localepack.app/guides/chrome-listing-automation)
+- [Browser extension i18n without a TMS](https://localepack.app/guides/browser-extension-i18n-without-tms)
+- [i18next JSON format, namespaces, plurals](https://localepack.app/guides/i18next-json-format-namespaces-plurals)
+- [Next.js i18n: next-intl vs react-i18next](https://localepack.app/guides/nextjs-i18n-next-intl-vs-react-i18next)
+- [vue-i18n locale files: JSON, YAML, plurals](https://localepack.app/guides/vue-i18n-locale-files-json-yaml-plurals)
+
+## Comparisons
+
+- [LocalePack vs Lokalise for Chrome extensions](https://localepack.app/guides/localepack-vs-lokalise-chrome-extensions)
+- [LocalePack vs Crowdin for messages.json](https://localepack.app/guides/localepack-vs-crowdin-messages-json)
+- [LocalePack vs Phrase for Next.js JSON](https://localepack.app/guides/localepack-vs-phrase-nextjs-json)
+- [LocalePack vs POEditor for i18next JSON](https://localepack.app/guides/localepack-vs-poeditor-i18next-json)
+- [LocalePack vs Localeship for Chrome store listings](https://localepack.app/guides/localepack-vs-localeship-chrome-store-listing)
+
+## Success cases
+
+- [All success cases](https://localepack.app/success-cases): Real products localized with LocalePack
+- [AstrologerAI](https://localepack.app/success-cases/astrologerai)
+- [DevToys New Tab](https://localepack.app/success-cases/devtoys-new-tab)
+- [DevToys Pro](https://localepack.app/success-cases/devtoys-pro)
+- [LocalePack itself](https://localepack.app/success-cases/localepack)
+
+## Company
+
+- [Support](https://localepack.app/support): Help with uploads, languages, ZIP downloads, and refunds
+- [Privacy Policy](https://localepack.app/privacy)
+- [Terms of Service](https://localepack.app/terms)
+
+## Optional
+
+- [Sitemap](https://localepack.app/sitemap.xml): All indexable pages, including localized versions

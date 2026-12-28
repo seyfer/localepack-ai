@@ -1,0 +1,1912 @@
+{
+  "metadata": {
+    "title": "LocalePack - Chrome 擴充功能的 AI 在地化",
+    "description": "上傳你的來源 messages.json，選擇語言，一次付費，下載可直接上架的 _locales ZIP。專為 Chrome 擴充功能打造。"
+  },
+  "common": {
+    "cookieConsent": {
+      "links": {
+        "privacyPolicy": "隱私權政策",
+        "cookiePolicy": "Cookie 政策"
+      },
+      "consentModal": {
+        "title": "我們使用 Cookie",
+        "description": "我們使用 Cookie 來提升你的瀏覽體驗並分析網站流量。點擊「全部接受」即表示你同意我們使用 Cookie。",
+        "acceptAllBtn": "全部接受",
+        "acceptNecessaryBtn": "全部拒絕",
+        "showPreferencesBtn": "管理偏好設定"
+      },
+      "preferencesModal": {
+        "title": "Cookie 偏好設定",
+        "acceptAllBtn": "全部接受",
+        "acceptNecessaryBtn": "全部拒絕",
+        "savePreferencesBtn": "儲存偏好設定",
+        "closeIconLabel": "關閉",
+        "sections": {
+          "usage": {
+            "title": "Cookie 使用情況",
+            "description": "我們使用 Cookie 以確保網站的基本功能並提升您的線上體驗。您可以隨時選擇針對各類別同意或拒絕。"
+          },
+          "necessary": {
+            "title": "絕對必要的 Cookie",
+            "description": "這些 Cookie 對於我們網站的正常運作至關重要。沒有這些 Cookie，網站將無法正常運作。"
+          },
+          "analytics": {
+            "title": "分析 Cookie",
+            "description": "這些 Cookie 會透過 Google Analytics 匿名收集並回報資訊，協助我們了解訪客如何與我們的網站互動。"
+          }
+        }
+      }
+    },
+    "brandName": "LocalePack",
+    "tryItNow": "立即試用",
+    "seeExample": "查看範例",
+    "continueToCheckout": "繼續前往結帳",
+    "tryLocalePack": "試用 LocalePack",
+    "learnMore": "了解更多",
+    "all": "全部",
+    "clear": "清除",
+    "searchLanguages": "搜尋語言...",
+    "localesCount": "{count} 種語言",
+    "privacyLink": "隱私權",
+    "termsLink": "條款",
+    "supportLink": "支援",
+    "blogLink": "指南",
+    "devGuidesLink": "開發者指南",
+    "successCasesLink": "成功案例",
+    "browserDropdown": "瀏覽器擴充功能",
+    "chromeLink": "Chrome",
+    "firefoxLink": "Firefox",
+    "edgeLink": "Edge",
+    "operaLink": "Opera",
+    "safariLink": "Safari",
+    "nextjsLink": "Next.js",
+    "i18nextLink": "i18next",
+    "vueLink": "Vue.js",
+    "reactLink": "React",
+    "reactNativeLink": "React Native",
+    "frontEndDropdown": "前端",
+    "cwsListingLink": "CWS 列表頁",
+    "menuOpen": "開啟選單",
+    "menuClose": "關閉選單",
+    "mainNavLabel": "主要導覽",
+    "mobileNavLabel": "行動版導覽",
+    "toggleTheme": "切換主題",
+    "noLanguageFound": "找不到語言。",
+    "statusLink": "狀態",
+    "copyright": "© {year} LocalePack。保留所有權利。",
+    "translatedWith": "本專案使用以下工具翻譯：",
+    "selectLanguage": "選擇語言",
+    "localeLabels": {
+      "en": "英文"
+    }
+  },
+  "hero": {
+    "badge": "專為 Chrome 擴充功能打造",
+    "title": "適用於以下項目的 AI 在地化：",
+    "titleHighlight": "Chrome 擴充功能",
+    "description": "上傳你的來源 messages.json，選擇目標語言，一次付費，下載可直接上架的 _locales ZIP。",
+    "trustBullets": {
+      "placeholderSafe": "占位符安全的翻譯",
+      "browserCompliant": "符合 {browserName} messages.json 規範",
+      "transparentPricing": "透明定價"
+    },
+    "codePreview": {
+      "source": "來源語言（範例）",
+      "output": "德文（輸出）"
+    }
+  },
+  "howItWorks": {
+    "title": "運作方式",
+    "description": "只要三個簡單步驟即可在地化你的 {extensionTermSingular}。翻譯會在付款後開始執行——我們會將工作排入佇列，並在幾分鐘內產生 ZIP。",
+    "steps": {
+      "upload": {
+        "title": "上傳",
+        "description": "拖放你的來源 messages.json 檔案。我們會立即解析並驗證 {extensionTermSingular} 格式。"
+      },
+      "selectLanguages": {
+        "title": "選擇語言並查看價格",
+        "description": "從 52 種語言中選擇。付款前即可依檔案大小查看透明定價。"
+      },
+      "downloadZip": {
+        "title": "下載 ZIP",
+        "description": "透過 Stripe 一次付費。我們會產生所有 _locales/'{'lang'}'/messages.json 檔案，並將它們打包成 ZIP。"
+      }
+    }
+  },
+  "pricing": {
+    "badge": "即時定價示範",
+    "title": "透明定價估算器",
+    "description": "上傳前就能清楚知道你將支付的金額。最終報價會在上傳後，依字串長度與所選語言計算。",
+    "uploadStep": {
+      "title": "1. 上傳檔案",
+      "dropzone": "將 messages.json 拖曳到這裡",
+      "clickToBrowse": "或點擊以瀏覽",
+      "formatNote": "僅支援 Chrome 擴充功能格式。最大 500KB。"
+    },
+    "languageStep": {
+      "title": "2. 選擇語言",
+      "selectedCount": "已選擇 {total} 種語言中的 {selected} 種"
+    },
+    "estimateStep": {
+      "title": "3. 您的預估",
+      "languagesSelected": "已選擇的語言",
+      "finalPriceNote": "最終價格將於結帳頁面上傳檔案後計算",
+      "oneTimePayment": "一次性付款",
+      "noSubscription": "無訂閱"
+    }
+  },
+  "features": {
+    "title": "為開發者打造",
+    "description": "專為 {extensionTermSingular} 語系格式打造。不是通用翻譯工具。",
+    "items": {
+      "chromeFormat": {
+        "title": "支援 {browserName} 格式",
+        "description": "專為 {extensionTermSingular} 的 messages.json 結構打造，支援 message、description 與 placeholders。"
+      },
+      "placeholderProtection": {
+        "title": "佔位符保護",
+        "description": "完整保留 $PLACEHOLDER$ 語法，不做任何變更。您的變數在所有語言中都能保持完整。"
+      },
+      "descriptionContext": {
+        "title": "描述脈絡",
+        "description": "我們會讀取您的 description 欄位，並將其作為脈絡提示，以提供更精準的 AI 翻譯。"
+      },
+      "zipExport": {
+        "title": "可直接匯出 ZIP",
+        "description": "下載包含正確 _locales/'{'lang'}'/messages.json 資料夾結構的 ZIP。直接放進您的擴充功能即可。"
+      },
+      "parallelProcessing": {
+        "title": "平行處理",
+        "description": "所有語言同時翻譯。多數工作可在 5 分鐘內完成。"
+      },
+      "oneTimePayment": {
+        "title": "一次性付款",
+        "description": "無訂閱、無月費。每次工作付一次，永久下載。"
+      }
+    }
+  },
+  "comparison": {
+    "title": "為什麼不直接用通用工具？",
+    "description": "通用翻譯工具不了解 {extensionTermSingular} 格式。",
+    "columns": {
+      "localePack": "LocalePack",
+      "manualTranslation": "人工翻譯",
+      "genericTms": "通用 TMS"
+    },
+    "rows": {
+      "setupTime": "設定時間",
+      "costTransparency": "成本透明度",
+      "formatSafety": "{browserName} 格式安全性",
+      "placeholderProtection": "佔位符保護",
+      "speed": "速度（52 種語言）",
+      "bestFor": "最適合"
+    },
+    "values": {
+      "twoMinutes": "2 分鐘",
+      "hoursPerLanguage": "每種語言數小時",
+      "thirtyMinutes": "30 分鐘以上",
+      "lessThanFiveMin": "< 5 分鐘",
+      "weeks": "週",
+      "hours": "小時",
+      "chromeExtensions": "Chrome 擴充功能",
+      "smallProjects": "小型專案",
+      "enterpriseWebApps": "企業級 Web 應用程式"
+    }
+  },
+  "notFound": {
+    "title": "找不到頁面",
+    "description": "您要找的頁面可能已被移除、名稱已變更，或暫時無法使用。",
+    "backHome": "返回首頁"
+  },
+  "successCasesSection": {
+    "title": "成功案例",
+    "subtitle": "使用 LocalePack 的真實專案，最多可支援 52 種語言，觸及全球受眾。",
+    "viewAll": "查看所有成功案例"
+  },
+  "testimonials": {
+    "title": "深受擴充功能開發者信賴",
+    "quotes": {
+      "quote1": {
+        "text": "幫我省下好幾個小時的繁瑣工作。上傳我的 messages.json，就能拿到完全符合我所需格式的完美翻譯。",
+        "author": "Sarah K.",
+        "role": "獨立開發者，AdBlock 擴充功能"
+      },
+      "quote2": {
+        "text": "終於有一個懂 Chrome 擴充功能格式的工具了。翻譯後再也不用修復壞掉的 placeholder。",
+        "author": "Marcus T.",
+        "role": "擴充功能維護者"
+      },
+      "quote3": {
+        "text": "透明定價是我決定購買的關鍵。在上傳任何內容之前，我就清楚知道自己會付多少。",
+        "author": "Dev J.",
+        "role": "開源貢獻者"
+      }
+    },
+    "stats": {
+      "localesSupported": "支援的語系",
+      "placeholderSafe": "Placeholder 安全輸出",
+      "readyToShip": "可直接上線"
+    }
+  },
+  "faq": {
+    "title": "常見問題",
+    "description": "關於 LocalePack，你需要知道的一切。",
+    "items": {
+      "fileFormat": {
+        "question": "你們支援什麼檔案格式？",
+        "answer": "我們支援 {extensionTermSingular} 的 messages.json 格式。可用任何來源語言上傳——我們的 AI 會自動偵測。每個檔案應包含帶有 'message' 的訊息鍵，以及可選的 'description' 與可選的 'placeholders' 欄位。我們會在上傳時驗證格式，並拒絕無效檔案。"
+      },
+      "placeholders": {
+        "question": "你們會翻譯像 $PLACEHOLDER$ 這樣的 placeholder 嗎？",
+        "answer": "不會——我們會原封不動地保留。我们的 AI 受過訓練，能辨識 Chrome 的 placeholder 語法（$PLACEHOLDER$），並在所有翻譯中保持不變。周圍文字會被翻譯，而 placeholder 會保持完整。"
+      },
+      "pricing": {
+        "question": "價格是如何計算的？",
+        "answer": "定價以 $9.99 的最低費用為基礎，另加每種語言的費用，並會隨檔案的 token 數量而調整。檔案越大＝價格越高。我們也提供可選的優先處理（+$5），可跳過排隊並在 1 小時內完成。上傳檔案後，你會看到確切價格。"
+      },
+      "translationTime": {
+        "question": "翻譯需要多久？",
+        "answer": "大多數工作會在 5 分鐘內完成。我們使用 GPT-5 並行處理所有語言。優先工作會排在隊列前面，通常在 1–2 分鐘內完成。"
+      },
+      "fileStorage": {
+        "question": "你們會儲存我的檔案嗎？",
+        "answer": "我們會儲存你的來源檔案與產生的翻譯 7 天，方便你重新下載。7 天後，所有檔案都會永久刪除。除 OpenAI 的 API（翻譯所必需）之外，我們絕不會與第三方分享你的內容。"
+      },
+      "supportedLanguages": {
+        "question": "支援哪些語言？",
+        "answer": "我們支援 52 種語系，涵蓋所有主要 {storeName} 語言：德文、法文、西班牙文、義大利文、葡萄牙文（巴西與葡萄牙）、日文、韓文、中文（簡體與繁體）、阿拉伯文、印地文、俄文等。每個語系都使用正確的語系代碼（例如 pt_BR、zh_CN）。"
+      },
+      "otherBrowsers": {
+        "question": "除了 {browserName} 之外，你們也支援其他瀏覽器嗎？",
+        "answer": "是的！LocalePack 支援所有主流瀏覽器的擴充功能在地化。messages.json 格式在各大瀏覽器擴充功能平台之間是共通的。"
+      }
+    },
+    "comingSoon": "即將推出"
+  },
+  "finalCta": {
+    "title": "準備好將你的 {extensionTermSingular} 推向全球了嗎？",
+    "description": "一次付費 - 下載 ZIP - 全球上架"
+  },
+  "exampleModal": {
+    "title": "輸出範例",
+    "description": "看看 LocalePack 如何將你的來源 messages.json 轉換成可直接上架的 ZIP。",
+    "input": "輸入",
+    "output": "輸出",
+    "inputFile": "messages.json（來源）",
+    "outputFile": "de/messages.json（德文）",
+    "zipStructure": "ZIP 檔案結構",
+    "zipInstruction": "將 ZIP 內容直接解壓縮到你的擴充功能根目錄。_locales 資料夾已可直接使用。",
+    "moreFolders": "...（還有 {count} 個資料夾）"
+  },
+  "checkout": {
+    "title": "結帳",
+    "description": "選擇你想翻譯的內容",
+    "tabExtension": "瀏覽器擴充功能",
+    "tabStoreListing": "商店上架頁面",
+    "backToHome": "返回首頁",
+    "orderType": {
+      "label": "訂單類型",
+      "browser": "瀏覽器擴充功能",
+      "nextjs": "Next.js（next-intl）",
+      "i18next": "i18next / React Native",
+      "vue": "Vue（vue-i18n）"
+    },
+    "fileUpload": {
+      "dragAndDrop": "將你的 messages.json 拖放到這裡，或點擊瀏覽",
+      "dragAndDropMultiple": "將你的命名空間 .json 檔案拖放到這裡，或點擊瀏覽",
+      "dragAndDropVue": "將你的語系檔（.json 或 .yaml）拖放到這裡，或點擊瀏覽",
+      "dropHere": "將檔案放到這裡...",
+      "accepted": "接受：最大 50MB 的 .json 檔案",
+      "acceptedMultiple": "接受：多個 .json 命名空間檔案（例如 common.json、auth.json）",
+      "acceptedVue": "接受：最大 50MB 的 .json 或 .yaml 語系檔",
+      "uploading": "上傳中...",
+      "processing": "正在處理檔案...",
+      "success": "{fileName} - 偵測到 {tokenCount} 個 token",
+      "clickToReupload": "點擊或拖曳以上傳不同的檔案",
+      "clickToRetry": "點擊或拖曳以再試一次",
+      "retry": "重新上傳",
+      "errorInvalidJson": "請上傳 .json 檔案",
+      "errorFileTooLarge": "檔案大小必須小於 50MB",
+      "errorInvalidFormat": "JSON 格式無效",
+      "errorUploadFailed": "檔案上傳失敗。請再試一次。",
+      "errorValidationFailed": "你的檔案有驗證錯誤：",
+      "restoring": "正在還原您的訂單...",
+      "restorationFailed": "無法還原您先前的訂單。請重新上傳您的檔案。",
+      "sessionError": "無法連線到伺服器。請重試或重新整理頁面。"
+    },
+    "sourceLanguage": {
+      "label": "來源語言",
+      "placeholder": "選擇來源語言",
+      "autoDetected": "（由 AI 自動偵測）"
+    },
+    "extensionName": {
+      "label": "擴充功能名稱（選填）",
+      "projectLabel": "專案名稱（選填）",
+      "placeholder": "我的擴充功能",
+      "projectPlaceholder": "我的專案名稱",
+      "translateCheckbox": "翻譯擴充功能名稱",
+      "projectTranslateCheckbox": "翻譯專案名稱"
+    },
+    "targetLanguages": {
+      "title": "目標語言",
+      "selectedCount": "已選擇：{selected}/{total}",
+      "selectAll": "全選",
+      "deselectAll": "取消全選",
+      "minRequired": "請至少選擇一種目標語言"
+    },
+    "priority": {
+      "label": "優先處理 +$5.00",
+      "description": "您的翻譯將更快處理（1 小時內）"
+    },
+    "priceSummary": {
+      "title": "價格摘要",
+      "tokensDetected": "偵測到的 Token 數",
+      "languagesSelected": "已選擇的語言",
+      "pricePerLanguage": "每種語言價格",
+      "priorityProcessing": "優先處理",
+      "total": "總計"
+    },
+    "payment": {
+      "emailLabel": "用於訂單確認的電子郵件",
+      "emailPlaceholder": "you@example.com",
+      "emailHelp": "我們會將下載連結與訂單更新寄送到此電子郵件",
+      "emailError": "請輸入有效的電子郵件地址",
+      "payButton": "使用 Stripe 付款",
+      "payButtonWithPrice": "使用 Stripe 付款 - ${price}",
+      "uploadFirst": "請先上傳檔案以繼續",
+      "redirecting": "正在重新導向至 Stripe...",
+      "errorPriceMismatch": "價格已變更。請重新整理後再試一次。",
+      "errorNoOrder": "找不到訂單。請先上傳檔案。",
+      "errorInvalidOrder": "訂單無效。請再試一次。",
+      "errorAlreadyPaid": "此訂單已完成付款。",
+      "errorCheckoutFailed": "無法完成結帳處理。請再試一次。",
+      "retry": "重試付款"
+    },
+    "detectedFormat": {
+      "label": "偵測到的格式",
+      "chrome": "Chrome 擴充功能",
+      "next-intl": "next-intl",
+      "react-i18next": "react-i18next",
+      "i18next": "i18next",
+      "simple-json": "簡易 JSON",
+      "vue-i18n": "Vue i18n"
+    },
+    "icuWarning": {
+      "title": "偵測到 ICU 複數訊息",
+      "description": "已包含 $5 複雜度費用 — 所有翻譯都會保留 ICU 語法。"
+    },
+    "outputStructure": {
+      "title": "輸出結構",
+      "singleFile": "每個語系單一檔案",
+      "singleFileDesc": "{locale}.json — 放入 messages/ 資料夾",
+      "localeFolders": "語系資料夾",
+      "localeFoldersDesc": "{locale}/messages.json"
+    },
+    "reuploadDialog": {
+      "title": "取代目前檔案？",
+      "description": "你已經上傳了一個檔案。上傳新檔案將取代目前檔案並重設你的訂單。",
+      "cancel": "取消",
+      "replace": "取代檔案"
+    },
+    "storeListing": {
+      "extensionNameLabel": "擴充功能名稱",
+      "extensionNamePlaceholder": "例如：Chrome 深色模式",
+      "extensionNameHelper": "顯示於 Chrome 線上應用程式商店與瀏覽器工具列",
+      "shortDescLabel": "簡短描述",
+      "shortDescPlaceholder": "例如：一鍵為 Chrome 瀏覽器開啟深色模式。",
+      "shortDescHelper": "顯示於搜尋結果中擴充功能名稱下方",
+      "storeDescLabel": "商店描述",
+      "storeDescPlaceholder": "在 Chrome 線上應用程式商店商品頁面上顯示的擴充功能完整描述...",
+      "storeDescHelper": "在你的擴充功能商店頁面上可見的完整商品描述",
+      "estimatingPrice": "正在估算價格...",
+      "downloadScriptText": "在此下載自動化腳本。",
+      "readHowToUsePrefix": "閱讀使用方式",
+      "readHowToUseLinkText": "如下"
+    }
+  },
+  "checkoutSuccess": {
+    "title": "付款成功",
+    "heading": "付款成功！",
+    "description": "你的付款已成功處理。正在將你重新導向至訂單...",
+    "redirectingTo": "正在重新導向至訂單頁面...",
+    "manualRedirect": "如果未自動重新導向，請點此"
+  },
+  "checkoutCancel": {
+    "title": "付款已取消",
+    "heading": "付款已取消",
+    "description": "你的付款已取消。你的帳戶不會被收取任何費用。",
+    "returnToCheckout": "返回結帳",
+    "settingsPreserved": "你的檔案與語言選擇已保留。"
+  },
+  "order": {
+    "title": "訂單狀態",
+    "description": "追蹤您的翻譯進度並下載您的 localepack",
+    "backToHome": "返回首頁",
+    "status": {
+      "loading": "正在載入訂單狀態...",
+      "inProgress": {
+        "title": "翻譯進行中",
+        "subtitle": "我們正在將您的擴充功能翻譯成多種語言"
+      },
+      "preparingZip": {
+        "title": "正在準備您的 ZIP...",
+        "subtitle": "快完成了！正在打包您的翻譯內容"
+      },
+      "complete": {
+        "title": "翻譯完成！",
+        "subtitle": "您的 localepack 已可供下載"
+      },
+      "failed": {
+        "title": "翻譯失敗",
+        "subtitle": "您的訂單發生錯誤",
+        "message": "您的翻譯訂單發生錯誤。您可以在下方重試翻譯。",
+        "retry": "重試翻譯",
+        "retrying": "正在重試...",
+        "retryError": "重試失敗。請稍後再試。"
+      },
+      "canceled": {
+        "title": "訂單已取消",
+        "subtitle": "此訂單已被取消",
+        "message": "此翻譯訂單已被取消。若您認為這是錯誤，請聯絡支援。"
+      }
+    },
+    "progress": {
+      "count": "已完成 {total} 種語言中的 {completed} 種"
+    },
+    "languages": {
+      "title": "語言進度"
+    },
+    "download": {
+      "preparing": "正在準備您的 ZIP...",
+      "button": "下載 localepack.zip",
+      "downloading": "下載中...",
+      "error": "下載失敗。請再試一次。",
+      "zipContains": {
+        "title": "您的 ZIP 內容包含：",
+        "files": "• _locales/ 結構中的 {count} 個語言檔案",
+        "ready": "• 可直接提交至 Chrome 線上應用程式商店"
+      }
+    },
+    "info": {
+      "canClose": {
+        "title": "您可以關閉此頁面，稍後再回來",
+        "description": "當您的翻譯準備就緒時，我們也會寄送電子郵件通知您。"
+      }
+    },
+    "orderUrl": {
+      "label": "您的訂單 URL："
+    },
+    "error": {
+      "title": "連線錯誤",
+      "retry": "重試"
+    }
+  },
+  "nextjs": {
+    "hero": {
+      "badge": "專為 Next.js i18n 打造",
+      "title": "適用於以下項目的 AI 在地化：",
+      "titleHighlight": "Next.js 應用程式",
+      "description": "上傳您的 JSON 翻譯檔，選擇目標語言，一次付款，並下載可直接使用的語系檔案。",
+      "trustBullets": {
+        "icuSafe": "ICU 與占位符安全",
+        "formats": "next-intl / react-i18next",
+        "pricing": "透明定價"
+      },
+      "codePreview": {
+        "source": "來源（英文）",
+        "output": "德文（輸出）"
+      }
+    },
+    "howItWorks": {
+      "title": "運作方式",
+      "description": "用三個簡單步驟為你的 Next.js 應用進行在地化。付款後才會開始翻譯——我們會將工作排入佇列，並在幾分鐘內產生檔案。",
+      "steps": {
+        "upload": {
+          "title": "上傳",
+          "description": "拖放你的 JSON 翻譯檔（next-intl、react-i18next 或簡單 JSON）。我們會自動偵測格式。"
+        },
+        "selectLanguages": {
+          "title": "選擇語言並查看價格",
+          "description": "從 52 種語言中選擇。付款前可先查看依檔案大小與複雜度計算的透明定價。"
+        },
+        "downloadTranslations": {
+          "title": "下載翻譯",
+          "description": "透過 Stripe 一次付款。我們會產生語系檔，並保留你的巢狀結構、ICU 訊息與佔位符。"
+        }
+      }
+    },
+    "pricing": {
+      "badge": "即時定價示範",
+      "title": "透明定價估算器",
+      "description": "上傳前就能清楚看到你將支付的費用。最終報價會在上傳後，依檔案複雜度與所選語言計算。",
+      "uploadStep": {
+        "title": "1. 上傳檔案",
+        "dropzone": "將 JSON 檔案拖放到這裡",
+        "clickToBrowse": "或點擊以瀏覽",
+        "formatNote": "next-intl、react-i18next 或扁平 JSON。最大 500KB。"
+      },
+      "languageStep": {
+        "title": "2. 選擇語言",
+        "selectedCount": "已選擇 {total} 種語言中的 {selected} 種"
+      },
+      "estimateStep": {
+        "title": "3. 您的預估",
+        "languagesSelected": "已選擇的語言",
+        "finalPriceNote": "最終價格將於結帳頁面上傳檔案後計算",
+        "oneTimePayment": "一次性付款",
+        "noSubscription": "無訂閱"
+      }
+    },
+    "features": {
+      "title": "為 Next.js 開發者打造",
+      "description": "專為 Next.js i18n 翻譯檔案打造。不是通用的翻譯工具。",
+      "items": {
+        "multiFormat": {
+          "title": "多格式支援",
+          "description": "支援 next-intl、react-i18next、i18next 與簡單的扁平 JSON。上傳時會自動偵測你的格式。"
+        },
+        "icuSafety": {
+          "title": "ICU 訊息安全性",
+          "description": "在所有翻譯中保留 ICU 複數／選擇語法，例如 '{count, plural, one {# item} other {# items}}'。"
+        },
+        "nestedJson": {
+          "title": "支援巢狀 JSON",
+          "description": "可處理深度巢狀的 JSON 結構。輸出檔案會完整保留你的命名空間階層。"
+        },
+        "readyOutput": {
+          "title": "可直接使用的輸出",
+          "description": "依語系下載已翻譯的 JSON 檔案。放進你的 messages/ 或 locales/ 資料夾即可上線。"
+        },
+        "parallel": {
+          "title": "平行處理",
+          "description": "所有語言同時翻譯。多數工作可在 5 分鐘內完成。"
+        },
+        "oneTimePayment": {
+          "title": "一次性付款",
+          "description": "無訂閱、無月費。每次工作付一次，永久下載。"
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Next.js i18n 如何運作",
+      "description": "使用 next-intl 或 react-i18next 的 Next.js 應用會將翻譯依語系存放在 JSON 檔案中。LocalePack 會根據你的來源檔產生全部語系檔。",
+      "folderTitle": "messages/ 資料夾結構",
+      "usageTitle": "next-intl 用法",
+      "infoCards": {
+        "runtime": "執行階段 API",
+        "config": "設定檔",
+        "placeholders": "佔位符",
+        "plurals": "複數"
+      }
+    },
+    "comparison": {
+      "title": "為什麼不直接用通用工具？",
+      "description": "通用翻譯工具不了解 Next.js i18n 格式、ICU 訊息或巢狀 JSON 結構。",
+      "rows": {
+        "setupTime": "設定時間",
+        "costTransparency": "成本透明度",
+        "nestedJson": "巢狀 JSON 支援",
+        "icuSafety": "ICU 訊息安全性",
+        "speed": "速度（52 種語言）",
+        "bestFor": "最適合"
+      },
+      "values": {
+        "twoMinutes": "2 分鐘",
+        "hoursPerLanguage": "每種語言數小時",
+        "thirtyMinutes": "30 分鐘以上",
+        "lessThanFiveMin": "< 5 分鐘",
+        "weeks": "週",
+        "hours": "小時",
+        "nextjsApps": "Next.js 應用程式",
+        "smallProjects": "小型專案",
+        "enterpriseCms": "企業 CMS"
+      }
+    },
+    "testimonials": {
+      "title": "深受 Next.js 開發者信賴",
+      "quotes": {
+        "quote1": {
+          "text": "替我省下好幾天的工作。上傳我的 next-intl JSON，就拿到結構完美的翻譯，而且 ICU 複數規則完整保留。",
+          "author": "Alex R.",
+          "role": "全端開發者，SaaS 應用程式"
+        },
+        "quote2": {
+          "text": "終於有工具懂巢狀 JSON，還不會把我的 ICU 訊息弄壞。輸出結果可以直接放進我的 messages/ 資料夾。",
+          "author": "Lisa M.",
+          "role": "Next.js 開發者"
+        },
+        "quote3": {
+          "text": "透明定價是我決定購買的關鍵。在上傳任何內容之前，我就清楚知道自己會付多少。",
+          "author": "Dev J.",
+          "role": "開源貢獻者"
+        }
+      },
+      "stats": {
+        "localesSupported": "支援的語系",
+        "icuSafe": "ICU 安全輸出",
+        "readyToShip": "可直接上線"
+      }
+    },
+    "faq": {
+      "title": "常見問題",
+      "description": "關於 LocalePack for Next.js，你需要知道的一切。",
+      "browserLinksTitle": "也提供瀏覽器擴充功能版本：",
+      "items": {
+        "formats": {
+          "question": "你們支援哪些 i18n 格式？",
+          "answer": "我們支援 next-intl、react-i18next、i18next，以及簡單的扁平 JSON 鍵值檔。可上傳任何來源語言—我們的 AI 會自動偵測格式與來源語言。上傳時我們會驗證檔案結構，並拒絕無效檔案。"
+        },
+        "icuPlurals": {
+          "question": "你們會處理 ICU 複數與 select 訊息嗎？",
+          "answer": "會—我們完整支援 ICU 訊息格式。像 '{count, plural, one {# item} other {# items}}' 這類複數規則會在保留 ICU 語法的前提下正確翻譯。翻譯後我們會驗證結構，確保沒有任何內容被破壞。"
+        },
+        "nestedJson": {
+          "question": "那巢狀 JSON 結構呢？",
+          "answer": "我們可處理任意深度的深層巢狀 JSON 物件。輸出會完整保留你的命名空間階層。鍵永遠不會被翻譯—只翻譯最末端的字串值。"
+        },
+        "placeholders": {
+          "question": "你們會保留像 '{name}' 和 '{{variable}}' 這樣的佔位符嗎？",
+          "answer": "當然。我們會偵測你所使用格式的佔位符語法（next-intl 使用 '{name}'、react-i18next 使用 '{{name}}'），並在所有翻譯中原封不動地保留。"
+        },
+        "pricing": {
+          "question": "價格是如何計算的？",
+          "answer": "定價以 $9.99 的最低費用加上每種語言的費用計算，並會隨你的檔案 token 數量而調整。較大或更複雜的檔案（ICU 訊息、深層巢狀）可能會稍微更貴。上傳檔案後你會看到確切價格。"
+        },
+        "translationTime": {
+          "question": "翻譯需要多久？",
+          "answer": "大多數工作會在 5 分鐘內完成。我們使用 GPT-5 並行處理所有語言。優先工作會排在隊列前面，通常在 1–2 分鐘內完成。"
+        },
+        "outputFormat": {
+          "question": "輸出格式是什麼？",
+          "answer": "每個語系會產生一個 JSON 檔（例如 de.json、fr.json、ja.json），並與你的來源檔案具有完全相同的巢狀結構。把它們放進你的 messages/ 或 locales/ 資料夾就能直接使用。"
+        },
+        "browserExtensions": {
+          "question": "你們也支援瀏覽器擴充功能嗎？",
+          "answer": "支援！LocalePack 也支援 Chrome、Firefox、Edge、Opera 與 Safari 的擴充功能 messages.json 格式，提供完整的 placeholder 保護與 _locales/ 的 ZIP 輸出。"
+        }
+      }
+    },
+    "finalCta": {
+      "title": "準備好讓你的 Next.js 應用程式走向全球了嗎？",
+      "description": "一次付款 • 下載語系檔案 • 全球上線"
+    },
+    "exampleModal": {
+      "title": "輸出範例",
+      "description": "看看 LocalePack 如何將你的 Next.js i18n JSON 轉換成可直接使用的語系檔案。",
+      "inputLabel": "輸入",
+      "outputLabel": "輸出",
+      "inputFile": "messages/en.json",
+      "outputFile": "messages/de.json",
+      "outputStructure": "輸出檔案結構",
+      "outputNote": "把 JSON 檔案放進你的 messages/ 資料夾。每個檔案都會保留你原本完全相同的巢狀結構。"
+    }
+  },
+  "i18next": {
+    "hero": {
+      "badge": "專為 i18next 打造",
+      "title": "適用於以下項目的 AI 在地化：",
+      "titleHighlight": "i18next 應用程式",
+      "description": "上傳你的命名空間 JSON 檔案，選擇目標語言，一次付款，下載可直接使用的 locales ZIP。",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' 與複數安全",
+        "formats": "多個命名空間",
+        "pricing": "透明定價"
+      },
+      "codePreview": {
+        "source": "來源（英文）",
+        "output": "德文（輸出）"
+      }
+    },
+    "howItWorks": {
+      "title": "運作方式",
+      "description": "三個簡單步驟即可將你的 i18next 專案在地化。付款後才會開始翻譯—我們會將工作排入佇列，並在幾分鐘內產生命名空間檔案。",
+      "steps": {
+        "upload": {
+          "title": "上傳命名空間檔案",
+          "description": "放入你的 JSON 命名空間（例如 locales/en/common.json）。我們會自動偵測 i18next 結構與複數鍵。"
+        },
+        "selectLanguages": {
+          "title": "選擇語言",
+          "description": "從 52 種語言中選擇。付款前可先查看依檔案大小與複雜度計算的透明定價。"
+        },
+        "downloadTranslations": {
+          "title": "下載",
+          "description": "透過 Stripe 一次付費。我們會回傳一個 ZIP，鏡像 locales/'{lang}'/ 的結構，並保留雙大括號佔位符與 _one/_other 鍵。"
+        }
+      }
+    },
+    "pricing": {
+      "badge": "即時定價示範",
+      "title": "透明定價估算器",
+      "description": "上傳前就能清楚看到你將支付的費用。最終報價會在上傳後，依檔案複雜度與所選語言計算。",
+      "uploadStep": {
+        "title": "1. 上傳檔案",
+        "dropzone": "將 JSON 檔案拖放到這裡",
+        "clickToBrowse": "或點擊以瀏覽",
+        "formatNote": "i18next 命名空間 JSON（locales/**）。最大 500KB。"
+      },
+      "languageStep": {
+        "title": "2. 選擇語言",
+        "selectedCount": "已選擇 {total} 種語言中的 {selected} 種"
+      },
+      "estimateStep": {
+        "title": "3. 您的預估",
+        "languagesSelected": "已選擇的語言",
+        "finalPriceNote": "最終價格將於結帳頁面上傳檔案後計算",
+        "oneTimePayment": "一次性付款",
+        "noSubscription": "無訂閱"
+      }
+    },
+    "features": {
+      "title": "為 i18next 開發者打造",
+      "description": "專為 i18next JSON 命名空間、雙大括號佔位符與複數鍵打造——不是通用翻譯工具。",
+      "items": {
+        "namespaceSupport": {
+          "title": "命名空間支援",
+          "description": "在你的 ZIP 中，讓 common.json、auth.json 與巢狀命名空間在每個目標語系之間保持一致對齊。"
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' 安全性",
+          "description": "精確保留 i18next 插值 token，例如 '{{name}}' 與 '{{count}}'——翻譯後不會出現字串損壞。"
+        },
+        "pluralKeys": {
+          "title": "複數鍵處理（_one/_other）",
+          "description": "支援 i18next 風格的複數拆分，例如 key_one 與 key_other，讓各語言的語法保持正確。"
+        },
+        "readyOutput": {
+          "title": "可直接使用的輸出（命名空間 ZIP）",
+          "description": "下載可直接用於 i18next.init() 或 react-i18next 的 locales/ 目錄樹——相同路徑、已翻譯的值。"
+        },
+        "parallel": {
+          "title": "平行翻譯",
+          "description": "所有語言同時翻譯。多數工作可在 5 分鐘內完成。"
+        },
+        "oneTimePayment": {
+          "title": "一次性付款",
+          "description": "無訂閱、無月費。每次工作付一次，永久下載。"
+        }
+      }
+    },
+    "codeExample": {
+      "title": "i18next JSON 如何組合在一起",
+      "description": "i18next 專案通常會在 locales/'{lang}'/ 下依命名空間拆分字串。LocalePack 會為你選擇的每種語言產生相同的結構。",
+      "folderTitle": "locales/ 資料夾結構",
+      "usageTitle": "i18next.t() 用法",
+      "infoCards": {
+        "runtime": "執行階段 API",
+        "config": "設定檔",
+        "placeholders": "佔位符",
+        "plurals": "複數"
+      }
+    },
+    "comparison": {
+      "title": "為什麼不直接用通用工具？",
+      "description": "通用翻譯工具常會破壞 i18next 命名空間、雙大括號佔位符，以及 _one/_other 的複數慣例。",
+      "rows": {
+        "setupTime": "設定時間",
+        "costTransparency": "成本透明度",
+        "nestedJson": "命名空間 JSON 支援",
+        "icuSafety": "'{{placeholder}}' 與複數安全性",
+        "speed": "速度（52 種語言）",
+        "bestFor": "最適合"
+      },
+      "values": {
+        "twoMinutes": "2 分鐘",
+        "hoursPerLanguage": "每種語言數小時",
+        "thirtyMinutes": "30 分鐘以上",
+        "lessThanFiveMin": "< 5 分鐘",
+        "weeks": "週",
+        "hours": "小時",
+        "i18nextApps": "i18next 與 React 應用程式",
+        "smallProjects": "小型專案",
+        "enterpriseCms": "企業 CMS"
+      }
+    },
+    "testimonials": {
+      "title": "深受 i18next 開發者信賴",
+      "quotes": {
+        "quote1": {
+          "text": "我們的 locales/en 資料夾在一個下午就擴展到 12 種語言。'{{variables}}' 和複數鍵都完整保留。",
+          "author": "Alex R.",
+          "role": "全端開發者，SaaS 應用程式"
+        },
+        "quote2": {
+          "text": "終於有一條尊重命名空間的流程。ZIP 直接放進我們的 repo——不需要手動合併。",
+          "author": "Lisa M.",
+          "role": "前端工程師"
+        },
+        "quote3": {
+          "text": "透明的定價讓我買單。我在上傳任何一個 common.json 之前就看到了預估費用。",
+          "author": "Dev J.",
+          "role": "開源貢獻者"
+        }
+      },
+      "stats": {
+        "localesSupported": "支援的語系",
+        "placeholderPluralSafe": "Mustache 風格與複數安全",
+        "namespaceZip": "命名空間 ZIP"
+      }
+    },
+    "faq": {
+      "title": "常見問題",
+      "description": "你需要了解的所有關於 i18next 版 LocalePack 的資訊。",
+      "browserLinksTitle": "也提供瀏覽器擴充功能版本：",
+      "items": {
+        "namespaces": {
+          "question": "你們如何處理 i18next 命名空間？",
+          "answer": "上傳符合你 locales/'{lang}'/ 版面配置的 JSON——每個命名空間一個檔案（例如 common.json、auth.json），或是打包匯出的檔案。我們會在輸出 ZIP 中保留檔名與資料夾結構，讓 i18next 能以與現在相同的方式載入。"
+        },
+        "plurals": {
+          "question": "你們支援 i18next 複數鍵（_one / _other）嗎？",
+          "answer": "支援。我們會將 key_one、key_other 與相關後綴以成對單位進行翻譯，確保文法仍然有效。各語言的複雜複數規則會在模型處理階段完成，並且我們會驗證翻譯後後綴集合仍能對齊。"
+        },
+        "placeholders": {
+          "question": "雙大括號佔位符會被保留嗎？",
+          "answer": "當然。像 '{{name}}'、'{{count}}' 這類插值 token，以及你嵌入字串中的類 HTML 包裝器，都會在翻譯文字中該出現的位置以逐位元組方式原樣保留。"
+        },
+        "pricing": {
+          "question": "價格是如何計算的？",
+          "answer": "定價以 $9.99 的最低費用為基礎，另加每種語言的費用，並會隨你的檔案 token 數量而調整。較大或更複雜的檔案（命名空間多、字串長）可能會稍微貴一些。上傳檔案後你會看到確切價格。"
+        },
+        "translationTime": {
+          "question": "翻譯需要多久？",
+          "answer": "大多數工作會在 5 分鐘內完成。我們使用 GPT-5 並行處理所有語言。優先工作會排在隊列前面，通常在 1–2 分鐘內完成。"
+        },
+        "outputFormat": {
+          "question": "輸出格式是什麼？",
+          "answer": "你會拿到一個 ZIP，內含 locales/'{lang}'/**，並鏡像你的命名空間——例如 locales/de/common.json 會與 locales/en/common.json 並列。把該資料夾放進你的專案或 CI 成品儲存庫即可。"
+        },
+        "reactI18next": {
+          "question": "這能與 react-i18next 一起使用嗎？",
+          "answer": "可以。react-i18next 使用相同的 JSON 資源。只要你的來源檔案遵循你傳給 useTranslation('ns') 的命名空間，我們的輸出就能與 I18nextProvider 和後端外掛保持相容。"
+        },
+        "browserExtensions": {
+          "question": "你們也支援瀏覽器擴充功能嗎？",
+          "answer": "支援！LocalePack 也支援 Chrome、Firefox、Edge、Opera 與 Safari 的擴充功能 messages.json 格式，提供完整的 placeholder 保護與 _locales/ 的 ZIP 輸出。"
+        }
+      }
+    },
+    "finalCta": {
+      "title": "準備好讓你的 i18next 應用程式走向全球了嗎？",
+      "description": "一次付費 • 下載命名空間 ZIP • 全球上線"
+    },
+    "exampleModal": {
+      "title": "輸出範例",
+      "description": "看看 LocalePack 如何將 i18next 命名空間 JSON 轉換為可直接使用的語系檔案。",
+      "inputLabel": "輸入",
+      "outputLabel": "輸出",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "輸出檔案結構",
+      "outputNote": "解壓縮到你的專案根目錄。每個 locales/'{lang}'/ 路徑都會與你的上傳版面配置相符。"
+    }
+  },
+  "reactI18next": {
+    "hero": {
+      "badge": "專為 react-i18next 打造",
+      "title": "適用於以下項目的 AI 在地化：",
+      "titleHighlight": "react-i18next 應用程式",
+      "description": "上傳你的命名空間 JSON 檔案，選擇目標語言，一次付費，然後下載可直接用於 useTranslation() 的語系檔案。",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' 與複數安全",
+        "formats": "相容 useTranslation()",
+        "pricing": "透明定價"
+      },
+      "codePreview": {
+        "source": "來源（英文）",
+        "output": "德文（輸出）"
+      }
+    },
+    "howItWorks": {
+      "title": "運作方式",
+      "description": "三個簡單步驟即可在你的 react-i18next 專案中完成在地化。上傳命名空間 JSON，一次付費，下載可直接用於 I18nextProvider 的檔案。",
+      "steps": {
+        "upload": {
+          "title": "上傳命名空間 JSON",
+          "description": "放入你的 locales/ 命名空間檔案（例如 locales/en/common.json）。我們會自動偵測 '{{placeholders}}' 與 _one/_other 複數鍵。"
+        },
+        "selectLanguages": {
+          "title": "選擇語言",
+          "description": "從 52 種語言中選擇。付款前可先查看依檔案大小與複雜度計算的透明定價。"
+        },
+        "downloadTranslations": {
+          "title": "下載",
+          "description": "透過 Stripe 一次付費。取得可直接交給 I18nextProvider 的 locales/ ZIP——相同的命名空間結構、已翻譯的值。"
+        }
+      }
+    },
+    "pricing": {
+      "badge": "即時定價示範",
+      "title": "透明定價估算器",
+      "description": "上傳前就能清楚看到你將支付的費用。最終報價會在上傳後，依檔案複雜度與所選語言計算。",
+      "uploadStep": {
+        "title": "1. 上傳檔案",
+        "dropzone": "將 JSON 檔案拖放到這裡",
+        "clickToBrowse": "或點擊以瀏覽",
+        "formatNote": "react-i18next 命名空間 JSON（locales/**）。最大 500KB。"
+      },
+      "languageStep": {
+        "title": "2. 選擇語言",
+        "selectedCount": "已選擇 {total} 種語言中的 {selected} 種"
+      },
+      "estimateStep": {
+        "title": "3. 您的預估",
+        "languagesSelected": "已選擇的語言",
+        "finalPriceNote": "最終價格將於結帳頁面上傳檔案後計算",
+        "oneTimePayment": "一次性付款",
+        "noSubscription": "無訂閱"
+      }
+    },
+    "features": {
+      "title": "專為 react-i18next 開發者打造",
+      "description": "專為 useTranslation()、I18nextProvider 與命名空間 JSON 而設計——不是通用的翻譯工具。",
+      "items": {
+        "namespaceSupport": {
+          "title": "useTranslation() 命名空間支援",
+          "description": "讓 common.json、auth.json 與所有命名空間在每個語系中保持一致，useTranslation('ns') 無需修改即可運作。"
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' 安全性",
+          "description": "逐位元組保留 '{{name}}'、'{{count}}' 等插值 token——避免你的 React 元件出現破損字串。"
+        },
+        "pluralKeys": {
+          "title": "複數鍵處理（_one/_other）",
+          "description": "處理 react-i18next 的複數拆分（如 key_one 與 key_other），讓所有目標語言的文法都保持正確。"
+        },
+        "readyOutput": {
+          "title": "可直接用於 I18nextProvider",
+          "description": "下載包含相同資料夾結構的 locales/ ZIP——放進你的 repo，並可直接傳給 I18nextProvider。"
+        },
+        "parallel": {
+          "title": "平行翻譯",
+          "description": "所有語言同時翻譯。多數工作可在 5 分鐘內完成。"
+        },
+        "oneTimePayment": {
+          "title": "一次性付款",
+          "description": "無訂閱、無月費。每次工作付一次，永久下載。"
+        }
+      }
+    },
+    "codeExample": {
+      "title": "react-i18next JSON 如何組合在一起",
+      "description": "react-i18next 透過 I18nextProvider 載入語系檔案。LocalePack 會以你的應用程式既有的結構產生所有命名空間檔案。",
+      "folderTitle": "locales/ 資料夾結構",
+      "usageTitle": "useTranslation() hook 用法",
+      "infoCards": {
+        "runtime": "Hook API",
+        "config": "I18nextProvider",
+        "placeholders": "佔位符",
+        "plurals": "複數"
+      }
+    },
+    "comparison": {
+      "title": "為什麼不直接用通用工具？",
+      "description": "通用翻譯工具會破壞 useTranslation() 的命名空間 JSON、雙大括號 placeholder，以及 _one/_other 的複數慣例。",
+      "rows": {
+        "setupTime": "設定時間",
+        "costTransparency": "成本透明度",
+        "nestedJson": "命名空間 JSON 支援",
+        "icuSafety": "'{{placeholder}}' 與複數安全性",
+        "speed": "速度（52 種語言）",
+        "bestFor": "最適合"
+      },
+      "values": {
+        "twoMinutes": "2 分鐘",
+        "hoursPerLanguage": "每種語言數小時",
+        "thirtyMinutes": "30 分鐘以上",
+        "lessThanFiveMin": "< 5 分鐘",
+        "weeks": "週",
+        "hours": "小時",
+        "i18nextApps": "react-i18next 應用程式",
+        "smallProjects": "小型專案",
+        "enterpriseCms": "企業 CMS"
+      }
+    },
+    "testimonials": {
+      "title": "深受 react-i18next 開發者信賴",
+      "quotes": {
+        "quote1": {
+          "text": "我們的 React 應用程式在一個下午就從僅支援英文擴展到 12 種語言。useTranslation() 的命名空間完整保留。",
+          "author": "Sam K.",
+          "role": "React 開發者，SaaS 新創"
+        },
+        "quote2": {
+          "text": "把 ZIP 丟進去後 I18nextProvider 就直接能用。不用手動合併，也不會把 '{{variables}}' 搞壞。",
+          "author": "Priya M.",
+          "role": "前端工程師"
+        },
+        "quote3": {
+          "text": "我連一個檔案都還沒上傳，就先看到價格預估。這正是我做一次性在地化工作所需要的。",
+          "author": "Chris D.",
+          "role": "自由接案 React 開發者"
+        }
+      },
+      "stats": {
+        "localesSupported": "支援的語系",
+        "placeholderPluralSafe": "'{{placeholder}}' 與複數安全",
+        "namespaceZip": "命名空間 ZIP"
+      }
+    },
+    "faq": {
+      "title": "常見問題",
+      "description": "關於 LocalePack for react-i18next 你需要知道的一切。",
+      "browserLinksTitle": "也提供瀏覽器擴充功能版本：",
+      "items": {
+        "namespaces": {
+          "question": "你們如何處理 react-i18next 的命名空間？",
+          "answer": "上傳符合你的 locales/'{lang}'/ 版面配置的 JSON——每個命名空間一個檔案（例如 common.json、auth.json）。我們會在輸出 ZIP 中保留檔名與資料夾結構，因此 useTranslation('common') 與 useTranslation('auth') 無需任何修改即可運作。"
+        },
+        "plurals": {
+          "question": "你們支援 react-i18next 的複數鍵（_one / _other）嗎？",
+          "answer": "支援。我們會將 key_one、key_other 以及相關後綴作為成對單位一起翻譯，讓各語言的文法保持有效。翻譯後也會驗證後綴集合。"
+        },
+        "placeholders": {
+          "question": "雙大括號 '{{placeholders}}' 會被保留嗎？",
+          "answer": "當然。像 '{{name}}'、'{{count}}' 這類插值 token，以及你嵌入的任何包裹形式，都會在翻譯輸出中逐位元組保留——翻譯後不會把 JSX 弄壞。"
+        },
+        "pricing": {
+          "question": "價格是如何計算的？",
+          "answer": "定價以 $9.99 的最低費用加上每種語言的費用為基礎，並會隨你的檔案 token 數量而調整。上傳檔案後即可看到確切價格。"
+        },
+        "translationTime": {
+          "question": "翻譯需要多久？",
+          "answer": "大多數工作在 5 分鐘內完成。我們使用 GPT-5 以平行方式處理所有語言。優先處理的工作通常在 1–2 分鐘內完成。"
+        },
+        "outputFormat": {
+          "question": "輸出格式是什麼？",
+          "answer": "你會得到一個 ZIP，內含 locales/'{lang}'/**，並鏡像你的命名空間——例如 locales/de/common.json 會與 locales/en/common.json 並列。把它放到你的專案根目錄，並傳給 I18nextProvider。"
+        },
+        "reactI18next": {
+          "question": "這能搭配 useTranslation hook 使用嗎？",
+          "answer": "可以。輸出 ZIP 會保留 useTranslation() 呼叫所期望的精確命名空間結構。你只需要更新 i18next resources 設定，把新的 locale 資料夾納入即可。"
+        },
+        "browserExtensions": {
+          "question": "你們也支援瀏覽器擴充功能嗎？",
+          "answer": "支援！LocalePack 也支援 Chrome、Firefox、Edge、Opera 與 Safari 的擴充功能 messages.json 格式，提供完整的 placeholder 保護與 _locales/ 的 ZIP 輸出。"
+        }
+      }
+    },
+    "finalCta": {
+      "title": "準備好讓你的 react-i18next 應用程式走向全球了嗎？",
+      "description": "一次付費 • 下載命名空間 ZIP • 全球上線"
+    },
+    "exampleModal": {
+      "title": "輸出範例",
+      "description": "看看 LocalePack 如何將 react-i18next 命名空間 JSON 轉換為可直接使用的語系檔案。",
+      "inputLabel": "輸入",
+      "outputLabel": "輸出",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "輸出檔案結構",
+      "outputNote": "解壓縮到你的專案根目錄。每個 locales/'{lang}'/ 路徑都會對應你的上傳版面配置—可直接用於 I18nextProvider。"
+    }
+  },
+  "reactNative": {
+    "hero": {
+      "badge": "專為 React Native i18next 打造",
+      "title": "適用於以下項目的 AI 在地化：",
+      "titleHighlight": "React Native 應用程式",
+      "description": "上傳你的 i18next 語系 JSON 檔案，選擇目標語言，一次付費，並下載可直接用於 React Native 應用程式的行動裝置就緒翻譯。",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' 與複數安全",
+        "formats": "行動裝置就緒的語系套件",
+        "pricing": "透明定價"
+      },
+      "codePreview": {
+        "source": "來源（英文）",
+        "output": "西班牙文（輸出）"
+      }
+    },
+    "howItWorks": {
+      "title": "運作方式",
+      "description": "三個簡單步驟即可為你的 React Native 應用程式在地化。上傳 i18next 語系 JSON，一次付費，並下載可直接用於 react-native-localize 的翻譯。",
+      "steps": {
+        "upload": {
+          "title": "上傳語系 JSON",
+          "description": "拖放你的 i18next 語系檔案（例如 locales/en.json 或 locales/en/translation.json）。我們會自動偵測 '{{placeholders}}' 與複數鍵。"
+        },
+        "selectLanguages": {
+          "title": "選擇語言",
+          "description": "從 52 種語言中選擇。付款前可先查看依檔案大小與複雜度計算的透明定價。"
+        },
+        "downloadTranslations": {
+          "title": "下載",
+          "description": "透過 Stripe 一次付費。取得可直接用於 react-native-localize 或 expo-localization 的語系 ZIP—相同結構、已翻譯的值。"
+        }
+      }
+    },
+    "pricing": {
+      "badge": "即時定價示範",
+      "title": "透明定價估算器",
+      "description": "上傳前就能清楚看到你將支付的費用。最終報價會在上傳後，依檔案複雜度與所選語言計算。",
+      "uploadStep": {
+        "title": "1. 上傳檔案",
+        "dropzone": "將 JSON 檔案拖放到這裡",
+        "clickToBrowse": "或點擊以瀏覽",
+        "formatNote": "適用於 React Native 的 i18next 語系 JSON。最大 500KB。"
+      },
+      "languageStep": {
+        "title": "2. 選擇語言",
+        "selectedCount": "已選擇 {total} 種語言中的 {selected} 種"
+      },
+      "estimateStep": {
+        "title": "3. 您的預估",
+        "languagesSelected": "已選擇的語言",
+        "finalPriceNote": "最終價格將於結帳頁面上傳檔案後計算",
+        "oneTimePayment": "一次性付款",
+        "noSubscription": "無訂閱"
+      }
+    },
+    "features": {
+      "title": "為 React Native 開發者打造",
+      "description": "專為行動端的 i18next locale JSON 設計——可處理 '{{placeholders}}'、複數鍵，並輸出可直接用於 react-native-localize 與 Expo 的檔案。",
+      "items": {
+        "namespaceSupport": {
+          "title": "命名空間與單一檔案支援",
+          "description": "同時支援每個命名空間一個檔案的設定，以及單一 translation.json 套件。輸出會完全對應你的 App 在執行時載入的內容。"
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' 安全性",
+          "description": "逐位元保留如 '{{name}}' 與 '{{count}}' 的插值 token——讓你的 React Native 元件不會出現破損字串。"
+        },
+        "pluralKeys": {
+          "title": "複數鍵處理（_one/_other）",
+          "description": "支援 i18next 風格的複數拆分，讓你的行動 App 在所有目標語言中都能維持正確文法。"
+        },
+        "readyOutput": {
+          "title": "可直接用於 react-native-localize",
+          "description": "下載與 react-native-localize、expo-localization 與 i18next 相容的語系 ZIP——相同檔案結構、已翻譯的值。"
+        },
+        "parallel": {
+          "title": "平行翻譯",
+          "description": "所有語言可同時翻譯。多數工作可在 5 分鐘內完成——讓你的行動版發佈如期上線。"
+        },
+        "oneTimePayment": {
+          "title": "一次性付款",
+          "description": "無訂閱、無月費。每次工作付一次，永久下載。"
+        }
+      }
+    },
+    "codeExample": {
+      "title": "React Native i18next 如何串起來運作",
+      "description": "React Native i18next 專案會在啟動時透過 i18next.init() 載入語系 JSON。LocalePack 會以你的 App 既有的結構產生所有語系檔案。",
+      "folderTitle": "locales/ 資料夾結構",
+      "usageTitle": "React Native 中的 i18next.t()",
+      "infoCards": {
+        "runtime": "Hook API",
+        "config": "i18next.init()",
+        "placeholders": "佔位符",
+        "plurals": "複數"
+      }
+    },
+    "comparison": {
+      "title": "為什麼不直接用通用工具？",
+      "description": "通用翻譯工具會破壞 i18next 的命名空間 JSON、雙大括號 placeholder，以及 React Native App 所需的 _one/_other 複數慣例。",
+      "rows": {
+        "setupTime": "設定時間",
+        "costTransparency": "成本透明度",
+        "nestedJson": "命名空間 JSON 支援",
+        "icuSafety": "'{{placeholder}}' 與複數安全性",
+        "speed": "速度（52 種語言）",
+        "bestFor": "最適合"
+      },
+      "values": {
+        "twoMinutes": "2 分鐘",
+        "hoursPerLanguage": "每種語言數小時",
+        "thirtyMinutes": "30 分鐘以上",
+        "lessThanFiveMin": "< 5 分鐘",
+        "weeks": "週",
+        "hours": "小時",
+        "i18nextApps": "React Native 應用程式",
+        "smallProjects": "小型專案",
+        "enterpriseCms": "企業 CMS"
+      }
+    },
+    "testimonials": {
+      "title": "深受 React Native 開發者信賴",
+      "quotes": {
+        "quote1": {
+          "text": "我們的 React Native 應用在一個下午就以 10 種語言上線。語系 ZIP 直接放進我們的 Expo 專案就能用。",
+          "author": "Jordan T.",
+          "role": "React Native 開發者"
+        },
+        "quote2": {
+          "text": "react-native-localize 不用做任何設定變更，就能讀到翻譯檔。'{{variables}}' 和複數鍵都完整保留下來。",
+          "author": "Mei L.",
+          "role": "行動工程師"
+        },
+        "quote3": {
+          "text": "一次付費的定價非常適合獨立開發者的 App 上架。不需要為一次性的在地化工作訂閱 TMS。",
+          "author": "Alex R.",
+          "role": "獨立行動開發者"
+        }
+      },
+      "stats": {
+        "localesSupported": "支援的語系",
+        "placeholderPluralSafe": "'{{placeholder}}' 與複數安全",
+        "namespaceZip": "行動端可用 ZIP"
+      }
+    },
+    "faq": {
+      "title": "常見問題",
+      "description": "關於 React Native i18next 的 LocalePack，你需要知道的一切。",
+      "browserLinksTitle": "也提供瀏覽器擴充功能版本：",
+      "items": {
+        "namespaces": {
+          "question": "你們支援哪些 React Native i18next 檔案結構？",
+          "answer": "我們同時支援單一檔案（locales/en.json）與每個 namespace 一個檔案的結構（locales/en/translation.json、locales/en/common.json）。輸出會完全鏡像你的來源結構。"
+        },
+        "plurals": {
+          "question": "你們支援行動端的 i18next 複數鍵（_one / _other）嗎？",
+          "answer": "支援。我們會將 key_one、key_other 及相關後綴視為成對單位一起翻譯，確保你的 App 發佈到每個目標語言時，文法都能保持正確。"
+        },
+        "placeholders": {
+          "question": "React Native 字串中的 '{{placeholders}}' 會被保留嗎？",
+          "answer": "當然。像 '{{name}}'、'{{count}}' 這類插值 token，以及任何自訂 token，都會在所有翻譯檔中逐位元組保留——不會造成執行時字串損壞。"
+        },
+        "pricing": {
+          "question": "價格是如何計算的？",
+          "answer": "定價以 $9.99 的最低費用加上每種語言的費用為基礎，並會隨你的檔案 token 數量而調整。上傳檔案後即可看到確切價格。"
+        },
+        "translationTime": {
+          "question": "翻譯需要多久？",
+          "answer": "大多數工作在 5 分鐘內完成。我們使用 GPT-5 並行處理所有語言——速度快到足以納入你的發佈流程。"
+        },
+        "outputFormat": {
+          "question": "輸出格式是什麼？",
+          "answer": "你會拿到一個 ZIP，裡面的語系檔結構與你的來源相同。把它放進專案，並透過 i18next.init() 搭配 react-native-localize 或 expo-localization 載入即可。"
+        },
+        "reactI18next": {
+          "question": "這能在 Expo 上使用嗎？",
+          "answer": "可以。輸出的語系檔是純 JSON，與 expo-localization 和 i18next 相容。不需要原生模組——Expo Go 與 bare workflow 都能用。"
+        },
+        "browserExtensions": {
+          "question": "你們也支援瀏覽器擴充功能嗎？",
+          "answer": "支援！LocalePack 也支援 Chrome、Firefox、Edge、Opera 與 Safari 的擴充功能 messages.json 格式，提供完整的 placeholder 保護與 _locales/ 的 ZIP 輸出。"
+        }
+      }
+    },
+    "finalCta": {
+      "title": "準備好讓你的 React Native 應用全球上線了嗎？",
+      "description": "一次付費 • 下載語系 ZIP • 在 iOS 與 Android 上線"
+    },
+    "exampleModal": {
+      "title": "輸出範例",
+      "description": "看看 LocalePack 如何把 React Native i18next 的語系 JSON 轉換成可直接使用的翻譯檔。",
+      "inputLabel": "輸入",
+      "outputLabel": "輸出",
+      "inputFile": "locales/en/translation.json",
+      "outputFile": "locales/es/translation.json",
+      "outputStructure": "輸出檔案結構",
+      "outputNote": "解壓縮到你的專案根目錄。每個 locales/'{lang}'/ 路徑都已可直接搭配 react-native-localize 用於 i18next.init()。"
+    }
+  },
+  "vue": {
+    "hero": {
+      "badge": "專為 vue-i18n 打造",
+      "title": "適用於以下項目的 AI 在地化：",
+      "titleHighlight": "Vue.js 應用程式",
+      "description": "上傳你的 vue-i18n JSON 或 YAML，選擇目標語言，一次付費，並下載可直接使用的語系檔。",
+      "trustBullets": {
+        "icuSafe": "支援管線複數與 '{name}' 佔位符",
+        "formats": "vue-i18n JSON 與 YAML",
+        "pricing": "透明定價"
+      },
+      "codePreview": {
+        "source": "來源（英文）",
+        "output": "德文（輸出）"
+      }
+    },
+    "howItWorks": {
+      "title": "運作方式",
+      "description": "三個簡單步驟即可在你的 Vue.js 專案完成在地化。付款後才會開始翻譯——我們會排程任務，並在幾分鐘內產生語系檔。",
+      "steps": {
+        "upload": {
+          "title": "上傳語系檔",
+          "description": "拖放你的 vue-i18n JSON 或 YAML 檔案（例如 locales/en.json）。我們會自動偵測管線複數與 '{placeholder}' token。"
+        },
+        "selectLanguages": {
+          "title": "選擇語言",
+          "description": "從 52 種語言中選擇。付款前可先查看依檔案大小與複雜度計算的透明定價。"
+        },
+        "downloadTranslations": {
+          "title": "下載",
+          "description": "透過 Stripe 一次付費。我們會回傳語系檔，並保留以管線分隔的複數與 '{variable}' 佔位符。"
+        }
+      }
+    },
+    "pricing": {
+      "badge": "即時定價示範",
+      "title": "透明定價估算器",
+      "description": "上傳前就能清楚看到你將支付的費用。最終報價會在上傳後，依檔案複雜度與所選語言計算。",
+      "uploadStep": {
+        "title": "1. 上傳檔案",
+        "dropzone": "將 JSON 或 YAML 拖放到這裡",
+        "clickToBrowse": "或點擊以瀏覽",
+        "formatNote": "vue-i18n 語系檔（JSON 或 YAML）。最大 500KB。"
+      },
+      "languageStep": {
+        "title": "2. 選擇語言",
+        "selectedCount": "已選擇 {total} 種語言中的 {selected} 種"
+      },
+      "estimateStep": {
+        "title": "3. 您的預估",
+        "languagesSelected": "已選擇的語言",
+        "finalPriceNote": "最終價格將於結帳頁面上傳檔案後計算",
+        "oneTimePayment": "一次性付款",
+        "noSubscription": "無訂閱"
+      }
+    },
+    "features": {
+      "title": "為 vue-i18n 開發者打造",
+      "description": "專為 vue-i18n 的管線複數、'{placeholder}' token 與巢狀訊息物件打造——不是通用的翻譯工具。",
+      "items": {
+        "pluralPipes": {
+          "title": "管線複數處理",
+          "description": "可依目標語言正確處理 vue-i18n 以管線分隔的複數形式，例如「car | cars」與「no items | one item | '{n}' items」。"
+        },
+        "placeholderSafety": {
+          "title": "'{placeholder}' 安全性",
+          "description": "精確保留 vue-i18n 插值 token，例如 '{name}'、'{count}' 以及具名格式化——翻譯後不會出現字串損壞。"
+        },
+        "jsonYaml": {
+          "title": "支援 JSON 與 YAML",
+          "description": "可上傳 JSON 或 YAML 語系檔。我們會偵測格式，並以你上傳的相同格式回傳翻譯。"
+        },
+        "readyOutput": {
+          "title": "可直接使用的輸出",
+          "description": "下載已準備好的語系檔，適用於 vue-i18n 的 createI18n()—相同結構、已翻譯的內容，直接放進你的專案即可。"
+        },
+        "parallel": {
+          "title": "平行翻譯",
+          "description": "所有語言同時翻譯。多數工作可在 5 分鐘內完成。"
+        },
+        "oneTimePayment": {
+          "title": "一次性付款",
+          "description": "無訂閱、無月費。每次工作付一次，永久下載。"
+        }
+      }
+    },
+    "codeExample": {
+      "title": "vue-i18n 語系檔如何組合在一起",
+      "description": "vue-i18n 專案會將語系訊息以 JSON 或 YAML 檔案保存在 locales/ 底下。LocalePack 會為你選擇的每種語言產生相同的結構。",
+      "folderTitle": "locales/ 資料夾結構",
+      "usageTitle": "模板中的 $t() 用法",
+      "infoCards": {
+        "runtime": "模板 API",
+        "config": "設定",
+        "placeholders": "佔位符",
+        "plurals": "複數"
+      }
+    },
+    "comparison": {
+      "title": "為什麼不直接用通用工具？",
+      "description": "通用型翻譯工具常會破壞 vue-i18n 的管線複數、'{placeholder}' 標記，以及巢狀訊息結構。",
+      "rows": {
+        "setupTime": "設定時間",
+        "costTransparency": "成本透明度",
+        "nestedJson": "巢狀 JSON/YAML 支援",
+        "pluralSafety": "'{placeholder}' 與複數安全性",
+        "speed": "速度（52 種語言）",
+        "bestFor": "最適合"
+      },
+      "values": {
+        "twoMinutes": "2 分鐘",
+        "hoursPerLanguage": "每種語言數小時",
+        "thirtyMinutes": "30 分鐘以上",
+        "lessThanFiveMin": "< 5 分鐘",
+        "weeks": "週",
+        "hours": "小時",
+        "vueApps": "Vue.js 與 Nuxt 應用",
+        "smallProjects": "小型專案",
+        "enterpriseCms": "企業 CMS"
+      }
+    },
+    "testimonials": {
+      "title": "深受 Vue.js 開發者信賴",
+      "quotes": {
+        "quote1": {
+          "text": "我們的 Vue 應用在一個下午就從只有英文變成支援 12 種語言。管線複數與 '{name}' 佔位符都完整保留。",
+          "author": "Marco S.",
+          "role": "全端開發者，Vue SPA"
+        },
+        "quote2": {
+          "text": "終於有一個懂 vue-i18n 格式的工具。輸出直接放進我們的 locales/ 資料夾—完全不用手動修正。",
+          "author": "Claire D.",
+          "role": "前端工程師，Nuxt 應用"
+        },
+        "quote3": {
+          "text": "透明的定價讓我下定決心。在上傳任何語系檔之前，我就先看到了預估費用。",
+          "author": "Jin K.",
+          "role": "開源貢獻者"
+        }
+      },
+      "stats": {
+        "localesSupported": "支援的語系",
+        "placeholderPluralSafe": "佔位符與複數安全",
+        "readyOutput": "可直接使用的輸出"
+      }
+    },
+    "faq": {
+      "title": "常見問題",
+      "description": "關於 LocalePack for vue-i18n 你需要知道的一切。",
+      "browserLinksTitle": "也提供瀏覽器擴充功能版本：",
+      "items": {
+        "plurals": {
+          "question": "你們如何處理 vue-i18n 的管線（pipe）複數？",
+          "answer": "我們會解析並翻譯每個以管線分隔的複數形式（例如 \"car | cars\" 或 \"no items | one item | '{n}' items\"），並以成對單位處理，讓文法保持有效。各語言的複雜複數規則會在模型處理階段完成。"
+        },
+        "placeholders": {
+          "question": "會保留 '{placeholder}' token 嗎？",
+          "answer": "當然。像 '{name}'、'{count}' 這類插值 token，以及連結的語系訊息（@:key），都會在翻譯文字中應出現的位置以逐位元組（byte-for-byte）原樣保留。"
+        },
+        "yaml": {
+          "question": "你們支援 YAML 語系檔嗎？",
+          "answer": "支援。上傳 JSON 或 YAML 都可以——我們會自動偵測格式。輸出會以你上傳的相同格式回傳，讓你可以直接放進專案中使用。"
+        },
+        "pricing": {
+          "question": "價格是如何計算的？",
+          "answer": "定價以 $9.99 的最低費用為基礎，另加上依語言計費的費用，並會隨檔案的 token 數量而調整。較大或較複雜的檔案可能會稍微更貴。上傳檔案後你會看到確切價格。"
+        },
+        "translationTime": {
+          "question": "翻譯需要多久？",
+          "answer": "大多數工作會在 5 分鐘內完成。我們使用 GPT-5 並行處理所有語言。優先工作會排在隊列前面，通常在 1–2 分鐘內完成。"
+        },
+        "outputFormat": {
+          "question": "輸出格式是什麼？",
+          "answer": "你會取得與上傳格式一致的語系檔（JSON 或 YAML）。每個檔案都是完整翻譯，可直接用於 vue-i18n 的 createI18n() 設定。"
+        },
+        "nuxt": {
+          "question": "這能搭配 Nuxt i18n 使用嗎？",
+          "answer": "可以。Nuxt i18n 底層使用的是 vue-i18n。只要你的來源檔案遵循 vue-i18n 的訊息格式，我們的輸出就能與 @nuxtjs/i18n 模組設定完全相容。"
+        },
+        "browserExtensions": {
+          "question": "你們也支援瀏覽器擴充功能嗎？",
+          "answer": "支援！LocalePack 也支援 Chrome、Firefox、Edge、Opera 與 Safari 的擴充功能 messages.json 格式，提供完整的 placeholder 保護與 _locales/ 的 ZIP 輸出。"
+        }
+      }
+    },
+    "finalCta": {
+      "title": "準備好讓你的 Vue.js 應用程式走向全球了嗎？",
+      "description": "一次付款 • 下載語系檔案 • 全球上線"
+    },
+    "exampleModal": {
+      "title": "輸出範例",
+      "description": "看看 LocalePack 如何將 vue-i18n 語系檔轉換成可直接使用的翻譯。",
+      "inputLabel": "輸入",
+      "outputLabel": "輸出",
+      "inputFile": "locales/en.json",
+      "outputFile": "locales/de.json",
+      "outputStructure": "輸出檔案結構",
+      "outputNote": "將語系檔放入你專案的 locales/ 目錄中。每個檔案都會符合你上傳的結構。"
+    }
+  },
+  "browserTech": {
+    "title": "{browserName} 擴充功能 i18n 的運作方式",
+    "folderStructureLabel": "_locales/ 資料夾結構",
+    "runtimeApiLabel": "執行階段 API",
+    "exampleCallLabel": "呼叫範例",
+    "requiredInManifestLabel": "在 manifest 中必填"
+  },
+  "browserConfig": {
+    "chrome": {
+      "extensionTerm": "Chrome 擴充功能",
+      "extensionTermSingular": "Chrome 擴充功能",
+      "storeName": "Chrome 線上應用程式商店",
+      "badge": "專為 Chrome 擴充功能打造",
+      "heroHighlight": "Chrome 擴充功能",
+      "bestFor": "Chrome 擴充功能",
+      "formatNote": "僅支援 Chrome 擴充功能格式。最大 500KB。",
+      "testimonialQuote": "終於有一個懂 Chrome 擴充功能格式的工具了。翻譯後再也不用修復壞掉的 placeholder。",
+      "techSection": {
+        "formatNote": "Chrome 擴充功能會在 manifest.json 中宣告 \"default_locale\" 以啟用 i18n。瀏覽器接著會在執行階段從 _locales/{locale}/messages.json 讀取語系字串。每個鍵都有一個 \"message\" 欄位、用於提供脈絡的可選 \"description\"，以及用於動態值的可選 \"placeholders\"——LocalePack 原生即可理解這些內容。",
+        "storeNote": "當 _locales/ 中包含訪客語言的資料夾時，Chrome 線上應用程式商店會自動以訪客的語系顯示你的擴充功能名稱與描述。",
+        "blogLink": {
+          "label": "了解 _locales 格式 →"
+        }
+      }
+    },
+    "firefox": {
+      "extensionTerm": "Firefox 附加元件",
+      "extensionTermSingular": "Firefox 附加元件",
+      "storeName": "Firefox 附加元件（AMO）",
+      "badge": "專為 Firefox 附加元件打造",
+      "heroHighlight": "Firefox 附加元件",
+      "bestFor": "Firefox 附加元件",
+      "formatNote": "僅支援 Firefox WebExtension 格式。最大 500KB。",
+      "testimonialQuote": "終於有一個懂 Firefox 附加元件格式的工具了。翻譯後再也不用修復壞掉的佔位符。",
+      "techSection": {
+        "formatNote": "Firefox WebExtensions 使用 _locales/ 底下相同的 messages.json 格式。只要存在 _locales/ 目錄，manifest.json 中就必須包含 \"default_locale\" 欄位——省略會導致附加元件被拒絕。browser.i18n API 會在執行階段讀取語系字串，並完整支援 $PLACEHOLDER$ 代入。",
+        "storeNote": "當存在 _locales/ 時，AMO（addons.mozilla.org）會以審查者的語系顯示你的附加元件名稱與描述。所有語系保持一致的翻譯有助於提高商店審核通過率。",
+        "blogLink": {
+          "label": "深入解析 Firefox i18n →"
+        }
+      }
+    },
+    "edge": {
+      "extensionTerm": "Edge 擴充功能",
+      "extensionTermSingular": "Edge 擴充功能",
+      "storeName": "Microsoft Edge 附加元件",
+      "badge": "專為 Edge 擴充功能打造",
+      "heroHighlight": "Edge 擴充功能",
+      "bestFor": "Edge 擴充功能",
+      "formatNote": "僅支援 Edge 擴充功能格式。最大 500KB。",
+      "testimonialQuote": "終於有一個懂 Edge 擴充功能格式的工具了。翻譯後再也不用修復壞掉的佔位符。",
+      "techSection": {
+        "formatNote": "Microsoft Edge 擴充功能使用完全相同的 Chromium i18n 格式——與 Chrome 相同的 _locales/{locale}/messages.json 結構。若你的擴充功能已支援 Chrome，LocalePack 的輸出可直接用於 Edge，無需任何修改。",
+        "chromiumCompatNote": "Edge 以 Chromium 為基礎建置。任何可在 Chrome 使用的 _locales ZIP，都能原封不動用於 Edge。",
+        "storeNote": "Microsoft Edge 附加元件商店會讀取 _locales/，以使用者在其語言瀏覽商店時顯示在地化的擴充功能名稱與描述。",
+        "blogLink": {
+          "label": "了解 Chromium i18n 格式 →"
+        }
+      }
+    },
+    "opera": {
+      "extensionTerm": "Opera 擴充功能",
+      "extensionTermSingular": "Opera 擴充功能",
+      "storeName": "Opera 附加元件",
+      "badge": "專為 Opera 擴充功能打造",
+      "heroHighlight": "Opera 擴充功能",
+      "bestFor": "Opera 擴充功能",
+      "formatNote": "僅支援 Opera 擴充功能格式。最大 500KB。",
+      "testimonialQuote": "終於有一個懂 Opera 擴充功能格式的工具了。翻譯後再也不用修復壞掉的佔位符。",
+      "techSection": {
+        "formatNote": "Opera 擴充功能建立在 Chromium WebExtension 平台之上——與 Chrome 相同的 _locales/{locale}/messages.json 結構。chrome.i18n API 可在 Opera 中無需修改即可使用，而 LocalePack 輸出的 ZIP 可直接相容套用。",
+        "chromiumCompatNote": "Opera 以 Chromium 為基礎。任何可用於 Chrome 的 _locales ZIP 都能原封不動地用於 Opera。",
+        "storeNote": "Opera Addons 商店服務多種語系的使用者。完整的 _locales/ 資料夾能大幅提升非英語使用者的可發現性。",
+        "blogLink": {
+          "label": "了解 Chromium i18n 格式 →"
+        }
+      }
+    },
+    "safari": {
+      "extensionTerm": "Safari 擴充功能",
+      "extensionTermSingular": "Safari 擴充功能",
+      "storeName": "App Store（Safari 擴充功能）",
+      "badge": "專為 Safari 擴充功能打造",
+      "heroHighlight": "Safari 擴充功能",
+      "bestFor": "Safari 擴充功能",
+      "formatNote": "僅支援 Safari WebExtension 格式。上限 500KB。",
+      "testimonialQuote": "終於有一個懂 Safari 擴充功能格式的工具了。翻譯後再也不用修復壞掉的佔位符。",
+      "techSection": {
+        "formatNote": "Safari Web Extensions 使用與 Chrome、Firefox 相同的 WebExtension 格式——完全一致的 _locales/{locale}/messages.json 結構。Apple 採用標準格式，讓移植既有擴充功能變得容易。Safari Web Extensions 可使用 browser.i18n API，而 LocalePack 的輸出也完全相容。",
+        "storeNote": "當 _locales/ 包含使用者語言時，Mac App Store 與 iOS App Store 會顯示你擴充功能的在地化名稱與描述。App Store Connect 會遵循你 _locales/ 資料夾中的語系代碼。",
+        "blogLink": {
+          "label": "Safari Web Extensions i18n 注意事項 →"
+        }
+      }
+    },
+    "nextjs": {
+      "extensionTerm": "Next.js 應用程式",
+      "extensionTermSingular": "Next.js 應用程式",
+      "storeName": "Vercel／自架",
+      "badge": "專為 next-intl 與 react-i18next 打造",
+      "heroHighlight": "Next.js 應用程式",
+      "bestFor": "Next.js／React i18n",
+      "formatNote": "next-intl、react-i18next、i18next、簡單 JSON。上限 500KB。",
+      "testimonialQuote": "上傳我們的 next-intl messages.json，幾分鐘內就拿到結構完美的語系檔。",
+      "techSection": {
+        "formatNote": "Next.js i18n 使用位於 messages/ 或 locales/ 之下的巢狀 JSON 檔案。LocalePack 會自動偵測 next-intl、react-i18next 與 i18next 格式，保留 '{variable}' 與 '{{variable}}' 佔位符，並處理 ICU 複數訊息。",
+        "storeNote": "將語系檔部署到你的 messages/ 或 public/locales/ 目錄。next-intl 預設會從 messages/{locale}.json 讀取。",
+        "blogLink": {
+          "label": "了解 messages.json 格式 →"
+        }
+      }
+    }
+  },
+  "breadcrumbs": {
+    "home": "首頁",
+    "guides": "指南",
+    "successCases": "成功案例",
+    "browserLabels": {
+      "chrome": "Chrome 擴充功能",
+      "firefox": "Firefox 附加元件",
+      "edge": "Edge 擴充功能",
+      "safari": "Safari 擴充功能",
+      "opera": "Opera 擴充功能",
+      "nextjs": "Next.js 應用程式",
+      "i18next": "i18next JSON 在地化",
+      "vue": "Vue.js 應用程式",
+      "react-i18next": "react-i18next 在地化",
+      "react-native": "React Native 在地化"
+    }
+  },
+  "privacy": {
+    "title": "隱私權政策"
+  },
+  "terms": {
+    "title": "服務條款"
+  },
+  "support": {
+    "title": "聯絡客服",
+    "backToHome": "返回首頁",
+    "messageSent": "訊息已送出！",
+    "messageSentDesc": "我們會盡快回覆您。",
+    "sendAnother": "再傳送一則訊息",
+    "cardDesc": "有問題或遇到狀況嗎？我們在這裡協助您。",
+    "nameLabel": "名稱",
+    "nameOptional": "（選填）",
+    "namePlaceholder": "您的姓名",
+    "emailLabel": "電子郵件",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "請輸入有效的電子郵件地址",
+    "orderIdLabel": "訂單 ID",
+    "orderIdPlaceholder": "例如：abc123-def456",
+    "orderIdHelp": "若您的詢問與特定訂單相關，請提供訂單 ID",
+    "messageLabel": "訊息",
+    "messagePlaceholder": "描述您的問題或疑問...",
+    "recaptchaRequired": "請完成 reCAPTCHA 驗證。",
+    "sending": "傳送中...",
+    "sendButton": "傳送訊息",
+    "directEmailText": "您也可以直接寄信至"
+  },
+  "auth": {
+    "signInTitle": "登入您的帳戶",
+    "signUpTitle": "建立您的帳戶",
+    "emailLabel": "電子郵件",
+    "emailPlaceholder": "輸入您的電子郵件",
+    "passwordLabel": "密碼",
+    "passwordPlaceholder": "輸入您的密碼",
+    "loading": "載入中...",
+    "signInButton": "登入",
+    "signUpButton": "註冊",
+    "orContinueWith": "或使用以下方式繼續",
+    "newToPlatform": "第一次使用我們的平台？",
+    "alreadyHaveAccount": "已經有帳戶了？",
+    "createAccount": "建立帳戶",
+    "signInToExisting": "登入既有帳戶",
+    "errors": {
+      "authRequired": "需要驗證身分",
+      "invalidCredentials": "電子郵件或密碼不正確。請再試一次。",
+      "signUpFailed": "建立帳戶失敗。請再試一次。",
+      "googleSignInFailed": "Google 登入失敗。請再試一次。",
+      "generic": "發生錯誤。請再試一次。",
+      "passwordSameAsCurrent": "新密碼必須與目前密碼不同。",
+      "passwordMismatch": "新密碼與確認密碼不相符。",
+      "updatePasswordFailed": "更新密碼失敗。",
+      "incorrectPasswordDelete": "密碼不正確。刪除帳號失敗。",
+      "deleteAccountFailed": "刪除帳號失敗。請再試一次。",
+      "updateAccountFailed": "更新帳號失敗。"
+    },
+    "success": {
+      "passwordUpdated": "密碼更新成功。",
+      "accountUpdated": "帳號更新成功。"
+    }
+  },
+  "dashboard": {
+    "copyToClipboard": "複製到剪貼簿",
+    "loading": "載入中...",
+    "getStarted": "開始使用"
+  },
+  "storeListing": {
+    "hero": {
+      "badge": "Chrome 線上應用程式商店資訊翻譯",
+      "title": "翻譯你的",
+      "titleHighlight": "Chrome 線上應用程式商店資訊",
+      "description": "輸入你的擴充功能名稱、簡短說明與商店說明。取得 52 個地區語系的翻譯，並以可直接上傳的 ZIP 提供。",
+      "tryItNow": "立即試用",
+      "trustBullets": {
+        "cwsReady": "符合 CWS 規格的輸出",
+        "charLimits": "強制字元限制",
+        "transparentPricing": "透明定價"
+      },
+      "codePreview": {
+        "source": "來源（英文）",
+        "output": "德文（輸出）"
+      },
+      "localesBadge": "52 個地區語系"
+    },
+    "howItWorks": {
+      "title": "運作方式",
+      "description": "三個簡單步驟即可在地化你的 Chrome 線上應用程式商店資訊。不需要上傳檔案——只要輸入你的資訊文字。",
+      "steps": {
+        "enterListing": {
+          "title": "輸入你的商店資訊",
+          "description": "填寫 3 個欄位：擴充功能名稱（75 個字元）、簡短說明（132 個字元）與商店說明（16,000 個字元）。我們會即時驗證字元限制。"
+        },
+        "selectLanguages": {
+          "title": "選擇語言並查看價格",
+          "description": "從 52 種語言中選擇。付款前可依你的文字長度查看透明的定價。"
+        },
+        "downloadZip": {
+          "title": "下載 ZIP",
+          "description": "透過 Stripe 一次付款。我們會產生 _locales/'{lang}'/messages.json 檔案，包含 appName、shortDesc 與 storeDesc 鍵——並打包成 ZIP。"
+        }
+      }
+    },
+    "features": {
+      "title": "為 CWS 發佈者打造",
+      "description": "專為 Chrome 線上應用程式商店資訊翻譯而設計。不是通用的翻譯工具。",
+      "items": {
+        "cwsFormatAware": {
+          "title": "了解 CWS 格式",
+          "description": "專為 Chrome 線上應用程式商店資訊欄位打造：擴充功能名稱（75 個字元）、簡短說明（132 個字元）與商店說明（16,000 個字元）。"
+        },
+        "charLimitEnforcement": {
+          "title": "字元上限強制檢查",
+          "description": "每筆翻譯都會依欄位與語言，對照 CWS 字元限制進行驗證。不需要手動檢查。"
+        },
+        "marketingQuality": {
+          "title": "行銷級翻譯品質",
+          "description": "AI 針對行銷文案進行調校——自然、有說服力的翻譯，同時保留表情符號、格式與品牌名稱。"
+        },
+        "zipExport": {
+          "title": "ZIP 匯出 + 自動化腳本",
+          "description": "下載一個 ZIP，包含 _locales/'{lang}'/messages.json 結構，以及用於批次上傳到 CWS Dashboard 的自動化腳本。"
+        },
+        "parallelProcessing": {
+          "title": "平行處理",
+          "description": "全部 52 種語言會同時翻譯。大多數工作在 5 分鐘內完成。"
+        },
+        "oneTimePayment": {
+          "title": "一次性付款",
+          "description": "無訂閱、無月費。每次工作付一次，永久下載。"
+        }
+      }
+    },
+    "comparison": {
+      "title": "為什麼不手動翻譯？",
+      "description": "52 種語言 × 3 個欄位 = 156 筆獨立翻譯。LocalePack 幾分鐘就能完成。",
+      "rows": {
+        "setupTime": "設定時間",
+        "charLimitEnforcement": "字元上限強制檢查",
+        "cwsFormatOutput": "CWS 格式輸出",
+        "automationScript": "包含自動化腳本",
+        "speed": "速度（52 種語言）",
+        "bestFor": "最適合"
+      },
+      "values": {
+        "twoMinutes": "2 分鐘",
+        "hoursPerLanguage": "每種語言數小時",
+        "thirtyMinutes": "30 分鐘以上",
+        "lessThanFiveMin": "< 5 分鐘",
+        "weeks": "週",
+        "hours": "小時",
+        "cwsListings": "CWS 列表",
+        "oneToTwoLanguages": "1-2 種語言",
+        "enterpriseWebApps": "企業級 Web 應用程式"
+      }
+    },
+    "faq": {
+      "title": "常見問題",
+      "description": "你需要了解的所有 CWS 列表翻譯資訊。",
+      "crossLinksTitle": "也提供：",
+      "crossLinks": {
+        "chromeExtension": "Chrome 擴充功能",
+        "nextjs": "Next.js"
+      },
+      "items": {
+        "differenceVsExtension": {
+          "question": "這個和 Chrome 擴充功能翻譯有什麼不同？",
+          "answer": "Chrome 擴充功能模組會翻譯你擴充功能內的 messages.json 檔案（UI 字串）。此模組會翻譯你的 Chrome 線上應用程式商店列表——使用者在商店頁面看到的名稱、簡短說明與完整商店說明。兩者都會產出相同的 _locales/ ZIP 格式。"
+        },
+        "charLimits": {
+          "question": "字元上限是多少？",
+          "answer": "擴充功能名稱：最多 75 個字元；簡短說明：最多 132 個字元；商店說明：最多 16,000 個字元。這些限制會以每種語言分別套用——我們會確保每個翻譯都符合 CWS 限制。"
+        },
+        "uploadTranslations": {
+          "question": "我要如何把翻譯上傳到 Chrome 線上應用程式商店？",
+          "answer": "你的 ZIP 內含自動化腳本（automate.js）。打開 CWS Developer Dashboard → Store Listing 分頁，把腳本貼到 DevTools 主控台，選取 _locales 資料夾，它就會自動填入所有語言。內含逐步指南。"
+        },
+        "storeDescManifest": {
+          "question": "manifest.json 裡的 storeDesc 會怎麼處理？",
+          "answer": "manifest.json 不會使用 storeDesc 鍵——它只用於 CWS Dashboard。你的 manifest.json 會透過 __MSG_appName__ 與 __MSG_shortDesc__ 佔位符來引用 appName 和 shortDesc。商店說明會透過 CWS UI 另外上傳。"
+        },
+        "pricing": {
+          "question": "價格是如何計算的？",
+          "answer": "定價以 $9.99 的最低費用為基礎，另加每種語言的費用，並會依你的文字 token 數量而調整。商店說明越長 = 價格越高。你會在付款前看到確切價格。"
+        },
+        "emojiFormatting": {
+          "question": "表情符號和格式會保留嗎？",
+          "answer": "會。我們的 AI 會完整保留你撰寫的表情符號字元（🔥、⭐ 等）、換行、項目符號、編號清單與品牌名稱。只會轉換可翻譯的文字。"
+        },
+        "supportedLanguages": {
+          "question": "支援哪些語言？",
+          "answer": "我們支援 Chrome 線上應用程式商店（CWS）的全部 52 種語系：德文、法文、西班牙文、日文、韓文、中文（簡體與繁體）、阿拉伯文、印地文、俄文等更多。每個語系都使用正確的 CWS 語系代碼。"
+        },
+        "inExtensionStrings": {
+          "question": "我也可以翻譯擴充功能內的字串嗎？",
+          "answer": "可以！使用我們的 Chrome 擴充功能模組來翻譯你的 messages.json 檔案，用於擴充功能內的 UI 字串。兩個模組都會產生相同的 _locales/ ZIP 格式，因此你可以合併輸出結果。"
+        }
+      }
+    },
+    "testimonials": {
+      "title": "深受 CWS 發佈者信賴",
+      "quotes": {
+        "quote1": {
+          "text": "手動把我的 CWS 商店頁面翻譯成 20 種語言花了我一整天。LocalePack 在 5 分鐘內就完成全部 52 種。",
+          "author": "Alex R.",
+          "role": "獨立開發者，Tab Manager 擴充功能"
+        },
+        "quote2": {
+          "text": "光是自動化腳本就幫我省下好幾個小時，不用一直在 CWS 控制台的語言切換器裡點來點去。徹底改變遊戲規則。",
+          "author": "Priya M.",
+          "role": "擴充功能發佈者"
+        },
+        "quote3": {
+          "text": "翻譯文字的字元限制一直很讓人頭痛。LocalePack 會自動處理——不再有被截斷的商店描述。",
+          "author": "Jonas K.",
+          "role": "Chrome 擴充功能代理商"
+        }
+      },
+      "stats": {
+        "localesSupported": "支援的語系",
+        "fieldsPerLocale": "每個語系的欄位數",
+        "readyToUpload": "可立即上傳"
+      }
+    },
+    "finalCta": {
+      "title": "準備好將你的 Chrome 線上應用程式商店頁面在地化了嗎？",
+      "description": "一次付費 • 下載 ZIP • 幾秒內上傳到 CWS",
+      "tryLocalePack": "試用 LocalePack"
+    },
+    "codeExample": {
+      "title": "CWS 商店頁面 i18n 的運作方式",
+      "descriptionPart1": "Chrome 線上應用程式商店使用與",
+      "descriptionPart2": "相同的資料夾結構，與擴充功能內 i18n 一致。你的商店頁面名稱與簡短描述會在",
+      "descriptionPart3": "中透過",
+      "descriptionPart4": "佔位符來引用，而完整的商店描述則會直接上傳到 CWS 控制台。",
+      "folderStructureLabel": "_locales/ 資料夾結構",
+      "messagesJsonLabel": "messages.json（每個語系）",
+      "manifestJsonLabel": "manifest.json",
+      "charLimits": {
+        "appName": "appName",
+        "shortDesc": "shortDesc",
+        "storeDesc": "storeDesc",
+        "appNameLimit": "最多 75 個字元",
+        "shortDescLimit": "最多 132 個字元",
+        "storeDescLimit": "最多 16,000 個字元"
+      },
+      "footerNote": "Chrome 線上應用程式商店會自動以訪客的語系顯示你的擴充功能名稱與簡短描述。商店描述必須透過 CWS 控制台按語言逐一上傳——LocalePack 內建自動化腳本，可在幾秒內完成。"
+    }
+  },
+  "storeListingEstimator": {
+    "badge": "即時定價示範",
+    "title": "透明定價估算器",
+    "description": "輸入你的商店頁面文字、選擇語言，並在付款前查看價格。",
+    "enterListingTitle": "1. 輸入你的商店頁面內容",
+    "selectLanguagesTitle": "2. 選擇語言",
+    "estimateTitle": "3. 您的預估",
+    "extensionNameLabel": "擴充功能名稱",
+    "shortDescLabel": "簡短描述",
+    "storeDescLabel": "商店描述",
+    "extensionNamePlaceholder": "例如：深色模式",
+    "shortDescPlaceholder": "例如：一鍵啟用深色模式。",
+    "storeDescPlaceholder": "完整商店描述...",
+    "fieldsNote": "3 個欄位 → 翻譯成所有選取的語言",
+    "fields": "欄位",
+    "fieldsValue": "3（名稱、簡短、完整）",
+    "finalPriceNote": "最終價格將於結帳頁面提交後計算",
+    "selectedCount": "已選擇 {total} 種語言中的 {selected} 種",
+    "languagesSelected": "已選擇的語言",
+    "oneTimePaymentNote": "一次性付款 • 無訂閱"
+  },
+  "server": {
+    "error": {
+      "ORDER_NOT_FOUND": "找不到訂單",
+      "FILE_REQUIRED": "必須提供檔案",
+      "FILE_NOT_UPLOADED": "請先上傳檔案",
+      "FILE_UPLOAD_FAILED": "檔案上傳失敗。請再試一次。",
+      "INVALID_LANGUAGES": "請至少選擇一種目標語言",
+      "PRICE_MISMATCH": "價格已變更。請重新整理後再試一次。",
+      "ZIP_NOT_READY": "您的 ZIP 尚未準備好。請稍候。",
+      "ORDER_RETRY_AFTER_DOWNLOAD": "下載後無法重試此訂單",
+      "ORDER_ALREADY_PAID": "此訂單已付款",
+      "ORDER_ALREADY_REFUNDED": "此訂單已退款",
+      "NO_PAYMENT_RECORD": "此訂單沒有付款紀錄",
+      "INVALID_ORDER_STATUS": "訂單狀態不符合此操作所需的狀態",
+      "STRIPE_SESSION_NOT_FOUND": "找不到此訂單的已付款付款工作階段",
+      "RECAPTCHA_REQUIRED": "需要進行 reCAPTCHA 驗證",
+      "RECAPTCHA_FAILED": "reCAPTCHA 驗證失敗",
+      "TOKEN_NOT_AUTHORIZED": "您未獲授權存取此訂單",
+      "INVALID_TOKEN": "工作階段權杖無效或已過期",
+      "ADMIN_KEY_NOT_CONFIGURED": "尚未設定管理員存取權",
+      "INVALID_ADMIN_KEY": "管理員憑證無效",
+      "MISSING_STRIPE_SIGNATURE": "缺少付款簽章",
+      "MISSING_RAW_BODY": "付款請求無效",
+      "WEBHOOK_PROCESSING_FAILED": "付款處理失敗",
+      "UNKNOWN": "發生未預期的錯誤。請再試一次。"
+    }
+  }
+}

@@ -1,0 +1,1912 @@
+{
+  "metadata": {
+    "title": "LocalePack – AI lokalizáció Chrome-bővítményekhez",
+    "description": "Töltsd fel a forrás messages.json fájlodat, válassz nyelveket, fizess egyszer, és tölts le egy azonnal kiadható _locales ZIP-et. Kifejezetten Chrome-bővítményekhez készült."
+  },
+  "common": {
+    "cookieConsent": {
+      "links": {
+        "privacyPolicy": "Adatvédelmi irányelvek",
+        "cookiePolicy": "Süti szabályzat"
+      },
+      "consentModal": {
+        "title": "Sütiket használunk",
+        "description": "Cookie-kat használunk a böngészési élmény javítására és a webhelyforgalom elemzésére. Az „Összes elfogadása” gombra kattintva hozzájárulsz a cookie-k használatához.",
+        "acceptAllBtn": "Összes elfogadása",
+        "acceptNecessaryBtn": "Összes elutasítása",
+        "showPreferencesBtn": "Beállítások kezelése"
+      },
+      "preferencesModal": {
+        "title": "Cookie-beállítások",
+        "acceptAllBtn": "Összes elfogadása",
+        "acceptNecessaryBtn": "Összes elutasítása",
+        "savePreferencesBtn": "Beállítások mentése",
+        "closeIconLabel": "Bezárás",
+        "sections": {
+          "usage": {
+            "title": "Cookie-használat",
+            "description": "Cookie-kat használunk a weboldal alapvető funkcióinak biztosításához és az online élmény javításához. Bármikor kiválaszthatja, hogy az egyes kategóriák esetében engedélyezi vagy letiltja a cookie-kat."
+          },
+          "necessary": {
+            "title": "Szigorúan szükséges cookie-k",
+            "description": "Ezek a cookie-k elengedhetetlenek a weboldalunk megfelelő működéséhez. E cookie-k nélkül a weboldal nem működne megfelelően."
+          },
+          "analytics": {
+            "title": "Analitikai cookie-k",
+            "description": "Ezek a cookie-k abban segítenek, hogy megértsük, hogyan lépnek kapcsolatba a látogatók a weboldalunkkal: a Google Analytics segítségével anonim módon gyűjtik és jelentik az információkat."
+          }
+        }
+      }
+    },
+    "brandName": "LocalePack",
+    "tryItNow": "Próbáld ki most",
+    "seeExample": "Példa megtekintése",
+    "continueToCheckout": "Tovább a fizetéshez",
+    "tryLocalePack": "Próbáld ki a LocalePacket",
+    "learnMore": "Tudj meg többet",
+    "all": "Összes",
+    "clear": "Törlés",
+    "searchLanguages": "Nyelvek keresése...",
+    "localesCount": "{count} területi beállítás",
+    "privacyLink": "Adatvédelem",
+    "termsLink": "Feltételek",
+    "supportLink": "Támogatás",
+    "blogLink": "Útmutatók",
+    "devGuidesLink": "Fejlesztői útmutatók",
+    "successCasesLink": "Sikertörténetek",
+    "browserDropdown": "Böngészőbővítmény",
+    "chromeLink": "Chrome",
+    "firefoxLink": "Firefox",
+    "edgeLink": "Edge",
+    "operaLink": "Opera",
+    "safariLink": "Safari",
+    "nextjsLink": "Next.js",
+    "i18nextLink": "i18next",
+    "vueLink": "Vue.js",
+    "reactLink": "React",
+    "reactNativeLink": "React Native",
+    "frontEndDropdown": "Front-end",
+    "cwsListingLink": "CWS-listázás",
+    "menuOpen": "Menü megnyitása",
+    "menuClose": "Menü bezárása",
+    "mainNavLabel": "Fő navigáció",
+    "mobileNavLabel": "Mobil navigáció",
+    "toggleTheme": "Téma váltása",
+    "noLanguageFound": "Nem található nyelv.",
+    "statusLink": "Állapot",
+    "copyright": "© {year} LocalePack. Minden jog fenntartva.",
+    "translatedWith": "A projekt fordítása ezzel készült:",
+    "selectLanguage": "Nyelv kiválasztása",
+    "localeLabels": {
+      "en": "Angol"
+    }
+  },
+  "hero": {
+    "badge": "Kifejezetten Chrome-bővítményekhez készült",
+    "title": "MI-alapú lokalizáció",
+    "titleHighlight": "Chrome-bővítmények",
+    "description": "Töltsd fel a forrás messages.json fájlodat, válaszd ki a célnyelveket, fizess egyszer, és tölts le egy azonnal kiadható _locales ZIP-et.",
+    "trustBullets": {
+      "placeholderSafe": "Helyőrzőbiztos fordítások",
+      "browserCompliant": "Megfelel a(z) {browserName} messages.json formátumának",
+      "transparentPricing": "Átlátható árazás"
+    },
+    "codePreview": {
+      "source": "Forrásnyelv (példa)",
+      "output": "Német (kimenet)"
+    }
+  },
+  "howItWorks": {
+    "title": "Hogyan működik",
+    "description": "Három egyszerű lépés a(z) {extensionTermSingular} lokalizálásához. A fordítások a fizetés után futnak — sorba állítjuk a feladatokat, és percek alatt legeneráljuk a ZIP-et.",
+    "steps": {
+      "upload": {
+        "title": "Feltöltés",
+        "description": "Húzd be a forrás messages.json fájlodat. Azonnal feldolgozzuk, és ellenőrizzük a(z) {extensionTermSingular} formátumát."
+      },
+      "selectLanguages": {
+        "title": "Nyelvek kiválasztása és ár megtekintése",
+        "description": "Válassz 52 nyelv közül. Fizetés előtt, a fájlméret alapján átlátható árazást látsz."
+      },
+      "downloadZip": {
+        "title": "ZIP letöltése",
+        "description": "Fizess egyszer a Stripe-on keresztül. Legeneráljuk az összes _locales/'{lang}'/messages.json fájlt, és egy ZIP-be csomagoljuk."
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Élő árazási demó",
+    "title": "Átlátható árazásbecslő",
+    "description": "Már feltöltés előtt pontosan láthatod, mennyit fogsz fizetni. A végső árajánlatot feltöltés után számítjuk ki a karakterhossz és a kiválasztott nyelvek alapján.",
+    "uploadStep": {
+      "title": "1. Fájl feltöltése",
+      "dropzone": "Húzd ide a messages.json fájlt",
+      "clickToBrowse": "vagy kattintson a tallózáshoz",
+      "formatNote": "Csak Chrome-bővítmény formátum. Max. 500 KB."
+    },
+    "languageStep": {
+      "title": "2. Nyelvek kiválasztása",
+      "selectedCount": "{selected} / {total} nyelv kiválasztva"
+    },
+    "estimateStep": {
+      "title": "3. Árajánlatod",
+      "languagesSelected": "Kiválasztott nyelvek",
+      "finalPriceNote": "A végső ár a fájl feltöltése után, a fizetési oldalon kerül kiszámításra",
+      "oneTimePayment": "Egyszeri fizetés",
+      "noSubscription": "Nincs előfizetés"
+    }
+  },
+  "features": {
+    "title": "Fejlesztőknek készült",
+    "description": "Kifejezetten a(z) {extensionTermSingular} locale formátumhoz készült. Nem egy általános fordítóeszköz.",
+    "items": {
+      "chromeFormat": {
+        "title": "{browserName} formátumot ismer",
+        "description": "Kifejezetten a(z) {extensionTermSingular} messages.json struktúrájához készült, üzenet-, leírás- és placeholder-támogatással."
+      },
+      "placeholderProtection": {
+        "title": "Placeholder-védelem",
+        "description": "A $PLACEHOLDER$ szintaxist pontosan változatlanul megőrzi. A változóid minden nyelven érintetlenek maradnak."
+      },
+      "descriptionContext": {
+        "title": "Leírási kontextus",
+        "description": "Beolvassuk a leírás mezőidet, és kontextusjelzésként használjuk őket a pontosabb AI-fordításokhoz."
+      },
+      "zipExport": {
+        "title": "ZIP export kész",
+        "description": "Tölts le egy ZIP-et a helyes _locales/'{'lang'}'/messages.json mappastruktúrával. Csak dobd be a bővítményedbe."
+      },
+      "parallelProcessing": {
+        "title": "Párhuzamos feldolgozás",
+        "description": "Minden nyelv fordítása egyszerre történik. A legtöbb munka 5 percen belül elkészül."
+      },
+      "oneTimePayment": {
+        "title": "Egyszeri fizetés",
+        "description": "Nincs előfizetés, nincs havi díj. Munkánként egyszer fizetsz, és örökre letöltheted."
+      }
+    }
+  },
+  "comparison": {
+    "title": "Miért ne használnál egyszerűen általános eszközöket?",
+    "description": "Az általános fordítóeszközök nem értik a(z) {extensionTermSingular} formátumot.",
+    "columns": {
+      "localePack": "LocalePack",
+      "manualTranslation": "Kézi fordítás",
+      "genericTms": "Általános TMS"
+    },
+    "rows": {
+      "setupTime": "Beállítási idő",
+      "costTransparency": "Költségátláthatóság",
+      "formatSafety": "{browserName} formátumbiztonság",
+      "placeholderProtection": "Placeholder-védelem",
+      "speed": "Sebesség (52 nyelv)",
+      "bestFor": "Legjobb erre"
+    },
+    "values": {
+      "twoMinutes": "2 perc",
+      "hoursPerLanguage": "Órák nyelvenként",
+      "thirtyMinutes": "30+ perc",
+      "lessThanFiveMin": "< 5 perc",
+      "weeks": "Hetek",
+      "hours": "Órák",
+      "chromeExtensions": "Chrome-bővítmények",
+      "smallProjects": "Kis projektek",
+      "enterpriseWebApps": "Vállalati webalkalmazások"
+    }
+  },
+  "notFound": {
+    "title": "Az oldal nem található",
+    "description": "Lehet, hogy a keresett oldalt eltávolították, megváltozott a neve, vagy átmenetileg nem érhető el.",
+    "backHome": "Vissza a kezdőlapra"
+  },
+  "successCasesSection": {
+    "title": "Sikertörténetek",
+    "subtitle": "Valódi projektek, amelyek a LocalePack segítségével akár 52 nyelven is elérték a globális közönséget.",
+    "viewAll": "Összes sikertörténet megtekintése"
+  },
+  "testimonials": {
+    "title": "Bővítményfejlesztők által megbízhatónak tartva",
+    "quotes": {
+      "quote1": {
+        "text": "Órákig tartó, fárasztó munkát spórolt meg nekem. Feltöltöttem a messages.json fájlomat, és tökéletes fordításokat kaptam vissza pontosan abban a formátumban, amire szükségem volt.",
+        "author": "Sarah K.",
+        "role": "Indie fejlesztő, AdBlock bővítmény"
+      },
+      "quote2": {
+        "text": "Végre egy eszköz, ami érti a Chrome-bővítmények formátumát. Nincs többé elrontott helyőrzők javítgatása fordítás után.",
+        "author": "Marcus T.",
+        "role": "Bővítmény karbantartó"
+      },
+      "quote3": {
+        "text": "Az átlátható árazás volt a döntő érv. Pontosan tudtam, mennyit fogok fizetni, mielőtt bármit feltöltöttem volna.",
+        "author": "Dev J.",
+        "role": "Nyílt forráskódú közreműködő"
+      }
+    },
+    "stats": {
+      "localesSupported": "Támogatott nyelvek",
+      "placeholderSafe": "Helyőrzőbiztos kimenet",
+      "readyToShip": "Azonnal élesíthető"
+    }
+  },
+  "faq": {
+    "title": "Gyakran ismételt kérdések",
+    "description": "Minden, amit tudnia kell a LocalePackről.",
+    "items": {
+      "fileFormat": {
+        "question": "Milyen fájlformátumot támogatnak?",
+        "answer": "A(z) {extensionTermSingular} messages.json formátumot támogatjuk. Bármilyen forrásnyelven feltöltheti — a MI automatikusan felismeri. Minden fájlnak tartalmaznia kell üzenetkulcsokat 'message' mezővel, opcionális 'description' mezővel és opcionális 'placeholders' mezővel. Feltöltéskor ellenőrizzük a formátumot, és az érvénytelen fájlokat elutasítjuk."
+      },
+      "placeholders": {
+        "question": "Lefordítják az olyan helyőrzőket, mint a $PLACEHOLDER$?",
+        "answer": "Nem — pontosan úgy őrizzük meg őket, ahogy vannak. A MI-nk arra van betanítva, hogy felismerje a Chrome helyőrző szintaxisát ($PLACEHOLDER$), és minden fordításban érintetlenül hagyja. A környező szöveg lefordításra kerül, miközben a helyőrzők változatlanok maradnak."
+      },
+      "pricing": {
+        "question": "Hogyan számoljátok az árazást?",
+        "answer": "Az ár egy $9.99-os minimumdíjból, valamint egy nyelvenkénti költségből áll, amely a fájl token-számával arányosan skálázódik. Nagyobb fájl = magasabb ár. Opcionálisan Priority Processinget (+$5) is kínálunk, amellyel átugorhatja a sort, és 1 órán belül elkészül. A fájl feltöltése után látja a pontos árat."
+      },
+      "translationTime": {
+        "question": "Mennyi ideig tart a fordítás?",
+        "answer": "A legtöbb munka 5 percen belül elkészül. Minden nyelvet párhuzamosan dolgozunk fel GPT-5-tel. A prioritásos munkák a sor elejére kerülnek, és jellemzően 1–2 perc alatt végeznek."
+      },
+      "fileStorage": {
+        "question": "Tárolják a fájljaimat?",
+        "answer": "A forrásfájlt és az elkészült fordításokat 7 napig tároljuk, hogy újra le tudja tölteni őket. 7 nap után minden fájl véglegesen törlésre kerül. A tartalmát soha nem osztjuk meg harmadik felekkel az OpenAI API-ján túl (amely a fordításhoz szükséges)."
+      },
+      "supportedLanguages": {
+        "question": "Milyen nyelvek támogatottak?",
+        "answer": "52 nyelvi beállítást támogatunk, amelyek lefedik az összes fő {storeName} nyelvet: német, francia, spanyol, olasz, portugál (Brazília és Portugália), japán, koreai, kínai (egyszerűsített és hagyományos), arab, hindi, orosz és még sok más. Minden nyelvi beállítás a megfelelő locale-kódot használja (pl. pt_BR, zh_CN)."
+      },
+      "otherBrowsers": {
+        "question": "Támogatnak más böngészőket is a(z) {browserName} mellett?",
+        "answer": "Igen! A LocalePack támogatja a bővítmények lokalizációját az összes fő böngészőben. A messages.json formátum közös a böngészőbővítmény-platformok között."
+      }
+    },
+    "comingSoon": "Hamarosan"
+  },
+  "finalCta": {
+    "title": "Készen állsz, hogy a(z) {extensionTermSingular} világszerte elérhető legyen?",
+    "description": "Fizess egyszer – ZIP letöltése – Világszintű kiadás"
+  },
+  "exampleModal": {
+    "title": "Példa kimenet",
+    "description": "Nézd meg, hogyan alakítja át a LocalePack a forrás messages.json fájlodat egy azonnal kiadható ZIP-pé.",
+    "input": "Bemenet",
+    "output": "Kimenet",
+    "inputFile": "messages.json (forrás)",
+    "outputFile": "de/messages.json (német)",
+    "zipStructure": "ZIP-fájl struktúra",
+    "zipInstruction": "Csomagold ki a ZIP tartalmát közvetlenül a bővítmény gyökérkönyvtárába. A _locales mappa azonnal használható.",
+    "moreFolders": "... ({count} további mappa)"
+  },
+  "checkout": {
+    "title": "Pénztár",
+    "description": "Válaszd ki, mit szeretnél lefordíttatni",
+    "tabExtension": "Böngészőbővítmény",
+    "tabStoreListing": "Áruházi adatlap",
+    "backToHome": "Vissza a kezdőlapra",
+    "orderType": {
+      "label": "Rendelés típusa",
+      "browser": "Böngészőbővítmény",
+      "nextjs": "Next.js (next-intl)",
+      "i18next": "i18next / React Native",
+      "vue": "Vue (vue-i18n)"
+    },
+    "fileUpload": {
+      "dragAndDrop": "Húzd ide a messages.json fájlodat, vagy kattints a tallózáshoz",
+      "dragAndDropMultiple": "Húzd ide a névtér .json fájljaidat, vagy kattints a tallózáshoz",
+      "dragAndDropVue": "Húzd ide a nyelvi fájlodat (.json vagy .yaml), vagy kattints a tallózáshoz",
+      "dropHere": "Dobd ide a fájlodat...",
+      "accepted": "Elfogadott: .json fájlok 50MB-ig",
+      "acceptedMultiple": "Elfogadott: több .json névtérfájl (pl. common.json, auth.json)",
+      "acceptedVue": "Elfogadott: .json vagy .yaml nyelvi fájlok 50MB-ig",
+      "uploading": "Feltöltés...",
+      "processing": "Fájl feldolgozása...",
+      "success": "{fileName} – {tokenCount} token észlelve",
+      "clickToReupload": "Kattints vagy húzd ide egy másik fájl feltöltéséhez",
+      "clickToRetry": "Kattints vagy húzd ide az újbóli próbálkozáshoz",
+      "retry": "Feltöltés újrapróbálása",
+      "errorInvalidJson": "Kérjük, tölts fel egy .json fájlt",
+      "errorFileTooLarge": "A fájl mérete nem lehet nagyobb 50MB-nál",
+      "errorInvalidFormat": "Érvénytelen JSON-formátum",
+      "errorUploadFailed": "A fájl feltöltése nem sikerült. Kérjük, próbáld újra.",
+      "errorValidationFailed": "A fájlod validációs hibákat tartalmaz:",
+      "restoring": "Rendelés visszaállítása...",
+      "restorationFailed": "Nem sikerült visszaállítani az előző rendelését. Kérjük, töltse fel újra a fájlt.",
+      "sessionError": "Nem sikerült csatlakozni a szerverhez. Kérjük, próbálja újra, vagy frissítse az oldalt."
+    },
+    "sourceLanguage": {
+      "label": "Forrásnyelv",
+      "placeholder": "Válassza ki a forrásnyelvet",
+      "autoDetected": "(AI által automatikusan felismerve)"
+    },
+    "extensionName": {
+      "label": "Bővítmény neve (opcionális)",
+      "projectLabel": "Projekt neve (opcionális)",
+      "placeholder": "Saját bővítményem",
+      "projectPlaceholder": "Saját projektnév",
+      "translateCheckbox": "Bővítmény nevének fordítása",
+      "projectTranslateCheckbox": "Projekt nevének fordítása"
+    },
+    "targetLanguages": {
+      "title": "Célnyelvek",
+      "selectedCount": "Kiválasztva: {selected}/{total}",
+      "selectAll": "Összes kijelölése",
+      "deselectAll": "Kijelölés megszüntetése",
+      "minRequired": "Kérjük, válasszon ki legalább egy célnyelvet"
+    },
+    "priority": {
+      "label": "Elsőbbségi feldolgozás +$5.00",
+      "description": "A fordításai gyorsabban kerülnek feldolgozásra (1 órán belül)"
+    },
+    "priceSummary": {
+      "title": "Árösszesítő",
+      "tokensDetected": "Észlelt tokenek",
+      "languagesSelected": "Kiválasztott nyelvek",
+      "pricePerLanguage": "Ár nyelvenként",
+      "priorityProcessing": "Elsőbbségi feldolgozás",
+      "total": "Összesen"
+    },
+    "payment": {
+      "emailLabel": "E-mail a rendelés visszaigazolásához",
+      "emailPlaceholder": "you@example.com",
+      "emailHelp": "Erre az e-mail címre küldjük a letöltési linket és a rendelés frissítéseit",
+      "emailError": "Kérjük, adjon meg egy érvényes e-mail címet",
+      "payButton": "Fizetés Stripe-pal",
+      "payButtonWithPrice": "Fizetés Stripe-pal - ${price}",
+      "uploadFirst": "A folytatáshoz töltsön fel egy fájlt",
+      "redirecting": "Átirányítás a Stripe-ra...",
+      "errorPriceMismatch": "Az ár megváltozott. Kérjük, frissítsen, és próbálja újra.",
+      "errorNoOrder": "Nem található rendelés. Kérjük, először töltsön fel egy fájlt.",
+      "errorInvalidOrder": "Érvénytelen rendelés. Kérjük, próbálja újra.",
+      "errorAlreadyPaid": "Ez a rendelés már ki lett fizetve.",
+      "errorCheckoutFailed": "Nem sikerült feldolgozni a fizetést. Kérjük, próbálja újra.",
+      "retry": "Fizetés újrapróbálása"
+    },
+    "detectedFormat": {
+      "label": "Észlelt formátum",
+      "chrome": "Chrome-bővítmény",
+      "next-intl": "next-intl",
+      "react-i18next": "react-i18next",
+      "i18next": "i18next",
+      "simple-json": "Egyszerű JSON",
+      "vue-i18n": "Vue i18n"
+    },
+    "icuWarning": {
+      "title": "ICU többes számú üzenetek észlelve",
+      "description": "Az 5$ komplexitási díj tartalmazva — az ICU szintaxis minden fordításban megmarad."
+    },
+    "outputStructure": {
+      "title": "Kimeneti struktúra",
+      "singleFile": "Egyetlen fájl nyelvenként",
+      "singleFileDesc": "{locale}.json — helyezd a messages/ mappába",
+      "localeFolders": "Nyelvi mappák",
+      "localeFoldersDesc": "{locale}/messages.json"
+    },
+    "reuploadDialog": {
+      "title": "Lecseréled a jelenlegi fájlt?",
+      "description": "Már van feltöltött fájlod. Egy új fájl feltöltése lecseréli a jelenlegit, és alaphelyzetbe állítja a rendelésedet.",
+      "cancel": "Mégse",
+      "replace": "Fájl cseréje"
+    },
+    "storeListing": {
+      "extensionNameLabel": "Bővítmény neve",
+      "extensionNamePlaceholder": "pl. Sötét mód Chrome-hoz",
+      "extensionNameHelper": "A Chrome Web Store-ban és a böngésző eszköztárában jelenik meg",
+      "shortDescLabel": "Rövid leírás",
+      "shortDescPlaceholder": "pl. Kapcsold be a Sötét módot a Chrome böngészőben egyetlen kattintással.",
+      "shortDescHelper": "A keresési találatokban a bővítmény neve alatt jelenik meg",
+      "storeDescLabel": "Áruházi leírás",
+      "storeDescPlaceholder": "A bővítményed teljes leírása, ahogy a Chrome Web Store listázási oldalán megjelenik...",
+      "storeDescHelper": "A bővítmény áruházi oldalán látható teljes listázási leírás",
+      "estimatingPrice": "Ár becslése...",
+      "downloadScriptText": "Az automatizálási szkript letöltése itt.",
+      "readHowToUsePrefix": "Olvasd el, hogyan használd",
+      "readHowToUseLinkText": "lent"
+    }
+  },
+  "checkoutSuccess": {
+    "title": "Sikeres fizetés",
+    "heading": "Sikeres fizetés!",
+    "description": "A fizetésed sikeresen feldolgoztuk. Átirányítunk a rendelésedhez...",
+    "redirectingTo": "Átirányítás a rendelési oldalra...",
+    "manualRedirect": "Ha nem irányítunk át automatikusan, kattints ide"
+  },
+  "checkoutCancel": {
+    "title": "Fizetés megszakítva",
+    "heading": "Fizetés megszakítva",
+    "description": "A fizetésed megszakadt. A számládat nem terheltük meg.",
+    "returnToCheckout": "Vissza a fizetéshez",
+    "settingsPreserved": "A fájl- és nyelvi beállításaid megmaradtak."
+  },
+  "order": {
+    "title": "Rendelés állapota",
+    "description": "Kövesd nyomon a fordítás előrehaladását, és töltsd le a localepack csomagot",
+    "backToHome": "Vissza a kezdőlapra",
+    "status": {
+      "loading": "A rendelés állapotának betöltése...",
+      "inProgress": {
+        "title": "Fordítás folyamatban",
+        "subtitle": "Bővítményedet több nyelvre fordítjuk"
+      },
+      "preparingZip": {
+        "title": "A ZIP előkészítése...",
+        "subtitle": "Már majdnem kész! Csomagoljuk a fordításaidat"
+      },
+      "complete": {
+        "title": "A fordítás elkészült!",
+        "subtitle": "A localepack letöltésre kész"
+      },
+      "failed": {
+        "title": "A fordítás sikertelen",
+        "subtitle": "Valami hiba történt a rendeléseddel",
+        "message": "Valami hiba történt a fordítási rendeléseddel. Alább újrapróbálhatod a fordítást.",
+        "retry": "Fordítás újrapróbálása",
+        "retrying": "Újrapróbálás...",
+        "retryError": "Nem sikerült újrapróbálni. Kérjük, próbáld meg később."
+      },
+      "canceled": {
+        "title": "Rendelés törölve",
+        "subtitle": "Ez a rendelés törlésre került",
+        "message": "Ez a fordítási rendelés törlésre került. Ha úgy gondolod, hogy ez hiba, kérjük, vedd fel a kapcsolatot az ügyfélszolgálattal."
+      }
+    },
+    "progress": {
+      "count": "{completed} / {total} nyelv elkészült"
+    },
+    "languages": {
+      "title": "Nyelvek előrehaladása"
+    },
+    "download": {
+      "preparing": "A ZIP előkészítése...",
+      "button": "localepack.zip letöltése",
+      "downloading": "Letöltés...",
+      "error": "A letöltés nem sikerült. Kérjük, próbáld meg újra.",
+      "zipContains": {
+        "title": "A ZIP tartalma:",
+        "files": "• {count} nyelvi fájl a _locales/ struktúrában",
+        "ready": "• Készen áll a Chrome Web Store-ba történő beküldésre"
+      }
+    },
+    "info": {
+      "canClose": {
+        "title": "Bezárhatod ezt az oldalt, és később visszatérhetsz",
+        "description": "E-mailben is értesítünk, amikor a fordításaid elkészülnek."
+      }
+    },
+    "orderUrl": {
+      "label": "A rendelésed URL-je:"
+    },
+    "error": {
+      "title": "Kapcsolódási hiba",
+      "retry": "Újrapróbálás"
+    }
+  },
+  "nextjs": {
+    "hero": {
+      "badge": "Kifejezetten Next.js i18n-hez tervezve",
+      "title": "MI-alapú lokalizáció",
+      "titleHighlight": "Next.js alkalmazások",
+      "description": "Töltsd fel a JSON fordítási fájlodat, válaszd ki a célnyelveket, fizess egyszer, és töltsd le a használatra kész locale fájlokat.",
+      "trustBullets": {
+        "icuSafe": "ICU- és placeholder-biztos",
+        "formats": "next-intl / react-i18next",
+        "pricing": "Átlátható árazás"
+      },
+      "codePreview": {
+        "source": "Forrás (angol)",
+        "output": "Német (kimenet)"
+      }
+    },
+    "howItWorks": {
+      "title": "Hogyan működik",
+      "description": "Három egyszerű lépés a Next.js alkalmazásod lokalizálásához. A fordítások a fizetés után futnak — sorba állítjuk a feladatokat, és percek alatt legeneráljuk a fájlokat.",
+      "steps": {
+        "upload": {
+          "title": "Feltöltés",
+          "description": "Húzd be a JSON fordítási fájlodat (next-intl, react-i18next vagy egyszerű JSON). A formátumot automatikusan felismerjük."
+        },
+        "selectLanguages": {
+          "title": "Nyelvek kiválasztása és ár megtekintése",
+          "description": "Válassz 52 nyelv közül. Fizetés előtt átlátható árazást látsz a fájlméret és az összetettség alapján."
+        },
+        "downloadTranslations": {
+          "title": "Fordítások letöltése",
+          "description": "Fizess egyszer a Stripe-on keresztül. Olyan locale fájlokat generálunk, amelyek megőrzik a beágyazott struktúrát, az ICU üzeneteket és a helyőrzőket."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Élő árazási demó",
+      "title": "Átlátható árazásbecslő",
+      "description": "Pontosan lásd, mennyit fogsz fizetni feltöltés előtt. A végső árajánlatot feltöltés után számoljuk ki a fájl összetettsége és a kiválasztott nyelvek alapján.",
+      "uploadStep": {
+        "title": "1. Fájl feltöltése",
+        "dropzone": "Húzd ide a JSON fájlt",
+        "clickToBrowse": "vagy kattintson a tallózáshoz",
+        "formatNote": "next-intl, react-i18next vagy lapos JSON. Max. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Nyelvek kiválasztása",
+        "selectedCount": "{selected} / {total} nyelv kiválasztva"
+      },
+      "estimateStep": {
+        "title": "3. Árajánlatod",
+        "languagesSelected": "Kiválasztott nyelvek",
+        "finalPriceNote": "A végső ár a fájl feltöltése után, a fizetési oldalon kerül kiszámításra",
+        "oneTimePayment": "Egyszeri fizetés",
+        "noSubscription": "Nincs előfizetés"
+      }
+    },
+    "features": {
+      "title": "Next.js fejlesztőknek készült",
+      "description": "Kifejezetten Next.js i18n fordítási fájlokhoz készült. Nem egy általános fordítóeszköz.",
+      "items": {
+        "multiFormat": {
+          "title": "Többformátumú támogatás",
+          "description": "Támogatja a next-intl, react-i18next, i18next és az egyszerű lapos JSON formátumot. Feltöltéskor automatikusan felismerjük a formátumodat."
+        },
+        "icuSafety": {
+          "title": "ICU-üzenetbiztonság",
+          "description": "Megőrzi az ICU többes szám/választó szintaxist, például: '{count, plural, one {# item} other {# items}}' minden fordításban."
+        },
+        "nestedJson": {
+          "title": "Beágyazott JSON-támogatás",
+          "description": "Kezeli a mélyen beágyazott JSON struktúrákat. A névtér-hierarchiád pontosan megmarad a kimeneti fájlokban."
+        },
+        "readyOutput": {
+          "title": "Azonnal használható kimenet",
+          "description": "Töltsd le a lefordított JSON fájlokat locale-onként. Tedd őket a messages/ vagy locales/ mappádba, és élesíts."
+        },
+        "parallel": {
+          "title": "Párhuzamos feldolgozás",
+          "description": "Minden nyelv fordítása egyszerre történik. A legtöbb munka 5 percen belül elkészül."
+        },
+        "oneTimePayment": {
+          "title": "Egyszeri fizetés",
+          "description": "Nincs előfizetés, nincs havi díj. Munkánként egyszer fizetsz, és örökre letöltheted."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Hogyan működik a Next.js i18n",
+      "description": "A next-intl-t vagy react-i18next-et használó Next.js alkalmazások locale-onként JSON fájlokban tárolják a fordításokat. A LocalePack mindet legenerálja a forrásfájlodból.",
+      "folderTitle": "messages/ mappastruktúra",
+      "usageTitle": "next-intl használat",
+      "infoCards": {
+        "runtime": "Futásidejű API",
+        "config": "Konfigurációs fájl",
+        "placeholders": "Helyőrzők",
+        "plurals": "Többes szám"
+      }
+    },
+    "comparison": {
+      "title": "Miért ne használnál egyszerűen általános eszközöket?",
+      "description": "Az általános célú fordítóeszközök nem értik a Next.js i18n formátumot, az ICU-üzeneteket vagy a beágyazott JSON-struktúrákat.",
+      "rows": {
+        "setupTime": "Beállítási idő",
+        "costTransparency": "Költségátláthatóság",
+        "nestedJson": "Beágyazott JSON támogatás",
+        "icuSafety": "ICU-üzenetbiztonság",
+        "speed": "Sebesség (52 nyelv)",
+        "bestFor": "Legjobb erre"
+      },
+      "values": {
+        "twoMinutes": "2 perc",
+        "hoursPerLanguage": "Órák nyelvenként",
+        "thirtyMinutes": "30+ perc",
+        "lessThanFiveMin": "< 5 perc",
+        "weeks": "Hetek",
+        "hours": "Órák",
+        "nextjsApps": "Next.js alkalmazások",
+        "smallProjects": "Kis projektek",
+        "enterpriseCms": "Vállalati CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Next.js fejlesztők által megbízhatónak tartva",
+      "quotes": {
+        "quote1": {
+          "text": "Napoknyi munkát spórolt meg nekem. Feltöltöttem a next-intl JSON-omat, és tökéletesen strukturált fordításokat kaptam vissza, az ICU többes számok érintetlenek maradtak.",
+          "author": "Alex R.",
+          "role": "Full-stack fejlesztő, SaaS alkalmazás"
+        },
+        "quote2": {
+          "text": "Végre egy eszköz, ami érti a beágyazott JSON-t, és nem töri el az ICU-üzeneteimet. A kimenet egyből mehet a messages/ mappámba.",
+          "author": "Lisa M.",
+          "role": "Next.js fejlesztő"
+        },
+        "quote3": {
+          "text": "Az átlátható árazás volt a döntő érv. Pontosan tudtam, mennyit fogok fizetni, mielőtt bármit feltöltöttem volna.",
+          "author": "Dev J.",
+          "role": "Nyílt forráskódú közreműködő"
+        }
+      },
+      "stats": {
+        "localesSupported": "Támogatott nyelvek",
+        "icuSafe": "ICU-biztos kimenet",
+        "readyToShip": "Azonnal élesíthető"
+      }
+    },
+    "faq": {
+      "title": "Gyakran ismételt kérdések",
+      "description": "Minden, amit a LocalePackről tudni érdemes Next.js-hez.",
+      "browserLinksTitle": "Böngészőbővítményekhez is elérhető:",
+      "items": {
+        "formats": {
+          "question": "Milyen i18n formátumokat támogattok?",
+          "answer": "Támogatjuk a next-intl-t, a react-i18next-et, az i18next-et, valamint az egyszerű, lapos JSON kulcs-érték fájlokat. Bármilyen forrásnyelven feltöltheted — a MI automatikusan felismeri a formátumot és a forrásnyelvet. Feltöltéskor ellenőrizzük a fájlszerkezetet, és elutasítjuk az érvénytelen fájlokat."
+        },
+        "icuPlurals": {
+          "question": "Kezelitek az ICU többes szám és select üzeneteket?",
+          "answer": "Igen — teljes mértékben támogatjuk az ICU üzenetformátumot. Az olyan többes szám szabályok, mint a '{count, plural, one {# item} other {# items}}', helyesen kerülnek lefordításra, miközben az ICU szintaxis megmarad. Fordítás után ellenőrizzük a szerkezetet, hogy biztosan ne sérüljön semmi."
+        },
+        "nestedJson": {
+          "question": "És a beágyazott JSON struktúrák?",
+          "answer": "Bármilyen mélységű, mélyen beágyazott JSON objektumokat is kezelünk. A névtér-hierarchiád pontosan megmarad a kimenetben. A kulcsokat soha nem fordítjuk — csak a levél szintű sztring értékeket."
+        },
+        "placeholders": {
+          "question": "Megőrzitek az olyan helyőrzőket, mint a '{name}' és a '{{variable}}'?",
+          "answer": "Természetesen. Felismerjük a formátumod helyőrző-szintaxisát ('{name}' a next-intl-hez, '{{name}}' a react-i18next-hez), és minden fordításban pontosan változatlanul megőrizzük őket."
+        },
+        "pricing": {
+          "question": "Hogyan számoljátok az árazást?",
+          "answer": "Az ár egy $9.99-os minimum díjból, valamint egy nyelvenkénti költségből áll, amely a fájl token-számával arányosan skálázódik. A nagyobb vagy összetettebb fájlok (ICU üzenetek, mély beágyazás) valamivel többe kerülhetnek. A pontos árat a fájl feltöltése után látod."
+        },
+        "translationTime": {
+          "question": "Mennyi ideig tart a fordítás?",
+          "answer": "A legtöbb munka 5 percen belül elkészül. Minden nyelvet párhuzamosan dolgozunk fel GPT-5-tel. A prioritásos munkák a sor elejére kerülnek, és jellemzően 1–2 perc alatt végeznek."
+        },
+        "outputFormat": {
+          "question": "Mi a kimeneti formátum?",
+          "answer": "Lokálonként egy JSON fájlt kapsz (pl. de.json, fr.json, ja.json), pontosan ugyanazzal a beágyazott struktúrával, mint a forrásfájlod. Tedd be őket a messages/ vagy locales/ mappádba, és már használhatók is."
+        },
+        "browserExtensions": {
+          "question": "Támogatjátok a böngészőbővítményeket is?",
+          "answer": "Igen! A LocalePack támogatja a Chrome, Firefox, Edge, Opera és Safari bővítmények messages.json formátumát is, teljes helyőrzővédelemmel és _locales/ ZIP kimenettel."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Készen állsz, hogy világszerte elindítsd a Next.js appodat?",
+      "description": "Fizess egyszer • Töltsd le a locale fájlokat • Indulj világszerte"
+    },
+    "exampleModal": {
+      "title": "Példa kimenet",
+      "description": "Nézd meg, hogyan alakítja át a LocalePack a Next.js i18n JSON-odat azonnal használható locale fájlokká.",
+      "inputLabel": "Bemenet",
+      "outputLabel": "Kimenet",
+      "inputFile": "messages/en.json",
+      "outputFile": "messages/de.json",
+      "outputStructure": "Kimeneti fájlszerkezet",
+      "outputNote": "Tedd a JSON fájlokat a messages/ mappádba. Minden fájl pontosan megőrzi a beágyazott struktúrádat."
+    }
+  },
+  "i18next": {
+    "hero": {
+      "badge": "Kifejezetten i18next-hez",
+      "title": "MI-alapú lokalizáció",
+      "titleHighlight": "i18next appok",
+      "description": "Töltsd fel a névtér JSON fájljaidat, válaszd ki a célnyelveket, fizess egyszer, és tölts le egy azonnal használható locales ZIP-et.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' és többesszám-biztos",
+        "formats": "Több névtér",
+        "pricing": "Átlátható árazás"
+      },
+      "codePreview": {
+        "source": "Forrás (angol)",
+        "output": "Német (kimenet)"
+      }
+    },
+    "howItWorks": {
+      "title": "Hogyan működik",
+      "description": "Három egyszerű lépés az i18next projekted lokalizálásához. A fordítások a fizetés után futnak — sorba állítjuk a feladatokat, és percek alatt legeneráljuk a névtérfájlokat.",
+      "steps": {
+        "upload": {
+          "title": "Névtérfájlok feltöltése",
+          "description": "Dobd be a JSON névtereidet (pl. locales/en/common.json). Automatikusan felismerjük az i18next struktúrát és a többes szám kulcsokat."
+        },
+        "selectLanguages": {
+          "title": "Nyelvek kiválasztása",
+          "description": "Válassz 52 nyelv közül. Fizetés előtt átlátható árazást látsz a fájlméret és az összetettség alapján."
+        },
+        "downloadTranslations": {
+          "title": "Letöltés",
+          "description": "Fizess egyszer Stripe-pal. Egy ZIP-et adunk vissza, amely tükrözi a locales/'{lang}'/ struktúrát, a dupla kapcsos helyőrzők és az _one/_other kulcsok megőrzésével."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Élő árazási demó",
+      "title": "Átlátható árazásbecslő",
+      "description": "Pontosan lásd, mennyit fogsz fizetni feltöltés előtt. A végső árajánlatot feltöltés után számoljuk ki a fájl összetettsége és a kiválasztott nyelvek alapján.",
+      "uploadStep": {
+        "title": "1. Fájl feltöltése",
+        "dropzone": "Húzd ide a JSON fájlt",
+        "clickToBrowse": "vagy kattintson a tallózáshoz",
+        "formatNote": "i18next namespace JSON (locales/**). Max. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Nyelvek kiválasztása",
+        "selectedCount": "{selected} / {total} nyelv kiválasztva"
+      },
+      "estimateStep": {
+        "title": "3. Árajánlatod",
+        "languagesSelected": "Kiválasztott nyelvek",
+        "finalPriceNote": "A végső ár a fájl feltöltése után, a fizetési oldalon kerül kiszámításra",
+        "oneTimePayment": "Egyszeri fizetés",
+        "noSubscription": "Nincs előfizetés"
+      }
+    },
+    "features": {
+      "title": "i18next fejlesztőknek készült",
+      "description": "Kifejezetten i18next JSON namespace-ekhez, dupla kapcsos helyőrzőkhöz és többes szám kulcsokhoz készült — nem egy általános fordítóeszköz.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Namespace támogatás",
+          "description": "A common.json, auth.json és a beágyazott namespace-ek minden cél-lokálban igazítva maradnak a ZIP-ben."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' biztonság",
+          "description": "Pontosan megőrzi az i18next interpolációs tokeneket, mint a '{{name}}' és a '{{count}}' — fordítás után sem törnek el a szövegek."
+        },
+        "pluralKeys": {
+          "title": "Többes kulcsok kezelése (_one/_other)",
+          "description": "Kezeli az i18next-stílusú többes szám szétválasztást, például key_one és key_other, hogy a nyelvtan nyelvenként helyes maradjon."
+        },
+        "readyOutput": {
+          "title": "Azonnal használható kimenet (namespace ZIP)",
+          "description": "Tölts le egy locales/ könyvtárfát, ami készen áll i18next.init() vagy react-i18next használatra — ugyanazok az útvonalak, lefordított értékek."
+        },
+        "parallel": {
+          "title": "Párhuzamos fordítás",
+          "description": "Minden nyelv fordítása egyszerre történik. A legtöbb munka 5 percen belül elkészül."
+        },
+        "oneTimePayment": {
+          "title": "Egyszeri fizetés",
+          "description": "Nincs előfizetés, nincs havi díj. Munkánként egyszer fizetsz, és örökre letöltheted."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Hogyan áll össze az i18next JSON",
+      "description": "Az i18next projektek gyakran namespace-ek szerint bontják a szövegeket a locales/'{lang}'/ alatt. A LocalePack minden általad választott nyelvhez ugyanazt a struktúrát generálja.",
+      "folderTitle": "locales/ mappastruktúra",
+      "usageTitle": "i18next.t() használat",
+      "infoCards": {
+        "runtime": "Futásidejű API",
+        "config": "Konfigurációs fájl",
+        "placeholders": "Helyőrzők",
+        "plurals": "Többes szám"
+      }
+    },
+    "comparison": {
+      "title": "Miért ne használnál egyszerűen általános eszközöket?",
+      "description": "Az általános fordítóeszközök gyakran elrontják az i18next namespace-eket, a dupla kapcsos helyőrzőket és az _one/_other többes szám konvenciókat.",
+      "rows": {
+        "setupTime": "Beállítási idő",
+        "costTransparency": "Költségátláthatóság",
+        "nestedJson": "Namespace JSON-támogatás",
+        "icuSafety": "'{{placeholder}}' és többes szám biztonság",
+        "speed": "Sebesség (52 nyelv)",
+        "bestFor": "Legjobb erre"
+      },
+      "values": {
+        "twoMinutes": "2 perc",
+        "hoursPerLanguage": "Órák nyelvenként",
+        "thirtyMinutes": "30+ perc",
+        "lessThanFiveMin": "< 5 perc",
+        "weeks": "Hetek",
+        "hours": "Órák",
+        "i18nextApps": "i18next és React alkalmazások",
+        "smallProjects": "Kis projektek",
+        "enterpriseCms": "Vállalati CMS"
+      }
+    },
+    "testimonials": {
+      "title": "i18next fejlesztők által megbízhatónak tartva",
+      "quotes": {
+        "quote1": {
+          "text": "A locales/en mappánk egy délután alatt 12 nyelvre bővült. A '{{variables}}' és a többes szám kulcsok sértetlenül megmaradtak.",
+          "author": "Alex R.",
+          "role": "Full-stack fejlesztő, SaaS alkalmazás"
+        },
+        "quote2": {
+          "text": "Végre egy pipeline, ami tiszteletben tartja a namespace-eket. A ZIP közvetlenül a repónkba kerül — nincs kézi összefésülés.",
+          "author": "Lisa M.",
+          "role": "Frontend mérnök"
+        },
+        "quote3": {
+          "text": "Az átlátható árazás meggyőzött. Láttam a becslést, mielőtt egyetlen common.json-t is feltöltöttem volna.",
+          "author": "Dev J.",
+          "role": "Nyílt forráskódú közreműködő"
+        }
+      },
+      "stats": {
+        "localesSupported": "Támogatott nyelvek",
+        "placeholderPluralSafe": "Mustache-stílusú és többesszám-biztos",
+        "namespaceZip": "Névtér ZIP"
+      }
+    },
+    "faq": {
+      "title": "Gyakran ismételt kérdések",
+      "description": "Minden, amit tudnod kell a LocalePackről i18nexthez.",
+      "browserLinksTitle": "Böngészőbővítményekhez is elérhető:",
+      "items": {
+        "namespaces": {
+          "question": "Hogyan kezelitek az i18next namespace-eket?",
+          "answer": "Tölts fel olyan JSON-t, ami illeszkedik a locales/'{lang}'/ elrendezésedhez — namespace-enként egy fájlt (pl. common.json, auth.json) vagy egy csomagolt exportot. A kimeneti ZIP-ben megőrizzük a fájlneveket és a mappastruktúrát, így az i18next ugyanúgy tudja betölteni őket, mint eddig."
+        },
+        "plurals": {
+          "question": "Támogatjátok az i18next többes szám kulcsokat (_one / _other)?",
+          "answer": "Igen. A key_one, key_other és a kapcsolódó utótagokat páros egységként fordítjuk, hogy a nyelvtan érvényes maradjon. A nyelvenként eltérő összetett többes szám szabályokat a modellfutás kezeli, és ellenőrizzük, hogy az utótagkészletek fordítás után is összhangban maradnak."
+        },
+        "placeholders": {
+          "question": "Megmaradnak a dupla kapcsos helyőrzők?",
+          "answer": "Természetesen. Az olyan interpolációs tokenek, mint a '{{name}}', '{{count}}', valamint a szövegekbe beágyazott HTML-szerű burkolók bájtról bájtra ott maradnak, ahol a lefordított szövegben meg kell jelenniük."
+        },
+        "pricing": {
+          "question": "Hogyan számoljátok az árazást?",
+          "answer": "Az árazás egy 9,99 $-os minimumdíjon, valamint egy nyelvenkénti költségen alapul, amely a fájl tokenjeinek számával arányosan skálázódik. A nagyobb vagy összetettebb fájlok (sok namespace, hosszú szövegek) valamivel többe kerülhetnek. A pontos árat a fájl feltöltése után látod."
+        },
+        "translationTime": {
+          "question": "Mennyi ideig tart a fordítás?",
+          "answer": "A legtöbb munka 5 percen belül elkészül. Minden nyelvet párhuzamosan dolgozunk fel GPT-5-tel. A prioritásos munkák a sor elejére kerülnek, és jellemzően 1–2 perc alatt végeznek."
+        },
+        "outputFormat": {
+          "question": "Mi a kimeneti formátum?",
+          "answer": "Egy ZIP-et kapsz, benne a locales/'{lang}'/** mappával, amely a névtereidet tükrözi — például a locales/de/common.json a locales/en/common.json mellett. Másold be a mappát a projektedbe vagy a CI artifact tárhelyedre."
+        },
+        "reactI18next": {
+          "question": "Működik ez a react-i18nexttel?",
+          "answer": "Igen. A react-i18next ugyanazokat a JSON erőforrásokat használja. Amíg a forrásfájljaid követik azokat a névtereket, amelyeket a useTranslation('ns')-nek átadsz, a kimenetünk kompatibilis marad az I18nextProviderrel és a backend pluginekkel."
+        },
+        "browserExtensions": {
+          "question": "Támogatjátok a böngészőbővítményeket is?",
+          "answer": "Igen! A LocalePack támogatja a Chrome, Firefox, Edge, Opera és Safari bővítmények messages.json formátumát is, teljes helyőrzővédelemmel és _locales/ ZIP kimenettel."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Készen állsz, hogy az i18next appodat globálisan kiadd?",
+      "description": "Fizess egyszer • Töltsd le a névtér ZIP-et • Add ki világszerte"
+    },
+    "exampleModal": {
+      "title": "Példa kimenet",
+      "description": "Nézd meg, hogyan alakítja át a LocalePack az i18next névtér JSON-t azonnal használható locale fájlokká.",
+      "inputLabel": "Bemenet",
+      "outputLabel": "Kimenet",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Kimeneti fájlszerkezet",
+      "outputNote": "Csomagold ki a projekt gyökérkönyvtárába. Minden locales/'{lang}'/ útvonal megegyezik a feltöltési elrendezéseddel."
+    }
+  },
+  "reactI18next": {
+    "hero": {
+      "badge": "Kifejezetten react-i18nexthez készült",
+      "title": "MI-alapú lokalizáció",
+      "titleHighlight": "react-i18next alkalmazások",
+      "description": "Töltsd fel a névtér JSON fájljaidat, válaszd ki a célnyelveket, fizess egyszer, és töltsd le a useTranslation()-hoz azonnal használható locale fájlokat.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' és többesszám-biztos",
+        "formats": "useTranslation()-kompatibilis",
+        "pricing": "Átlátható árazás"
+      },
+      "codePreview": {
+        "source": "Forrás (angol)",
+        "output": "Német (kimenet)"
+      }
+    },
+    "howItWorks": {
+      "title": "Hogyan működik",
+      "description": "Három egyszerű lépés a react-i18next projekted lokalizálásához. Tölts fel névtér JSON-t, fizess egyszer, és töltsd le az I18nextProviderhez kész fájlokat.",
+      "steps": {
+        "upload": {
+          "title": "Névtér JSON feltöltése",
+          "description": "Dobd be a locales/ névtérfájljaidat (pl. locales/en/common.json). Automatikusan felismerjük a '{{placeholders}}'-eket és az _one/_other többesszám-kulcsokat."
+        },
+        "selectLanguages": {
+          "title": "Nyelvek kiválasztása",
+          "description": "Válassz 52 nyelv közül. Fizetés előtt átlátható árazást látsz a fájlméret és az összetettség alapján."
+        },
+        "downloadTranslations": {
+          "title": "Letöltés",
+          "description": "Fizess egyszer Stripe-on keresztül. Kapj egy locales/ ZIP-et, amit az I18nextProvidernek átadhatsz — ugyanaz a névtérstruktúra, lefordított értékek."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Élő árazási demó",
+      "title": "Átlátható árazásbecslő",
+      "description": "Pontosan lásd, mennyit fogsz fizetni feltöltés előtt. A végső árajánlatot feltöltés után számoljuk ki a fájl összetettsége és a kiválasztott nyelvek alapján.",
+      "uploadStep": {
+        "title": "1. Fájl feltöltése",
+        "dropzone": "Húzd ide a JSON fájlt",
+        "clickToBrowse": "vagy kattintson a tallózáshoz",
+        "formatNote": "react-i18next névtér JSON (locales/**). Max. 500 KB."
+      },
+      "languageStep": {
+        "title": "2. Nyelvek kiválasztása",
+        "selectedCount": "{selected} / {total} nyelv kiválasztva"
+      },
+      "estimateStep": {
+        "title": "3. Árajánlatod",
+        "languagesSelected": "Kiválasztott nyelvek",
+        "finalPriceNote": "A végső ár a fájl feltöltése után, a fizetési oldalon kerül kiszámításra",
+        "oneTimePayment": "Egyszeri fizetés",
+        "noSubscription": "Nincs előfizetés"
+      }
+    },
+    "features": {
+      "title": "react-i18next fejlesztőknek készült",
+      "description": "Kifejezetten a useTranslation(), az I18nextProvider és a névtér JSON használatára tervezve — nem egy általános fordítóeszköz.",
+      "items": {
+        "namespaceSupport": {
+          "title": "useTranslation() névtér-támogatás",
+          "description": "A common.json, auth.json és az összes névtér minden lokálban összehangolt marad, így a useTranslation('ns') módosítás nélkül működik."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' biztonság",
+          "description": "Megőrzi az olyan interpolációs tokeneket, mint a '{{name}}' és a '{{count}}' bájtról bájtra — nem lesznek elrontott stringek a React komponenseidben."
+        },
+        "pluralKeys": {
+          "title": "Többes kulcsok kezelése (_one/_other)",
+          "description": "Kezeli a react-i18next többes számú felosztásait, például a key_one és key_other kulcsokat, így a nyelvtan minden célnyelven helyes marad."
+        },
+        "readyOutput": {
+          "title": "I18nextProviderhez kész",
+          "description": "Tölts le egy locales/ ZIP-et azonos mappastruktúrával — dobd be a repódba, és add át közvetlenül az I18nextProvidernek."
+        },
+        "parallel": {
+          "title": "Párhuzamos fordítás",
+          "description": "Minden nyelv fordítása egyszerre történik. A legtöbb munka 5 percen belül elkészül."
+        },
+        "oneTimePayment": {
+          "title": "Egyszeri fizetés",
+          "description": "Nincs előfizetés, nincs havi díj. Munkánként egyszer fizetsz, és örökre letöltheted."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Hogyan áll össze a react-i18next JSON",
+      "description": "A react-i18next az I18nextProvideren keresztül tölti be a lokál fájlokat. A LocalePack minden névtérfájlt ugyanabban a struktúrában generál, amit az appod már eleve elvár.",
+      "folderTitle": "locales/ mappastruktúra",
+      "usageTitle": "useTranslation() hook használata",
+      "infoCards": {
+        "runtime": "Hook API",
+        "config": "I18nextProvider",
+        "placeholders": "Helyőrzők",
+        "plurals": "Többes szám"
+      }
+    },
+    "comparison": {
+      "title": "Miért ne használnál egyszerűen általános eszközöket?",
+      "description": "Az általános fordítóeszközök tönkreteszik a useTranslation() névtér JSON-t, a dupla kapcsos helyőrzőket és az _one/_other többes számú konvenciókat.",
+      "rows": {
+        "setupTime": "Beállítási idő",
+        "costTransparency": "Költségátláthatóság",
+        "nestedJson": "Namespace JSON-támogatás",
+        "icuSafety": "'{{placeholder}}' és többes szám biztonság",
+        "speed": "Sebesség (52 nyelv)",
+        "bestFor": "Legjobb erre"
+      },
+      "values": {
+        "twoMinutes": "2 perc",
+        "hoursPerLanguage": "Órák nyelvenként",
+        "thirtyMinutes": "30+ perc",
+        "lessThanFiveMin": "< 5 perc",
+        "weeks": "Hetek",
+        "hours": "Órák",
+        "i18nextApps": "react-i18next alkalmazások",
+        "smallProjects": "Kis projektek",
+        "enterpriseCms": "Vállalati CMS"
+      }
+    },
+    "testimonials": {
+      "title": "A react-i18next fejlesztők megbíznak benne",
+      "quotes": {
+        "quote1": {
+          "text": "A React alkalmazásunk egyetlen délután alatt jutott el a csak angoltól 12 nyelvig. A useTranslation() névterek sértetlenül megmaradtak.",
+          "author": "Sam K.",
+          "role": "React fejlesztő, SaaS startup"
+        },
+        "quote2": {
+          "text": "Az I18nextProvider gond nélkül működött, miután betettem a ZIP-et. Nincs kézi összefésülés, nincsenek elrontott '{{variables}}'.",
+          "author": "Priya M.",
+          "role": "Frontend mérnök"
+        },
+        "quote3": {
+          "text": "Már azelőtt láttam az árbecslést, hogy egyetlen fájlt is feltöltöttem volna. Pont erre volt szükségem egy egyszeri lokalizációs munkához.",
+          "author": "Chris D.",
+          "role": "Szabadúszó React fejlesztő"
+        }
+      },
+      "stats": {
+        "localesSupported": "Támogatott nyelvek",
+        "placeholderPluralSafe": "'{{placeholder}}' és többesszám-biztos",
+        "namespaceZip": "Névtér ZIP"
+      }
+    },
+    "faq": {
+      "title": "Gyakran ismételt kérdések",
+      "description": "Minden, amit tudnod kell a LocalePackről react-i18nexthez.",
+      "browserLinksTitle": "Böngészőbővítményekhez is elérhető:",
+      "items": {
+        "namespaces": {
+          "question": "Hogyan kezelitek a react-i18next névtereket?",
+          "answer": "Tölts fel olyan JSON-t, amely illeszkedik a locales/'{lang}'/ elrendezésedhez — névtérenként egy fájl (pl. common.json, auth.json). A kimeneti ZIP-ben megőrizzük a fájlneveket és a mappastruktúrát, így a useTranslation('common') és a useTranslation('auth') bármilyen változtatás nélkül működik."
+        },
+        "plurals": {
+          "question": "Támogatjátok a react-i18next többes szám kulcsokat (_one / _other)?",
+          "answer": "Igen. A key_one, key_other és a kapcsolódó utótagokat páros egységként fordítjuk, hogy a nyelvtan nyelvenként érvényes maradjon. Az utótagkészleteket a fordítás után ellenőrizzük."
+        },
+        "placeholders": {
+          "question": "Megmaradnak a dupla kapcsos '{{placeholders}}' helyőrzők?",
+          "answer": "Természetesen. Az olyan interpolációs tokenek, mint a '{{name}}', '{{count}}', és bármilyen általad beágyazott wrapper, bájtról bájtra megmaradnak a lefordított kimenetben — nincs elrontott JSX fordítás után."
+        },
+        "pricing": {
+          "question": "Hogyan számoljátok az árazást?",
+          "answer": "Az árképzés egy 9,99 USD minimum díjon, plusz egy nyelvenkénti költségen alapul, amely a fájl token-számával arányosan skálázódik. A pontos árat a fájl feltöltése után látod."
+        },
+        "translationTime": {
+          "question": "Mennyi ideig tart a fordítás?",
+          "answer": "A legtöbb munka 5 percen belül elkészül. Minden nyelvet párhuzamosan dolgozunk fel GPT-5-tel. A prioritásos munkák jellemzően 1–2 perc alatt végeznek."
+        },
+        "outputFormat": {
+          "question": "Mi a kimeneti formátum?",
+          "answer": "Egy ZIP-et kapsz, benne a locales/'{lang}'/** struktúrával, amely tükrözi a névtereidet — például locales/de/common.json a locales/en/common.json mellett. Tedd be a projekt gyökerébe, és add át az I18nextProvidernek."
+        },
+        "reactI18next": {
+          "question": "Működik ez a useTranslation hookkal?",
+          "answer": "Igen. A kimeneti ZIP megőrzi azt a pontos névtérstruktúrát, amit a useTranslation() hívásaid elvárnak. Csak frissítsd az i18next resources konfigurációdat, hogy tartalmazza az új locale mappákat."
+        },
+        "browserExtensions": {
+          "question": "Támogatjátok a böngészőbővítményeket is?",
+          "answer": "Igen! A LocalePack támogatja a Chrome, Firefox, Edge, Opera és Safari bővítmények messages.json formátumát is, teljes helyőrzővédelemmel és _locales/ ZIP kimenettel."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Készen állsz, hogy a react-i18next alkalmazásodat világszerte elérhetővé tedd?",
+      "description": "Fizess egyszer • Töltsd le a névtér ZIP-et • Add ki világszerte"
+    },
+    "exampleModal": {
+      "title": "Példa kimenet",
+      "description": "Nézd meg, hogyan alakítja át a LocalePack a react-i18next névtér JSON-t azonnal használható locale fájlokká.",
+      "inputLabel": "Bemenet",
+      "outputLabel": "Kimenet",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Kimeneti fájlszerkezet",
+      "outputNote": "Csomagold ki a projekt gyökérkönyvtárába. Minden locales/'{lang}'/ útvonal megfelel a feltöltési elrendezésednek — készen az I18nextProviderhez."
+    }
+  },
+  "reactNative": {
+    "hero": {
+      "badge": "Kifejezetten React Native i18nexthez készült",
+      "title": "MI-alapú lokalizáció",
+      "titleHighlight": "React Native appok",
+      "description": "Töltsd fel az i18next locale JSON fájljaidat, válaszd ki a célnyelveket, fizess egyszer, és tölts le mobilra kész fordításokat a React Native appodhoz.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' és többesszám-biztos",
+        "formats": "Mobilra kész locale csomag",
+        "pricing": "Átlátható árazás"
+      },
+      "codePreview": {
+        "source": "Forrás (angol)",
+        "output": "Spanyol (kimenet)"
+      }
+    },
+    "howItWorks": {
+      "title": "Hogyan működik",
+      "description": "Három egyszerű lépés a React Native appod lokalizálásához. Tölts fel i18next locale JSON-t, fizess egyszer, és tölts le fordításokat, amelyek készen állnak a react-native-localize használatához.",
+      "steps": {
+        "upload": {
+          "title": "Locale JSON feltöltése",
+          "description": "Húzd be az i18next locale fájljaidat (pl. locales/en.json vagy locales/en/translation.json). Automatikusan felismerjük a '{{placeholders}}' helyőrzőket és a többes szám kulcsokat."
+        },
+        "selectLanguages": {
+          "title": "Nyelvek kiválasztása",
+          "description": "Válassz 52 nyelv közül. Fizetés előtt átlátható árazást látsz a fájlméret és az összetettség alapján."
+        },
+        "downloadTranslations": {
+          "title": "Letöltés",
+          "description": "Fizess egyszer Stripe-pal. Kapj egy locale ZIP-et, amely készen áll a react-native-localize vagy expo-localization használatához — ugyanaz a struktúra, lefordított értékek."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Élő árazási demó",
+      "title": "Átlátható árazásbecslő",
+      "description": "Pontosan lásd, mennyit fogsz fizetni feltöltés előtt. A végső árajánlatot feltöltés után számoljuk ki a fájl összetettsége és a kiválasztott nyelvek alapján.",
+      "uploadStep": {
+        "title": "1. Fájl feltöltése",
+        "dropzone": "Húzd ide a JSON fájlt",
+        "clickToBrowse": "vagy kattintson a tallózáshoz",
+        "formatNote": "i18next locale JSON React Native-hoz. Max. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Nyelvek kiválasztása",
+        "selectedCount": "{selected} / {total} nyelv kiválasztva"
+      },
+      "estimateStep": {
+        "title": "3. Árajánlatod",
+        "languagesSelected": "Kiválasztott nyelvek",
+        "finalPriceNote": "A végső ár a fájl feltöltése után, a fizetési oldalon kerül kiszámításra",
+        "oneTimePayment": "Egyszeri fizetés",
+        "noSubscription": "Nincs előfizetés"
+      }
+    },
+    "features": {
+      "title": "React Native fejlesztőknek készült",
+      "description": "Kifejezetten mobilos i18next locale JSON-hoz készült—kezeli a '{{placeholders}}' helyőrzőket, a többes számú kulcsokat, és a react-native-localize-hoz és az Expo-hoz kész fájlokat ad.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Névtér- és egyfájlos támogatás",
+          "description": "Működik névtér-fájlonkénti felépítéssel és egyetlen translation.json csomaggal is. A kimenet pontosan azt tükrözi, amit az appod futásidőben betölt."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' biztonság",
+          "description": "Bájtról bájtra megőrzi az olyan interpolációs tokeneket, mint a '{{name}}' és a '{{count}}'—nincsenek elrontott stringek a React Native komponenseidben."
+        },
+        "pluralKeys": {
+          "title": "Többes kulcsok kezelése (_one/_other)",
+          "description": "Kezeli az i18next-stílusú többesszám-szétválasztást, így a nyelvtan minden célnyelven helyes marad a mobilappodban."
+        },
+        "readyOutput": {
+          "title": "Készen a react-native-localize-hoz",
+          "description": "Tölts le egy react-native-localize-zal, expo-localizationnel és i18next-szel kompatibilis locale ZIP-et—azonos fájlstruktúra, lefordított értékek."
+        },
+        "parallel": {
+          "title": "Párhuzamos fordítás",
+          "description": "Minden nyelv egyszerre készül el. A legtöbb munka 5 percen belül befejeződik—add ki időben a mobilos release-t."
+        },
+        "oneTimePayment": {
+          "title": "Egyszeri fizetés",
+          "description": "Nincs előfizetés, nincs havi díj. Munkánként egyszer fizetsz, és örökre letöltheted."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Hogyan áll össze a React Native i18next",
+      "description": "A React Native i18next projektek indításkor az i18next.init() segítségével töltik be a locale JSON-t. A LocalePack minden locale fájlt ugyanabban a struktúrában generál, amit az appod már most is elvár.",
+      "folderTitle": "locales/ mappastruktúra",
+      "usageTitle": "i18next.t() React Native-ban",
+      "infoCards": {
+        "runtime": "Hook API",
+        "config": "i18next.init()",
+        "placeholders": "Helyőrzők",
+        "plurals": "Többes szám"
+      }
+    },
+    "comparison": {
+      "title": "Miért ne használnál egyszerűen általános eszközöket?",
+      "description": "Az általános fordítóeszközök tönkreteszik az i18next névtér JSON-t, a dupla kapcsos helyőrzőket, valamint a React Native appok által elvárt _one/_other többesszám-konvenciókat.",
+      "rows": {
+        "setupTime": "Beállítási idő",
+        "costTransparency": "Költségátláthatóság",
+        "nestedJson": "Namespace JSON-támogatás",
+        "icuSafety": "'{{placeholder}}' és többes szám biztonság",
+        "speed": "Sebesség (52 nyelv)",
+        "bestFor": "Legjobb erre"
+      },
+      "values": {
+        "twoMinutes": "2 perc",
+        "hoursPerLanguage": "Órák nyelvenként",
+        "thirtyMinutes": "30+ perc",
+        "lessThanFiveMin": "< 5 perc",
+        "weeks": "Hetek",
+        "hours": "Órák",
+        "i18nextApps": "React Native appok",
+        "smallProjects": "Kis projektek",
+        "enterpriseCms": "Vállalati CMS"
+      }
+    },
+    "testimonials": {
+      "title": "React Native fejlesztők által megbízhatónak tartott",
+      "quotes": {
+        "quote1": {
+          "text": "A React Native appunkat 10 nyelven adtuk ki egyetlen délután alatt. A locale ZIP gond nélkül bekerült az Expo projektünkbe.",
+          "author": "Jordan T.",
+          "role": "React Native fejlesztő"
+        },
+        "quote2": {
+          "text": "A react-native-localize minden konfigurációs módosítás nélkül felismerte a lefordított fájlokat. A '{{variables}}' és a többes számú kulcsok érintetlenül maradtak.",
+          "author": "Mei L.",
+          "role": "Mobilmérnök"
+        },
+        "quote3": {
+          "text": "Az egyszeri díjas árazás tökéletes indie app-kiadásokhoz. Egy egyszeri lokalizációs munkához nem kell TMS-előfizetés.",
+          "author": "Alex R.",
+          "role": "Indie mobilfejlesztő"
+        }
+      },
+      "stats": {
+        "localesSupported": "Támogatott nyelvek",
+        "placeholderPluralSafe": "'{{placeholder}}' és többesszám-biztos",
+        "namespaceZip": "Mobilra kész ZIP"
+      }
+    },
+    "faq": {
+      "title": "Gyakran ismételt kérdések",
+      "description": "Minden, amit tudnod kell a LocalePackről React Native i18nexthez.",
+      "browserLinksTitle": "Böngészőbővítményekhez is elérhető:",
+      "items": {
+        "namespaces": {
+          "question": "Milyen React Native i18next fájlelrendezéseket támogattok?",
+          "answer": "Támogatjuk az egyfájlos (locales/en.json) és a névtér-fájlonkénti elrendezést is (locales/en/translation.json, locales/en/common.json). A kimenet pontosan tükrözi a forrásstruktúrádat."
+        },
+        "plurals": {
+          "question": "Támogatjátok az i18next többes számú kulcsokat (_one / _other) mobilon?",
+          "answer": "Igen. A key_one, key_other és a kapcsolódó utótagokat páros egységként fordítjuk, hogy a nyelvtan minden célnyelven helyes maradjon, amelyre az appodat kiadod."
+        },
+        "placeholders": {
+          "question": "Megmaradnak a '{{placeholders}}' a React Native stringekben?",
+          "answer": "Természetesen. Az olyan interpolációs tokenek, mint a '{{name}}', '{{count}}' és bármilyen egyedi token, bájtról bájtra változatlanok maradnak minden lefordított fájlban — nincs elromló futásidejű szöveg."
+        },
+        "pricing": {
+          "question": "Hogyan számoljátok az árazást?",
+          "answer": "Az árképzés egy 9,99 USD minimum díjon, plusz egy nyelvenkénti költségen alapul, amely a fájl token-számával arányosan skálázódik. A pontos árat a fájl feltöltése után látod."
+        },
+        "translationTime": {
+          "question": "Mennyi ideig tart a fordítás?",
+          "answer": "A legtöbb munka 5 percen belül elkészül. Minden nyelvet párhuzamosan dolgozunk fel GPT-5-tel — elég gyors ahhoz, hogy beleférjen a release pipeline-odba."
+        },
+        "outputFormat": {
+          "question": "Mi a kimeneti formátum?",
+          "answer": "Egy ZIP-et kapsz a locale fájlokkal, a forrásoddal megegyező struktúrában. Dobd be a projektedbe, és töltsd be i18next.init()-tel react-native-localize vagy expo-localization segítségével."
+        },
+        "reactI18next": {
+          "question": "Működik ez az Expóval?",
+          "answer": "Igen. A kimeneti locale fájlok egyszerű JSON-ok, kompatibilisek az expo-localizationnel és az i18nexttel. Nem szükségesek natív modulok — működik Expo Go-val és bare workflow-val is."
+        },
+        "browserExtensions": {
+          "question": "Támogatjátok a böngészőbővítményeket is?",
+          "answer": "Igen! A LocalePack támogatja a Chrome, Firefox, Edge, Opera és Safari bővítmények messages.json formátumát is, teljes helyőrzővédelemmel és _locales/ ZIP kimenettel."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Készen állsz, hogy a React Native appodat globálisan kiadd?",
+      "description": "Egyszer fizetsz • Locale ZIP letöltése • Kiadás iOS-en és Androidon"
+    },
+    "exampleModal": {
+      "title": "Példa kimenet",
+      "description": "Nézd meg, hogyan alakítja át a LocalePack a React Native i18next locale JSON-t azonnal használható fordítási fájlokká.",
+      "inputLabel": "Bemenet",
+      "outputLabel": "Kimenet",
+      "inputFile": "locales/en/translation.json",
+      "outputFile": "locales/es/translation.json",
+      "outputStructure": "Kimeneti fájlszerkezet",
+      "outputNote": "Csomagold ki a projekt gyökérkönyvtárába. Minden locales/'{lang}'/ útvonal készen áll az i18next.init() használatára a react-native-localize-zal."
+    }
+  },
+  "vue": {
+    "hero": {
+      "badge": "Kifejezetten vue-i18n-hez tervezve",
+      "title": "MI-alapú lokalizáció",
+      "titleHighlight": "Vue.js alkalmazások",
+      "description": "Töltsd fel a vue-i18n JSON- vagy YAML-fájlodat, válaszd ki a célnyelveket, fizess egyszer, és töltsd le a használatra kész locale fájlokat.",
+      "trustBullets": {
+        "icuSafe": "Pipe többes számok és '{name}' helyőrzők",
+        "formats": "vue-i18n JSON és YAML",
+        "pricing": "Átlátható árazás"
+      },
+      "codePreview": {
+        "source": "Forrás (angol)",
+        "output": "Német (kimenet)"
+      }
+    },
+    "howItWorks": {
+      "title": "Hogyan működik",
+      "description": "Három egyszerű lépés a Vue.js projekted lokalizálásához. A fordítások a fizetés után futnak—sorba állítjuk a feladatokat, és percek alatt legeneráljuk a locale fájlokat.",
+      "steps": {
+        "upload": {
+          "title": "Locale fájl feltöltése",
+          "description": "Húzd be a vue-i18n JSON- vagy YAML-fájlodat (pl. locales/en.json). Automatikusan felismerjük a pipe többes számokat és a '{placeholder}' tokeneket."
+        },
+        "selectLanguages": {
+          "title": "Nyelvek kiválasztása",
+          "description": "Válassz 52 nyelv közül. Fizetés előtt átlátható árazást látsz a fájlméret és az összetettség alapján."
+        },
+        "downloadTranslations": {
+          "title": "Letöltés",
+          "description": "Fizess egyszer Stripe-pal. Visszaadjuk a locale fájlokat, a pipe-pal elválasztott többes számokkal és a megőrzött '{variable}' helyőrzőkkel."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Élő árazási demó",
+      "title": "Átlátható árazásbecslő",
+      "description": "Pontosan lásd, mennyit fogsz fizetni feltöltés előtt. A végső árajánlatot feltöltés után számoljuk ki a fájl összetettsége és a kiválasztott nyelvek alapján.",
+      "uploadStep": {
+        "title": "1. Fájl feltöltése",
+        "dropzone": "Húzd ide a JSON- vagy YAML-fájlt",
+        "clickToBrowse": "vagy kattintson a tallózáshoz",
+        "formatNote": "vue-i18n locale fájlok (JSON vagy YAML). Max. 500 KB."
+      },
+      "languageStep": {
+        "title": "2. Nyelvek kiválasztása",
+        "selectedCount": "{selected} / {total} nyelv kiválasztva"
+      },
+      "estimateStep": {
+        "title": "3. Árajánlatod",
+        "languagesSelected": "Kiválasztott nyelvek",
+        "finalPriceNote": "A végső ár a fájl feltöltése után, a fizetési oldalon kerül kiszámításra",
+        "oneTimePayment": "Egyszeri fizetés",
+        "noSubscription": "Nincs előfizetés"
+      }
+    },
+    "features": {
+      "title": "vue-i18n fejlesztőknek készült",
+      "description": "Kifejezetten vue-i18n pipe többes számokhoz, '{placeholder}' tokenekhez és egymásba ágyazott üzenetobjektumokhoz készült—nem egy általános fordítóeszköz.",
+      "items": {
+        "pluralPipes": {
+          "title": "Pipe többes szám kezelése",
+          "description": "Helyesen kezeli a vue-i18n pipe-pal elválasztott többes számokat, mint a \"car | cars\" és a \"no items | one item | '{n}' items\", a célnyelv szabályai szerint."
+        },
+        "placeholderSafety": {
+          "title": "'{placeholder}' biztonság",
+          "description": "Megőrzi a vue-i18n interpolációs tokeneket, mint a '{name}', '{count}', valamint a név szerinti formázást pontosan—nem lesznek elrontott stringek a fordítás után."
+        },
+        "jsonYaml": {
+          "title": "JSON és YAML támogatás",
+          "description": "Tölts fel JSON- vagy YAML-locale fájlokat. Felismerjük a formátumot, és a fordításokat ugyanabban a formátumban adjuk vissza, amelyet feltöltöttél."
+        },
+        "readyOutput": {
+          "title": "Azonnal használható kimenet",
+          "description": "Tölts le vue-i18n createI18n()-hoz kész locale fájlokat — ugyanaz a struktúra, lefordított értékek, csak tedd be a projektedbe."
+        },
+        "parallel": {
+          "title": "Párhuzamos fordítás",
+          "description": "Minden nyelv fordítása egyszerre történik. A legtöbb munka 5 percen belül elkészül."
+        },
+        "oneTimePayment": {
+          "title": "Egyszeri fizetés",
+          "description": "Nincs előfizetés, nincs havi díj. Munkánként egyszer fizetsz, és örökre letöltheted."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Hogyan illeszkednek egymáshoz a vue-i18n locale fájlok",
+      "description": "A vue-i18n projektek a locale üzeneteket JSON vagy YAML fájlokban tartják a locales/ alatt. A LocalePack minden kiválasztott nyelvhez ugyanazt a struktúrát generálja.",
+      "folderTitle": "locales/ mappastruktúra",
+      "usageTitle": "$t() használata sablonokban",
+      "infoCards": {
+        "runtime": "Sablon API",
+        "config": "Konfiguráció",
+        "placeholders": "Helyőrzők",
+        "plurals": "Többes szám"
+      }
+    },
+    "comparison": {
+      "title": "Miért ne használnál egyszerűen általános eszközöket?",
+      "description": "Az általános célú fordítóeszközök gyakran elrontják a vue-i18n pipe többes számokat, a '{placeholder}' tokeneket és a beágyazott üzenetstruktúrákat.",
+      "rows": {
+        "setupTime": "Beállítási idő",
+        "costTransparency": "Költségátláthatóság",
+        "nestedJson": "Beágyazott JSON/YAML támogatás",
+        "pluralSafety": "'{placeholder}' és többes szám biztonság",
+        "speed": "Sebesség (52 nyelv)",
+        "bestFor": "Legjobb erre"
+      },
+      "values": {
+        "twoMinutes": "2 perc",
+        "hoursPerLanguage": "Órák nyelvenként",
+        "thirtyMinutes": "30+ perc",
+        "lessThanFiveMin": "< 5 perc",
+        "weeks": "Hetek",
+        "hours": "Órák",
+        "vueApps": "Vue.js és Nuxt alkalmazások",
+        "smallProjects": "Kis projektek",
+        "enterpriseCms": "Vállalati CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Vue.js fejlesztők által megbízhatónak tartva",
+      "quotes": {
+        "quote1": {
+          "text": "A Vue appunk egy délután alatt jutott el az csak angolról 12 nyelvre. A pipe többes számok és a '{name}' placeholder-ek sértetlenül visszajöttek.",
+          "author": "Marco S.",
+          "role": "Full-stack fejlesztő, Vue SPA"
+        },
+        "quote2": {
+          "text": "Végre egy eszköz, ami érti a vue-i18n formátumot. A kimenet egyből ment a locales/ mappánkba — semmi kézi javítás.",
+          "author": "Claire D.",
+          "role": "Frontend mérnök, Nuxt app"
+        },
+        "quote3": {
+          "text": "Az átlátható árazás meggyőzött. Láttam a becslést, mielőtt egyetlen locale fájlt is feltöltöttem volna.",
+          "author": "Jin K.",
+          "role": "Nyílt forráskódú közreműködő"
+        }
+      },
+      "stats": {
+        "localesSupported": "Támogatott nyelvek",
+        "placeholderPluralSafe": "Helyőrző- és többesszám-biztos",
+        "readyOutput": "Azonnal használható kimenet"
+      }
+    },
+    "faq": {
+      "title": "Gyakran ismételt kérdések",
+      "description": "Minden, amit tudnod kell a LocalePackről a vue-i18n-hez.",
+      "browserLinksTitle": "Böngészőbővítményekhez is elérhető:",
+      "items": {
+        "plurals": {
+          "question": "Hogyan kezelitek a vue-i18n csővel elválasztott többes számokat?",
+          "answer": "Minden csővel elválasztott többes számú alakot (pl. \"car | cars\" vagy \"no items | one item | '{n}' items\") külön-külön, páros egységként elemezünk és fordítunk, hogy a nyelvtan érvényes maradjon. A nyelvenkénti összetett többes szám szabályokat a modellfutás kezeli."
+        },
+        "placeholders": {
+          "question": "Megmaradnak a '{placeholder}' tokenek?",
+          "answer": "Természetesen. Az olyan interpolációs tokeneket, mint a '{name}', '{count}', valamint a hivatkozott locale üzeneteket (@:key) bájtról bájtra megőrizzük ott, ahol a lefordított szövegben szerepelniük kell."
+        },
+        "yaml": {
+          "question": "Támogatjátok a YAML locale fájlokat?",
+          "answer": "Igen. Tölts fel JSON-t vagy YAML-t — automatikusan felismerjük a formátumot. A kimenetet ugyanabban a formátumban adjuk vissza, amit feltöltöttél, így egyből be tudod dobni a projektedbe."
+        },
+        "pricing": {
+          "question": "Hogyan számoljátok az árazást?",
+          "answer": "Az árképzés egy minimum 9,99 USD díjon alapul, plusz egy nyelvenkénti költségen, amely a fájl tokenjeinek számával arányosan skálázódik. A nagyobb vagy összetettebb fájlok valamivel többe kerülhetnek. A pontos árat a fájl feltöltése után látod."
+        },
+        "translationTime": {
+          "question": "Mennyi ideig tart a fordítás?",
+          "answer": "A legtöbb munka 5 percen belül elkészül. Minden nyelvet párhuzamosan dolgozunk fel GPT-5-tel. A prioritásos munkák a sor elejére kerülnek, és jellemzően 1–2 perc alatt végeznek."
+        },
+        "outputFormat": {
+          "question": "Mi a kimeneti formátum?",
+          "answer": "A feltöltési formátumoddal megegyező locale fájlokat kapsz (JSON vagy YAML). Minden fájl egy teljes fordítás, amely készen áll a vue-i18n createI18n() konfigurációjához."
+        },
+        "nuxt": {
+          "question": "Működik ez a Nuxt i18n-nel?",
+          "answer": "Igen. A Nuxt i18n a motorháztető alatt a vue-i18n-t használja. Amíg a forrásfájljaid követik a vue-i18n üzenetformátumát, a kimenetünk teljes mértékben kompatibilis az @nuxtjs/i18n modul konfigurációjával."
+        },
+        "browserExtensions": {
+          "question": "Támogatjátok a böngészőbővítményeket is?",
+          "answer": "Igen! A LocalePack támogatja a Chrome, Firefox, Edge, Opera és Safari bővítmények messages.json formátumát is, teljes helyőrzővédelemmel és _locales/ ZIP kimenettel."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Készen állsz, hogy a Vue.js appodat világszerte kiadd?",
+      "description": "Fizess egyszer • Töltsd le a locale fájlokat • Indulj világszerte"
+    },
+    "exampleModal": {
+      "title": "Példa kimenet",
+      "description": "Nézd meg, hogyan alakítja a LocalePack a vue-i18n locale fájlokat azonnal használható fordításokká.",
+      "inputLabel": "Bemenet",
+      "outputLabel": "Kimenet",
+      "inputFile": "locales/en.json",
+      "outputFile": "locales/de.json",
+      "outputStructure": "Kimeneti fájlszerkezet",
+      "outputNote": "Helyezd a locale fájlokat a projekted locales/ könyvtárába. Minden fájl a feltöltött struktúrának felel meg."
+    }
+  },
+  "browserTech": {
+    "title": "Hogyan működik a(z) {browserName} bővítmény i18n-je",
+    "folderStructureLabel": "_locales/ mappastruktúra",
+    "runtimeApiLabel": "Futásidejű API",
+    "exampleCallLabel": "Példahívás",
+    "requiredInManifestLabel": "Kötelező a manifestben"
+  },
+  "browserConfig": {
+    "chrome": {
+      "extensionTerm": "Chrome-bővítmények",
+      "extensionTermSingular": "Chrome-bővítmény",
+      "storeName": "Chrome Webáruház",
+      "badge": "Kifejezetten Chrome-bővítményekhez készült",
+      "heroHighlight": "Chrome-bővítmények",
+      "bestFor": "Chrome-bővítmények",
+      "formatNote": "Csak Chrome-bővítmény formátum. Max. 500 KB.",
+      "testimonialQuote": "Végre egy eszköz, ami érti a Chrome-bővítmények formátumát. Nincs többé elrontott helyőrzők javítgatása fordítás után.",
+      "techSection": {
+        "formatNote": "A Chrome-bővítmények a manifest.json fájlban deklarálják a \"default_locale\" értéket az i18n engedélyezéséhez. A böngésző ezután futásidőben a _locales/{locale}/messages.json fájlból olvassa be a nyelvi szövegeket. Minden kulcshoz tartozik egy \"message\" mező, egy opcionális \"description\" a kontextushoz, valamint opcionális \"placeholders\" a dinamikus értékekhez — mindezt a LocalePack natívan támogatja.",
+        "storeNote": "A Chrome Webáruház automatikusan a látogató nyelvének megfelelően jeleníti meg a bővítmény nevét és leírását, ha a _locales/ tartalmazza az adott nyelv mappáját.",
+        "blogLink": {
+          "label": "Ismerd meg a _locales formátumot →"
+        }
+      }
+    },
+    "firefox": {
+      "extensionTerm": "Firefox kiegészítők",
+      "extensionTermSingular": "Firefox kiegészítő",
+      "storeName": "Firefox kiegészítők (AMO)",
+      "badge": "Kifejezetten Firefox kiegészítőkhöz",
+      "heroHighlight": "Firefox kiegészítők",
+      "bestFor": "Firefox kiegészítők",
+      "formatNote": "Csak Firefox WebExtension formátum. Max. 500KB.",
+      "testimonialQuote": "Végre egy eszköz, amely érti a Firefox kiegészítők formátumát. Nincs többé a fordítás után javítgatandó, elrontott helyőrző.",
+      "techSection": {
+        "formatNote": "A Firefox WebExtensions ugyanazt a messages.json formátumot használja a _locales/ alatt. A manifest.json \"default_locale\" mezője kötelező, amikor a _locales/ könyvtár létezik — ennek kihagyása a kiegészítő elutasítását okozza. A browser.i18n API futásidőben olvassa be a nyelvi szövegeket, teljes körű $PLACEHOLDER$ helyettesítési támogatással.",
+        "storeNote": "Az AMO (addons.mozilla.org) a _locales/ alapján a bíráló nyelvének megfelelően jeleníti meg a kiegészítő nevét és leírását. Az összes nyelvben következetes fordítások javítják az áruházi jóváhagyási arányt.",
+        "blogLink": {
+          "label": "Firefox i18n mélymerülés →"
+        }
+      }
+    },
+    "edge": {
+      "extensionTerm": "Edge bővítmények",
+      "extensionTermSingular": "Edge bővítmény",
+      "storeName": "Microsoft Edge kiegészítők",
+      "badge": "Kifejezetten Edge bővítményekhez",
+      "heroHighlight": "Edge bővítmények",
+      "bestFor": "Edge bővítmények",
+      "formatNote": "Csak Edge bővítményformátum. Max. 500KB.",
+      "testimonialQuote": "Végre egy eszköz, amely érti az Edge bővítményformátumot. Nincs többé a fordítás után javítgatandó, elrontott helyőrző.",
+      "techSection": {
+        "formatNote": "A Microsoft Edge bővítmények azonos Chromium i18n formátumot használnak — ugyanazt a _locales/{locale}/messages.json struktúrát, mint a Chrome. Ha a bővítményed már Chrome-ra is céloz, a LocalePack kimenete Edge-hez módosítás nélkül használható.",
+        "chromiumCompatNote": "Az Edge Chromiumra épül. Bármely, Chrome-hoz működő _locales ZIP változtatás nélkül működni fog Edge-ben is.",
+        "storeNote": "A Microsoft Edge kiegészítők áruháza a _locales/ alapján jeleníti meg a lokalizált bővítményneveket és leírásokat azoknak a felhasználóknak, akik a saját nyelvükön böngészik az áruházat.",
+        "blogLink": {
+          "label": "Ismerd meg a Chromium i18n formátumát →"
+        }
+      }
+    },
+    "opera": {
+      "extensionTerm": "Opera bővítmények",
+      "extensionTermSingular": "Opera bővítmény",
+      "storeName": "Opera kiegészítők",
+      "badge": "Kifejezetten Opera bővítményekhez",
+      "heroHighlight": "Opera bővítmények",
+      "bestFor": "Opera bővítmények",
+      "formatNote": "Csak Opera bővítményformátum. Max. 500KB.",
+      "testimonialQuote": "Végre egy eszköz, amely érti az Opera bővítményformátumot. Nincs többé a fordítás után javítgatandó, elrontott helyőrző.",
+      "techSection": {
+        "formatNote": "Az Opera-bővítmények a Chromium WebExtension platformra épülnek — ugyanazt az _locales/{locale}/messages.json struktúrát használják, mint a Chrome. A chrome.i18n API módosítás nélkül elérhető Operában, és a LocalePack ZIP-kimenete azonnal kompatibilis.",
+        "chromiumCompatNote": "Az Opera Chromiumra épül. Bármely, Chrome-hoz működő _locales ZIP változtatás nélkül működni fog Operában is.",
+        "storeNote": "Az Opera Addons áruház sokféle nyelvi környezetben szolgálja ki a felhasználókat. Egy teljes _locales/ mappa jelentősen javítja a felfedezhetőséget a nem angolul beszélő felhasználók számára.",
+        "blogLink": {
+          "label": "Ismerd meg a Chromium i18n formátumát →"
+        }
+      }
+    },
+    "safari": {
+      "extensionTerm": "Safari-bővítmények",
+      "extensionTermSingular": "Safari-bővítmény",
+      "storeName": "App Store (Safari-bővítmények)",
+      "badge": "Kifejezetten Safari-bővítményekhez",
+      "heroHighlight": "Safari-bővítmények",
+      "bestFor": "Safari-bővítmények",
+      "formatNote": "Csak Safari WebExtension formátum. Max. 500 KB.",
+      "testimonialQuote": "Végre egy eszköz, amely érti a Safari-bővítmények formátumát. Nincs többé fordítás után javítgatott, elromlott helyőrző.",
+      "techSection": {
+        "formatNote": "A Safari Web Extensions ugyanazt a WebExtension formátumot használja, mint a Chrome és a Firefox — azonos _locales/{locale}/messages.json struktúrával. Az Apple átvette a szabványos formátumot, hogy egyszerű legyen a meglévő bővítmények portolása. A browser.i18n API elérhető a Safari Web Extensionsben, és a LocalePack kimenete teljes mértékben kompatibilis.",
+        "storeNote": "A Mac App Store és az iOS App Store a bővítmény lokalizált nevét és leírását jeleníti meg, ha az _locales/ tartalmazza a felhasználó nyelvét. Az App Store Connect tiszteletben tartja az _locales/ mappádban lévő területi kódokat.",
+        "blogLink": {
+          "label": "Safari Web Extensions i18n megjegyzések →"
+        }
+      }
+    },
+    "nextjs": {
+      "extensionTerm": "Next.js alkalmazások",
+      "extensionTermSingular": "Next.js alkalmazás",
+      "storeName": "Vercel / saját hosztolás",
+      "badge": "Kifejezetten next-intl és react-i18next használatához",
+      "heroHighlight": "Next.js alkalmazások",
+      "bestFor": "Next.js / React i18n",
+      "formatNote": "next-intl, react-i18next, i18next, egyszerű JSON. Max. 500 KB.",
+      "testimonialQuote": "Feltöltöttük a next-intl messages.json fájlunkat, és percek alatt tökéletesen strukturált locale fájlokat kaptunk vissza.",
+      "techSection": {
+        "formatNote": "A Next.js i18n egymásba ágyazott JSON fájlokat használ a messages/ vagy a locales/ alatt. A LocalePack automatikusan felismeri a next-intl, react-i18next és i18next formátumokat, megőrzi a '{variable}' és '{{variable}}' helyőrzőket, és kezeli az ICU többes számú üzeneteket.",
+        "storeNote": "Telepítsd a locale fájlokat a messages/ vagy a public/locales/ könyvtáradba. A next-intl alapértelmezés szerint a messages/{locale}.json fájlból olvas.",
+        "blogLink": {
+          "label": "Értsd meg a messages.json formátumot →"
+        }
+      }
+    }
+  },
+  "breadcrumbs": {
+    "home": "Kezdőlap",
+    "guides": "Útmutatók",
+    "successCases": "Sikertörténetek",
+    "browserLabels": {
+      "chrome": "Chrome-bővítmények",
+      "firefox": "Firefox-kiegészítők",
+      "edge": "Edge-bővítmények",
+      "safari": "Safari-bővítmények",
+      "opera": "Opera-bővítmények",
+      "nextjs": "Next.js alkalmazások",
+      "i18next": "i18next JSON lokalizáció",
+      "vue": "Vue.js alkalmazások",
+      "react-i18next": "react-i18next lokalizáció",
+      "react-native": "React Native lokalizáció"
+    }
+  },
+  "privacy": {
+    "title": "Adatvédelmi irányelvek"
+  },
+  "terms": {
+    "title": "Szolgáltatási feltételek"
+  },
+  "support": {
+    "title": "Kapcsolatfelvétel az ügyfélszolgálattal",
+    "backToHome": "Vissza a kezdőlapra",
+    "messageSent": "Üzenet elküldve!",
+    "messageSentDesc": "A lehető leghamarabb válaszolunk.",
+    "sendAnother": "Újabb üzenet küldése",
+    "cardDesc": "Kérdése vagy problémája van? Azért vagyunk, hogy segítsünk.",
+    "nameLabel": "Név",
+    "nameOptional": "(opcionális)",
+    "namePlaceholder": "Az Ön neve",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "Kérjük, adjon meg egy érvényes e-mail címet",
+    "orderIdLabel": "Rendelésazonosító",
+    "orderIdPlaceholder": "pl. abc123-def456",
+    "orderIdHelp": "Ha a megkeresése egy konkrét rendelésre vonatkozik, kérjük, adja meg a rendelésazonosítót",
+    "messageLabel": "Üzenet",
+    "messagePlaceholder": "Írja le a problémáját vagy kérdését...",
+    "recaptchaRequired": "Kérjük, végezze el a reCAPTCHA-ellenőrzést.",
+    "sending": "Küldés...",
+    "sendButton": "Üzenet küldése",
+    "directEmailText": "Közvetlenül is írhat nekünk e-mailt a következő címre:"
+  },
+  "auth": {
+    "signInTitle": "Jelentkezzen be a fiókjába",
+    "signUpTitle": "Hozza létre a fiókját",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "Adja meg az e-mail-címét",
+    "passwordLabel": "Jelszó",
+    "passwordPlaceholder": "Adja meg a jelszavát",
+    "loading": "Betöltés...",
+    "signInButton": "Bejelentkezés",
+    "signUpButton": "Regisztráció",
+    "orContinueWith": "Vagy folytassa ezzel:",
+    "newToPlatform": "Új a platformunkon?",
+    "alreadyHaveAccount": "Már van fiókja?",
+    "createAccount": "Fiók létrehozása",
+    "signInToExisting": "Bejelentkezés meglévő fiókba",
+    "errors": {
+      "authRequired": "Hitelesítés szükséges",
+      "invalidCredentials": "Érvénytelen e-mail-cím vagy jelszó. Kérjük, próbálja újra.",
+      "signUpFailed": "A fiók létrehozása nem sikerült. Kérjük, próbálja újra.",
+      "googleSignInFailed": "A Google-bejelentkezés nem sikerült. Kérjük, próbálja újra.",
+      "generic": "Hiba történt. Kérjük, próbálja meg újra.",
+      "passwordSameAsCurrent": "Az új jelszónak különböznie kell a jelenlegi jelszótól.",
+      "passwordMismatch": "Az új jelszó és a megerősítő jelszó nem egyezik.",
+      "updatePasswordFailed": "A jelszó frissítése nem sikerült.",
+      "incorrectPasswordDelete": "Helytelen jelszó. A fiók törlése nem sikerült.",
+      "deleteAccountFailed": "A fiók törlése nem sikerült. Kérjük, próbálja meg újra.",
+      "updateAccountFailed": "A fiók frissítése nem sikerült."
+    },
+    "success": {
+      "passwordUpdated": "A jelszó frissítése sikerült.",
+      "accountUpdated": "A fiók frissítése sikerült."
+    }
+  },
+  "dashboard": {
+    "copyToClipboard": "Másolás a vágólapra",
+    "loading": "Betöltés...",
+    "getStarted": "Kezdés"
+  },
+  "storeListing": {
+    "hero": {
+      "badge": "Chrome Web Store-lista fordítása",
+      "title": "Fordítsa le a",
+      "titleHighlight": "Chrome Web Store-listáját",
+      "description": "Adja meg a bővítmény nevét, a rövid leírást és az áruházi leírást. Kapjon fordításokat 52 nyelvterületre egy feltöltésre kész ZIP-ben.",
+      "tryItNow": "Próbáld ki most",
+      "trustBullets": {
+        "cwsReady": "CWS-kompatibilis kimenet",
+        "charLimits": "Karakterkorlátok betartatva",
+        "transparentPricing": "Átlátható árazás"
+      },
+      "codePreview": {
+        "source": "Forrás (angol)",
+        "output": "Német (kimenet)"
+      },
+      "localesBadge": "52 nyelvterület"
+    },
+    "howItWorks": {
+      "title": "Hogyan működik",
+      "description": "Három egyszerű lépés a Chrome Web Store-lista lokalizálásához. Nincs szükség fájlfeltöltésre — csak írja be a lista szövegét.",
+      "steps": {
+        "enterListing": {
+          "title": "Adja meg a listáját",
+          "description": "Töltse ki a 3 mezőt: Bővítmény neve (75 karakter), Rövid leírás (132 karakter) és Áruházi leírás (16 000 karakter). A karakterkorlátokat valós időben ellenőrizzük."
+        },
+        "selectLanguages": {
+          "title": "Nyelvek kiválasztása és ár megtekintése",
+          "description": "Válasszon 52 nyelv közül. Fizetés előtt lássa az átlátható árazást a szöveg hossza alapján."
+        },
+        "downloadZip": {
+          "title": "ZIP letöltése",
+          "description": "Fizessen egyszer a Stripe-on keresztül. Elkészítjük az _locales/'{lang}'/messages.json fájlokat appName, shortDesc és storeDesc kulcsokkal — ZIP-be csomagolva."
+        }
+      }
+    },
+    "features": {
+      "title": "CWS-közzétevőknek készült",
+      "description": "Kifejezetten Chrome Web Store-listák fordítására készült. Nem egy általános fordítóeszköz.",
+      "items": {
+        "cwsFormatAware": {
+          "title": "CWS-formátumot ismer",
+          "description": "Kifejezetten a Chrome Web Store-lista mezőihez készült: Bővítmény neve (75 karakter), Rövid leírás (132 karakter) és Áruházi leírás (16 000 karakter)."
+        },
+        "charLimitEnforcement": {
+          "title": "Karakterkorlátok betartatása",
+          "description": "Minden fordítást ellenőrzünk a CWS karakterkorlátai szerint mezőnként és nyelvenként. Nincs szükség kézi ellenőrzésre."
+        },
+        "marketingQuality": {
+          "title": "Marketingminőségű fordítások",
+          "description": "Az MI marketing szövegekre van hangolva — természetes, meggyőző fordítások, amelyek megőrzik az emojikat, a formázást és a márkaneveket."
+        },
+        "zipExport": {
+          "title": "ZIP-export + automatizálási szkript",
+          "description": "Tölts le egy ZIP-et az _locales/'{lang}'/messages.json struktúrával, valamint egy automatizáló szkripttel a CWS Dashboardra történő tömeges feltöltéshez."
+        },
+        "parallelProcessing": {
+          "title": "Párhuzamos feldolgozás",
+          "description": "Mind az 52 nyelv fordítása egyszerre készül. A legtöbb feladat 5 percen belül befejeződik."
+        },
+        "oneTimePayment": {
+          "title": "Egyszeri fizetés",
+          "description": "Nincs előfizetés, nincs havi díj. Munkánként egyszer fizetsz, és örökre letöltheted."
+        }
+      }
+    },
+    "comparison": {
+      "title": "Miért ne fordítanád le kézzel?",
+      "description": "52 nyelv × 3 mező = 156 különálló fordítás. A LocalePack percek alatt megcsinálja.",
+      "rows": {
+        "setupTime": "Beállítási idő",
+        "charLimitEnforcement": "Karakterkorlátok betartatása",
+        "cwsFormatOutput": "CWS formátumú kimenet",
+        "automationScript": "Automatizáló szkript mellékelve",
+        "speed": "Sebesség (52 nyelv)",
+        "bestFor": "Legjobb erre"
+      },
+      "values": {
+        "twoMinutes": "2 perc",
+        "hoursPerLanguage": "Órák nyelvenként",
+        "thirtyMinutes": "30+ perc",
+        "lessThanFiveMin": "< 5 perc",
+        "weeks": "Hetek",
+        "hours": "Órák",
+        "cwsListings": "CWS listázások",
+        "oneToTwoLanguages": "1–2 nyelv",
+        "enterpriseWebApps": "Vállalati webalkalmazások"
+      }
+    },
+    "faq": {
+      "title": "Gyakran ismételt kérdések",
+      "description": "Minden, amit a CWS listázás fordításáról tudnod kell.",
+      "crossLinksTitle": "Szintén elérhető:",
+      "crossLinks": {
+        "chromeExtension": "Chrome-bővítmény",
+        "nextjs": "Next.js"
+      },
+      "items": {
+        "differenceVsExtension": {
+          "question": "Mi a különbség ez és a Chrome-bővítményes fordítás között?",
+          "answer": "A Chrome-bővítmény modul a bővítményen belüli messages.json fájlodat (UI-szövegeket) fordítja. Ez a modul a Chrome Web Store listázásodat fordítja — a nevet, a rövid leírást és a teljes áruházi leírást, amit a felhasználók az áruházoldalon látnak. Mindkettő ugyanazt az _locales/ ZIP formátumot állítja elő."
+        },
+        "charLimits": {
+          "question": "Mik a karakterkorlátok?",
+          "answer": "Bővítmény neve: max. 75 karakter, Rövid leírás: max. 132 karakter, Áruházi leírás: max. 16 000 karakter. Ezeket a korlátokat nyelvenként érvényesítjük — biztosítjuk, hogy minden fordítás beleférjen a CWS korlátaiba."
+        },
+        "uploadTranslations": {
+          "question": "Hogyan tölthetem fel a fordításokat a Chrome Web Store-ba?",
+          "answer": "A ZIP tartalmaz egy automatizáló szkriptet (automate.js). Nyisd meg a CWS Developer Dashboardot → Store Listing fület, illeszd be a szkriptet a DevTools konzolba, válaszd ki az _locales mappát, és automatikusan kitölti az összes nyelvet. Lépésről lépésre útmutató mellékelve."
+        },
+        "storeDescManifest": {
+          "question": "Mi történik a storeDesc kulccsal a manifest.json fájlban?",
+          "answer": "A storeDesc kulcs NEM használatos a manifest.json fájlban — csak a CWS Dashboardhoz kell. A manifest.json az appName és a shortDesc értékekre hivatkozik a __MSG_appName__ és __MSG_shortDesc__ helyőrzőkön keresztül. Az áruházi leírást külön kell feltölteni a CWS felületén."
+        },
+        "pricing": {
+          "question": "Hogyan számoljátok az árazást?",
+          "answer": "Az árképzés egy minimum 9,99 USD díjon alapul, plusz egy nyelvenkénti költségen, amely a szöveged tokenjeinek számával arányosan skálázódik. Hosszabb áruházi leírás = magasabb ár. A pontos árat fizetés előtt látod."
+        },
+        "emojiFormatting": {
+          "question": "Megmaradnak az emojik és a formázás?",
+          "answer": "Igen. Az AI-nk pontosan megőrzi az emoji karaktereket (🔥, ⭐ stb.), a sortöréseket, a felsorolásjeleket, a számozott listákat és a márkaneveket, ahogy megírtad. Csak a lefordítható szöveg kerül átalakításra."
+        },
+        "supportedLanguages": {
+          "question": "Milyen nyelvek támogatottak?",
+          "answer": "Mind az 52 Chrome Web Store-lokált támogatjuk: német, francia, spanyol, japán, koreai, kínai (egyszerűsített és hagyományos), arab, hindi, orosz és még sok más. Minden lokál a megfelelő CWS lokálkódot használja."
+        },
+        "inExtensionStrings": {
+          "question": "Lefordíthatom az extensionön belüli szövegeimet is?",
+          "answer": "Igen! Használd a Chrome-bővítmény modulunkat a messages.json fájlod lefordításához az extensionön belüli UI-szövegekhez. Mindkét modul ugyanazt a _locales/ ZIP formátumot állítja elő, így kombinálhatod a kimeneteket."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "CWS-közzétevők által megbízhatónak tartva",
+      "quotes": {
+        "quote1": {
+          "text": "A CWS-listingem kézi lefordítása 20 nyelvre egy teljes napot vett igénybe. A LocalePack mind az 52-t 5 percen belül megcsinálta.",
+          "author": "Alex R.",
+          "role": "Indie fejlesztő, Tab Manager bővítmény"
+        },
+        "quote2": {
+          "text": "Már önmagában az automatizálási szkript órákat spórolt meg azzal, hogy nem kellett végigkattintgatnom a CWS Dashboard nyelvváltóját. Igazi game-changer.",
+          "author": "Priya M.",
+          "role": "Bővítmény-közzétevő"
+        },
+        "quote3": {
+          "text": "A lefordított szövegek karakterkorlátai mindig fejfájást okoztak. A LocalePack ezt automatikusan kezeli — nincs többé levágott áruházi leírás.",
+          "author": "Jonas K.",
+          "role": "Chrome-bővítmény ügynökség"
+        }
+      },
+      "stats": {
+        "localesSupported": "Támogatott nyelvek",
+        "fieldsPerLocale": "Mezők lokálonként",
+        "readyToUpload": "Feltöltésre kész"
+      }
+    },
+    "finalCta": {
+      "title": "Készen állsz a Chrome Web Store listinged lokalizálására?",
+      "description": "Egyszer fizetsz • ZIP letöltése • Feltöltés a CWS-be másodpercek alatt",
+      "tryLocalePack": "Próbáld ki a LocalePacket"
+    },
+    "codeExample": {
+      "title": "Hogyan működik a CWS listing i18n",
+      "descriptionPart1": "A Chrome Web Store ugyanazt a",
+      "descriptionPart2": "mappastruktúrát használja, mint az extensionön belüli i18n. A listinged neve és rövid leírása a",
+      "descriptionPart3": "fájlban van hivatkozva",
+      "descriptionPart4": "helyőrzőkön keresztül, míg a teljes áruházi leírást közvetlenül a CWS Dashboardra kell feltölteni.",
+      "folderStructureLabel": "_locales/ mappastruktúra",
+      "messagesJsonLabel": "messages.json (lokálonként)",
+      "manifestJsonLabel": "manifest.json",
+      "charLimits": {
+        "appName": "appName",
+        "shortDesc": "shortDesc",
+        "storeDesc": "storeDesc",
+        "appNameLimit": "max. 75 karakter",
+        "shortDescLimit": "max. 132 karakter",
+        "storeDescLimit": "max. 16 000 karakter"
+      },
+      "footerNote": "A Chrome Web Store automatikusan a látogató lokáljában jeleníti meg a bővítményed nevét és rövid leírását. Az áruházi leírást nyelvenként kell feltölteni a CWS Dashboardon keresztül — a LocalePack tartalmaz egy automatizálási szkriptet, amivel ezt másodpercek alatt elvégezheted."
+    }
+  },
+  "storeListingEstimator": {
+    "badge": "Élő árazási demó",
+    "title": "Átlátható árazásbecslő",
+    "description": "Add meg a listing szövegét, válassz nyelveket, és nézd meg az árat fizetés előtt.",
+    "enterListingTitle": "1. Add meg a listinged",
+    "selectLanguagesTitle": "2. Nyelvek kiválasztása",
+    "estimateTitle": "3. Árajánlatod",
+    "extensionNameLabel": "Bővítmény neve",
+    "shortDescLabel": "Rövid leírás",
+    "storeDescLabel": "Áruházi leírás",
+    "extensionNamePlaceholder": "pl. Sötét mód",
+    "shortDescPlaceholder": "pl. Kapcsold be a Sötét módot egyetlen kattintással.",
+    "storeDescPlaceholder": "Teljes áruházi leírás...",
+    "fieldsNote": "3 mező → lefordítva az összes kiválasztott nyelvre",
+    "fields": "Mezők",
+    "fieldsValue": "3 (név, rövid, teljes)",
+    "finalPriceNote": "A végső ár a fizetési oldalon, a beküldés után kerül kiszámításra",
+    "selectedCount": "{selected} / {total} nyelv kiválasztva",
+    "languagesSelected": "Kiválasztott nyelvek",
+    "oneTimePaymentNote": "Egyszeri fizetés • Nincs előfizetés"
+  },
+  "server": {
+    "error": {
+      "ORDER_NOT_FOUND": "A rendelés nem található",
+      "FILE_REQUIRED": "Fájl megadása kötelező",
+      "FILE_NOT_UPLOADED": "Kérjük, előbb tölts fel egy fájlt",
+      "FILE_UPLOAD_FAILED": "A fájl feltöltése nem sikerült. Kérjük, próbáld újra.",
+      "INVALID_LANGUAGES": "Kérjük, válasszon ki legalább egy célnyelvet",
+      "PRICE_MISMATCH": "Az ár megváltozott. Kérjük, frissítsen, és próbálja újra.",
+      "ZIP_NOT_READY": "A ZIP még nem készült el. Kérjük, várj.",
+      "ORDER_RETRY_AFTER_DOWNLOAD": "A rendelés letöltés után nem próbálható újra",
+      "ORDER_ALREADY_PAID": "Ez a rendelés már ki van fizetve",
+      "ORDER_ALREADY_REFUNDED": "Ez a rendelés már vissza lett térítve",
+      "NO_PAYMENT_RECORD": "A rendeléshez nem tartozik fizetési rekord",
+      "INVALID_ORDER_STATUS": "A rendelés nincs a művelethez szükséges állapotban",
+      "STRIPE_SESSION_NOT_FOUND": "Ehhez a rendeléshez nem található kifizetett fizetési munkamenet",
+      "RECAPTCHA_REQUIRED": "reCAPTCHA-ellenőrzés szükséges",
+      "RECAPTCHA_FAILED": "A reCAPTCHA-ellenőrzés sikertelen",
+      "TOKEN_NOT_AUTHORIZED": "Nincs jogosultságod a rendelés eléréséhez",
+      "INVALID_TOKEN": "Érvénytelen vagy lejárt munkamenet-token",
+      "ADMIN_KEY_NOT_CONFIGURED": "Az adminisztrátori hozzáférés nincs beállítva",
+      "INVALID_ADMIN_KEY": "Érvénytelen adminisztrátori hitelesítő adatok",
+      "MISSING_STRIPE_SIGNATURE": "Hiányzó fizetési aláírás",
+      "MISSING_RAW_BODY": "Érvénytelen fizetési kérés",
+      "WEBHOOK_PROCESSING_FAILED": "A fizetés feldolgozása sikertelen",
+      "UNKNOWN": "Váratlan hiba történt. Kérjük, próbáld meg újra."
+    }
+  }
+}

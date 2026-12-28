@@ -1,0 +1,1912 @@
+{
+  "metadata": {
+    "title": "LocalePack - Penyetempatan AI untuk Sambungan Chrome",
+    "description": "Muat naik messages.json sumber anda, pilih bahasa, bayar sekali, dan muat turun ZIP _locales yang sedia untuk dihantar. Dibina khas untuk sambungan Chrome."
+  },
+  "common": {
+    "cookieConsent": {
+      "links": {
+        "privacyPolicy": "Dasar Privasi",
+        "cookiePolicy": "Dasar Kuki"
+      },
+      "consentModal": {
+        "title": "Kami menggunakan kuki",
+        "description": "Kami menggunakan kuki untuk meningkatkan pengalaman melayari anda dan menganalisis trafik laman. Dengan mengklik \"Terima semua\", anda bersetuju dengan penggunaan kuki oleh kami.",
+        "acceptAllBtn": "Terima semua",
+        "acceptNecessaryBtn": "Tolak semua",
+        "showPreferencesBtn": "Urus keutamaan"
+      },
+      "preferencesModal": {
+        "title": "Keutamaan kuki",
+        "acceptAllBtn": "Terima semua",
+        "acceptNecessaryBtn": "Tolak semua",
+        "savePreferencesBtn": "Simpan keutamaan",
+        "closeIconLabel": "Tutup",
+        "sections": {
+          "usage": {
+            "title": "Penggunaan kuki",
+            "description": "Kami menggunakan kuki untuk memastikan fungsi asas laman web dan untuk meningkatkan pengalaman dalam talian anda. Anda boleh memilih untuk mengaktifkan atau menyahaktifkan setiap kategori pada bila-bila masa."
+          },
+          "necessary": {
+            "title": "Kuki yang benar-benar diperlukan",
+            "description": "Kuki ini penting untuk memastikan laman web kami berfungsi dengan baik. Tanpa kuki ini, laman web tidak akan berfungsi dengan betul."
+          },
+          "analytics": {
+            "title": "Kuki analitik",
+            "description": "Kuki ini membantu kami memahami cara pelawat berinteraksi dengan laman web kami dengan mengumpul dan melaporkan maklumat secara tanpa nama melalui Google Analytics."
+          }
+        }
+      }
+    },
+    "brandName": "LocalePack",
+    "tryItNow": "Cuba sekarang",
+    "seeExample": "Lihat contoh",
+    "continueToCheckout": "Teruskan ke pembayaran",
+    "tryLocalePack": "Cuba LocalePack",
+    "learnMore": "Ketahui lebih lanjut",
+    "all": "Semua",
+    "clear": "Kosongkan",
+    "searchLanguages": "Cari bahasa...",
+    "localesCount": "{count} lokal",
+    "privacyLink": "Privasi",
+    "termsLink": "Terma",
+    "supportLink": "Sokongan",
+    "blogLink": "Panduan",
+    "devGuidesLink": "Panduan Pembangun",
+    "successCasesLink": "Kisah Kejayaan",
+    "browserDropdown": "Sambungan pelayar",
+    "chromeLink": "Chrome",
+    "firefoxLink": "Firefox",
+    "edgeLink": "Edge",
+    "operaLink": "Opera",
+    "safariLink": "Safari",
+    "nextjsLink": "Next.js",
+    "i18nextLink": "i18next",
+    "vueLink": "Vue.js",
+    "reactLink": "React",
+    "reactNativeLink": "React Native",
+    "frontEndDropdown": "Bahagian hadapan",
+    "cwsListingLink": "Senarai CWS",
+    "menuOpen": "Buka menu",
+    "menuClose": "Tutup menu",
+    "mainNavLabel": "Navigasi utama",
+    "mobileNavLabel": "Navigasi mudah alih",
+    "toggleTheme": "Tukar tema",
+    "noLanguageFound": "Tiada bahasa ditemui.",
+    "statusLink": "Status",
+    "copyright": "© {year} LocalePack. Hak cipta terpelihara.",
+    "translatedWith": "Projek ini diterjemahkan dengan",
+    "selectLanguage": "Pilih bahasa",
+    "localeLabels": {
+      "en": "Bahasa Inggeris"
+    }
+  },
+  "hero": {
+    "badge": "Dibina khusus untuk sambungan Chrome",
+    "title": "Penyetempatan AI untuk",
+    "titleHighlight": "Sambungan Chrome",
+    "description": "Muat naik messages.json sumber anda, pilih bahasa sasaran, bayar sekali, dan muat turun ZIP _locales yang sedia untuk dihantar.",
+    "trustBullets": {
+      "placeholderSafe": "Terjemahan selamat-ruang letak",
+      "browserCompliant": "Mematuhi messages.json {browserName}",
+      "transparentPricing": "Harga telus"
+    },
+    "codePreview": {
+      "source": "Bahasa sumber (contoh)",
+      "output": "Jerman (output)"
+    }
+  },
+  "howItWorks": {
+    "title": "Cara ia berfungsi",
+    "description": "Tiga langkah mudah untuk menyetempatkan {extensionTermSingular} anda. Terjemahan dijalankan selepas pembayaran—kami beraturkan tugasan dan menjana ZIP dalam beberapa minit.",
+    "steps": {
+      "upload": {
+        "title": "Muat naik",
+        "description": "Letakkan fail messages.json sumber anda. Kami menghurainya serta-merta dan mengesahkan format {extensionTermSingular}."
+      },
+      "selectLanguages": {
+        "title": "Pilih bahasa & lihat harga",
+        "description": "Pilih daripada 52 bahasa. Lihat harga telus berdasarkan saiz fail anda sebelum anda membayar."
+      },
+      "downloadZip": {
+        "title": "Muat turun ZIP",
+        "description": "Bayar sekali melalui Stripe. Kami menjana semua fail _locales/'{'lang'}'/messages.json dan membungkusnya ke dalam ZIP."
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Demo harga langsung",
+    "title": "Anggaran harga telus",
+    "description": "Lihat dengan tepat apa yang anda akan bayar sebelum memuat naik. Sebut harga akhir dikira selepas muat naik berdasarkan panjang rentetan dan bahasa yang dipilih.",
+    "uploadStep": {
+      "title": "1. Muat naik fail",
+      "dropzone": "Letakkan messages.json di sini",
+      "clickToBrowse": "atau klik untuk semak imbas",
+      "formatNote": "Format sambungan Chrome sahaja. Maks 500KB."
+    },
+    "languageStep": {
+      "title": "2. Pilih bahasa",
+      "selectedCount": "{selected} daripada {total} bahasa dipilih"
+    },
+    "estimateStep": {
+      "title": "3. Anggaran anda",
+      "languagesSelected": "Bahasa dipilih",
+      "finalPriceNote": "Harga akhir dikira selepas muat naik fail di halaman daftar keluar",
+      "oneTimePayment": "Bayaran sekali sahaja",
+      "noSubscription": "Tiada langganan"
+    }
+  },
+  "features": {
+    "title": "Dibina untuk pembangun",
+    "description": "Dibina khusus untuk format locale {extensionTermSingular}. Bukan alat terjemahan generik.",
+    "items": {
+      "chromeFormat": {
+        "title": "Serasi dengan format {browserName}",
+        "description": "Dibina khusus untuk struktur messages.json {extensionTermSingular} dengan sokongan message, description, dan placeholders."
+      },
+      "placeholderProtection": {
+        "title": "Perlindungan placeholder",
+        "description": "Mengekalkan sintaks $PLACEHOLDER$ tepat seperti asal. Pembolehubah anda kekal utuh merentas semua bahasa."
+      },
+      "descriptionContext": {
+        "title": "Konteks penerangan",
+        "description": "Kami membaca medan description anda dan menggunakannya sebagai petunjuk konteks untuk terjemahan AI yang lebih tepat."
+      },
+      "zipExport": {
+        "title": "Eksport ZIP sedia",
+        "description": "Muat turun ZIP dengan struktur folder _locales/'{'lang'}'/messages.json yang betul. Letakkannya ke dalam sambungan anda."
+      },
+      "parallelProcessing": {
+        "title": "Pemprosesan selari",
+        "description": "Semua bahasa diterjemah serentak. Kebanyakan kerja siap dalam masa kurang daripada 5 minit."
+      },
+      "oneTimePayment": {
+        "title": "Bayaran sekali sahaja",
+        "description": "Tiada langganan, tiada yuran bulanan. Bayar sekali bagi setiap kerja, muat turun selamanya."
+      }
+    }
+  },
+  "comparison": {
+    "title": "Mengapa tidak gunakan alat generik sahaja?",
+    "description": "Alat terjemahan tujuan umum tidak memahami format {extensionTermSingular}.",
+    "columns": {
+      "localePack": "LocalePack",
+      "manualTranslation": "Terjemahan manual",
+      "genericTms": "TMS generik"
+    },
+    "rows": {
+      "setupTime": "Masa persediaan",
+      "costTransparency": "Ketelusan kos",
+      "formatSafety": "Keselamatan format {browserName}",
+      "placeholderProtection": "Perlindungan placeholder",
+      "speed": "Kelajuan (52 bahasa)",
+      "bestFor": "Paling sesuai untuk"
+    },
+    "values": {
+      "twoMinutes": "2 minit",
+      "hoursPerLanguage": "Berjam-jam setiap bahasa",
+      "thirtyMinutes": "30+ minit",
+      "lessThanFiveMin": "< 5 min",
+      "weeks": "Minggu",
+      "hours": "Jam",
+      "chromeExtensions": "Sambungan Chrome",
+      "smallProjects": "Projek kecil",
+      "enterpriseWebApps": "Aplikasi web perusahaan"
+    }
+  },
+  "notFound": {
+    "title": "Halaman Tidak Ditemui",
+    "description": "Halaman yang anda cari mungkin telah dialih keluar, namanya telah ditukar, atau tidak tersedia buat sementara waktu.",
+    "backHome": "Kembali ke Laman Utama"
+  },
+  "successCasesSection": {
+    "title": "Kisah Kejayaan",
+    "subtitle": "Projek sebenar yang menggunakan LocalePack untuk mencapai audiens global dalam sehingga 52 bahasa.",
+    "viewAll": "Lihat semua kisah kejayaan"
+  },
+  "testimonials": {
+    "title": "Dipercayai oleh pembangun sambungan",
+    "quotes": {
+      "quote1": {
+        "text": "Menjimatkan saya berjam-jam kerja yang membosankan. Muat naik messages.json saya, dapat semula terjemahan yang sempurna dalam format tepat yang saya perlukan.",
+        "author": "Sarah K.",
+        "role": "Pembangun indie, sambungan AdBlock"
+      },
+      "quote2": {
+        "text": "Akhirnya ada alat yang memahami format sambungan Chrome. Tiada lagi membetulkan placeholder yang rosak selepas terjemahan.",
+        "author": "Marcus T.",
+        "role": "Penyelenggara sambungan"
+      },
+      "quote3": {
+        "text": "Harga yang telus ialah faktor penentu. Saya tahu dengan tepat berapa yang perlu saya bayar sebelum memuat naik apa-apa.",
+        "author": "Dev J.",
+        "role": "Penyumbang sumber terbuka"
+      }
+    },
+    "stats": {
+      "localesSupported": "Lokal yang disokong",
+      "placeholderSafe": "Output selamat-placeholder",
+      "readyToShip": "Sedia untuk dihantar"
+    }
+  },
+  "faq": {
+    "title": "Soalan lazim",
+    "description": "Semua yang anda perlu tahu tentang LocalePack.",
+    "items": {
+      "fileFormat": {
+        "question": "Apakah format fail yang anda sokong?",
+        "answer": "Kami menyokong format messages.json {extensionTermSingular}. Muat naik dalam mana-mana bahasa sumber—AI kami mengesannya secara automatik. Setiap fail hendaklah mengandungi kunci mesej dengan medan 'message', pilihan 'description', dan pilihan 'placeholders'. Kami mengesahkan format semasa muat naik dan menolak fail yang tidak sah."
+      },
+      "placeholders": {
+        "question": "Adakah anda menterjemah placeholder seperti $PLACEHOLDER$?",
+        "answer": "Tidak—kami mengekalkannya tepat seperti sedia ada. AI kami dilatih untuk mengenal pasti sintaks placeholder Chrome ($PLACEHOLDER$) dan mengekalkannya tanpa perubahan dalam semua terjemahan. Teks di sekeliling akan diterjemah manakala placeholder kekal utuh."
+      },
+      "pricing": {
+        "question": "Bagaimanakah harga dikira?",
+        "answer": "Harga berdasarkan yuran minimum $9.99 ditambah kos per bahasa yang berskala mengikut kiraan token fail anda. Fail lebih besar = harga lebih tinggi. Kami juga menawarkan Pemprosesan Keutamaan pilihan (+$5) untuk memintas barisan dan siap dalam 1 jam. Anda akan melihat harga tepat selepas memuat naik fail anda."
+      },
+      "translationTime": {
+        "question": "Berapa lama terjemahan mengambil masa?",
+        "answer": "Kebanyakan kerja siap dalam masa kurang daripada 5 minit. Kami memproses semua bahasa secara selari menggunakan GPT-5. Kerja keutamaan diproses lebih awal daripada barisan dan biasanya siap dalam 1-2 minit."
+      },
+      "fileStorage": {
+        "question": "Adakah anda menyimpan fail saya?",
+        "answer": "Kami menyimpan fail sumber anda dan terjemahan yang dijana selama 7 hari supaya anda boleh memuat turun semula. Selepas 7 hari, semua fail dipadam secara kekal. Kami tidak pernah berkongsi kandungan anda dengan pihak ketiga selain API OpenAI (yang diperlukan untuk terjemahan)."
+      },
+      "supportedLanguages": {
+        "question": "Apakah bahasa yang disokong?",
+        "answer": "Kami menyokong 52 lokal yang merangkumi semua bahasa utama {storeName}: Jerman, Perancis, Sepanyol, Itali, Portugis (Brazil & Portugal), Jepun, Korea, Cina (Ringkas & Tradisional), Arab, Hindi, Rusia, dan banyak lagi. Setiap lokal menggunakan kod lokal yang betul (cth., pt_BR, zh_CN)."
+      },
+      "otherBrowsers": {
+        "question": "Adakah anda menyokong pelayar lain selain {browserName}?",
+        "answer": "Ya! LocalePack menyokong penyetempatan sambungan untuk semua pelayar utama. Format messages.json dikongsi merentas platform sambungan pelayar."
+      }
+    },
+    "comingSoon": "Akan datang"
+  },
+  "finalCta": {
+    "title": "Bersedia untuk menghantar {extensionTermSingular} anda ke seluruh dunia?",
+    "description": "Bayar sekali - Muat turun ZIP - Hantar ke seluruh dunia"
+  },
+  "exampleModal": {
+    "title": "Output contoh",
+    "description": "Lihat bagaimana LocalePack menukar messages.json sumber anda menjadi ZIP sedia untuk dihantar.",
+    "input": "Input",
+    "output": "Output",
+    "inputFile": "messages.json (sumber)",
+    "outputFile": "de/messages.json (Jerman)",
+    "zipStructure": "Struktur fail ZIP",
+    "zipInstruction": "Ekstrak kandungan ZIP terus ke root extension anda. Folder _locales sedia untuk digunakan.",
+    "moreFolders": "... ({count} lagi folder)"
+  },
+  "checkout": {
+    "title": "Pembayaran",
+    "description": "Pilih perkara yang anda ingin terjemahkan",
+    "tabExtension": "Extension Pelayar",
+    "tabStoreListing": "Senarai Kedai",
+    "backToHome": "Kembali ke laman utama",
+    "orderType": {
+      "label": "Jenis pesanan",
+      "browser": "Extension Pelayar",
+      "nextjs": "Next.js (next-intl)",
+      "i18next": "i18next / React Native",
+      "vue": "Vue (vue-i18n)"
+    },
+    "fileUpload": {
+      "dragAndDrop": "Seret dan lepas messages.json anda di sini atau klik untuk semak imbas",
+      "dragAndDropMultiple": "Seret dan lepas fail namespace .json anda di sini atau klik untuk semak imbas",
+      "dragAndDropVue": "Seret dan lepas fail locale anda (.json atau .yaml) di sini atau klik untuk semak imbas",
+      "dropHere": "Lepaskan fail anda di sini...",
+      "accepted": "Diterima: fail .json sehingga 50MB",
+      "acceptedMultiple": "Diterima: berbilang fail namespace .json (cth. common.json, auth.json)",
+      "acceptedVue": "Diterima: fail locale .json atau .yaml sehingga 50MB",
+      "uploading": "Memuat naik...",
+      "processing": "Memproses fail...",
+      "success": "{fileName} - {tokenCount} token dikesan",
+      "clickToReupload": "Klik atau seret untuk memuat naik fail yang berbeza",
+      "clickToRetry": "Klik atau seret untuk cuba lagi",
+      "retry": "Cuba muat naik semula",
+      "errorInvalidJson": "Sila muat naik fail .json",
+      "errorFileTooLarge": "Saiz fail mestilah kurang daripada 50MB",
+      "errorInvalidFormat": "Format JSON tidak sah",
+      "errorUploadFailed": "Gagal memuat naik fail. Sila cuba lagi.",
+      "errorValidationFailed": "Fail anda mempunyai ralat pengesahan:",
+      "restoring": "Memulihkan pesanan anda...",
+      "restorationFailed": "Tidak dapat memulihkan pesanan anda yang terdahulu. Sila muat naik fail anda sekali lagi.",
+      "sessionError": "Gagal menyambung ke pelayan. Sila cuba semula atau segarkan halaman."
+    },
+    "sourceLanguage": {
+      "label": "Bahasa Sumber",
+      "placeholder": "Pilih bahasa sumber",
+      "autoDetected": "(Dikesan secara automatik oleh AI)"
+    },
+    "extensionName": {
+      "label": "Nama Sambungan (pilihan)",
+      "projectLabel": "Nama projek (pilihan)",
+      "placeholder": "Sambungan Saya",
+      "projectPlaceholder": "Nama projek saya",
+      "translateCheckbox": "Terjemahkan nama sambungan",
+      "projectTranslateCheckbox": "Terjemahkan nama projek"
+    },
+    "targetLanguages": {
+      "title": "Bahasa Sasaran",
+      "selectedCount": "Dipilih: {selected}/{total}",
+      "selectAll": "Pilih Semua",
+      "deselectAll": "Nyahpilih Semua",
+      "minRequired": "Sila pilih sekurang-kurangnya satu bahasa sasaran"
+    },
+    "priority": {
+      "label": "Pemprosesan Keutamaan +$5.00",
+      "description": "Terjemahan anda akan diproses dengan lebih pantas (dalam masa 1 jam)"
+    },
+    "priceSummary": {
+      "title": "Ringkasan Harga",
+      "tokensDetected": "Token dikesan",
+      "languagesSelected": "Bahasa dipilih",
+      "pricePerLanguage": "Harga setiap bahasa",
+      "priorityProcessing": "Pemprosesan keutamaan",
+      "total": "Jumlah"
+    },
+    "payment": {
+      "emailLabel": "E-mel untuk pengesahan pesanan",
+      "emailPlaceholder": "you@example.com",
+      "emailHelp": "Kami akan menghantar pautan muat turun anda dan kemas kini pesanan ke e-mel ini",
+      "emailError": "Sila masukkan alamat e-mel yang sah",
+      "payButton": "Bayar dengan Stripe",
+      "payButtonWithPrice": "Bayar dengan Stripe - ${price}",
+      "uploadFirst": "Muat naik fail untuk meneruskan",
+      "redirecting": "Mengalihkan ke Stripe...",
+      "errorPriceMismatch": "Harga telah berubah. Sila segarkan dan cuba lagi.",
+      "errorNoOrder": "Tiada pesanan ditemui. Sila muat naik fail terlebih dahulu.",
+      "errorInvalidOrder": "Pesanan tidak sah. Sila cuba lagi.",
+      "errorAlreadyPaid": "Pesanan ini telah pun dibayar.",
+      "errorCheckoutFailed": "Gagal memproses pembayaran. Sila cuba lagi.",
+      "retry": "Cuba semula pembayaran"
+    },
+    "detectedFormat": {
+      "label": "Format dikesan",
+      "chrome": "Sambungan Chrome",
+      "next-intl": "next-intl",
+      "react-i18next": "react-i18next",
+      "i18next": "i18next",
+      "simple-json": "JSON Ringkas",
+      "vue-i18n": "Vue i18n"
+    },
+    "icuWarning": {
+      "title": "Mesej plural ICU dikesan",
+      "description": "Yuran kerumitan $5 termasuk — sintaks ICU dikekalkan dalam semua terjemahan."
+    },
+    "outputStructure": {
+      "title": "Struktur output",
+      "singleFile": "Satu fail bagi setiap lokal",
+      "singleFileDesc": "{locale}.json — letakkan dalam folder messages/",
+      "localeFolders": "Folder lokal",
+      "localeFoldersDesc": "{locale}/messages.json"
+    },
+    "reuploadDialog": {
+      "title": "Gantikan fail semasa?",
+      "description": "Anda sudah mempunyai fail yang dimuat naik. Memuat naik fail baharu akan menggantikan fail semasa dan menetapkan semula pesanan anda.",
+      "cancel": "Batal",
+      "replace": "Gantikan fail"
+    },
+    "storeListing": {
+      "extensionNameLabel": "Nama Sambungan",
+      "extensionNamePlaceholder": "cth. Dark Mode for Chrome",
+      "extensionNameHelper": "Dipaparkan di Chrome Web Store dan bar alat pelayar",
+      "shortDescLabel": "Penerangan Ringkas",
+      "shortDescPlaceholder": "cth. Hidupkan Dark Mode untuk pelayar Chrome dengan satu klik.",
+      "shortDescHelper": "Dipaparkan di bawah nama sambungan dalam hasil carian",
+      "storeDescLabel": "Penerangan Kedai",
+      "storeDescPlaceholder": "Penerangan penuh sambungan anda seperti yang dipaparkan pada halaman penyenaraian Chrome Web Store...",
+      "storeDescHelper": "Penerangan penyenaraian penuh yang kelihatan pada halaman kedai sambungan anda",
+      "estimatingPrice": "Menganggarkan harga...",
+      "downloadScriptText": "Muat turun skrip automasi di sini.",
+      "readHowToUsePrefix": "Baca cara menggunakannya",
+      "readHowToUseLinkText": "di bawah"
+    }
+  },
+  "checkoutSuccess": {
+    "title": "Pembayaran Berjaya",
+    "heading": "Pembayaran Berjaya!",
+    "description": "Pembayaran anda telah diproses dengan berjaya. Mengalihkan anda ke pesanan anda...",
+    "redirectingTo": "Mengalihkan ke halaman pesanan...",
+    "manualRedirect": "Jika anda tidak dialihkan secara automatik, klik di sini"
+  },
+  "checkoutCancel": {
+    "title": "Pembayaran Dibatalkan",
+    "heading": "Pembayaran Dibatalkan",
+    "description": "Pembayaran anda telah dibatalkan. Tiada caj dikenakan pada akaun anda.",
+    "returnToCheckout": "Kembali ke Checkout",
+    "settingsPreserved": "Fail dan pilihan bahasa anda telah dikekalkan."
+  },
+  "order": {
+    "title": "Status Pesanan",
+    "description": "Jejaki kemajuan terjemahan anda dan muat turun localepack anda",
+    "backToHome": "Kembali ke laman utama",
+    "status": {
+      "loading": "Memuatkan status pesanan...",
+      "inProgress": {
+        "title": "Terjemahan Sedang Berjalan",
+        "subtitle": "Kami sedang menterjemah sambungan anda ke dalam pelbagai bahasa"
+      },
+      "preparingZip": {
+        "title": "Menyediakan ZIP anda...",
+        "subtitle": "Hampir siap! Membungkus terjemahan anda"
+      },
+      "complete": {
+        "title": "Terjemahan Selesai!",
+        "subtitle": "Localepack anda sedia untuk dimuat turun"
+      },
+      "failed": {
+        "title": "Terjemahan Gagal",
+        "subtitle": "Ada sesuatu yang tidak kena dengan pesanan anda",
+        "message": "Ada sesuatu yang tidak kena dengan pesanan terjemahan anda. Anda boleh cuba semula terjemahan di bawah.",
+        "retry": "Cuba Semula Terjemahan",
+        "retrying": "Sedang mencuba semula...",
+        "retryError": "Gagal mencuba semula. Sila cuba lagi kemudian."
+      },
+      "canceled": {
+        "title": "Pesanan Dibatalkan",
+        "subtitle": "Pesanan ini telah dibatalkan",
+        "message": "Pesanan terjemahan ini telah dibatalkan. Jika anda percaya ini adalah ralat, sila hubungi sokongan."
+      }
+    },
+    "progress": {
+      "count": "{completed} daripada {total} bahasa telah selesai"
+    },
+    "languages": {
+      "title": "Kemajuan Bahasa"
+    },
+    "download": {
+      "preparing": "Menyediakan ZIP anda...",
+      "button": "Muat turun localepack.zip",
+      "downloading": "Sedang memuat turun...",
+      "error": "Gagal memuat turun. Sila cuba lagi.",
+      "zipContains": {
+        "title": "ZIP anda mengandungi:",
+        "files": "• {count} fail bahasa dalam struktur _locales/",
+        "ready": "• Sedia untuk penyerahan ke Chrome Web Store"
+      }
+    },
+    "info": {
+      "canClose": {
+        "title": "Anda boleh menutup halaman ini dan kembali kemudian",
+        "description": "Kami juga akan menghantar e-mel kepada anda apabila terjemahan anda sudah sedia."
+      }
+    },
+    "orderUrl": {
+      "label": "URL pesanan anda:"
+    },
+    "error": {
+      "title": "Ralat Sambungan",
+      "retry": "Cuba semula"
+    }
+  },
+  "nextjs": {
+    "hero": {
+      "badge": "Dibina khusus untuk i18n Next.js",
+      "title": "Penyetempatan AI untuk",
+      "titleHighlight": "Aplikasi Next.js",
+      "description": "Muat naik fail terjemahan JSON anda, pilih bahasa sasaran, bayar sekali, dan muat turun fail locale sedia digunakan.",
+      "trustBullets": {
+        "icuSafe": "ICU & selamat untuk placeholder",
+        "formats": "next-intl / react-i18next",
+        "pricing": "Harga telus"
+      },
+      "codePreview": {
+        "source": "Sumber (Bahasa Inggeris)",
+        "output": "Jerman (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Cara ia berfungsi",
+      "description": "Tiga langkah mudah untuk melokalkan aplikasi Next.js anda. Terjemahan dijalankan selepas pembayaran—kami beraturkan tugasan dan menjana fail dalam beberapa minit.",
+      "steps": {
+        "upload": {
+          "title": "Muat naik",
+          "description": "Seret dan lepaskan fail terjemahan JSON anda (next-intl, react-i18next, atau JSON ringkas). Kami mengesan format secara automatik."
+        },
+        "selectLanguages": {
+          "title": "Pilih bahasa & lihat harga",
+          "description": "Pilih daripada 52 bahasa. Lihat harga yang telus berdasarkan saiz dan kerumitan fail anda sebelum anda membayar."
+        },
+        "downloadTranslations": {
+          "title": "Muat turun terjemahan",
+          "description": "Bayar sekali melalui Stripe. Kami menjana fail locale sambil mengekalkan struktur bersarang, mesej ICU dan placeholder anda."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo harga langsung",
+      "title": "Anggaran harga telus",
+      "description": "Lihat dengan tepat apa yang anda akan bayar sebelum memuat naik. Sebut harga akhir dikira selepas muat naik berdasarkan kerumitan fail dan bahasa yang dipilih.",
+      "uploadStep": {
+        "title": "1. Muat naik fail",
+        "dropzone": "Lepaskan fail JSON di sini",
+        "clickToBrowse": "atau klik untuk semak imbas",
+        "formatNote": "next-intl, react-i18next, atau JSON rata. Maks 500KB."
+      },
+      "languageStep": {
+        "title": "2. Pilih bahasa",
+        "selectedCount": "{selected} daripada {total} bahasa dipilih"
+      },
+      "estimateStep": {
+        "title": "3. Anggaran anda",
+        "languagesSelected": "Bahasa dipilih",
+        "finalPriceNote": "Harga akhir dikira selepas muat naik fail di halaman daftar keluar",
+        "oneTimePayment": "Bayaran sekali sahaja",
+        "noSubscription": "Tiada langganan"
+      }
+    },
+    "features": {
+      "title": "Dibina untuk pembangun Next.js",
+      "description": "Dibina khusus untuk fail terjemahan i18n Next.js. Bukan alat terjemahan generik.",
+      "items": {
+        "multiFormat": {
+          "title": "Sokongan pelbagai format",
+          "description": "Menyokong next-intl, react-i18next, i18next, dan JSON rata ringkas. Kami mengesan format anda secara automatik semasa muat naik."
+        },
+        "icuSafety": {
+          "title": "Keselamatan mesej ICU",
+          "description": "Mengekalkan sintaks plural/select ICU seperti '{count, plural, one {# item} other {# items}}' merentas semua terjemahan."
+        },
+        "nestedJson": {
+          "title": "Serasi dengan JSON bersarang",
+          "description": "Mengendalikan struktur JSON bersarang yang mendalam. Hierarki namespace anda dikekalkan tepat dalam fail output."
+        },
+        "readyOutput": {
+          "title": "Output sedia digunakan",
+          "description": "Muat turun fail JSON yang diterjemah bagi setiap locale. Letakkannya ke dalam folder messages/ atau locales/ anda dan lancarkan."
+        },
+        "parallel": {
+          "title": "Pemprosesan selari",
+          "description": "Semua bahasa diterjemah serentak. Kebanyakan kerja siap dalam masa kurang daripada 5 minit."
+        },
+        "oneTimePayment": {
+          "title": "Bayaran sekali sahaja",
+          "description": "Tiada langganan, tiada yuran bulanan. Bayar sekali bagi setiap kerja, muat turun selamanya."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Cara i18n Next.js berfungsi",
+      "description": "Aplikasi Next.js yang menggunakan next-intl atau react-i18next menyimpan terjemahan dalam fail JSON bagi setiap locale. LocalePack menjana kesemuanya daripada fail sumber anda.",
+      "folderTitle": "Struktur folder messages/",
+      "usageTitle": "Penggunaan next-intl",
+      "infoCards": {
+        "runtime": "API Runtime",
+        "config": "Fail konfigurasi",
+        "placeholders": "Pemegang tempat",
+        "plurals": "Bentuk jamak"
+      }
+    },
+    "comparison": {
+      "title": "Mengapa tidak gunakan alat generik sahaja?",
+      "description": "Alat terjemahan serba guna tidak memahami format i18n Next.js, mesej ICU atau struktur JSON bersarang.",
+      "rows": {
+        "setupTime": "Masa persediaan",
+        "costTransparency": "Ketelusan kos",
+        "nestedJson": "Sokongan JSON bersarang",
+        "icuSafety": "Keselamatan mesej ICU",
+        "speed": "Kelajuan (52 bahasa)",
+        "bestFor": "Paling sesuai untuk"
+      },
+      "values": {
+        "twoMinutes": "2 minit",
+        "hoursPerLanguage": "Berjam-jam setiap bahasa",
+        "thirtyMinutes": "30+ minit",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Minggu",
+        "hours": "Jam",
+        "nextjsApps": "Aplikasi Next.js",
+        "smallProjects": "Projek kecil",
+        "enterpriseCms": "CMS perusahaan"
+      }
+    },
+    "testimonials": {
+      "title": "Dipercayai oleh pembangun Next.js",
+      "quotes": {
+        "quote1": {
+          "text": "Menjimatkan saya berhari-hari kerja. Saya memuat naik JSON next-intl saya, dan mendapat semula terjemahan yang tersusun dengan sempurna dengan bentuk jamak ICU kekal utuh.",
+          "author": "Alex R.",
+          "role": "Pembangun full-stack, aplikasi SaaS"
+        },
+        "quote2": {
+          "text": "Akhirnya ada alat yang memahami JSON bersarang dan tidak merosakkan mesej ICU saya. Outputnya terus boleh dimasukkan ke dalam folder messages/ saya.",
+          "author": "Lisa M.",
+          "role": "Pembangun Next.js"
+        },
+        "quote3": {
+          "text": "Harga yang telus ialah faktor penentu. Saya tahu dengan tepat berapa yang perlu saya bayar sebelum memuat naik apa-apa.",
+          "author": "Dev J.",
+          "role": "Penyumbang sumber terbuka"
+        }
+      },
+      "stats": {
+        "localesSupported": "Lokal yang disokong",
+        "icuSafe": "Output selamat ICU",
+        "readyToShip": "Sedia untuk dihantar"
+      }
+    },
+    "faq": {
+      "title": "Soalan lazim",
+      "description": "Segala yang anda perlu tahu tentang LocalePack untuk Next.js.",
+      "browserLinksTitle": "Juga tersedia untuk sambungan pelayar:",
+      "items": {
+        "formats": {
+          "question": "Apakah format i18n yang anda sokong?",
+          "answer": "Kami menyokong next-intl, react-i18next, i18next, serta fail JSON rata ringkas berpasangan kunci-nilai. Muat naik dalam mana-mana bahasa sumber—AI kami mengesan format dan bahasa sumber secara automatik. Kami mengesahkan struktur fail semasa muat naik dan menolak fail yang tidak sah."
+        },
+        "icuPlurals": {
+          "question": "Adakah anda mengendalikan mesej plural dan select ICU?",
+          "answer": "Ya—kami menyokong sepenuhnya format mesej ICU. Peraturan plural seperti '{count, plural, one {# item} other {# items}}' diterjemahkan dengan betul sambil mengekalkan sintaks ICU. Kami mengesahkan strukturnya selepas terjemahan untuk memastikan tiada apa-apa yang rosak."
+        },
+        "nestedJson": {
+          "question": "Bagaimana pula dengan struktur JSON bersarang?",
+          "answer": "Kami mengendalikan objek JSON bersarang secara mendalam pada apa-apa kedalaman. Hierarki namespace anda dikekalkan tepat seperti asal dalam output. Kunci tidak pernah diterjemahkan—hanya nilai rentetan pada daun."
+        },
+        "placeholders": {
+          "question": "Adakah anda mengekalkan placeholder seperti '{name}' dan '{{variable}}'?",
+          "answer": "Sudah tentu. Kami mengesan sintaks placeholder format anda (\"'{name}'\" untuk next-intl, \"'{{name}}'\" untuk react-i18next) dan mengekalkannya tepat seperti sedia ada dalam semua terjemahan."
+        },
+        "pricing": {
+          "question": "Bagaimanakah harga dikira?",
+          "answer": "Harga berdasarkan yuran minimum $9.99 ditambah kos per bahasa yang berskala mengikut kiraan token fail anda. Fail yang lebih besar atau lebih kompleks (mesej ICU, sarang mendalam) mungkin berharga sedikit lebih tinggi. Anda akan melihat harga tepat selepas memuat naik fail anda."
+        },
+        "translationTime": {
+          "question": "Berapa lama terjemahan mengambil masa?",
+          "answer": "Kebanyakan kerja siap dalam masa kurang daripada 5 minit. Kami memproses semua bahasa secara selari menggunakan GPT-5. Kerja keutamaan diproses lebih awal daripada barisan dan biasanya siap dalam 1-2 minit."
+        },
+        "outputFormat": {
+          "question": "Apakah format outputnya?",
+          "answer": "Anda akan mendapat satu fail JSON bagi setiap locale (cth., de.json, fr.json, ja.json) dengan struktur bersarang yang sama tepat seperti fail sumber anda. Letakkannya ke dalam folder messages/ atau locales/ dan ia sedia digunakan."
+        },
+        "browserExtensions": {
+          "question": "Adakah anda juga menyokong sambungan pelayar?",
+          "answer": "Ya! LocalePack juga menyokong format messages.json sambungan Chrome, Firefox, Edge, Opera dan Safari dengan perlindungan placeholder penuh serta output ZIP _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Bersedia untuk melancarkan aplikasi Next.js anda secara global?",
+      "description": "Bayar sekali • Muat turun fail locale • Lancarkan secara global"
+    },
+    "exampleModal": {
+      "title": "Output contoh",
+      "description": "Lihat bagaimana LocalePack menukar JSON i18n Next.js anda kepada fail locale yang sedia digunakan.",
+      "inputLabel": "Input",
+      "outputLabel": "Output",
+      "inputFile": "messages/en.json",
+      "outputFile": "messages/de.json",
+      "outputStructure": "Struktur fail output",
+      "outputNote": "Letakkan fail JSON ke dalam folder messages/ anda. Setiap fail mengekalkan struktur bersarang anda yang tepat."
+    }
+  },
+  "i18next": {
+    "hero": {
+      "badge": "Dibina khusus untuk i18next",
+      "title": "Penyetempatan AI untuk",
+      "titleHighlight": "aplikasi i18next",
+      "description": "Muat naik fail JSON namespace anda, pilih bahasa sasaran, bayar sekali, dan muat turun ZIP locales yang sedia digunakan.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & selamat untuk plural",
+        "formats": "Pelbagai namespace",
+        "pricing": "Harga telus"
+      },
+      "codePreview": {
+        "source": "Sumber (Bahasa Inggeris)",
+        "output": "Jerman (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Cara ia berfungsi",
+      "description": "Tiga langkah mudah untuk melokalkan projek i18next anda. Terjemahan dijalankan selepas pembayaran—kami menyusun kerja dalam barisan dan menjana fail namespace dalam beberapa minit.",
+      "steps": {
+        "upload": {
+          "title": "Muat naik fail namespace",
+          "description": "Letakkan namespace JSON anda (cth. locales/en/common.json). Kami mengesan struktur i18next dan kunci plural secara automatik."
+        },
+        "selectLanguages": {
+          "title": "Pilih bahasa",
+          "description": "Pilih daripada 52 bahasa. Lihat harga yang telus berdasarkan saiz dan kerumitan fail anda sebelum anda membayar."
+        },
+        "downloadTranslations": {
+          "title": "Muat turun",
+          "description": "Bayar sekali melalui Stripe. Kami pulangkan ZIP yang mencerminkan locales/'{lang}'/ dengan placeholder dwi-kurungan dan kekunci _one/_other dikekalkan."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo harga langsung",
+      "title": "Anggaran harga telus",
+      "description": "Lihat dengan tepat apa yang anda akan bayar sebelum memuat naik. Sebut harga akhir dikira selepas muat naik berdasarkan kerumitan fail dan bahasa yang dipilih.",
+      "uploadStep": {
+        "title": "1. Muat naik fail",
+        "dropzone": "Lepaskan fail JSON di sini",
+        "clickToBrowse": "atau klik untuk semak imbas",
+        "formatNote": "JSON namespace i18next (locales/**). Maks 500KB."
+      },
+      "languageStep": {
+        "title": "2. Pilih bahasa",
+        "selectedCount": "{selected} daripada {total} bahasa dipilih"
+      },
+      "estimateStep": {
+        "title": "3. Anggaran anda",
+        "languagesSelected": "Bahasa dipilih",
+        "finalPriceNote": "Harga akhir dikira selepas muat naik fail di halaman daftar keluar",
+        "oneTimePayment": "Bayaran sekali sahaja",
+        "noSubscription": "Tiada langganan"
+      }
+    },
+    "features": {
+      "title": "Dibina untuk pembangun i18next",
+      "description": "Direka khusus untuk namespace JSON i18next, placeholder dwi-kurungan, dan kekunci jamak—bukan alat terjemahan generik.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Sokongan namespace",
+          "description": "Mengekalkan common.json, auth.json, dan namespace bersarang sejajar merentas setiap locale sasaran dalam ZIP anda."
+        },
+        "placeholderSafety": {
+          "title": "Keselamatan '{{placeholder}}'",
+          "description": "Mengekalkan token interpolasi i18next seperti '{{name}}' dan '{{count}}' dengan tepat—tiada rentetan rosak selepas terjemahan."
+        },
+        "pluralKeys": {
+          "title": "Pengendalian kekunci jamak (_one/_other)",
+          "description": "Mengendalikan pemisahan jamak gaya i18next seperti key_one dan key_other supaya tatabahasa kekal betul mengikut bahasa."
+        },
+        "readyOutput": {
+          "title": "Output sedia digunakan (ZIP namespace)",
+          "description": "Muat turun pokok locales/ yang sedia untuk i18next.init() atau react-i18next—laluan yang sama, nilai diterjemah."
+        },
+        "parallel": {
+          "title": "Terjemahan selari",
+          "description": "Semua bahasa diterjemah serentak. Kebanyakan kerja siap dalam masa kurang daripada 5 minit."
+        },
+        "oneTimePayment": {
+          "title": "Bayaran sekali sahaja",
+          "description": "Tiada langganan, tiada yuran bulanan. Bayar sekali bagi setiap kerja, muat turun selamanya."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Bagaimana JSON i18next disusun",
+      "description": "Projek i18next sering memisahkan rentetan mengikut namespace di bawah locales/'{lang}'/. LocalePack menjana struktur yang sama untuk setiap bahasa yang anda pilih.",
+      "folderTitle": "Struktur folder locales/",
+      "usageTitle": "Penggunaan i18next.t()",
+      "infoCards": {
+        "runtime": "API Runtime",
+        "config": "Fail konfigurasi",
+        "placeholders": "Pemegang tempat",
+        "plurals": "Bentuk jamak"
+      }
+    },
+    "comparison": {
+      "title": "Mengapa tidak gunakan alat generik sahaja?",
+      "description": "Alat terjemahan tujuan umum sering merosakkan namespace i18next, placeholder dwi-kurungan, dan konvensyen jamak _one/_other.",
+      "rows": {
+        "setupTime": "Masa persediaan",
+        "costTransparency": "Ketelusan kos",
+        "nestedJson": "Sokongan JSON ruang nama",
+        "icuSafety": "'{{placeholder}}' & keselamatan plural",
+        "speed": "Kelajuan (52 bahasa)",
+        "bestFor": "Paling sesuai untuk"
+      },
+      "values": {
+        "twoMinutes": "2 minit",
+        "hoursPerLanguage": "Berjam-jam setiap bahasa",
+        "thirtyMinutes": "30+ minit",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Minggu",
+        "hours": "Jam",
+        "i18nextApps": "Aplikasi i18next & React",
+        "smallProjects": "Projek kecil",
+        "enterpriseCms": "CMS perusahaan"
+      }
+    },
+    "testimonials": {
+      "title": "Dipercayai oleh pembangun i18next",
+      "quotes": {
+        "quote1": {
+          "text": "Folder locales/en kami berkembang kepada 12 bahasa dalam satu petang. '{{variables}}' dan kunci plural kekal utuh.",
+          "author": "Alex R.",
+          "role": "Pembangun full-stack, aplikasi SaaS"
+        },
+        "quote2": {
+          "text": "Akhirnya ada saluran yang menghormati ruang nama. ZIP terus masuk ke repo kami—tiada penggabungan manual.",
+          "author": "Lisa M.",
+          "role": "Jurutera frontend"
+        },
+        "quote3": {
+          "text": "Harga yang telus meyakinkan saya. Saya nampak anggaran sebelum memuat naik satu common.json pun.",
+          "author": "Dev J.",
+          "role": "Penyumbang sumber terbuka"
+        }
+      },
+      "stats": {
+        "localesSupported": "Lokal yang disokong",
+        "placeholderPluralSafe": "Gaya misai & selamat untuk plural",
+        "namespaceZip": "ZIP Namespace"
+      }
+    },
+    "faq": {
+      "title": "Soalan lazim",
+      "description": "Semua yang anda perlu tahu tentang LocalePack untuk i18next.",
+      "browserLinksTitle": "Juga tersedia untuk sambungan pelayar:",
+      "items": {
+        "namespaces": {
+          "question": "Bagaimana anda mengendalikan ruang nama i18next?",
+          "answer": "Muat naik JSON yang sepadan dengan susun atur locales/'{lang}'/ anda—satu fail bagi setiap ruang nama (cth. common.json, auth.json) atau eksport berbundel. Kami mengekalkan nama fail dan struktur folder dalam ZIP output supaya i18next boleh memuatkannya dengan cara yang sama seperti hari ini."
+        },
+        "plurals": {
+          "question": "Adakah anda menyokong kunci plural i18next (_one / _other)?",
+          "answer": "Ya. Kami menterjemah key_one, key_other, dan akhiran berkaitan sebagai unit berpasangan supaya tatabahasa kekal sah. Peraturan plural yang kompleks bagi setiap bahasa dikendalikan dalam laluan model, dan kami mengesahkan bahawa set akhiran masih sejajar selepas terjemahan."
+        },
+        "placeholders": {
+          "question": "Adakah placeholder dwi-kurungan dikekalkan?",
+          "answer": "Sudah tentu. Token interpolasi seperti '{{name}}', '{{count}}', dan pembalut seperti HTML yang anda benamkan dalam rentetan dikekalkan byte demi byte di tempat yang sepatutnya dalam teks terjemahan."
+        },
+        "pricing": {
+          "question": "Bagaimanakah harga dikira?",
+          "answer": "Harga adalah berdasarkan yuran minimum $9.99 ditambah kos per bahasa yang berskala mengikut kiraan token fail anda. Fail yang lebih besar atau lebih kompleks (banyak ruang nama, rentetan panjang) mungkin berharga sedikit lebih tinggi. Anda melihat harga tepat selepas memuat naik fail anda."
+        },
+        "translationTime": {
+          "question": "Berapa lama terjemahan mengambil masa?",
+          "answer": "Kebanyakan kerja siap dalam masa kurang daripada 5 minit. Kami memproses semua bahasa secara selari menggunakan GPT-5. Kerja keutamaan diproses lebih awal daripada barisan dan biasanya siap dalam 1-2 minit."
+        },
+        "outputFormat": {
+          "question": "Apakah format outputnya?",
+          "answer": "Anda akan mendapat ZIP dengan locales/'{lang}'/** yang mencerminkan namespace anda—contohnya locales/de/common.json di sebelah locales/en/common.json. Letakkan folder itu ke dalam projek anda atau stor artifak CI."
+        },
+        "reactI18next": {
+          "question": "Adakah ini berfungsi dengan react-i18next?",
+          "answer": "Ya. react-i18next menggunakan sumber JSON yang sama. Selagi fail sumber anda mengikut namespace yang anda hantar kepada useTranslation('ns'), output kami kekal serasi dengan I18nextProvider dan plugin backend."
+        },
+        "browserExtensions": {
+          "question": "Adakah anda juga menyokong sambungan pelayar?",
+          "answer": "Ya! LocalePack juga menyokong format messages.json sambungan Chrome, Firefox, Edge, Opera dan Safari dengan perlindungan placeholder penuh serta output ZIP _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Bersedia untuk melancarkan aplikasi i18next anda secara global?",
+      "description": "Bayar sekali • Muat turun ZIP namespace • Lancarkan secara global"
+    },
+    "exampleModal": {
+      "title": "Output contoh",
+      "description": "Lihat bagaimana LocalePack menukar JSON namespace i18next kepada fail locale yang sedia digunakan.",
+      "inputLabel": "Input",
+      "outputLabel": "Output",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Struktur fail output",
+      "outputNote": "Nyahzip ke dalam root projek anda. Setiap laluan locales/'{lang}'/ sepadan dengan susun atur muat naik anda."
+    }
+  },
+  "reactI18next": {
+    "hero": {
+      "badge": "Dibina khusus untuk react-i18next",
+      "title": "Penyetempatan AI untuk",
+      "titleHighlight": "aplikasi react-i18next",
+      "description": "Muat naik fail JSON namespace anda, pilih bahasa sasaran, bayar sekali, dan muat turun fail locale yang sedia untuk useTranslation().",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & selamat untuk plural",
+        "formats": "Serasi dengan useTranslation()",
+        "pricing": "Harga telus"
+      },
+      "codePreview": {
+        "source": "Sumber (Bahasa Inggeris)",
+        "output": "Jerman (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Cara ia berfungsi",
+      "description": "Tiga langkah mudah untuk melokalkan projek react-i18next anda. Muat naik JSON namespace, bayar sekali, dan muat turun fail yang sedia untuk I18nextProvider.",
+      "steps": {
+        "upload": {
+          "title": "Muat naik JSON namespace",
+          "description": "Letakkan fail namespace locales/ anda (cth. locales/en/common.json). Kami mengesan '{{placeholders}}' dan kunci plural _one/_other secara automatik."
+        },
+        "selectLanguages": {
+          "title": "Pilih bahasa",
+          "description": "Pilih daripada 52 bahasa. Lihat harga yang telus berdasarkan saiz dan kerumitan fail anda sebelum anda membayar."
+        },
+        "downloadTranslations": {
+          "title": "Muat turun",
+          "description": "Bayar sekali melalui Stripe. Dapatkan ZIP locales/ yang sedia untuk dihantar kepada I18nextProvider—struktur namespace yang sama, nilai yang diterjemahkan."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo harga langsung",
+      "title": "Anggaran harga telus",
+      "description": "Lihat dengan tepat apa yang anda akan bayar sebelum memuat naik. Sebut harga akhir dikira selepas muat naik berdasarkan kerumitan fail dan bahasa yang dipilih.",
+      "uploadStep": {
+        "title": "1. Muat naik fail",
+        "dropzone": "Lepaskan fail JSON di sini",
+        "clickToBrowse": "atau klik untuk semak imbas",
+        "formatNote": "JSON ruang nama react-i18next (locales/**). Maks 500KB."
+      },
+      "languageStep": {
+        "title": "2. Pilih bahasa",
+        "selectedCount": "{selected} daripada {total} bahasa dipilih"
+      },
+      "estimateStep": {
+        "title": "3. Anggaran anda",
+        "languagesSelected": "Bahasa dipilih",
+        "finalPriceNote": "Harga akhir dikira selepas muat naik fail di halaman daftar keluar",
+        "oneTimePayment": "Bayaran sekali sahaja",
+        "noSubscription": "Tiada langganan"
+      }
+    },
+    "features": {
+      "title": "Dibina untuk pembangun react-i18next",
+      "description": "Dibina khusus untuk useTranslation(), I18nextProvider dan JSON ruang nama—bukan alat terjemahan generik.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Sokongan ruang nama useTranslation()",
+          "description": "Mengekalkan common.json, auth.json dan semua ruang nama selaras merentas setiap lokal supaya useTranslation('ns') berfungsi tanpa perubahan."
+        },
+        "placeholderSafety": {
+          "title": "Keselamatan '{{placeholder}}'",
+          "description": "Mengekalkan token interpolasi seperti '{{name}}' dan '{{count}}' byte demi byte—tiada rentetan rosak dalam komponen React anda."
+        },
+        "pluralKeys": {
+          "title": "Pengendalian kekunci jamak (_one/_other)",
+          "description": "Mengendalikan pecahan jamak react-i18next seperti key_one dan key_other supaya tatabahasa kekal betul merentas semua bahasa sasaran."
+        },
+        "readyOutput": {
+          "title": "Sedia untuk I18nextProvider",
+          "description": "Muat turun ZIP locales/ dengan struktur folder yang sama—letakkannya ke dalam repo anda dan hantarkannya terus kepada I18nextProvider."
+        },
+        "parallel": {
+          "title": "Terjemahan selari",
+          "description": "Semua bahasa diterjemah serentak. Kebanyakan kerja siap dalam masa kurang daripada 5 minit."
+        },
+        "oneTimePayment": {
+          "title": "Bayaran sekali sahaja",
+          "description": "Tiada langganan, tiada yuran bulanan. Bayar sekali bagi setiap kerja, muat turun selamanya."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Cara JSON react-i18next disusun bersama",
+      "description": "react-i18next memuatkan fail lokal melalui I18nextProvider. LocalePack menjana semua fail ruang nama dalam struktur yang sama seperti yang aplikasi anda sudah jangkakan.",
+      "folderTitle": "Struktur folder locales/",
+      "usageTitle": "Penggunaan hook useTranslation()",
+      "infoCards": {
+        "runtime": "API Hook",
+        "config": "I18nextProvider",
+        "placeholders": "Pemegang tempat",
+        "plurals": "Bentuk jamak"
+      }
+    },
+    "comparison": {
+      "title": "Mengapa tidak gunakan alat generik sahaja?",
+      "description": "Alat terjemahan generik merosakkan JSON ruang nama useTranslation(), placeholder dwi-kurungan, dan konvensyen jamak _one/_other.",
+      "rows": {
+        "setupTime": "Masa persediaan",
+        "costTransparency": "Ketelusan kos",
+        "nestedJson": "Sokongan JSON ruang nama",
+        "icuSafety": "'{{placeholder}}' & keselamatan plural",
+        "speed": "Kelajuan (52 bahasa)",
+        "bestFor": "Paling sesuai untuk"
+      },
+      "values": {
+        "twoMinutes": "2 minit",
+        "hoursPerLanguage": "Berjam-jam setiap bahasa",
+        "thirtyMinutes": "30+ minit",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Minggu",
+        "hours": "Jam",
+        "i18nextApps": "aplikasi react-i18next",
+        "smallProjects": "Projek kecil",
+        "enterpriseCms": "CMS perusahaan"
+      }
+    },
+    "testimonials": {
+      "title": "Dipercayai oleh pembangun react-i18next",
+      "quotes": {
+        "quote1": {
+          "text": "Aplikasi React kami berubah daripada hanya bahasa Inggeris kepada 12 bahasa dalam satu petang. Namespace useTranslation() kekal utuh.",
+          "author": "Sam K.",
+          "role": "Pembangun React, startup SaaS"
+        },
+        "quote2": {
+          "text": "I18nextProvider terus berfungsi selepas saya masukkan ZIP. Tiada penggabungan manual, tiada '{{variables}}' yang rosak.",
+          "author": "Priya M.",
+          "role": "Jurutera frontend"
+        },
+        "quote3": {
+          "text": "Saya nampak anggaran harga sebelum saya memuat naik satu fail pun. Tepat seperti yang saya perlukan untuk kerja penyetempatan sekali sahaja.",
+          "author": "Chris D.",
+          "role": "Pembangun React bebas"
+        }
+      },
+      "stats": {
+        "localesSupported": "Lokal yang disokong",
+        "placeholderPluralSafe": "'{{placeholder}}' & selamat untuk plural",
+        "namespaceZip": "ZIP Namespace"
+      }
+    },
+    "faq": {
+      "title": "Soalan lazim",
+      "description": "Semua yang anda perlu tahu tentang LocalePack untuk react-i18next.",
+      "browserLinksTitle": "Juga tersedia untuk sambungan pelayar:",
+      "items": {
+        "namespaces": {
+          "question": "Bagaimana anda mengendalikan namespace react-i18next?",
+          "answer": "Muat naik JSON yang sepadan dengan susun atur locales/'{lang}'/ anda—satu fail bagi setiap namespace (cth. common.json, auth.json). Kami mengekalkan nama fail dan struktur folder dalam ZIP output supaya useTranslation('common') dan useTranslation('auth') berfungsi tanpa sebarang perubahan."
+        },
+        "plurals": {
+          "question": "Adakah anda menyokong kunci jamak react-i18next (_one / _other)?",
+          "answer": "Ya. Kami menterjemah key_one, key_other, dan akhiran berkaitan sebagai unit berpasangan supaya tatabahasa kekal sah mengikut bahasa. Set akhiran disahkan selepas terjemahan."
+        },
+        "placeholders": {
+          "question": "Adakah '{{placeholders}}' dwi-kurungan dikekalkan?",
+          "answer": "Sudah tentu. Token interpolasi seperti '{{name}}', '{{count}}', dan sebarang pembalut yang anda benamkan dikekalkan byte-for-byte dalam output terjemahan—tiada JSX yang rosak selepas terjemahan."
+        },
+        "pricing": {
+          "question": "Bagaimanakah harga dikira?",
+          "answer": "Harga berdasarkan yuran minimum $9.99 ditambah kos per bahasa yang berskala mengikut kiraan token fail anda. Anda akan melihat harga tepat selepas memuat naik fail anda."
+        },
+        "translationTime": {
+          "question": "Berapa lama terjemahan mengambil masa?",
+          "answer": "Kebanyakan kerja siap dalam masa kurang daripada 5 minit. Kami memproses semua bahasa secara selari menggunakan GPT-5. Kerja keutamaan biasanya siap dalam 1-2 minit."
+        },
+        "outputFormat": {
+          "question": "Apakah format outputnya?",
+          "answer": "Anda akan mendapat ZIP dengan locales/'{lang}'/** yang mencerminkan namespace anda—contohnya locales/de/common.json di sebelah locales/en/common.json. Letakkannya di root projek anda dan hantarkannya kepada I18nextProvider."
+        },
+        "reactI18next": {
+          "question": "Adakah ini berfungsi dengan hook useTranslation?",
+          "answer": "Ya. ZIP output mengekalkan struktur namespace tepat yang dijangka oleh panggilan useTranslation() anda. Cuma kemas kini konfigurasi resources i18next anda untuk memasukkan folder locale baharu."
+        },
+        "browserExtensions": {
+          "question": "Adakah anda juga menyokong sambungan pelayar?",
+          "answer": "Ya! LocalePack juga menyokong format messages.json sambungan Chrome, Firefox, Edge, Opera dan Safari dengan perlindungan placeholder penuh serta output ZIP _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Bersedia untuk melancarkan aplikasi react-i18next anda ke seluruh dunia?",
+      "description": "Bayar sekali • Muat turun ZIP namespace • Lancarkan secara global"
+    },
+    "exampleModal": {
+      "title": "Output contoh",
+      "description": "Lihat bagaimana LocalePack menukar JSON namespace react-i18next kepada fail locale yang sedia digunakan.",
+      "inputLabel": "Input",
+      "outputLabel": "Output",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Struktur fail output",
+      "outputNote": "Nyahzip ke akar projek anda. Setiap laluan locales/'{lang}'/ sepadan dengan susun atur muat naik anda—sedia untuk I18nextProvider."
+    }
+  },
+  "reactNative": {
+    "hero": {
+      "badge": "Dibina khusus untuk React Native i18next",
+      "title": "Penyetempatan AI untuk",
+      "titleHighlight": "Aplikasi React Native",
+      "description": "Muat naik fail JSON locale i18next anda, pilih bahasa sasaran, bayar sekali, dan muat turun terjemahan sedia untuk mudah alih bagi aplikasi React Native anda.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & selamat untuk plural",
+        "formats": "Pakej locale sedia untuk mudah alih",
+        "pricing": "Harga telus"
+      },
+      "codePreview": {
+        "source": "Sumber (Bahasa Inggeris)",
+        "output": "Sepanyol (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Cara ia berfungsi",
+      "description": "Tiga langkah mudah untuk melokalkan aplikasi React Native anda. Muat naik JSON locale i18next, bayar sekali, dan muat turun terjemahan yang sedia untuk react-native-localize.",
+      "steps": {
+        "upload": {
+          "title": "Muat naik JSON locale",
+          "description": "Seret dan lepas fail locale i18next anda (cth. locales/en.json atau locales/en/translation.json). Kami mengesan '{{placeholders}}' dan kunci plural secara automatik."
+        },
+        "selectLanguages": {
+          "title": "Pilih bahasa",
+          "description": "Pilih daripada 52 bahasa. Lihat harga yang telus berdasarkan saiz dan kerumitan fail anda sebelum anda membayar."
+        },
+        "downloadTranslations": {
+          "title": "Muat turun",
+          "description": "Bayar sekali melalui Stripe. Dapatkan ZIP locale yang sedia untuk react-native-localize atau expo-localization—struktur yang sama, nilai yang diterjemahkan."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo harga langsung",
+      "title": "Anggaran harga telus",
+      "description": "Lihat dengan tepat apa yang anda akan bayar sebelum memuat naik. Sebut harga akhir dikira selepas muat naik berdasarkan kerumitan fail dan bahasa yang dipilih.",
+      "uploadStep": {
+        "title": "1. Muat naik fail",
+        "dropzone": "Lepaskan fail JSON di sini",
+        "clickToBrowse": "atau klik untuk semak imbas",
+        "formatNote": "JSON locale i18next untuk React Native. Maks 500KB."
+      },
+      "languageStep": {
+        "title": "2. Pilih bahasa",
+        "selectedCount": "{selected} daripada {total} bahasa dipilih"
+      },
+      "estimateStep": {
+        "title": "3. Anggaran anda",
+        "languagesSelected": "Bahasa dipilih",
+        "finalPriceNote": "Harga akhir dikira selepas muat naik fail di halaman daftar keluar",
+        "oneTimePayment": "Bayaran sekali sahaja",
+        "noSubscription": "Tiada langganan"
+      }
+    },
+    "features": {
+      "title": "Dibina untuk pembangun React Native",
+      "description": "Direka khusus untuk JSON lokal i18next di mudah alih—mengendalikan '{{placeholders}}', kunci jamak, dan menghasilkan fail yang sedia digunakan untuk react-native-localize dan Expo.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Sokongan namespace & fail tunggal",
+          "description": "Berfungsi dengan kedua-dua tetapan namespace-per-fail dan pakej translation.json tunggal. Output mencerminkan dengan tepat apa yang aplikasi anda muatkan semasa runtime."
+        },
+        "placeholderSafety": {
+          "title": "Keselamatan '{{placeholder}}'",
+          "description": "Mengekalkan token interpolasi seperti '{{name}}' dan '{{count}}' byte demi byte—tiada rentetan rosak dalam komponen React Native anda."
+        },
+        "pluralKeys": {
+          "title": "Pengendalian kekunci jamak (_one/_other)",
+          "description": "Mengendalikan pemisahan jamak gaya i18next supaya tatabahasa kekal betul merentas semua bahasa sasaran dalam aplikasi mudah alih anda."
+        },
+        "readyOutput": {
+          "title": "Sedia untuk react-native-localize",
+          "description": "Muat turun ZIP lokal yang serasi dengan react-native-localize, expo-localization, dan i18next—struktur fail yang sama, nilai yang diterjemah."
+        },
+        "parallel": {
+          "title": "Terjemahan selari",
+          "description": "Semua bahasa diterjemah serentak. Kebanyakan tugasan siap dalam masa kurang daripada 5 minit—hantar keluaran mudah alih anda mengikut jadual."
+        },
+        "oneTimePayment": {
+          "title": "Bayaran sekali sahaja",
+          "description": "Tiada langganan, tiada yuran bulanan. Bayar sekali bagi setiap kerja, muat turun selamanya."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Bagaimana React Native i18next berfungsi bersama",
+      "description": "Projek React Native i18next memuatkan JSON lokal semasa permulaan melalui i18next.init(). LocalePack menjana semua fail lokal dalam struktur yang sama seperti yang aplikasi anda sudah jangkakan.",
+      "folderTitle": "Struktur folder locales/",
+      "usageTitle": "i18next.t() dalam React Native",
+      "infoCards": {
+        "runtime": "API Hook",
+        "config": "i18next.init()",
+        "placeholders": "Pemegang tempat",
+        "plurals": "Bentuk jamak"
+      }
+    },
+    "comparison": {
+      "title": "Mengapa tidak gunakan alat generik sahaja?",
+      "description": "Alat terjemahan generik merosakkan JSON namespace i18next, placeholder dwi-kurungan, dan konvensyen jamak _one/_other yang dijangkakan oleh aplikasi React Native.",
+      "rows": {
+        "setupTime": "Masa persediaan",
+        "costTransparency": "Ketelusan kos",
+        "nestedJson": "Sokongan JSON ruang nama",
+        "icuSafety": "'{{placeholder}}' & keselamatan plural",
+        "speed": "Kelajuan (52 bahasa)",
+        "bestFor": "Paling sesuai untuk"
+      },
+      "values": {
+        "twoMinutes": "2 minit",
+        "hoursPerLanguage": "Berjam-jam setiap bahasa",
+        "thirtyMinutes": "30+ minit",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Minggu",
+        "hours": "Jam",
+        "i18nextApps": "Aplikasi React Native",
+        "smallProjects": "Projek kecil",
+        "enterpriseCms": "CMS perusahaan"
+      }
+    },
+    "testimonials": {
+      "title": "Dipercayai oleh pembangun React Native",
+      "quotes": {
+        "quote1": {
+          "text": "Aplikasi React Native kami dilancarkan dalam 10 bahasa dalam satu petang. ZIP locale terus dimasukkan ke dalam projek Expo kami.",
+          "author": "Jordan T.",
+          "role": "Pembangun React Native"
+        },
+        "quote2": {
+          "text": "react-native-localize mengesan fail terjemahan tanpa sebarang perubahan konfigurasi. '{{variables}}' dan kunci plural kembali kekal utuh.",
+          "author": "Mei L.",
+          "role": "Jurutera mudah alih"
+        },
+        "quote3": {
+          "text": "Harga bayar-sekali sangat sesuai untuk pelancaran aplikasi indie. Tiada langganan TMS diperlukan untuk kerja penyetempatan sekali sahaja.",
+          "author": "Alex R.",
+          "role": "Pembangun mudah alih indie"
+        }
+      },
+      "stats": {
+        "localesSupported": "Lokal yang disokong",
+        "placeholderPluralSafe": "'{{placeholder}}' & selamat untuk plural",
+        "namespaceZip": "ZIP sedia untuk mudah alih"
+      }
+    },
+    "faq": {
+      "title": "Soalan lazim",
+      "description": "Semua yang anda perlu tahu tentang LocalePack untuk React Native i18next.",
+      "browserLinksTitle": "Juga tersedia untuk sambungan pelayar:",
+      "items": {
+        "namespaces": {
+          "question": "Susun atur fail React Native i18next yang manakah anda sokong?",
+          "answer": "Kami menyokong kedua-dua susun atur satu fail (locales/en.json) dan susun atur namespace-setiap-fail (locales/en/translation.json, locales/en/common.json). Output mencerminkan struktur sumber anda dengan tepat."
+        },
+        "plurals": {
+          "question": "Adakah anda menyokong kunci plural i18next (_one / _other) untuk mudah alih?",
+          "answer": "Ya. Kami menterjemah key_one, key_other, dan akhiran berkaitan sebagai unit berpasangan supaya tatabahasa kekal sah untuk setiap bahasa sasaran yang aplikasi anda dilancarkan."
+        },
+        "placeholders": {
+          "question": "Adakah '{{placeholders}}' dikekalkan dalam rentetan React Native?",
+          "answer": "Sudah tentu. Token interpolasi seperti '{{name}}', '{{count}}', dan sebarang token tersuai dikekalkan byte-for-byte dalam semua fail terjemahan—tiada rentetan runtime yang rosak."
+        },
+        "pricing": {
+          "question": "Bagaimanakah harga dikira?",
+          "answer": "Harga berdasarkan yuran minimum $9.99 ditambah kos per bahasa yang berskala mengikut kiraan token fail anda. Anda akan melihat harga tepat selepas memuat naik fail anda."
+        },
+        "translationTime": {
+          "question": "Berapa lama terjemahan mengambil masa?",
+          "answer": "Kebanyakan kerja siap dalam masa kurang daripada 5 minit. Kami memproses semua bahasa secara selari menggunakan GPT-5—cukup pantas untuk dimuatkan dalam saluran paip pelancaran anda."
+        },
+        "outputFormat": {
+          "question": "Apakah format outputnya?",
+          "answer": "Anda akan mendapat ZIP dengan fail locale dalam struktur yang sama seperti sumber anda. Masukkan ke dalam projek anda dan muatkan melalui i18next.init() dengan react-native-localize atau expo-localization."
+        },
+        "reactI18next": {
+          "question": "Adakah ini berfungsi dengan Expo?",
+          "answer": "Ya. Fail locale output ialah JSON biasa yang serasi dengan expo-localization dan i18next. Tiada modul native diperlukan—berfungsi dengan kedua-dua Expo Go dan aliran kerja bare."
+        },
+        "browserExtensions": {
+          "question": "Adakah anda juga menyokong sambungan pelayar?",
+          "answer": "Ya! LocalePack juga menyokong format messages.json sambungan Chrome, Firefox, Edge, Opera dan Safari dengan perlindungan placeholder penuh serta output ZIP _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Bersedia untuk melancarkan aplikasi React Native anda secara global?",
+      "description": "Bayar sekali • Muat turun ZIP locale • Lancarkan di iOS & Android"
+    },
+    "exampleModal": {
+      "title": "Output contoh",
+      "description": "Lihat bagaimana LocalePack menukar JSON locale React Native i18next kepada fail terjemahan yang sedia digunakan.",
+      "inputLabel": "Input",
+      "outputLabel": "Output",
+      "inputFile": "locales/en/translation.json",
+      "outputFile": "locales/es/translation.json",
+      "outputStructure": "Struktur fail output",
+      "outputNote": "Nyahzip ke dalam akar projek anda. Setiap laluan locales/'{lang}'/ sedia untuk i18next.init() dengan react-native-localize."
+    }
+  },
+  "vue": {
+    "hero": {
+      "badge": "Dibina khusus untuk vue-i18n",
+      "title": "Penyetempatan AI untuk",
+      "titleHighlight": "Aplikasi Vue.js",
+      "description": "Muat naik JSON atau YAML vue-i18n anda, pilih bahasa sasaran, bayar sekali, dan muat turun fail locale yang sedia digunakan.",
+      "trustBullets": {
+        "icuSafe": "Plural paip & pemegang tempat '{name}'",
+        "formats": "JSON & YAML vue-i18n",
+        "pricing": "Harga telus"
+      },
+      "codePreview": {
+        "source": "Sumber (Bahasa Inggeris)",
+        "output": "Jerman (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Cara ia berfungsi",
+      "description": "Tiga langkah mudah untuk melokalkan projek Vue.js anda. Terjemahan dijalankan selepas pembayaran—kami mengatur giliran kerja dan menjana fail locale dalam beberapa minit.",
+      "steps": {
+        "upload": {
+          "title": "Muat naik fail locale",
+          "description": "Letakkan fail JSON atau YAML vue-i18n anda (cth. locales/en.json). Kami mengesan plural paip dan token '{placeholder}' secara automatik."
+        },
+        "selectLanguages": {
+          "title": "Pilih bahasa",
+          "description": "Pilih daripada 52 bahasa. Lihat harga yang telus berdasarkan saiz dan kerumitan fail anda sebelum anda membayar."
+        },
+        "downloadTranslations": {
+          "title": "Muat turun",
+          "description": "Bayar sekali melalui Stripe. Kami memulangkan fail locale dengan plural dipisahkan paip dan pemegang tempat '{variable}' dikekalkan."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo harga langsung",
+      "title": "Anggaran harga telus",
+      "description": "Lihat dengan tepat apa yang anda akan bayar sebelum memuat naik. Sebut harga akhir dikira selepas muat naik berdasarkan kerumitan fail dan bahasa yang dipilih.",
+      "uploadStep": {
+        "title": "1. Muat naik fail",
+        "dropzone": "Letakkan JSON atau YAML di sini",
+        "clickToBrowse": "atau klik untuk semak imbas",
+        "formatNote": "Fail locale vue-i18n (JSON atau YAML). Maks 500KB."
+      },
+      "languageStep": {
+        "title": "2. Pilih bahasa",
+        "selectedCount": "{selected} daripada {total} bahasa dipilih"
+      },
+      "estimateStep": {
+        "title": "3. Anggaran anda",
+        "languagesSelected": "Bahasa dipilih",
+        "finalPriceNote": "Harga akhir dikira selepas muat naik fail di halaman daftar keluar",
+        "oneTimePayment": "Bayaran sekali sahaja",
+        "noSubscription": "Tiada langganan"
+      }
+    },
+    "features": {
+      "title": "Dibina untuk pembangun vue-i18n",
+      "description": "Dibina khusus untuk plural paip vue-i18n, token '{placeholder}', dan objek mesej bersarang—bukan alat terjemahan generik.",
+      "items": {
+        "pluralPipes": {
+          "title": "Pengendalian plural paip",
+          "description": "Mengendalikan plural dipisahkan paip vue-i18n seperti \"car | cars\" dan \"no items | one item | '{n}' items\" dengan betul mengikut bahasa sasaran."
+        },
+        "placeholderSafety": {
+          "title": "Keselamatan '{placeholder}'",
+          "description": "Mengekalkan token interpolasi vue-i18n seperti '{name}', '{count}', dan pemformatan bernama dengan tepat—tiada rentetan rosak selepas terjemahan."
+        },
+        "jsonYaml": {
+          "title": "Sokongan JSON & YAML",
+          "description": "Muat naik sama ada fail locale JSON atau YAML. Kami mengesan format dan memulangkan terjemahan dalam format yang sama seperti yang anda muat naik."
+        },
+        "readyOutput": {
+          "title": "Output sedia digunakan",
+          "description": "Muat turun fail locale yang sedia untuk createI18n() vue-i18n—struktur yang sama, nilai yang diterjemahkan, terus masukkan ke dalam projek anda."
+        },
+        "parallel": {
+          "title": "Terjemahan selari",
+          "description": "Semua bahasa diterjemah serentak. Kebanyakan kerja siap dalam masa kurang daripada 5 minit."
+        },
+        "oneTimePayment": {
+          "title": "Bayaran sekali sahaja",
+          "description": "Tiada langganan, tiada yuran bulanan. Bayar sekali bagi setiap kerja, muat turun selamanya."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Bagaimana fail locale vue-i18n disusun bersama",
+      "description": "Projek vue-i18n menyimpan mesej locale dalam fail JSON atau YAML di bawah locales/. LocalePack menjana struktur yang sama untuk setiap bahasa yang anda pilih.",
+      "folderTitle": "Struktur folder locales/",
+      "usageTitle": "Penggunaan $t() dalam templat",
+      "infoCards": {
+        "runtime": "API Templat",
+        "config": "Konfigurasi",
+        "placeholders": "Pemegang tempat",
+        "plurals": "Bentuk jamak"
+      }
+    },
+    "comparison": {
+      "title": "Mengapa tidak gunakan alat generik sahaja?",
+      "description": "Alat terjemahan serba guna sering merosakkan plural paip vue-i18n, token '{placeholder}', dan struktur mesej bersarang.",
+      "rows": {
+        "setupTime": "Masa persediaan",
+        "costTransparency": "Ketelusan kos",
+        "nestedJson": "Sokongan JSON/YAML bersarang",
+        "pluralSafety": "Keselamatan '{placeholder}' & plural",
+        "speed": "Kelajuan (52 bahasa)",
+        "bestFor": "Paling sesuai untuk"
+      },
+      "values": {
+        "twoMinutes": "2 minit",
+        "hoursPerLanguage": "Berjam-jam setiap bahasa",
+        "thirtyMinutes": "30+ minit",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Minggu",
+        "hours": "Jam",
+        "vueApps": "Aplikasi Vue.js & Nuxt",
+        "smallProjects": "Projek kecil",
+        "enterpriseCms": "CMS perusahaan"
+      }
+    },
+    "testimonials": {
+      "title": "Dipercayai oleh pembangun Vue.js",
+      "quotes": {
+        "quote1": {
+          "text": "Aplikasi Vue kami berubah daripada hanya bahasa Inggeris kepada 12 bahasa dalam satu petang. Plural paip dan placeholder '{name}' kekal utuh.",
+          "author": "Marco S.",
+          "role": "Pembangun full-stack, Vue SPA"
+        },
+        "quote2": {
+          "text": "Akhirnya ada alat yang memahami format vue-i18n. Output terus dimasukkan ke dalam folder locales/ kami—tiada pembetulan manual.",
+          "author": "Claire D.",
+          "role": "Jurutera frontend, aplikasi Nuxt"
+        },
+        "quote3": {
+          "text": "Harga yang telus meyakinkan saya. Saya nampak anggaran sebelum memuat naik satu pun fail locale.",
+          "author": "Jin K.",
+          "role": "Penyumbang sumber terbuka"
+        }
+      },
+      "stats": {
+        "localesSupported": "Lokal yang disokong",
+        "placeholderPluralSafe": "Placeholder & selamat untuk plural",
+        "readyOutput": "Output sedia digunakan"
+      }
+    },
+    "faq": {
+      "title": "Soalan lazim",
+      "description": "Semua yang anda perlu tahu tentang LocalePack untuk vue-i18n.",
+      "browserLinksTitle": "Juga tersedia untuk sambungan pelayar:",
+      "items": {
+        "plurals": {
+          "question": "Bagaimana anda mengendalikan plural paip vue-i18n?",
+          "answer": "Kami menghurai dan menterjemah setiap bentuk plural yang dipisahkan dengan paip (cth. \"car | cars\" atau \"no items | one item | '{n}' items\") sebagai unit berpasangan supaya tatabahasa kekal sah. Peraturan plural yang kompleks bagi setiap bahasa dikendalikan dalam laluan model."
+        },
+        "placeholders": {
+          "question": "Adakah token '{placeholder}' dikekalkan?",
+          "answer": "Sudah tentu. Token interpolasi seperti '{name}', '{count}', dan mesej locale terpaut (@:key) dikekalkan byte-untuk-byte di tempat yang sepatutnya dalam teks terjemahan."
+        },
+        "yaml": {
+          "question": "Adakah anda menyokong fail locale YAML?",
+          "answer": "Ya. Muat naik sama ada JSON atau YAML—kami mengesan format secara automatik. Output dipulangkan dalam format yang sama seperti yang anda muat naik supaya anda boleh terus masukkannya ke dalam projek anda."
+        },
+        "pricing": {
+          "question": "Bagaimanakah harga dikira?",
+          "answer": "Harga adalah berdasarkan yuran minimum $9.99 ditambah kos per bahasa yang berskala mengikut kiraan token fail anda. Fail yang lebih besar atau lebih kompleks mungkin berharga sedikit lebih tinggi. Anda akan melihat harga tepat selepas memuat naik fail anda."
+        },
+        "translationTime": {
+          "question": "Berapa lama terjemahan mengambil masa?",
+          "answer": "Kebanyakan kerja siap dalam masa kurang daripada 5 minit. Kami memproses semua bahasa secara selari menggunakan GPT-5. Kerja keutamaan diproses lebih awal daripada barisan dan biasanya siap dalam 1-2 minit."
+        },
+        "outputFormat": {
+          "question": "Apakah format outputnya?",
+          "answer": "Anda akan mendapat fail locale yang sepadan dengan format muat naik anda (JSON atau YAML). Setiap fail ialah terjemahan lengkap yang sedia untuk konfigurasi createI18n() vue-i18n."
+        },
+        "nuxt": {
+          "question": "Adakah ini berfungsi dengan Nuxt i18n?",
+          "answer": "Ya. Nuxt i18n menggunakan vue-i18n di sebalik tabir. Selagi fail sumber anda mengikuti format mesej vue-i18n, output kami serasi sepenuhnya dengan konfigurasi modul @nuxtjs/i18n."
+        },
+        "browserExtensions": {
+          "question": "Adakah anda juga menyokong sambungan pelayar?",
+          "answer": "Ya! LocalePack juga menyokong format messages.json sambungan Chrome, Firefox, Edge, Opera dan Safari dengan perlindungan placeholder penuh serta output ZIP _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Bersedia untuk melancarkan aplikasi Vue.js anda secara global?",
+      "description": "Bayar sekali • Muat turun fail locale • Lancarkan secara global"
+    },
+    "exampleModal": {
+      "title": "Output contoh",
+      "description": "Lihat bagaimana LocalePack menukar fail locale vue-i18n kepada terjemahan yang sedia digunakan.",
+      "inputLabel": "Input",
+      "outputLabel": "Output",
+      "inputFile": "locales/en.json",
+      "outputFile": "locales/de.json",
+      "outputStructure": "Struktur fail output",
+      "outputNote": "Letakkan fail locale ke dalam direktori locales/ projek anda. Setiap fail sepadan dengan struktur muat naik anda."
+    }
+  },
+  "browserTech": {
+    "title": "Cara i18n sambungan {browserName} berfungsi",
+    "folderStructureLabel": "Struktur folder _locales/",
+    "runtimeApiLabel": "API Runtime",
+    "exampleCallLabel": "Contoh panggilan",
+    "requiredInManifestLabel": "Diperlukan dalam manifest"
+  },
+  "browserConfig": {
+    "chrome": {
+      "extensionTerm": "Sambungan Chrome",
+      "extensionTermSingular": "Sambungan Chrome",
+      "storeName": "Chrome Web Store",
+      "badge": "Dibina khusus untuk sambungan Chrome",
+      "heroHighlight": "Sambungan Chrome",
+      "bestFor": "Sambungan Chrome",
+      "formatNote": "Format sambungan Chrome sahaja. Maks 500KB.",
+      "testimonialQuote": "Akhirnya ada alat yang memahami format sambungan Chrome. Tiada lagi membetulkan placeholder yang rosak selepas terjemahan.",
+      "techSection": {
+        "formatNote": "Sambungan Chrome mengisytiharkan \"default_locale\" dalam manifest.json untuk mengaktifkan i18n. Pelayar kemudian membaca rentetan setempat daripada _locales/{locale}/messages.json semasa runtime. Setiap kunci mempunyai medan \"message\", \"description\" pilihan untuk konteks, dan \"placeholders\" pilihan untuk nilai dinamik — semuanya difahami oleh LocalePack secara natif.",
+        "storeNote": "Chrome Web Store secara automatik memaparkan nama dan penerangan sambungan anda dalam bahasa setempat pelawat apabila _locales/ mengandungi folder bahasa mereka.",
+        "blogLink": {
+          "label": "Ketahui format _locales →"
+        }
+      }
+    },
+    "firefox": {
+      "extensionTerm": "Add-on Firefox",
+      "extensionTermSingular": "Add-on Firefox",
+      "storeName": "Add-ons Firefox (AMO)",
+      "badge": "Dibina khas untuk add-on Firefox",
+      "heroHighlight": "Add-on Firefox",
+      "bestFor": "Add-on Firefox",
+      "formatNote": "Format Firefox WebExtension sahaja. Maks 500KB.",
+      "testimonialQuote": "Akhirnya ada alat yang memahami format add-on Firefox. Tiada lagi membaiki placeholder yang rosak selepas terjemahan.",
+      "techSection": {
+        "formatNote": "Firefox WebExtensions menggunakan format messages.json yang sama di bawah _locales/. Medan \"default_locale\" dalam manifest.json diperlukan apabila direktori _locales/ wujud — jika ditinggalkan, add-on akan ditolak. API browser.i18n membaca rentetan setempat semasa runtime, dengan sokongan penuh untuk penggantian $PLACEHOLDER$.",
+        "storeNote": "AMO (addons.mozilla.org) memaparkan nama dan penerangan add-on anda dalam bahasa setempat penyemak apabila _locales/ wujud. Terjemahan yang konsisten merentas semua bahasa setempat meningkatkan kadar kelulusan di stor.",
+        "blogLink": {
+          "label": "Kupasan mendalam i18n Firefox →"
+        }
+      }
+    },
+    "edge": {
+      "extensionTerm": "Sambungan Edge",
+      "extensionTermSingular": "Sambungan Edge",
+      "storeName": "Add-ons Microsoft Edge",
+      "badge": "Dibina khas untuk sambungan Edge",
+      "heroHighlight": "Sambungan Edge",
+      "bestFor": "Sambungan Edge",
+      "formatNote": "Format sambungan Edge sahaja. Maks 500KB.",
+      "testimonialQuote": "Akhirnya ada alat yang memahami format sambungan Edge. Tiada lagi membaiki placeholder yang rosak selepas terjemahan.",
+      "techSection": {
+        "formatNote": "Sambungan Microsoft Edge menggunakan format i18n Chromium yang sama — struktur _locales/{locale}/messages.json yang sama seperti Chrome. Jika sambungan anda sudah menyasarkan Chrome, output LocalePack berfungsi untuk Edge tanpa sebarang pengubahsuaian.",
+        "chromiumCompatNote": "Edge dibina berasaskan Chromium. Sebarang ZIP _locales yang berfungsi untuk Chrome akan berfungsi untuk Edge tanpa perubahan.",
+        "storeNote": "Stor Microsoft Edge Add-ons membaca _locales/ untuk memaparkan nama dan penerangan sambungan yang dilokalkan kepada pengguna yang melayari stor dalam bahasa mereka.",
+        "blogLink": {
+          "label": "Ketahui format i18n Chromium →"
+        }
+      }
+    },
+    "opera": {
+      "extensionTerm": "Sambungan Opera",
+      "extensionTermSingular": "Sambungan Opera",
+      "storeName": "Addons Opera",
+      "badge": "Dibina khas untuk sambungan Opera",
+      "heroHighlight": "Sambungan Opera",
+      "bestFor": "Sambungan Opera",
+      "formatNote": "Format sambungan Opera sahaja. Maks 500KB.",
+      "testimonialQuote": "Akhirnya ada alat yang memahami format sambungan Opera. Tiada lagi membaiki placeholder yang rosak selepas terjemahan.",
+      "techSection": {
+        "formatNote": "Sambungan Opera dibina di atas platform WebExtension Chromium — struktur _locales/{locale}/messages.json yang sama seperti Chrome. API chrome.i18n tersedia dalam Opera tanpa pengubahsuaian, dan output ZIP LocalePack serasi secara terus.",
+        "chromiumCompatNote": "Opera dibina berasaskan Chromium. Mana-mana ZIP _locales yang berfungsi untuk Chrome akan berfungsi untuk Opera seperti sedia ada.",
+        "storeNote": "Kedai Opera Addons melayani pengguna merentasi banyak lokal. Folder _locales/ yang lengkap meningkatkan kebolehjumpaan dengan ketara untuk pengguna bukan penutur bahasa Inggeris.",
+        "blogLink": {
+          "label": "Ketahui format i18n Chromium →"
+        }
+      }
+    },
+    "safari": {
+      "extensionTerm": "Sambungan Safari",
+      "extensionTermSingular": "Sambungan Safari",
+      "storeName": "App Store (Sambungan Safari)",
+      "badge": "Dibina khusus untuk sambungan Safari",
+      "heroHighlight": "Sambungan Safari",
+      "bestFor": "Sambungan Safari",
+      "formatNote": "Format Safari WebExtension sahaja. Maks 500KB.",
+      "testimonialQuote": "Akhirnya ada alat yang memahami format sambungan Safari. Tiada lagi membetulkan placeholder yang rosak selepas terjemahan.",
+      "techSection": {
+        "formatNote": "Safari Web Extensions menggunakan format WebExtension yang sama seperti Chrome dan Firefox — struktur _locales/{locale}/messages.json yang serupa sepenuhnya. Apple menerima pakai format standard untuk memudahkan pemindahan sambungan sedia ada. API browser.i18n tersedia dalam Safari Web Extensions, dan output LocalePack serasi sepenuhnya.",
+        "storeNote": "Mac App Store dan iOS App Store memaparkan nama dan perihalan sambungan anda yang dilokalkan apabila _locales/ mengandungi bahasa pengguna. App Store Connect menghormati kod lokal dalam folder _locales/ anda.",
+        "blogLink": {
+          "label": "Nota i18n Safari Web Extensions →"
+        }
+      }
+    },
+    "nextjs": {
+      "extensionTerm": "Aplikasi Next.js",
+      "extensionTermSingular": "Aplikasi Next.js",
+      "storeName": "Vercel / hos sendiri",
+      "badge": "Dibina khusus untuk next-intl & react-i18next",
+      "heroHighlight": "Aplikasi Next.js",
+      "bestFor": "i18n Next.js / React",
+      "formatNote": "next-intl, react-i18next, i18next, JSON ringkas. Maks 500KB.",
+      "testimonialQuote": "Kami memuat naik messages.json next-intl dan mendapat semula fail lokal yang tersusun sempurna dalam beberapa minit.",
+      "techSection": {
+        "formatNote": "i18n Next.js menggunakan fail JSON bersarang di bawah messages/ atau locales/. LocalePack mengesan format next-intl, react-i18next, dan i18next secara automatik, mengekalkan placeholder '{variable}' dan '{{variable}}', serta mengendalikan mesej plural ICU.",
+        "storeNote": "Deploy fail lokal ke direktori messages/ atau public/locales/ anda. next-intl membaca daripada messages/{locale}.json secara lalai.",
+        "blogLink": {
+          "label": "Fahami format messages.json →"
+        }
+      }
+    }
+  },
+  "breadcrumbs": {
+    "home": "Laman Utama",
+    "guides": "Panduan",
+    "successCases": "Kisah Kejayaan",
+    "browserLabels": {
+      "chrome": "Sambungan Chrome",
+      "firefox": "Add-on Firefox",
+      "edge": "Sambungan Edge",
+      "safari": "Sambungan Safari",
+      "opera": "Sambungan Opera",
+      "nextjs": "Aplikasi Next.js",
+      "i18next": "Penyetempatan JSON i18next",
+      "vue": "Aplikasi Vue.js",
+      "react-i18next": "Penyetempatan react-i18next",
+      "react-native": "Penyetempatan React Native"
+    }
+  },
+  "privacy": {
+    "title": "Dasar Privasi"
+  },
+  "terms": {
+    "title": "Terma Perkhidmatan"
+  },
+  "support": {
+    "title": "Hubungi Sokongan",
+    "backToHome": "Kembali ke laman utama",
+    "messageSent": "Mesej dihantar!",
+    "messageSentDesc": "Kami akan menghubungi anda semula secepat mungkin.",
+    "sendAnother": "Hantar mesej lain",
+    "cardDesc": "Ada soalan atau masalah? Kami sedia membantu.",
+    "nameLabel": "Nama",
+    "nameOptional": "(pilihan)",
+    "namePlaceholder": "Nama anda",
+    "emailLabel": "E-mel",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "Sila masukkan alamat e-mel yang sah",
+    "orderIdLabel": "ID Pesanan",
+    "orderIdPlaceholder": "cth., abc123-def456",
+    "orderIdHelp": "Jika pertanyaan anda berkaitan dengan pesanan tertentu, sila sertakan ID pesanan",
+    "messageLabel": "Mesej",
+    "messagePlaceholder": "Terangkan masalah atau soalan anda...",
+    "recaptchaRequired": "Sila lengkapkan pengesahan reCAPTCHA.",
+    "sending": "Menghantar...",
+    "sendButton": "Hantar Mesej",
+    "directEmailText": "Anda juga boleh menghantar e-mel kepada kami terus di"
+  },
+  "auth": {
+    "signInTitle": "Log masuk ke akaun anda",
+    "signUpTitle": "Cipta akaun anda",
+    "emailLabel": "E-mel",
+    "emailPlaceholder": "Masukkan e-mel anda",
+    "passwordLabel": "Kata Laluan",
+    "passwordPlaceholder": "Masukkan kata laluan anda",
+    "loading": "Memuatkan...",
+    "signInButton": "Log masuk",
+    "signUpButton": "Daftar",
+    "orContinueWith": "Atau teruskan dengan",
+    "newToPlatform": "Baharu di platform kami?",
+    "alreadyHaveAccount": "Sudah mempunyai akaun?",
+    "createAccount": "Cipta akaun",
+    "signInToExisting": "Log masuk ke akaun sedia ada",
+    "errors": {
+      "authRequired": "Pengesahan diperlukan",
+      "invalidCredentials": "E-mel atau kata laluan tidak sah. Sila cuba lagi.",
+      "signUpFailed": "Gagal mencipta akaun. Sila cuba lagi.",
+      "googleSignInFailed": "Log masuk Google gagal. Sila cuba lagi.",
+      "generic": "Ralat telah berlaku. Sila cuba lagi.",
+      "passwordSameAsCurrent": "Kata laluan baharu mesti berbeza daripada kata laluan semasa.",
+      "passwordMismatch": "Kata laluan baharu dan kata laluan pengesahan tidak sepadan.",
+      "updatePasswordFailed": "Gagal mengemas kini kata laluan.",
+      "incorrectPasswordDelete": "Kata laluan tidak betul. Pemadaman akaun gagal.",
+      "deleteAccountFailed": "Gagal memadam akaun. Sila cuba lagi.",
+      "updateAccountFailed": "Gagal mengemas kini akaun."
+    },
+    "success": {
+      "passwordUpdated": "Kata laluan berjaya dikemas kini.",
+      "accountUpdated": "Akaun berjaya dikemas kini."
+    }
+  },
+  "dashboard": {
+    "copyToClipboard": "Salin ke papan klip",
+    "loading": "Memuatkan...",
+    "getStarted": "Mulakan"
+  },
+  "storeListing": {
+    "hero": {
+      "badge": "Terjemahan penyenaraian Chrome Web Store",
+      "title": "Terjemahkan",
+      "titleHighlight": "penyenaraian Chrome Web Store anda",
+      "description": "Masukkan nama sambungan anda, penerangan ringkas dan penerangan kedai. Dapatkan terjemahan untuk 52 lokal dalam ZIP sedia untuk dimuat naik.",
+      "tryItNow": "Cuba sekarang",
+      "trustBullets": {
+        "cwsReady": "Output sedia untuk CWS",
+        "charLimits": "Had aksara dikuatkuasakan",
+        "transparentPricing": "Harga telus"
+      },
+      "codePreview": {
+        "source": "Sumber (Bahasa Inggeris)",
+        "output": "Jerman (output)"
+      },
+      "localesBadge": "52 lokal"
+    },
+    "howItWorks": {
+      "title": "Cara ia berfungsi",
+      "description": "Tiga langkah mudah untuk melokalkan penyenaraian Chrome Web Store anda. Tiada muat naik fail diperlukan — hanya taip teks penyenaraian anda.",
+      "steps": {
+        "enterListing": {
+          "title": "Masukkan penyenaraian anda",
+          "description": "Isi 3 medan: Nama Sambungan (75 aksara), Penerangan Ringkas (132 aksara), dan Penerangan Kedai (16,000 aksara). Kami mengesahkan had aksara secara masa nyata."
+        },
+        "selectLanguages": {
+          "title": "Pilih bahasa & lihat harga",
+          "description": "Pilih daripada 52 bahasa. Lihat harga yang telus berdasarkan panjang teks anda sebelum anda membayar."
+        },
+        "downloadZip": {
+          "title": "Muat turun ZIP",
+          "description": "Bayar sekali melalui Stripe. Kami menjana fail _locales/'{lang}'/messages.json dengan kunci appName, shortDesc dan storeDesc — dibungkus dalam ZIP."
+        }
+      }
+    },
+    "features": {
+      "title": "Dibina untuk penerbit CWS",
+      "description": "Dibina khusus untuk terjemahan penyenaraian Chrome Web Store. Bukan alat terjemahan generik.",
+      "items": {
+        "cwsFormatAware": {
+          "title": "Serasi dengan format CWS",
+          "description": "Dibina khusus untuk medan penyenaraian Chrome Web Store: Nama Sambungan (75 aksara), Penerangan Ringkas (132 aksara), dan Penerangan Kedai (16,000 aksara)."
+        },
+        "charLimitEnforcement": {
+          "title": "Penguatkuasaan had aksara",
+          "description": "Setiap terjemahan disahkan mengikut had aksara CWS bagi setiap medan untuk setiap bahasa. Tiada semakan manual diperlukan."
+        },
+        "marketingQuality": {
+          "title": "Terjemahan berkualiti pemasaran",
+          "description": "AI ditala untuk salinan pemasaran — terjemahan yang semula jadi dan meyakinkan sambil mengekalkan emoji, pemformatan dan nama jenama."
+        },
+        "zipExport": {
+          "title": "Eksport ZIP + skrip automasi",
+          "description": "Muat turun ZIP dengan struktur _locales/'{lang}'/messages.json serta skrip automasi untuk muat naik secara pukal ke Papan Pemuka CWS."
+        },
+        "parallelProcessing": {
+          "title": "Pemprosesan selari",
+          "description": "Semua 52 bahasa diterjemah serentak. Kebanyakan tugasan siap dalam masa kurang daripada 5 minit."
+        },
+        "oneTimePayment": {
+          "title": "Bayaran sekali sahaja",
+          "description": "Tiada langganan, tiada yuran bulanan. Bayar sekali bagi setiap kerja, muat turun selamanya."
+        }
+      }
+    },
+    "comparison": {
+      "title": "Kenapa tidak terjemah secara manual?",
+      "description": "52 bahasa × 3 medan = 156 terjemahan individu. LocalePack menyiapkannya dalam beberapa minit.",
+      "rows": {
+        "setupTime": "Masa persediaan",
+        "charLimitEnforcement": "Penguatkuasaan had aksara",
+        "cwsFormatOutput": "Output format CWS",
+        "automationScript": "Skrip automasi disertakan",
+        "speed": "Kelajuan (52 bahasa)",
+        "bestFor": "Paling sesuai untuk"
+      },
+      "values": {
+        "twoMinutes": "2 minit",
+        "hoursPerLanguage": "Berjam-jam setiap bahasa",
+        "thirtyMinutes": "30+ minit",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Minggu",
+        "hours": "Jam",
+        "cwsListings": "Senarai CWS",
+        "oneToTwoLanguages": "1-2 bahasa",
+        "enterpriseWebApps": "Aplikasi web perusahaan"
+      }
+    },
+    "faq": {
+      "title": "Soalan lazim",
+      "description": "Semua yang anda perlu tahu tentang terjemahan senarai CWS.",
+      "crossLinksTitle": "Turut tersedia:",
+      "crossLinks": {
+        "chromeExtension": "Sambungan Chrome",
+        "nextjs": "Next.js"
+      },
+      "items": {
+        "differenceVsExtension": {
+          "question": "Apakah perbezaan antara ini dan terjemahan sambungan Chrome?",
+          "answer": "Modul sambungan Chrome menterjemah fail messages.json dalam sambungan anda (rentetan UI). Modul ini menterjemah senarai Chrome Web Store anda — nama, penerangan ringkas, dan penerangan penuh kedai yang pengguna lihat pada halaman kedai. Kedua-duanya menghasilkan format ZIP _locales/ yang sama."
+        },
+        "charLimits": {
+          "question": "Apakah had aksara?",
+          "answer": "Nama Sambungan: maks 75 aksara, Penerangan Ringkas: maks 132 aksara, Penerangan Kedai: maks 16,000 aksara. Had ini dikuatkuasakan mengikut bahasa — kami memastikan setiap terjemahan muat dalam had CWS."
+        },
+        "uploadTranslations": {
+          "question": "Bagaimana saya memuat naik terjemahan ke Chrome Web Store?",
+          "answer": "ZIP anda menyertakan skrip automasi (automate.js). Buka Papan Pemuka Pembangun CWS → tab Store Listing, tampal skrip dalam konsol DevTools, pilih folder _locales, dan ia mengisi semua bahasa secara automatik. Panduan langkah demi langkah disertakan."
+        },
+        "storeDescManifest": {
+          "question": "Apa yang berlaku kepada storeDesc dalam manifest.json?",
+          "answer": "Kunci storeDesc TIDAK digunakan dalam manifest.json — ia hanya untuk Papan Pemuka CWS. manifest.json anda merujuk appName dan shortDesc melalui pemegang tempat __MSG_appName__ dan __MSG_shortDesc__. Penerangan kedai dimuat naik secara berasingan melalui UI CWS."
+        },
+        "pricing": {
+          "question": "Bagaimanakah harga dikira?",
+          "answer": "Harga berdasarkan yuran minimum $9.99 ditambah kos per bahasa yang diskalakan mengikut kiraan token teks anda. Penerangan kedai yang lebih panjang = harga lebih tinggi. Anda melihat harga tepat sebelum anda membayar."
+        },
+        "emojiFormatting": {
+          "question": "Adakah emoji dan pemformatan dikekalkan?",
+          "answer": "Ya. AI kami mengekalkan aksara emoji (🔥, ⭐, dll.), pemisah baris, poin berbutir, senarai bernombor, dan nama jenama tepat seperti yang anda tulis. Hanya teks yang boleh diterjemah akan ditukar."
+        },
+        "supportedLanguages": {
+          "question": "Apakah bahasa yang disokong?",
+          "answer": "Kami menyokong semua 52 lokal Chrome Web Store: Jerman, Perancis, Sepanyol, Jepun, Korea, Cina (Ringkas & Tradisional), Arab, Hindi, Rusia, dan banyak lagi. Setiap lokal menggunakan kod lokal CWS yang betul."
+        },
+        "inExtensionStrings": {
+          "question": "Bolehkah saya juga menterjemah rentetan dalam sambungan saya?",
+          "answer": "Ya! Gunakan modul sambungan Chrome kami untuk menterjemah fail messages.json anda bagi rentetan UI dalam sambungan. Kedua-dua modul menghasilkan format ZIP _locales/ yang sama, jadi anda boleh menggabungkan outputnya."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "Dipercayai oleh penerbit CWS",
+      "quotes": {
+        "quote1": {
+          "text": "Menterjemah senarai CWS saya secara manual untuk 20 bahasa mengambil masa sehari penuh. LocalePack menyiapkan kesemua 52 dalam kurang daripada 5 minit.",
+          "author": "Alex R.",
+          "role": "Pembangun indie, sambungan Tab Manager"
+        },
+        "quote2": {
+          "text": "Skrip automasi sahaja telah menjimatkan saya berjam-jam daripada mengklik melalui penukar bahasa Papan Pemuka CWS. Benar-benar mengubah permainan.",
+          "author": "Priya M.",
+          "role": "Penerbit sambungan"
+        },
+        "quote3": {
+          "text": "Had aksara pada teks terjemahan sentiasa menjadi masalah. LocalePack mengendalikannya secara automatik — tiada lagi penerangan kedai yang terpotong.",
+          "author": "Jonas K.",
+          "role": "Agensi sambungan Chrome"
+        }
+      },
+      "stats": {
+        "localesSupported": "Lokal yang disokong",
+        "fieldsPerLocale": "Medan per lokal",
+        "readyToUpload": "Sedia untuk dimuat naik"
+      }
+    },
+    "finalCta": {
+      "title": "Sedia untuk melokalkan senarai Chrome Web Store anda?",
+      "description": "Bayar sekali • Muat turun ZIP • Muat naik ke CWS dalam beberapa saat",
+      "tryLocalePack": "Cuba LocalePack"
+    },
+    "codeExample": {
+      "title": "Cara i18n senarai CWS berfungsi",
+      "descriptionPart1": "Chrome Web Store menggunakan",
+      "descriptionPart2": "struktur folder yang sama seperti i18n dalam sambungan. Nama senarai anda dan penerangan ringkas dirujuk dalam",
+      "descriptionPart3": "melalui",
+      "descriptionPart4": "pemegang tempat, manakala penerangan penuh kedai dimuat naik terus ke Papan Pemuka CWS.",
+      "folderStructureLabel": "Struktur folder _locales/",
+      "messagesJsonLabel": "messages.json (setiap lokal)",
+      "manifestJsonLabel": "manifest.json",
+      "charLimits": {
+        "appName": "appName",
+        "shortDesc": "shortDesc",
+        "storeDesc": "storeDesc",
+        "appNameLimit": "maks 75 aksara",
+        "shortDescLimit": "maks 132 aksara",
+        "storeDescLimit": "maks 16,000 aksara"
+      },
+      "footerNote": "Chrome Web Store secara automatik memaparkan nama sambungan anda dan penerangan ringkas dalam lokal pelawat. Penerangan kedai mesti dimuat naik mengikut bahasa melalui Papan Pemuka CWS — LocalePack menyertakan skrip automasi untuk melakukannya dalam beberapa saat."
+    }
+  },
+  "storeListingEstimator": {
+    "badge": "Demo harga langsung",
+    "title": "Anggaran harga telus",
+    "description": "Masukkan teks senarai anda, pilih bahasa, dan lihat harga sebelum anda membayar.",
+    "enterListingTitle": "1. Masukkan senarai anda",
+    "selectLanguagesTitle": "2. Pilih bahasa",
+    "estimateTitle": "3. Anggaran anda",
+    "extensionNameLabel": "Nama Sambungan",
+    "shortDescLabel": "Penerangan Ringkas",
+    "storeDescLabel": "Penerangan Kedai",
+    "extensionNamePlaceholder": "cth. Mod Gelap",
+    "shortDescPlaceholder": "cth. Hidupkan Mod Gelap dengan satu klik.",
+    "storeDescPlaceholder": "Penerangan penuh kedai...",
+    "fieldsNote": "3 medan → diterjemahkan ke dalam semua bahasa yang dipilih",
+    "fields": "Medan",
+    "fieldsValue": "3 (nama, ringkas, penuh)",
+    "finalPriceNote": "Harga akhir dikira selepas penghantaran pada halaman pembayaran",
+    "selectedCount": "{selected} daripada {total} bahasa dipilih",
+    "languagesSelected": "Bahasa dipilih",
+    "oneTimePaymentNote": "Bayaran sekali sahaja • Tiada langganan"
+  },
+  "server": {
+    "error": {
+      "ORDER_NOT_FOUND": "Pesanan tidak ditemui",
+      "FILE_REQUIRED": "Fail diperlukan",
+      "FILE_NOT_UPLOADED": "Sila muat naik fail terlebih dahulu",
+      "FILE_UPLOAD_FAILED": "Gagal memuat naik fail. Sila cuba lagi.",
+      "INVALID_LANGUAGES": "Sila pilih sekurang-kurangnya satu bahasa sasaran",
+      "PRICE_MISMATCH": "Harga telah berubah. Sila segarkan dan cuba lagi.",
+      "ZIP_NOT_READY": "ZIP anda belum siap lagi. Sila tunggu.",
+      "ORDER_RETRY_AFTER_DOWNLOAD": "Pesanan tidak boleh dicuba semula selepas dimuat turun",
+      "ORDER_ALREADY_PAID": "Pesanan ini telah dibayar",
+      "ORDER_ALREADY_REFUNDED": "Pesanan ini telah dipulangkan bayaran",
+      "NO_PAYMENT_RECORD": "Pesanan tiada rekod pembayaran",
+      "INVALID_ORDER_STATUS": "Pesanan tidak berada dalam status yang diperlukan untuk tindakan ini",
+      "STRIPE_SESSION_NOT_FOUND": "Tiada sesi pembayaran berbayar ditemui untuk pesanan ini",
+      "RECAPTCHA_REQUIRED": "Pengesahan reCAPTCHA diperlukan",
+      "RECAPTCHA_FAILED": "Pengesahan reCAPTCHA gagal",
+      "TOKEN_NOT_AUTHORIZED": "Anda tidak dibenarkan mengakses pesanan ini",
+      "INVALID_TOKEN": "Token sesi tidak sah atau telah tamat tempoh",
+      "ADMIN_KEY_NOT_CONFIGURED": "Akses pentadbir tidak dikonfigurasikan",
+      "INVALID_ADMIN_KEY": "Kelayakan pentadbir tidak sah",
+      "MISSING_STRIPE_SIGNATURE": "Tandatangan pembayaran tiada",
+      "MISSING_RAW_BODY": "Permintaan pembayaran tidak sah",
+      "WEBHOOK_PROCESSING_FAILED": "Pemprosesan pembayaran gagal",
+      "UNKNOWN": "Ralat yang tidak dijangka berlaku. Sila cuba lagi."
+    }
+  }
+}

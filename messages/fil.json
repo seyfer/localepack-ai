@@ -1,0 +1,1912 @@
+{
+  "metadata": {
+    "title": "LocalePack - AI Lokalisasyon para sa mga Chrome Extension",
+    "description": "I-upload ang iyong source messages.json, pumili ng mga wika, magbayad nang isang beses, at i-download ang handa nang ipadala na _locales ZIP. Ginawa para sa mga Chrome extension."
+  },
+  "common": {
+    "cookieConsent": {
+      "links": {
+        "privacyPolicy": "Patakaran sa Privacy",
+        "cookiePolicy": "Patakaran sa Cookie"
+      },
+      "consentModal": {
+        "title": "Gumagamit kami ng cookies",
+        "description": "Gumagamit kami ng cookies upang mapahusay ang iyong karanasan sa pagba-browse at suriin ang trapiko sa site. Sa pag-click sa \"Tanggapin lahat\", pumapayag ka sa aming paggamit ng cookies.",
+        "acceptAllBtn": "Tanggapin lahat",
+        "acceptNecessaryBtn": "Tanggihan lahat",
+        "showPreferencesBtn": "Pamahalaan ang mga kagustuhan"
+      },
+      "preferencesModal": {
+        "title": "Mga kagustuhan sa cookie",
+        "acceptAllBtn": "Tanggapin lahat",
+        "acceptNecessaryBtn": "Tanggihan lahat",
+        "savePreferencesBtn": "I-save ang mga kagustuhan",
+        "closeIconLabel": "Isara",
+        "sections": {
+          "usage": {
+            "title": "Paggamit ng cookie",
+            "description": "Gumagamit kami ng cookies upang matiyak ang mga pangunahing functionality ng website at upang mapahusay ang iyong online na karanasan. Maaari mong piliing mag-opt in o mag-opt out sa bawat kategorya anumang oras na gusto mo."
+          },
+          "necessary": {
+            "title": "Mahigpit na kinakailangang cookies",
+            "description": "Mahalaga ang mga cookies na ito para sa maayos na paggana ng aming website. Kung wala ang mga cookies na ito, hindi gagana nang maayos ang website."
+          },
+          "analytics": {
+            "title": "Mga analytics cookie",
+            "description": "Tinutulungan kami ng mga cookies na ito na maunawaan kung paano nakikipag-ugnayan ang mga bisita sa aming website sa pamamagitan ng pagkolekta at pag-uulat ng impormasyon nang hindi nagpapakilala gamit ang Google Analytics."
+          }
+        }
+      }
+    },
+    "brandName": "LocalePack",
+    "tryItNow": "Subukan ngayon",
+    "seeExample": "Tingnan ang halimbawa",
+    "continueToCheckout": "Magpatuloy sa pag-checkout",
+    "tryLocalePack": "Subukan ang LocalePack",
+    "learnMore": "Alamin pa",
+    "all": "Lahat",
+    "clear": "I-clear",
+    "searchLanguages": "Maghanap ng mga wika...",
+    "localesCount": "{count} mga locale",
+    "privacyLink": "Pagkapribado",
+    "termsLink": "Mga Tuntunin",
+    "supportLink": "Suporta",
+    "blogLink": "Mga Gabay",
+    "devGuidesLink": "Mga Gabay para sa Dev",
+    "successCasesLink": "Mga Kaso ng Tagumpay",
+    "browserDropdown": "Extension ng browser",
+    "chromeLink": "Chrome",
+    "firefoxLink": "Firefox",
+    "edgeLink": "Edge",
+    "operaLink": "Opera",
+    "safariLink": "Safari",
+    "nextjsLink": "Next.js",
+    "i18nextLink": "i18next",
+    "vueLink": "Vue.js",
+    "reactLink": "React",
+    "reactNativeLink": "React Native",
+    "frontEndDropdown": "Front-end",
+    "cwsListingLink": "Listahan sa CWS",
+    "menuOpen": "Buksan ang menu",
+    "menuClose": "Isara ang menu",
+    "mainNavLabel": "Pangunahing nabigasyon",
+    "mobileNavLabel": "Nabigasyon sa mobile",
+    "toggleTheme": "Palitan ang tema",
+    "noLanguageFound": "Walang nahanap na wika.",
+    "statusLink": "Katayuan",
+    "copyright": "© {year} LocalePack. Lahat ng karapatan ay nakalaan.",
+    "translatedWith": "Ang proyektong ito ay isinalin gamit ang",
+    "selectLanguage": "Pumili ng wika",
+    "localeLabels": {
+      "en": "Ingles"
+    }
+  },
+  "hero": {
+    "badge": "Sadyang ginawa para sa mga extension ng Chrome",
+    "title": "AI localization para sa",
+    "titleHighlight": "Mga extension ng Chrome",
+    "description": "I-upload ang iyong source messages.json, pumili ng mga target na wika, magbayad nang minsanan, at i-download ang handa nang i-ship na _locales ZIP.",
+    "trustBullets": {
+      "placeholderSafe": "Mga saling ligtas sa placeholder",
+      "browserCompliant": "Sumusunod sa {browserName} messages.json",
+      "transparentPricing": "Malinaw na pagpepresyo"
+    },
+    "codePreview": {
+      "source": "Wikang pinagmulan (halimbawa)",
+      "output": "Aleman (output)"
+    }
+  },
+  "howItWorks": {
+    "title": "Paano ito gumagana",
+    "description": "Tatlong simpleng hakbang para i-localize ang iyong {extensionTermSingular}. Tumatakbo ang mga salin pagkatapos ng bayad—pumipila kami ng mga job at ginagawa ang ZIP sa loob ng ilang minuto.",
+    "steps": {
+      "upload": {
+        "title": "I-upload",
+        "description": "I-drop ang iyong source messages.json file. Agad namin itong pino-proseso at bine-verify ang format ng {extensionTermSingular}."
+      },
+      "selectLanguages": {
+        "title": "Pumili ng mga wika at tingnan ang presyo",
+        "description": "Pumili mula sa 52 wika. Tingnan ang malinaw na pagpepresyo batay sa laki ng file mo bago ka magbayad."
+      },
+      "downloadZip": {
+        "title": "I-download ang ZIP",
+        "description": "Magbayad nang minsanan sa pamamagitan ng Stripe. Ginagawa namin ang lahat ng _locales/'{'lang'}'/messages.json file at pinagsasama-sama ang mga ito sa isang ZIP."
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Live na demo ng pagpepresyo",
+    "title": "Estimator ng malinaw na pagpepresyo",
+    "description": "Tingnan nang eksakto kung magkano ang babayaran mo bago mag-upload. Kinakalkula ang huling quote pagkatapos ng upload batay sa haba ng mga string at sa mga napiling wika.",
+    "uploadStep": {
+      "title": "1. I-upload ang file",
+      "dropzone": "I-drop ang messages.json dito",
+      "clickToBrowse": "o i-click para mag-browse",
+      "formatNote": "Format ng Chrome extension lang. Max 500KB."
+    },
+    "languageStep": {
+      "title": "2. Piliin ang mga wika",
+      "selectedCount": "{selected} sa {total} na wika ang napili"
+    },
+    "estimateStep": {
+      "title": "3. Ang iyong tantiya",
+      "languagesSelected": "Mga wikang napili",
+      "finalPriceNote": "Ang pinal na presyo ay kakalkulahin pagkatapos ma-upload ang file sa checkout page",
+      "oneTimePayment": "Isahang bayad",
+      "noSubscription": "Walang subscription"
+    }
+  },
+  "features": {
+    "title": "Ginawa para sa mga developer",
+    "description": "Sadyang ginawa para sa locale format ng {extensionTermSingular}. Hindi ito pangkalahatang translation tool.",
+    "items": {
+      "chromeFormat": {
+        "title": "May alam sa format ng {browserName}",
+        "description": "Ginawa mismo para sa {extensionTermSingular} messages.json structure na may suporta sa message, description, at placeholders."
+      },
+      "placeholderProtection": {
+        "title": "Proteksyon sa placeholder",
+        "description": "Pinapanatili ang $PLACEHOLDER$ syntax nang eksakto kung ano ito. Mananatiling buo ang iyong mga variable sa lahat ng wika."
+      },
+      "descriptionContext": {
+        "title": "Konteksto ng description",
+        "description": "Binabasa namin ang iyong mga description field at ginagamit ang mga ito bilang mga pahiwatig ng konteksto para sa mas tumpak na AI translations."
+      },
+      "zipExport": {
+        "title": "Handa para sa ZIP export",
+        "description": "Mag-download ng ZIP na may tamang _locales/'{lang}'/messages.json na folder structure. I-drop ito sa iyong extension."
+      },
+      "parallelProcessing": {
+        "title": "Sabay-sabay na pagproseso",
+        "description": "Sabay-sabay na isinasalin ang lahat ng wika. Karamihan ng mga trabaho ay natatapos sa loob ng wala pang 5 minuto."
+      },
+      "oneTimePayment": {
+        "title": "Isahang bayad",
+        "description": "Walang subscription, walang buwanang bayarin. Magbayad nang isang beses bawat job, i-download magpakailanman."
+      }
+    }
+  },
+  "comparison": {
+    "title": "Bakit hindi na lang gumamit ng mga pangkalahatang tool?",
+    "description": "Hindi naiintindihan ng mga pangkalahatang translation tool ang format ng {extensionTermSingular}.",
+    "columns": {
+      "localePack": "LocalePack",
+      "manualTranslation": "Manu-manong pagsasalin",
+      "genericTms": "Pangkalahatang TMS"
+    },
+    "rows": {
+      "setupTime": "Oras ng pag-setup",
+      "costTransparency": "Kalinaawan sa gastos",
+      "formatSafety": "Kaligtasan ng format ng {browserName}",
+      "placeholderProtection": "Proteksyon sa placeholder",
+      "speed": "Bilis (52 wika)",
+      "bestFor": "Pinakamainam para sa"
+    },
+    "values": {
+      "twoMinutes": "2 minuto",
+      "hoursPerLanguage": "Mga oras bawat wika",
+      "thirtyMinutes": "30+ minuto",
+      "lessThanFiveMin": "< 5 min",
+      "weeks": "Mga linggo",
+      "hours": "Mga oras",
+      "chromeExtensions": "Mga extension ng Chrome",
+      "smallProjects": "Maliliit na proyekto",
+      "enterpriseWebApps": "Mga web app para sa enterprise"
+    }
+  },
+  "notFound": {
+    "title": "Hindi Natagpuan ang Pahina",
+    "description": "Maaaring naalis na ang pahinang hinahanap mo, napalitan ang pangalan nito, o pansamantalang hindi magagamit.",
+    "backHome": "Bumalik sa Home"
+  },
+  "successCasesSection": {
+    "title": "Mga Kaso ng Tagumpay",
+    "subtitle": "Mga totoong proyektong gumamit ng LocalePack para maabot ang pandaigdigang audience sa hanggang 52 wika.",
+    "viewAll": "Tingnan ang lahat ng success case"
+  },
+  "testimonials": {
+    "title": "Pinagkakatiwalaan ng mga developer ng extension",
+    "quotes": {
+      "quote1": {
+        "text": "Nakatipid ako ng ilang oras sa nakakapagod na trabaho. In-upload ko ang messages.json ko, at nakakuha ako ng perpektong mga salin sa eksaktong format na kailangan ko.",
+        "author": "Sarah K.",
+        "role": "Indie dev, AdBlock extension"
+      },
+      "quote2": {
+        "text": "Sa wakas, isang tool na nakakaunawa sa format ng Chrome extension. Wala nang pag-aayos ng mga sirang placeholder pagkatapos ng pagsasalin.",
+        "author": "Marcus T.",
+        "role": "Tagapangalaga ng extension"
+      },
+      "quote3": {
+        "text": "Ang malinaw na pagpepresyo ang naging deciding factor. Alam ko nang eksakto kung magkano ang babayaran ko bago mag-upload ng kahit ano.",
+        "author": "Dev J.",
+        "role": "Open source contributor"
+      }
+    },
+    "stats": {
+      "localesSupported": "Mga locale na sinusuportahan",
+      "placeholderSafe": "Output na ligtas sa placeholder",
+      "readyToShip": "Handa nang i-ship"
+    }
+  },
+  "faq": {
+    "title": "Mga madalas itanong",
+    "description": "Lahat ng kailangan mong malaman tungkol sa LocalePack.",
+    "items": {
+      "fileFormat": {
+        "question": "Anong file format ang sinusuportahan ninyo?",
+        "answer": "Sinusuportahan namin ang {extensionTermSingular} messages.json format. Mag-upload sa anumang source language—awtomatikong nade-detect ito ng aming AI. Dapat maglaman ang bawat file ng mga message key na may 'message', opsyonal na 'description', at opsyonal na 'placeholders' na mga field. Vina-validate namin ang format sa pag-upload at tinatanggihan ang mga invalid na file."
+      },
+      "placeholders": {
+        "question": "Isinasalin ba ninyo ang mga placeholder tulad ng $PLACEHOLDER$?",
+        "answer": "Hindi—pinapanatili namin ang mga ito nang eksakto kung ano sila. Sanay ang aming AI na kilalanin ang Chrome placeholder syntax ($PLACEHOLDER$) at panatilihin itong hindi binabago sa lahat ng salin. Isinasalin ang nakapaligid na teksto habang nananatiling buo ang mga placeholder."
+      },
+      "pricing": {
+        "question": "Paano kinakalkula ang pagpepresyo?",
+        "answer": "Nakabatay ang pagpepresyo sa minimum na bayad na $9.99 plus isang per-language na gastos na nag-i-scale ayon sa token count ng iyong file. Mas malalaking file = mas mataas na presyo. Nag-aalok din kami ng opsyonal na Priority Processing (+$5) para laktawan ang pila at matapos sa loob ng 1 oras. Makikita mo ang eksaktong presyo pagkatapos i-upload ang iyong file."
+      },
+      "translationTime": {
+        "question": "Gaano katagal ang pagsasalin?",
+        "answer": "Karamihan ng mga job ay natatapos sa loob ng wala pang 5 minuto. Pinoproseso namin ang lahat ng wika nang sabay-sabay gamit ang GPT-5. Ang mga priority job ay pinoproseso bago ang pila at karaniwang natatapos sa loob ng 1-2 minuto."
+      },
+      "fileStorage": {
+        "question": "Ini-store ba ninyo ang mga file ko?",
+        "answer": "Ini-store namin ang iyong source file at ang mga nabuong salin sa loob ng 7 araw para ma-download mo ulit ang mga ito. Pagkatapos ng 7 araw, permanenteng binubura ang lahat ng file. Hindi namin kailanman ibinabahagi ang iyong content sa mga third party maliban sa API ng OpenAI (na kinakailangan para sa pagsasalin)."
+      },
+      "supportedLanguages": {
+        "question": "Anong mga wika ang sinusuportahan?",
+        "answer": "Sinusuportahan namin ang 52 locale na sumasaklaw sa lahat ng pangunahing wika ng {storeName}: German, French, Spanish, Italian, Portuguese (Brazil & Portugal), Japanese, Korean, Chinese (Simplified & Traditional), Arabic, Hindi, Russian, at marami pang iba. Bawat locale ay gumagamit ng tamang locale code (hal., pt_BR, zh_CN)."
+      },
+      "otherBrowsers": {
+        "question": "Sinusuportahan ba ninyo ang iba pang browser bukod sa {browserName}?",
+        "answer": "Oo! Sinusuportahan ng LocalePack ang localization ng extension para sa lahat ng pangunahing browser. Ibinabahagi ang messages.json format sa iba’t ibang platform ng browser extension."
+      }
+    },
+    "comingSoon": "Malapit na"
+  },
+  "finalCta": {
+    "title": "Handa ka na bang i-ship ang iyong {extensionTermSingular} sa buong mundo?",
+    "description": "Isang beses magbayad - I-download ang ZIP - I-ship sa buong mundo"
+  },
+  "exampleModal": {
+    "title": "Halimbawang output",
+    "description": "Tingnan kung paano binabago ng LocalePack ang iyong source na messages.json para maging isang handa-nang-i-ship na ZIP.",
+    "input": "Input",
+    "output": "Output",
+    "inputFile": "messages.json (pinagmulan)",
+    "outputFile": "de/messages.json (Aleman)",
+    "zipStructure": "Istruktura ng ZIP file",
+    "zipInstruction": "I-extract ang laman ng ZIP direkta sa root ng iyong extension. Handa nang gamitin ang _locales folder.",
+    "moreFolders": "... ({count} pang folder)"
+  },
+  "checkout": {
+    "title": "Pag-checkout",
+    "description": "Piliin kung ano ang gusto mong isalin",
+    "tabExtension": "Extension ng Browser",
+    "tabStoreListing": "Listing sa Store",
+    "backToHome": "Bumalik sa home",
+    "orderType": {
+      "label": "Uri ng order",
+      "browser": "Extension ng Browser",
+      "nextjs": "Next.js (next-intl)",
+      "i18next": "i18next / React Native",
+      "vue": "Vue (vue-i18n)"
+    },
+    "fileUpload": {
+      "dragAndDrop": "I-drag at i-drop ang iyong messages.json dito o i-click para mag-browse",
+      "dragAndDropMultiple": "I-drag at i-drop ang iyong mga namespace na .json file dito o i-click para mag-browse",
+      "dragAndDropVue": "I-drag at i-drop ang iyong locale file (.json o .yaml) dito o i-click para mag-browse",
+      "dropHere": "I-drop ang iyong file dito...",
+      "accepted": "Tinatanggap: mga .json file hanggang 50MB",
+      "acceptedMultiple": "Tinatanggap: maraming .json namespace file (hal. common.json, auth.json)",
+      "acceptedVue": "Tinatanggap: mga .json o .yaml locale file hanggang 50MB",
+      "uploading": "Ina-upload...",
+      "processing": "Pinoproseso ang file...",
+      "success": "{fileName} - {tokenCount} token ang na-detect",
+      "clickToReupload": "I-click o i-drag para mag-upload ng ibang file",
+      "clickToRetry": "I-click o i-drag para subukan ulit",
+      "retry": "Subukang i-upload muli",
+      "errorInvalidJson": "Mag-upload ng .json file",
+      "errorFileTooLarge": "Dapat mas mababa sa 50MB ang laki ng file",
+      "errorInvalidFormat": "Hindi valid na JSON format",
+      "errorUploadFailed": "Hindi na-upload ang file. Pakisubukan muli.",
+      "errorValidationFailed": "May mga error sa validation ang iyong file:",
+      "restoring": "Ibinabalik ang iyong order...",
+      "restorationFailed": "Hindi maibalik ang iyong nakaraang order. Paki-upload muli ang iyong file.",
+      "sessionError": "Nabigong kumonekta sa server. Pakisubukang muli o i-refresh ang pahina."
+    },
+    "sourceLanguage": {
+      "label": "Pinagmumulang Wika",
+      "placeholder": "Piliin ang pinagmumulang wika",
+      "autoDetected": "(Awtomatikong natukoy mula sa AI)"
+    },
+    "extensionName": {
+      "label": "Pangalan ng Extension (opsyonal)",
+      "projectLabel": "Pangalan ng proyekto (opsyonal)",
+      "placeholder": "Aking Extension",
+      "projectPlaceholder": "Aking pangalan ng proyekto",
+      "translateCheckbox": "Isalin ang pangalan ng extension",
+      "projectTranslateCheckbox": "Isalin ang pangalan ng proyekto"
+    },
+    "targetLanguages": {
+      "title": "Mga Target na Wika",
+      "selectedCount": "Napili: {selected}/{total}",
+      "selectAll": "Piliin Lahat",
+      "deselectAll": "Alisin ang Pagpili sa Lahat",
+      "minRequired": "Mangyaring pumili ng kahit isang target na wika"
+    },
+    "priority": {
+      "label": "Prayoridad na Pagproseso +$5.00",
+      "description": "Mas mabilis na ipoproseso ang iyong mga pagsasalin (sa loob ng 1 oras)"
+    },
+    "priceSummary": {
+      "title": "Buod ng Presyo",
+      "tokensDetected": "Mga token na natukoy",
+      "languagesSelected": "Mga wikang napili",
+      "pricePerLanguage": "Presyo bawat wika",
+      "priorityProcessing": "Prayoridad na pagproseso",
+      "total": "Kabuuan"
+    },
+    "payment": {
+      "emailLabel": "Email para sa kumpirmasyon ng order",
+      "emailPlaceholder": "you@example.com",
+      "emailHelp": "Ipapadala namin ang iyong download link at mga update sa order sa email na ito",
+      "emailError": "Mangyaring maglagay ng wastong email address",
+      "payButton": "Magbayad gamit ang Stripe",
+      "payButtonWithPrice": "Magbayad gamit ang Stripe - ${price}",
+      "uploadFirst": "Mag-upload ng file upang magpatuloy",
+      "redirecting": "Ire-redirect sa Stripe...",
+      "errorPriceMismatch": "Nagbago ang presyo. Paki-refresh at subukang muli.",
+      "errorNoOrder": "Walang nahanap na order. Paki-upload muna ng file.",
+      "errorInvalidOrder": "Hindi wasto ang order. Pakisubukang muli.",
+      "errorAlreadyPaid": "Nabayaran na ang order na ito.",
+      "errorCheckoutFailed": "Nabigong iproseso ang checkout. Pakisubukang muli.",
+      "retry": "Subukang muli ang pagbabayad"
+    },
+    "detectedFormat": {
+      "label": "Natutuklasang format",
+      "chrome": "Extension ng Chrome",
+      "next-intl": "next-intl",
+      "react-i18next": "react-i18next",
+      "i18next": "i18next",
+      "simple-json": "Simpleng JSON",
+      "vue-i18n": "Vue i18n"
+    },
+    "icuWarning": {
+      "title": "Nakita ang mga mensaheng plural ng ICU",
+      "description": "Kasama ang $5 na bayad sa pagiging kumplikado — pinananatili ang ICU syntax sa lahat ng pagsasalin."
+    },
+    "outputStructure": {
+      "title": "Istruktura ng output",
+      "singleFile": "Isang file bawat locale",
+      "singleFileDesc": "{locale}.json — ilagay sa messages/ folder",
+      "localeFolders": "Mga folder ng locale",
+      "localeFoldersDesc": "{locale}/messages.json"
+    },
+    "reuploadDialog": {
+      "title": "Palitan ang kasalukuyang file?",
+      "description": "May na-upload ka nang file. Ang pag-upload ng bagong file ay papalitan ang kasalukuyan at ire-reset ang iyong order.",
+      "cancel": "Kanselahin",
+      "replace": "Palitan ang file"
+    },
+    "storeListing": {
+      "extensionNameLabel": "Pangalan ng Extension",
+      "extensionNamePlaceholder": "hal. Dark Mode para sa Chrome",
+      "extensionNameHelper": "Ipinapakita sa Chrome Web Store at toolbar ng browser",
+      "shortDescLabel": "Maikling Paglalarawan",
+      "shortDescPlaceholder": "hal. I-on ang Dark Mode para sa Chrome browser sa isang click lang.",
+      "shortDescHelper": "Ipinapakita sa ibaba ng pangalan ng extension sa mga resulta ng paghahanap",
+      "storeDescLabel": "Paglalarawan sa Store",
+      "storeDescPlaceholder": "Buong paglalarawan ng iyong extension gaya ng ipinapakita sa pahina ng listing sa Chrome Web Store...",
+      "storeDescHelper": "Ang buong paglalarawan ng listing na makikita sa store page ng iyong extension",
+      "estimatingPrice": "Tinatantiya ang presyo...",
+      "downloadScriptText": "I-download ang automation script dito.",
+      "readHowToUsePrefix": "Basahin kung paano ito gamitin",
+      "readHowToUseLinkText": "sa ibaba"
+    }
+  },
+  "checkoutSuccess": {
+    "title": "Matagumpay ang Pagbabayad",
+    "heading": "Matagumpay ang Pagbabayad!",
+    "description": "Matagumpay na naproseso ang iyong pagbabayad. Ire-redirect ka sa iyong order...",
+    "redirectingTo": "Ire-redirect sa pahina ng order...",
+    "manualRedirect": "Kung hindi ka awtomatikong na-redirect, i-click dito"
+  },
+  "checkoutCancel": {
+    "title": "Kinansela ang Pagbabayad",
+    "heading": "Kinansela ang Pagbabayad",
+    "description": "Kinansela ang iyong pagbabayad. Walang siningil sa iyong account.",
+    "returnToCheckout": "Bumalik sa Checkout",
+    "settingsPreserved": "Napanatili ang iyong mga piniling file at wika."
+  },
+  "order": {
+    "title": "Katayuan ng Order",
+    "description": "Subaybayan ang progreso ng iyong pagsasalin at i-download ang iyong localepack",
+    "backToHome": "Bumalik sa home",
+    "status": {
+      "loading": "Ikinakarga ang katayuan ng order...",
+      "inProgress": {
+        "title": "Isinasagawa ang Pagsasalin",
+        "subtitle": "Isinasalin namin ang iyong extension sa maraming wika"
+      },
+      "preparingZip": {
+        "title": "Inihahanda ang iyong ZIP...",
+        "subtitle": "Malapit na! Iniimpake ang iyong mga salin"
+      },
+      "complete": {
+        "title": "Tapos na ang Pagsasalin!",
+        "subtitle": "Handa na ang iyong localepack para i-download"
+      },
+      "failed": {
+        "title": "Nabigo ang Pagsasalin",
+        "subtitle": "May nangyaring problema sa iyong order",
+        "message": "May nangyaring problema sa iyong order ng pagsasalin. Maaari mong subukang muli ang pagsasalin sa ibaba.",
+        "retry": "Subukang Muli ang Pagsasalin",
+        "retrying": "Sinusubukang muli...",
+        "retryError": "Nabigong subukang muli. Pakisubukan ulit mamaya."
+      },
+      "canceled": {
+        "title": "Kinansela ang Order",
+        "subtitle": "Kinansela ang order na ito",
+        "message": "Kinansela ang order na ito ng pagsasalin. Kung sa tingin mo ay pagkakamali ito, mangyaring makipag-ugnayan sa support."
+      }
+    },
+    "progress": {
+      "count": "{completed} sa {total} wika ang natapos"
+    },
+    "languages": {
+      "title": "Progreso ng Wika"
+    },
+    "download": {
+      "preparing": "Inihahanda ang iyong ZIP...",
+      "button": "I-download ang localepack.zip",
+      "downloading": "Dina-download...",
+      "error": "Nabigong mag-download. Pakisubukan muli.",
+      "zipContains": {
+        "title": "Nilalaman ng iyong ZIP:",
+        "files": "• {count} file ng wika sa _locales/ na istruktura",
+        "ready": "• Handa para sa pagsusumite sa Chrome Web Store"
+      }
+    },
+    "info": {
+      "canClose": {
+        "title": "Maaari mong isara ang pahinang ito at bumalik mamaya",
+        "description": "Mag-e-email din kami sa iyo kapag handa na ang iyong mga salin."
+      }
+    },
+    "orderUrl": {
+      "label": "URL ng iyong order:"
+    },
+    "error": {
+      "title": "Error sa Koneksyon",
+      "retry": "Subukan Muli"
+    }
+  },
+  "nextjs": {
+    "hero": {
+      "badge": "Ginawa para sa Next.js i18n",
+      "title": "AI localization para sa",
+      "titleHighlight": "Mga Next.js app",
+      "description": "I-upload ang iyong JSON translation file, pumili ng mga target na wika, magbayad nang isang beses, at i-download ang mga locale file na handa nang gamitin.",
+      "trustBullets": {
+        "icuSafe": "Ligtas sa ICU at mga placeholder",
+        "formats": "next-intl / react-i18next",
+        "pricing": "Malinaw na pagpepresyo"
+      },
+      "codePreview": {
+        "source": "Source (Ingles)",
+        "output": "Aleman (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Paano ito gumagana",
+      "description": "Tatlong simpleng hakbang para i-localize ang iyong Next.js app. Tumatakbo ang mga pagsasalin pagkatapos ng bayad—ini-queue namin ang mga job at ginagawa ang mga file sa loob ng ilang minuto.",
+      "steps": {
+        "upload": {
+          "title": "I-upload",
+          "description": "I-drop ang iyong JSON translation file (next-intl, react-i18next, o simpleng JSON). Awtomatiko naming nade-detect ang format."
+        },
+        "selectLanguages": {
+          "title": "Pumili ng mga wika at tingnan ang presyo",
+          "description": "Pumili mula sa 52 wika. Makita ang malinaw na pagpepresyo batay sa laki at pagiging kumplikado ng file mo bago ka magbayad."
+        },
+        "downloadTranslations": {
+          "title": "I-download ang mga pagsasalin",
+          "description": "Magbayad nang isang beses sa pamamagitan ng Stripe. Gumagawa kami ng mga locale file habang pinapanatili ang iyong nested structure, mga ICU message, at mga placeholder."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Live na demo ng pagpepresyo",
+      "title": "Estimator ng malinaw na pagpepresyo",
+      "description": "Makita nang eksakto kung magkano ang babayaran mo bago mag-upload. Kinakalkula ang pinal na quote pagkatapos ng upload batay sa pagiging kumplikado ng file at sa mga napiling wika.",
+      "uploadStep": {
+        "title": "1. I-upload ang file",
+        "dropzone": "I-drop ang JSON file dito",
+        "clickToBrowse": "o i-click para mag-browse",
+        "formatNote": "next-intl, react-i18next, o flat JSON. Max 500KB."
+      },
+      "languageStep": {
+        "title": "2. Piliin ang mga wika",
+        "selectedCount": "{selected} sa {total} na wika ang napili"
+      },
+      "estimateStep": {
+        "title": "3. Ang iyong tantiya",
+        "languagesSelected": "Mga wikang napili",
+        "finalPriceNote": "Ang pinal na presyo ay kakalkulahin pagkatapos ma-upload ang file sa checkout page",
+        "oneTimePayment": "Isahang bayad",
+        "noSubscription": "Walang subscription"
+      }
+    },
+    "features": {
+      "title": "Ginawa para sa mga Next.js developer",
+      "description": "Sadyang ginawa para sa Next.js i18n translation files. Hindi ito pangkalahatang translation tool.",
+      "items": {
+        "multiFormat": {
+          "title": "Suporta sa maraming format",
+          "description": "Sinusuportahan ang next-intl, react-i18next, i18next, at simpleng flat JSON. Awtomatiko naming nade-detect ang format mo sa pag-upload."
+        },
+        "icuSafety": {
+          "title": "Kaligtasan ng mensaheng ICU",
+          "description": "Pinapanatili ang ICU plural/select syntax tulad ng '{count, plural, one {# item} other {# items}}' sa lahat ng pagsasalin."
+        },
+        "nestedJson": {
+          "title": "May kamalayan sa nested JSON",
+          "description": "Kaya ang malalalim na nested JSON structure. Ang iyong namespace hierarchy ay pinapanatili nang eksakto sa mga output file."
+        },
+        "readyOutput": {
+          "title": "Handa nang gamitin na output",
+          "description": "I-download ang mga naisaling JSON file kada locale. Ilagay ang mga ito sa iyong messages/ o locales/ folder at i-ship."
+        },
+        "parallel": {
+          "title": "Sabay-sabay na pagproseso",
+          "description": "Sabay-sabay na isinasalin ang lahat ng wika. Karamihan ng mga trabaho ay natatapos sa loob ng wala pang 5 minuto."
+        },
+        "oneTimePayment": {
+          "title": "Isahang bayad",
+          "description": "Walang subscription, walang buwanang bayarin. Magbayad nang isang beses bawat job, i-download magpakailanman."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Paano gumagana ang Next.js i18n",
+      "description": "Ang mga Next.js app na gumagamit ng next-intl o react-i18next ay nag-iimbak ng mga pagsasalin sa mga JSON file kada locale. Ginagawa ng LocalePack ang lahat ng iyon mula sa iyong source file.",
+      "folderTitle": "Istruktura ng folder na messages/",
+      "usageTitle": "Paggamit ng next-intl",
+      "infoCards": {
+        "runtime": "Runtime API",
+        "config": "Config file",
+        "placeholders": "Mga placeholder",
+        "plurals": "Mga plural"
+      }
+    },
+    "comparison": {
+      "title": "Bakit hindi na lang gumamit ng mga pangkalahatang tool?",
+      "description": "Hindi nauunawaan ng mga pangkalahatang tool sa pagsasalin ang format ng Next.js i18n, mga mensaheng ICU, o mga nested na istruktura ng JSON.",
+      "rows": {
+        "setupTime": "Oras ng pag-setup",
+        "costTransparency": "Kalinaawan sa gastos",
+        "nestedJson": "Suporta sa nested JSON",
+        "icuSafety": "Kaligtasan ng mensaheng ICU",
+        "speed": "Bilis (52 wika)",
+        "bestFor": "Pinakamainam para sa"
+      },
+      "values": {
+        "twoMinutes": "2 minuto",
+        "hoursPerLanguage": "Mga oras bawat wika",
+        "thirtyMinutes": "30+ minuto",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Mga linggo",
+        "hours": "Mga oras",
+        "nextjsApps": "Mga Next.js app",
+        "smallProjects": "Maliliit na proyekto",
+        "enterpriseCms": "Enterprise CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Pinagkakatiwalaan ng mga Next.js developer",
+      "quotes": {
+        "quote1": {
+          "text": "Nakatipid ako ng ilang araw na trabaho. In-upload ko ang next-intl JSON ko, at nakakuha ako ng perpektong naka-istrukturang mga salin na buo pa rin ang ICU plurals.",
+          "author": "Alex R.",
+          "role": "Full-stack developer, SaaS app"
+        },
+        "quote2": {
+          "text": "Sa wakas, isang tool na nakakaunawa ng nested JSON at hindi sinisira ang mga mensahe kong ICU. Diretso nang mailalagay ang output sa messages/ folder ko.",
+          "author": "Lisa M.",
+          "role": "Next.js developer"
+        },
+        "quote3": {
+          "text": "Ang malinaw na pagpepresyo ang naging deciding factor. Alam ko nang eksakto kung magkano ang babayaran ko bago mag-upload ng kahit ano.",
+          "author": "Dev J.",
+          "role": "Open source contributor"
+        }
+      },
+      "stats": {
+        "localesSupported": "Mga locale na sinusuportahan",
+        "icuSafe": "ICU-safe na output",
+        "readyToShip": "Handa nang i-ship"
+      }
+    },
+    "faq": {
+      "title": "Mga madalas itanong",
+      "description": "Lahat ng kailangan mong malaman tungkol sa LocalePack para sa Next.js.",
+      "browserLinksTitle": "Available din para sa mga browser extension:",
+      "items": {
+        "formats": {
+          "question": "Anong mga format ng i18n ang sinusuportahan ninyo?",
+          "answer": "Sinusuportahan namin ang next-intl, react-i18next, i18next, at mga simpleng flat JSON key-value file. Mag-upload sa anumang source language—awtomatikong nade-detect ng aming AI ang format at source language. Vina-validate namin ang istruktura ng file sa pag-upload at tinatanggihan ang mga invalid na file."
+        },
+        "icuPlurals": {
+          "question": "Hinahandle ba ninyo ang ICU plural at select messages?",
+          "answer": "Oo—buong-buo naming sinusuportahan ang ICU message format. Ang mga plural rule tulad ng '{count, plural, one {# item} other {# items}}' ay naisasalin nang tama habang pinananatili ang ICU syntax. Vina-validate namin ang istruktura pagkatapos ng pagsasalin para masigurong walang nasisira."
+        },
+        "nestedJson": {
+          "question": "Paano naman ang mga nested JSON structure?",
+          "answer": "Hinahandle namin ang malalalim na nested JSON object sa anumang lalim. Eksaktong napapanatili ang namespace hierarchy mo sa output. Hindi kailanman isinasalin ang mga key—mga leaf string value lang."
+        },
+        "placeholders": {
+          "question": "Pinananatili ba ninyo ang mga placeholder tulad ng '{name}' at '{{variable}}'?",
+          "answer": "Oo, talaga. Nade-detect namin ang placeholder syntax ng format mo ('{name}' para sa next-intl, '{{name}}' para sa react-i18next) at pinananatili namin ang mga ito nang eksakto, gaya ng dati, sa lahat ng pagsasalin."
+        },
+        "pricing": {
+          "question": "Paano kinakalkula ang pagpepresyo?",
+          "answer": "Ang presyo ay nakabase sa minimum na bayad na $9.99 plus per-language na gastos na nag-i-scale ayon sa token count ng file mo. Ang mas malalaki o mas kumplikadong file (ICU messages, malalim na nesting) ay maaaring bahagyang mas mahal. Makikita mo ang eksaktong presyo pagkatapos mong i-upload ang file mo."
+        },
+        "translationTime": {
+          "question": "Gaano katagal ang pagsasalin?",
+          "answer": "Karamihan ng mga job ay natatapos sa loob ng wala pang 5 minuto. Pinoproseso namin ang lahat ng wika nang sabay-sabay gamit ang GPT-5. Ang mga priority job ay pinoproseso bago ang pila at karaniwang natatapos sa loob ng 1-2 minuto."
+        },
+        "outputFormat": {
+          "question": "Ano ang output format?",
+          "answer": "Makakakuha ka ng isang JSON file bawat locale (hal., de.json, fr.json, ja.json) na may eksaktong kaparehong nested structure gaya ng source file mo. Ilagay ang mga ito sa messages/ o locales/ folder mo at handa na silang gamitin."
+        },
+        "browserExtensions": {
+          "question": "Sinusuportahan din ba ninyo ang mga browser extension?",
+          "answer": "Oo! Sinusuportahan din ng LocalePack ang messages.json format ng Chrome, Firefox, Edge, Opera, at Safari extension, na may buong proteksyon sa placeholder at _locales/ ZIP output."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Handa ka na bang i-ship ang Next.js app mo sa buong mundo?",
+      "description": "Magbayad nang isang beses • I-download ang mga locale file • Mag-ship sa buong mundo"
+    },
+    "exampleModal": {
+      "title": "Halimbawang output",
+      "description": "Tingnan kung paano ginagawang handa-gamitin na mga locale file ng LocalePack ang iyong Next.js i18n JSON.",
+      "inputLabel": "Input",
+      "outputLabel": "Output",
+      "inputFile": "messages/en.json",
+      "outputFile": "messages/de.json",
+      "outputStructure": "Istruktura ng output file",
+      "outputNote": "Ilagay ang mga JSON file sa messages/ folder mo. Pinananatili ng bawat file ang eksaktong nested structure mo."
+    }
+  },
+  "i18next": {
+    "hero": {
+      "badge": "Ginawa para sa i18next",
+      "title": "AI localization para sa",
+      "titleHighlight": "mga i18next app",
+      "description": "I-upload ang iyong namespace JSON file, pumili ng target na mga wika, magbayad nang isang beses, at i-download ang handa-gamitin na locales ZIP.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & ligtas sa plural",
+        "formats": "Maramihang namespace",
+        "pricing": "Malinaw na pagpepresyo"
+      },
+      "codePreview": {
+        "source": "Source (Ingles)",
+        "output": "Aleman (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Paano ito gumagana",
+      "description": "Tatlong simpleng hakbang para i-localize ang i18next project mo. Tumatakbo ang mga pagsasalin pagkatapos ng bayad—ini-queue namin ang mga job at gumagawa ng mga namespace file sa loob ng ilang minuto.",
+      "steps": {
+        "upload": {
+          "title": "I-upload ang mga namespace file",
+          "description": "Ilagay ang iyong mga JSON namespace (hal. locales/en/common.json). Awtomatiko naming nade-detect ang i18next structure at mga plural key."
+        },
+        "selectLanguages": {
+          "title": "Pumili ng mga wika",
+          "description": "Pumili mula sa 52 wika. Makita ang malinaw na pagpepresyo batay sa laki at pagiging kumplikado ng file mo bago ka magbayad."
+        },
+        "downloadTranslations": {
+          "title": "I-download",
+          "description": "Magbayad nang isang beses sa pamamagitan ng Stripe. Ibinabalik namin ang isang ZIP na ginagaya ang locales/'{lang}'/ habang pinananatili ang mga double-brace placeholder at mga _one/_other key."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Live na demo ng pagpepresyo",
+      "title": "Estimator ng malinaw na pagpepresyo",
+      "description": "Makita nang eksakto kung magkano ang babayaran mo bago mag-upload. Kinakalkula ang pinal na quote pagkatapos ng upload batay sa pagiging kumplikado ng file at sa mga napiling wika.",
+      "uploadStep": {
+        "title": "1. I-upload ang file",
+        "dropzone": "I-drop ang JSON file dito",
+        "clickToBrowse": "o i-click para mag-browse",
+        "formatNote": "JSON ng namespace ng i18next (locales/**). Max 500KB."
+      },
+      "languageStep": {
+        "title": "2. Piliin ang mga wika",
+        "selectedCount": "{selected} sa {total} na wika ang napili"
+      },
+      "estimateStep": {
+        "title": "3. Ang iyong tantiya",
+        "languagesSelected": "Mga wikang napili",
+        "finalPriceNote": "Ang pinal na presyo ay kakalkulahin pagkatapos ma-upload ang file sa checkout page",
+        "oneTimePayment": "Isahang bayad",
+        "noSubscription": "Walang subscription"
+      }
+    },
+    "features": {
+      "title": "Ginawa para sa mga i18next developer",
+      "description": "Sadyang ginawa para sa i18next JSON namespace, double-brace placeholder, at mga plural key—hindi isang pangkalahatang translation tool.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Suporta sa namespace",
+          "description": "Pinananatiling nakaayon ang common.json, auth.json, at mga nested namespace sa bawat target locale sa iyong ZIP."
+        },
+        "placeholderSafety": {
+          "title": "Kaligtasan ng '{{placeholder}}'",
+          "description": "Pinananatili ang mga i18next interpolation token tulad ng '{{name}}' at '{{count}}' nang eksakto—walang sirang string pagkatapos ng pagsasalin."
+        },
+        "pluralKeys": {
+          "title": "Pag-handle ng plural key (_one/_other)",
+          "description": "Hinahandle ang i18next-style na plural split tulad ng key_one at key_other para manatiling tama ang gramatika sa bawat wika."
+        },
+        "readyOutput": {
+          "title": "Handang output (namespace ZIP)",
+          "description": "Mag-download ng locales/ tree na handa para sa i18next.init() o react-i18next—parehong path, isinaling mga value."
+        },
+        "parallel": {
+          "title": "Sabay-sabay na pagsasalin",
+          "description": "Sabay-sabay na isinasalin ang lahat ng wika. Karamihan ng mga trabaho ay natatapos sa loob ng wala pang 5 minuto."
+        },
+        "oneTimePayment": {
+          "title": "Isahang bayad",
+          "description": "Walang subscription, walang buwanang bayarin. Magbayad nang isang beses bawat job, i-download magpakailanman."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Paano nagkakabuo ang i18next JSON",
+      "description": "Madalas hinahati ng mga i18next project ang mga string ayon sa namespace sa ilalim ng locales/'{lang}'/. Gumagawa ang LocalePack ng parehong istruktura para sa bawat wikang pipiliin mo.",
+      "folderTitle": "Folder structure ng locales/",
+      "usageTitle": "Paggamit ng i18next.t()",
+      "infoCards": {
+        "runtime": "Runtime API",
+        "config": "Config file",
+        "placeholders": "Mga placeholder",
+        "plurals": "Mga plural"
+      }
+    },
+    "comparison": {
+      "title": "Bakit hindi na lang gumamit ng mga pangkalahatang tool?",
+      "description": "Madalas masira ng mga pangkalahatang translation tool ang mga i18next namespace, double-brace placeholder, at mga _one/_other na plural convention.",
+      "rows": {
+        "setupTime": "Oras ng pag-setup",
+        "costTransparency": "Kalinaawan sa gastos",
+        "nestedJson": "Suporta sa namespace JSON",
+        "icuSafety": "Kaligtasan ng '{{placeholder}}' at plural",
+        "speed": "Bilis (52 wika)",
+        "bestFor": "Pinakamainam para sa"
+      },
+      "values": {
+        "twoMinutes": "2 minuto",
+        "hoursPerLanguage": "Mga oras bawat wika",
+        "thirtyMinutes": "30+ minuto",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Mga linggo",
+        "hours": "Mga oras",
+        "i18nextApps": "i18next at mga React app",
+        "smallProjects": "Maliliit na proyekto",
+        "enterpriseCms": "Enterprise CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Pinagkakatiwalaan ng mga i18next developer",
+      "quotes": {
+        "quote1": {
+          "text": "Ang aming locales/en folder ay naging 12 wika sa loob lang ng isang hapon. Bumalik na buo ang '{{variables}}' at mga plural key.",
+          "author": "Alex R.",
+          "role": "Full-stack developer, SaaS app"
+        },
+        "quote2": {
+          "text": "Sa wakas, isang pipeline na gumagalang sa mga namespace. Diretso nang naida-drop ang ZIP sa aming repo—walang manu-manong pagme-merge.",
+          "author": "Lisa M.",
+          "role": "Frontend engineer"
+        },
+        "quote3": {
+          "text": "Nabenta ako ng malinaw na pagpepresyo. Nakita ko ang estimate bago mag-upload ng kahit isang common.json.",
+          "author": "Dev J.",
+          "role": "Open source contributor"
+        }
+      },
+      "stats": {
+        "localesSupported": "Mga locale na sinusuportahan",
+        "placeholderPluralSafe": "Mustache-style at plural-safe",
+        "namespaceZip": "Namespace ZIP"
+      }
+    },
+    "faq": {
+      "title": "Mga madalas itanong",
+      "description": "Lahat ng kailangan mong malaman tungkol sa LocalePack para sa i18next.",
+      "browserLinksTitle": "Available din para sa mga browser extension:",
+      "items": {
+        "namespaces": {
+          "question": "Paano ninyo hinahawakan ang mga i18next namespace?",
+          "answer": "Mag-upload ng JSON na tumutugma sa iyong locales/'{lang}'/ na layout—isang file bawat namespace (hal. common.json, auth.json) o isang bundled export. Pinapanatili namin ang mga filename at istruktura ng folder sa output ZIP para ma-load ito ng i18next sa parehong paraan gaya ng ngayon."
+        },
+        "plurals": {
+          "question": "Sinusuportahan ba ninyo ang mga i18next plural key (_one / _other)?",
+          "answer": "Oo. Isinasalin namin ang key_one, key_other, at mga kaugnay na suffix bilang magkapares na unit para manatiling valid ang mga grammar. Ang mas kumplikadong plural rule kada wika ay hinahawakan sa model pass, at vini-validate namin na naka-align pa rin ang mga suffix set pagkatapos ng pagsasalin."
+        },
+        "placeholders": {
+          "question": "Napapanatili ba ang mga double-brace placeholder?",
+          "answer": "Oo, siguradong-sigurado. Ang mga interpolation token tulad ng '{{name}}', '{{count}}', at mga HTML-like wrapper na ini-embed mo sa mga string ay pinananatiling byte-for-byte kung saan dapat lumitaw sa isinaling teksto."
+        },
+        "pricing": {
+          "question": "Paano kinakalkula ang pagpepresyo?",
+          "answer": "Ang pagpepresyo ay nakabatay sa minimum na bayad na $9.99 plus isang per-language na gastos na nag-i-scale ayon sa token count ng iyong file. Ang mas malalaki o mas kumplikadong file (maraming namespace, mahahabang string) ay maaaring bahagyang mas mahal. Makikita mo ang eksaktong presyo pagkatapos mong i-upload ang iyong file."
+        },
+        "translationTime": {
+          "question": "Gaano katagal ang pagsasalin?",
+          "answer": "Karamihan ng mga job ay natatapos sa loob ng wala pang 5 minuto. Pinoproseso namin ang lahat ng wika nang sabay-sabay gamit ang GPT-5. Ang mga priority job ay pinoproseso bago ang pila at karaniwang natatapos sa loob ng 1-2 minuto."
+        },
+        "outputFormat": {
+          "question": "Ano ang output format?",
+          "answer": "Makakakuha ka ng ZIP na may locales/'{lang}'/** na ginagaya ang iyong mga namespace—halimbawa, locales/de/common.json katabi ng locales/en/common.json. I-drop ang folder sa iyong project o sa CI artifact store."
+        },
+        "reactI18next": {
+          "question": "Gumagana ba ito sa react-i18next?",
+          "answer": "Oo. Ginagamit ng react-i18next ang parehong JSON resources. Hangga't ang iyong source files ay sumusunod sa mga namespace na ipinapasa mo sa useTranslation('ns'), mananatiling compatible ang aming output sa I18nextProvider at mga backend plugin."
+        },
+        "browserExtensions": {
+          "question": "Sinusuportahan din ba ninyo ang mga browser extension?",
+          "answer": "Oo! Sinusuportahan din ng LocalePack ang messages.json format ng Chrome, Firefox, Edge, Opera, at Safari extension, na may buong proteksyon sa placeholder at _locales/ ZIP output."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Handa ka na bang i-ship ang iyong i18next app sa buong mundo?",
+      "description": "Magbayad nang isang beses • I-download ang namespace ZIP • Mag-ship sa buong mundo"
+    },
+    "exampleModal": {
+      "title": "Halimbawang output",
+      "description": "Tingnan kung paano binabago ng LocalePack ang i18next namespace JSON para maging mga locale file na handa nang gamitin.",
+      "inputLabel": "Input",
+      "outputLabel": "Output",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Istruktura ng output file",
+      "outputNote": "I-unzip sa project root mo. Ang bawat locales/'{lang}'/ path ay tumutugma sa layout ng iyong upload."
+    }
+  },
+  "reactI18next": {
+    "hero": {
+      "badge": "Ginawang para talaga sa react-i18next",
+      "title": "AI localization para sa",
+      "titleHighlight": "mga react-i18next app",
+      "description": "I-upload ang iyong namespace JSON files, pumili ng target na mga wika, magbayad nang isang beses, at i-download ang mga locale file na handa para sa useTranslation().",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & ligtas sa plural",
+        "formats": "Compatible sa useTranslation()",
+        "pricing": "Malinaw na pagpepresyo"
+      },
+      "codePreview": {
+        "source": "Source (Ingles)",
+        "output": "Aleman (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Paano ito gumagana",
+      "description": "Tatlong simpleng hakbang para i-localize ang iyong react-i18next project. I-upload ang namespace JSON, magbayad nang isang beses, at i-download ang mga file na handa para sa I18nextProvider.",
+      "steps": {
+        "upload": {
+          "title": "I-upload ang namespace JSON",
+          "description": "I-drop ang iyong locales/ namespace files (hal. locales/en/common.json). Awtomatiko naming nade-detect ang '{{placeholders}}' at ang _one/_other plural keys."
+        },
+        "selectLanguages": {
+          "title": "Pumili ng mga wika",
+          "description": "Pumili mula sa 52 wika. Makita ang malinaw na pagpepresyo batay sa laki at pagiging kumplikado ng file mo bago ka magbayad."
+        },
+        "downloadTranslations": {
+          "title": "I-download",
+          "description": "Magbayad nang isang beses sa pamamagitan ng Stripe. Makakuha ng locales/ ZIP na handa nang ipasa sa I18nextProvider—parehong namespace structure, isinaling mga value."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Live na demo ng pagpepresyo",
+      "title": "Estimator ng malinaw na pagpepresyo",
+      "description": "Makita nang eksakto kung magkano ang babayaran mo bago mag-upload. Kinakalkula ang pinal na quote pagkatapos ng upload batay sa pagiging kumplikado ng file at sa mga napiling wika.",
+      "uploadStep": {
+        "title": "1. I-upload ang file",
+        "dropzone": "I-drop ang JSON file dito",
+        "clickToBrowse": "o i-click para mag-browse",
+        "formatNote": "JSON ng namespace ng react-i18next (locales/**). Max 500KB."
+      },
+      "languageStep": {
+        "title": "2. Piliin ang mga wika",
+        "selectedCount": "{selected} sa {total} na wika ang napili"
+      },
+      "estimateStep": {
+        "title": "3. Ang iyong tantiya",
+        "languagesSelected": "Mga wikang napili",
+        "finalPriceNote": "Ang pinal na presyo ay kakalkulahin pagkatapos ma-upload ang file sa checkout page",
+        "oneTimePayment": "Isahang bayad",
+        "noSubscription": "Walang subscription"
+      }
+    },
+    "features": {
+      "title": "Ginawa para sa mga react-i18next developer",
+      "description": "Sadyang ginawa para sa useTranslation(), I18nextProvider, at namespace JSON—hindi isang pangkalahatang translation tool.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Suporta sa namespace ng useTranslation()",
+          "description": "Pinananatiling magkakatugma ang common.json, auth.json, at lahat ng namespace sa bawat locale para gumana ang useTranslation('ns') nang walang pagbabago."
+        },
+        "placeholderSafety": {
+          "title": "Kaligtasan ng '{{placeholder}}'",
+          "description": "Pinapanatili ang mga interpolation token tulad ng '{{name}}' at '{{count}}' nang byte-for-byte—walang sirang string sa iyong mga React component."
+        },
+        "pluralKeys": {
+          "title": "Pag-handle ng plural key (_one/_other)",
+          "description": "Hinahandle ang mga react-i18next plural split tulad ng key_one at key_other para manatiling tama ang gramatika sa lahat ng target na wika."
+        },
+        "readyOutput": {
+          "title": "Handa para sa I18nextProvider",
+          "description": "Mag-download ng locales/ ZIP na may parehong folder structure—i-drop ito sa iyong repo at ipasa ito diretso sa I18nextProvider."
+        },
+        "parallel": {
+          "title": "Sabay-sabay na pagsasalin",
+          "description": "Sabay-sabay na isinasalin ang lahat ng wika. Karamihan ng mga trabaho ay natatapos sa loob ng wala pang 5 minuto."
+        },
+        "oneTimePayment": {
+          "title": "Isahang bayad",
+          "description": "Walang subscription, walang buwanang bayarin. Magbayad nang isang beses bawat job, i-download magpakailanman."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Paano nagkakaugnay ang react-i18next JSON",
+      "description": "Nilo-load ng react-i18next ang mga locale file sa pamamagitan ng I18nextProvider. Gumagawa ang LocalePack ng lahat ng namespace file sa parehong structure na inaasahan na ng iyong app.",
+      "folderTitle": "Folder structure ng locales/",
+      "usageTitle": "Paggamit ng useTranslation() hook",
+      "infoCards": {
+        "runtime": "Hook API",
+        "config": "I18nextProvider",
+        "placeholders": "Mga placeholder",
+        "plurals": "Mga plural"
+      }
+    },
+    "comparison": {
+      "title": "Bakit hindi na lang gumamit ng mga pangkalahatang tool?",
+      "description": "Sinisira ng mga pangkalahatang translation tool ang useTranslation() namespace JSON, mga double-brace placeholder, at mga _one/_other na kumbensyon sa plural.",
+      "rows": {
+        "setupTime": "Oras ng pag-setup",
+        "costTransparency": "Kalinaawan sa gastos",
+        "nestedJson": "Suporta sa namespace JSON",
+        "icuSafety": "Kaligtasan ng '{{placeholder}}' at plural",
+        "speed": "Bilis (52 wika)",
+        "bestFor": "Pinakamainam para sa"
+      },
+      "values": {
+        "twoMinutes": "2 minuto",
+        "hoursPerLanguage": "Mga oras bawat wika",
+        "thirtyMinutes": "30+ minuto",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Mga linggo",
+        "hours": "Mga oras",
+        "i18nextApps": "mga react-i18next app",
+        "smallProjects": "Maliliit na proyekto",
+        "enterpriseCms": "Enterprise CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Pinagkakatiwalaan ng mga react-i18next developer",
+      "quotes": {
+        "quote1": {
+          "text": "Ang React app namin ay mula sa English-only naging 12 wika sa loob ng isang hapon. Nanatiling buo ang mga namespace ng useTranslation().",
+          "author": "Sam K.",
+          "role": "React developer, SaaS startup"
+        },
+        "quote2": {
+          "text": "Gumana agad ang I18nextProvider pagkatapos i-drop ang ZIP. Walang manual na pag-merge, walang sirang '{{variables}}'.",
+          "author": "Priya M.",
+          "role": "Frontend engineer"
+        },
+        "quote3": {
+          "text": "Nakita ko ang pagtataya ng presyo bago pa ako mag-upload ng kahit isang file. Eksakto ang kailangan ko para sa isang one-off na localization job.",
+          "author": "Chris D.",
+          "role": "Freelance na React developer"
+        }
+      },
+      "stats": {
+        "localesSupported": "Mga locale na sinusuportahan",
+        "placeholderPluralSafe": "'{{placeholder}}' & ligtas sa plural",
+        "namespaceZip": "Namespace ZIP"
+      }
+    },
+    "faq": {
+      "title": "Mga madalas itanong",
+      "description": "Lahat ng kailangan mong malaman tungkol sa LocalePack para sa react-i18next.",
+      "browserLinksTitle": "Available din para sa mga browser extension:",
+      "items": {
+        "namespaces": {
+          "question": "Paano ninyo hinahawakan ang mga namespace ng react-i18next?",
+          "answer": "Mag-upload ng JSON na tumutugma sa layout ng locales/'{lang}'/ mo—isang file bawat namespace (hal. common.json, auth.json). Pinapanatili namin ang mga filename at istruktura ng folder sa output ZIP para gumana ang useTranslation('common') at useTranslation('auth') nang walang anumang pagbabago."
+        },
+        "plurals": {
+          "question": "Sinusuportahan ba ninyo ang mga plural key ng react-i18next (_one / _other)?",
+          "answer": "Oo. Isinasalin namin ang key_one, key_other, at mga kaugnay na suffix bilang magkapares na unit para manatiling wasto ang mga grammar sa bawat wika. Vina-validate ang mga set ng suffix pagkatapos ng pagsasalin."
+        },
+        "placeholders": {
+          "question": "Napapanatili ba ang mga double-brace '{{placeholders}}'?",
+          "answer": "Oo, talaga. Ang mga interpolation token tulad ng '{{name}}', '{{count}}', at anumang wrapper na inilalagay mo ay pinananatiling byte-for-byte sa isinaling output—walang sirang JSX pagkatapos ng pagsasalin."
+        },
+        "pricing": {
+          "question": "Paano kinakalkula ang pagpepresyo?",
+          "answer": "Nakabatay ang pagpepresyo sa minimum na bayad na $9.99 plus per-language na gastos na nag-i-scale ayon sa token count ng file mo. Makikita mo ang eksaktong presyo pagkatapos i-upload ang file mo."
+        },
+        "translationTime": {
+          "question": "Gaano katagal ang pagsasalin?",
+          "answer": "Karamihan ng mga trabaho ay natatapos sa loob ng wala pang 5 minuto. Pinoproseso namin ang lahat ng wika nang sabay-sabay gamit ang GPT-5. Karaniwang natatapos ang mga priority job sa 1-2 minuto."
+        },
+        "outputFormat": {
+          "question": "Ano ang output format?",
+          "answer": "Makakakuha ka ng ZIP na may locales/'{lang}'/** na ginagaya ang mga namespace mo—halimbawa locales/de/common.json katabi ng locales/en/common.json. I-drop ito sa project root mo at ipasa ito sa I18nextProvider."
+        },
+        "reactI18next": {
+          "question": "Gumagana ba ito sa useTranslation hook?",
+          "answer": "Oo. Pinapanatili ng output ZIP ang eksaktong istruktura ng namespace na inaasahan ng mga tawag mong useTranslation(). I-update lang ang i18next resources config mo para isama ang mga bagong locale folder."
+        },
+        "browserExtensions": {
+          "question": "Sinusuportahan din ba ninyo ang mga browser extension?",
+          "answer": "Oo! Sinusuportahan din ng LocalePack ang messages.json format ng Chrome, Firefox, Edge, Opera, at Safari extension, na may buong proteksyon sa placeholder at _locales/ ZIP output."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Handa ka na bang i-ship ang react-i18next app mo sa buong mundo?",
+      "description": "Magbayad nang isang beses • I-download ang namespace ZIP • Mag-ship sa buong mundo"
+    },
+    "exampleModal": {
+      "title": "Halimbawang output",
+      "description": "Tingnan kung paano ginagawang handa nang gamitin na mga locale file ng LocalePack ang react-i18next namespace JSON.",
+      "inputLabel": "Input",
+      "outputLabel": "Output",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Istruktura ng output file",
+      "outputNote": "I-unzip sa root ng iyong project. Ang bawat path na locales/'{lang}'/ ay tumutugma sa layout ng iyong in-upload—handa para sa I18nextProvider."
+    }
+  },
+  "reactNative": {
+    "hero": {
+      "badge": "Sadyang ginawa para sa React Native i18next",
+      "title": "AI localization para sa",
+      "titleHighlight": "Mga React Native app",
+      "description": "I-upload ang iyong i18next locale JSON files, pumili ng mga target na wika, magbayad nang isang beses, at i-download ang mga mobile-ready na pagsasalin para sa iyong React Native app.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & ligtas sa plural",
+        "formats": "Mobile-ready na locale bundle",
+        "pricing": "Malinaw na pagpepresyo"
+      },
+      "codePreview": {
+        "source": "Source (Ingles)",
+        "output": "Espanyol (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Paano ito gumagana",
+      "description": "Tatlong simpleng hakbang para i-localize ang iyong React Native app. I-upload ang i18next locale JSON, magbayad nang isang beses, at i-download ang mga pagsasalin na handa para sa react-native-localize.",
+      "steps": {
+        "upload": {
+          "title": "I-upload ang locale JSON",
+          "description": "I-drop ang iyong i18next locale files (hal. locales/en.json o locales/en/translation.json). Awtomatiko naming nade-detect ang '{{placeholders}}' at mga plural key."
+        },
+        "selectLanguages": {
+          "title": "Pumili ng mga wika",
+          "description": "Pumili mula sa 52 wika. Makita ang malinaw na pagpepresyo batay sa laki at pagiging kumplikado ng file mo bago ka magbayad."
+        },
+        "downloadTranslations": {
+          "title": "I-download",
+          "description": "Magbayad nang isang beses sa pamamagitan ng Stripe. Kumuha ng locale ZIP na handa para sa react-native-localize o expo-localization—parehong istruktura, isinaling mga value."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Live na demo ng pagpepresyo",
+      "title": "Estimator ng malinaw na pagpepresyo",
+      "description": "Makita nang eksakto kung magkano ang babayaran mo bago mag-upload. Kinakalkula ang pinal na quote pagkatapos ng upload batay sa pagiging kumplikado ng file at sa mga napiling wika.",
+      "uploadStep": {
+        "title": "1. I-upload ang file",
+        "dropzone": "I-drop ang JSON file dito",
+        "clickToBrowse": "o i-click para mag-browse",
+        "formatNote": "i18next locale JSON para sa React Native. Max 500KB."
+      },
+      "languageStep": {
+        "title": "2. Piliin ang mga wika",
+        "selectedCount": "{selected} sa {total} na wika ang napili"
+      },
+      "estimateStep": {
+        "title": "3. Ang iyong tantiya",
+        "languagesSelected": "Mga wikang napili",
+        "finalPriceNote": "Ang pinal na presyo ay kakalkulahin pagkatapos ma-upload ang file sa checkout page",
+        "oneTimePayment": "Isahang bayad",
+        "noSubscription": "Walang subscription"
+      }
+    },
+    "features": {
+      "title": "Ginawa para sa mga developer ng React Native",
+      "description": "Sadyang ginawa para sa i18next locale JSON sa mobile—hinahawakan ang '{{placeholders}}', mga plural key, at naglalabas ng mga file na handa para sa react-native-localize at Expo.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Suporta sa namespace at single-file",
+          "description": "Gumagana sa parehong namespace-per-file na setup at single translation.json bundle. Eksaktong tumutugma ang output sa kung ano ang nilo-load ng app mo sa runtime."
+        },
+        "placeholderSafety": {
+          "title": "Kaligtasan ng '{{placeholder}}'",
+          "description": "Pinapanatili ang mga interpolation token tulad ng '{{name}}' at '{{count}}' byte-for-byte—walang sirang string sa mga React Native component mo."
+        },
+        "pluralKeys": {
+          "title": "Pag-handle ng plural key (_one/_other)",
+          "description": "Hinahawakan ang i18next-style na paghahati ng plural para manatiling tama ang gramatika sa lahat ng target na wika sa mobile app mo."
+        },
+        "readyOutput": {
+          "title": "Handa para sa react-native-localize",
+          "description": "Mag-download ng locale ZIP na compatible sa react-native-localize, expo-localization, at i18next—parehong file structure, mga value na naisalin."
+        },
+        "parallel": {
+          "title": "Sabay-sabay na pagsasalin",
+          "description": "Sabay-sabay na isinasalin ang lahat ng wika. Karamihan ng mga job ay natatapos sa loob ng wala pang 5 minuto—mailabas ang mobile release mo ayon sa iskedyul."
+        },
+        "oneTimePayment": {
+          "title": "Isahang bayad",
+          "description": "Walang subscription, walang buwanang bayarin. Magbayad nang isang beses bawat job, i-download magpakailanman."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Paano nagkakaugnay ang React Native i18next",
+      "description": "Ang mga React Native i18next project ay naglo-load ng locale JSON sa startup sa pamamagitan ng i18next.init(). Gumagawa ang LocalePack ng lahat ng locale file sa parehong structure na inaasahan na ng app mo.",
+      "folderTitle": "Folder structure ng locales/",
+      "usageTitle": "i18next.t() sa React Native",
+      "infoCards": {
+        "runtime": "Hook API",
+        "config": "i18next.init()",
+        "placeholders": "Mga placeholder",
+        "plurals": "Mga plural"
+      }
+    },
+    "comparison": {
+      "title": "Bakit hindi na lang gumamit ng mga pangkalahatang tool?",
+      "description": "Sinisira ng mga pangkalahatang translation tool ang i18next namespace JSON, mga double-brace placeholder, at mga _one/_other na plural convention na inaasahan ng mga React Native app.",
+      "rows": {
+        "setupTime": "Oras ng pag-setup",
+        "costTransparency": "Kalinaawan sa gastos",
+        "nestedJson": "Suporta sa namespace JSON",
+        "icuSafety": "Kaligtasan ng '{{placeholder}}' at plural",
+        "speed": "Bilis (52 wika)",
+        "bestFor": "Pinakamainam para sa"
+      },
+      "values": {
+        "twoMinutes": "2 minuto",
+        "hoursPerLanguage": "Mga oras bawat wika",
+        "thirtyMinutes": "30+ minuto",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Mga linggo",
+        "hours": "Mga oras",
+        "i18nextApps": "Mga React Native app",
+        "smallProjects": "Maliliit na proyekto",
+        "enterpriseCms": "Enterprise CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Pinagkakatiwalaan ng mga developer ng React Native",
+      "quotes": {
+        "quote1": {
+          "text": "Naipadala ang aming React Native app sa 10 wika sa loob lang ng isang hapon. Direktang na-drop ang locale ZIP sa aming Expo project.",
+          "author": "Jordan T.",
+          "role": "Developer ng React Native"
+        },
+        "quote2": {
+          "text": "Nakuha ng react-native-localize ang mga isinaling file nang walang anumang pagbabago sa config. Nanatiling buo ang '{{variables}}' at mga plural key.",
+          "author": "Mei L.",
+          "role": "Engineer sa mobile"
+        },
+        "quote3": {
+          "text": "Perpekto ang pay-once na pagpepresyo para sa mga indie app release. Walang kailangang TMS subscription para sa isang beses na localization na trabaho.",
+          "author": "Alex R.",
+          "role": "Indie na developer ng mobile"
+        }
+      },
+      "stats": {
+        "localesSupported": "Mga locale na sinusuportahan",
+        "placeholderPluralSafe": "'{{placeholder}}' & ligtas sa plural",
+        "namespaceZip": "ZIP na handa para sa mobile"
+      }
+    },
+    "faq": {
+      "title": "Mga madalas itanong",
+      "description": "Lahat ng kailangan mong malaman tungkol sa LocalePack para sa React Native i18next.",
+      "browserLinksTitle": "Available din para sa mga browser extension:",
+      "items": {
+        "namespaces": {
+          "question": "Anong mga layout ng file ng React Native i18next ang sinusuportahan ninyo?",
+          "answer": "Sinusuportahan namin ang parehong single-file (locales/en.json) at namespace-per-file na mga layout (locales/en/translation.json, locales/en/common.json). Eksaktong ginagaya ng output ang source structure mo."
+        },
+        "plurals": {
+          "question": "Sinusuportahan ba ninyo ang i18next plural keys (_one / _other) para sa mobile?",
+          "answer": "Oo. Isinasalin namin ang key_one, key_other, at mga kaugnay na suffix bilang magkapares na unit para manatiling tama ang gramatika sa bawat target language na pinapadalhan ng app mo."
+        },
+        "placeholders": {
+          "question": "Napapanatili ba ang '{{placeholders}}' sa mga string ng React Native?",
+          "answer": "Oo, talaga. Ang mga interpolation token tulad ng '{{name}}', '{{count}}', at anumang custom token ay pinananatiling byte-for-byte sa lahat ng isinaling file—walang sirang runtime string."
+        },
+        "pricing": {
+          "question": "Paano kinakalkula ang pagpepresyo?",
+          "answer": "Nakabatay ang pagpepresyo sa minimum na bayad na $9.99 plus per-language na gastos na nag-i-scale ayon sa token count ng file mo. Makikita mo ang eksaktong presyo pagkatapos i-upload ang file mo."
+        },
+        "translationTime": {
+          "question": "Gaano katagal ang pagsasalin?",
+          "answer": "Karamihan ng mga trabaho ay natatapos sa loob ng wala pang 5 minuto. Pinoproseso namin ang lahat ng wika nang sabay-sabay gamit ang GPT-5—sapat na bilis para magkasya sa release pipeline mo."
+        },
+        "outputFormat": {
+          "question": "Ano ang output format?",
+          "answer": "Makakakuha ka ng ZIP na may mga locale file sa parehong structure ng source mo. I-drop ito sa project mo at i-load ito sa pamamagitan ng i18next.init() gamit ang react-native-localize o expo-localization."
+        },
+        "reactI18next": {
+          "question": "Gumagana ba ito sa Expo?",
+          "answer": "Oo. Ang output locale files ay plain JSON na compatible sa expo-localization at i18next. Walang kailangang native modules—gumagana sa parehong Expo Go at bare workflow."
+        },
+        "browserExtensions": {
+          "question": "Sinusuportahan din ba ninyo ang mga browser extension?",
+          "answer": "Oo! Sinusuportahan din ng LocalePack ang messages.json format ng Chrome, Firefox, Edge, Opera, at Safari extension, na may buong proteksyon sa placeholder at _locales/ ZIP output."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Handa ka na bang i-ship ang React Native app mo sa buong mundo?",
+      "description": "Magbayad nang isang beses • I-download ang locale ZIP • Mag-ship sa iOS at Android"
+    },
+    "exampleModal": {
+      "title": "Halimbawang output",
+      "description": "Tingnan kung paano binabago ng LocalePack ang React Native i18next locale JSON para maging mga translation file na handa nang gamitin.",
+      "inputLabel": "Input",
+      "outputLabel": "Output",
+      "inputFile": "locales/en/translation.json",
+      "outputFile": "locales/es/translation.json",
+      "outputStructure": "Istruktura ng output file",
+      "outputNote": "I-unzip sa root ng iyong proyekto. Handa na ang bawat path na locales/'{lang}'/ para sa i18next.init() gamit ang react-native-localize."
+    }
+  },
+  "vue": {
+    "hero": {
+      "badge": "Idinisenyo para sa vue-i18n",
+      "title": "AI localization para sa",
+      "titleHighlight": "Mga Vue.js app",
+      "description": "I-upload ang iyong vue-i18n JSON o YAML, pumili ng mga target na wika, magbayad nang isang beses, at i-download ang mga locale file na handa nang gamitin.",
+      "trustBullets": {
+        "icuSafe": "Sinusuportahan ang plurals na may pipe at mga placeholder na '{name}'",
+        "formats": "vue-i18n JSON at YAML",
+        "pricing": "Malinaw na pagpepresyo"
+      },
+      "codePreview": {
+        "source": "Source (Ingles)",
+        "output": "Aleman (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Paano ito gumagana",
+      "description": "Tatlong simpleng hakbang para i-localize ang iyong Vue.js project. Tumatakbo ang mga pagsasalin pagkatapos ng bayad—ini-queue namin ang mga job at gumagawa ng mga locale file sa loob ng ilang minuto.",
+      "steps": {
+        "upload": {
+          "title": "I-upload ang locale file",
+          "description": "I-drop ang iyong vue-i18n JSON o YAML file (hal. locales/en.json). Awtomatiko naming nade-detect ang pipe plurals at mga token na '{placeholder}'."
+        },
+        "selectLanguages": {
+          "title": "Pumili ng mga wika",
+          "description": "Pumili mula sa 52 wika. Makita ang malinaw na pagpepresyo batay sa laki at pagiging kumplikado ng file mo bago ka magbayad."
+        },
+        "downloadTranslations": {
+          "title": "I-download",
+          "description": "Magbayad nang isang beses sa pamamagitan ng Stripe. Ibinabalik namin ang mga locale file na may mga plural na pinaghihiwalay ng pipe at mga placeholder na '{variable}' na napanatili."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Live na demo ng pagpepresyo",
+      "title": "Estimator ng malinaw na pagpepresyo",
+      "description": "Makita nang eksakto kung magkano ang babayaran mo bago mag-upload. Kinakalkula ang pinal na quote pagkatapos ng upload batay sa pagiging kumplikado ng file at sa mga napiling wika.",
+      "uploadStep": {
+        "title": "1. I-upload ang file",
+        "dropzone": "I-drop ang JSON o YAML dito",
+        "clickToBrowse": "o i-click para mag-browse",
+        "formatNote": "Mga vue-i18n locale file (JSON o YAML). Max 500KB."
+      },
+      "languageStep": {
+        "title": "2. Piliin ang mga wika",
+        "selectedCount": "{selected} sa {total} na wika ang napili"
+      },
+      "estimateStep": {
+        "title": "3. Ang iyong tantiya",
+        "languagesSelected": "Mga wikang napili",
+        "finalPriceNote": "Ang pinal na presyo ay kakalkulahin pagkatapos ma-upload ang file sa checkout page",
+        "oneTimePayment": "Isahang bayad",
+        "noSubscription": "Walang subscription"
+      }
+    },
+    "features": {
+      "title": "Ginawa para sa mga vue-i18n developer",
+      "description": "Idinisenyo para sa vue-i18n pipe plurals, mga token na '{placeholder}', at mga nested na message object—hindi isang pangkalahatang translation tool.",
+      "items": {
+        "pluralPipes": {
+          "title": "Pag-handle ng pipe plural",
+          "description": "Tamang hinahandle ang mga vue-i18n plural na pinaghihiwalay ng pipe tulad ng \"car | cars\" at \"no items | one item | '{n}' items\" ayon sa bawat target na wika."
+        },
+        "placeholderSafety": {
+          "title": "Kaligtasan ng '{placeholder}'",
+          "description": "Pinapanatili ang mga vue-i18n interpolation token tulad ng '{name}', '{count}', at named formatting nang eksakto—walang sirang mga string pagkatapos ng pagsasalin."
+        },
+        "jsonYaml": {
+          "title": "Suporta sa JSON at YAML",
+          "description": "Mag-upload ng alinman sa JSON o YAML na locale file. Nade-detect namin ang format at ibinabalik ang mga pagsasalin sa parehong format na in-upload mo."
+        },
+        "readyOutput": {
+          "title": "Handa nang output",
+          "description": "I-download ang mga locale file na handa na para sa createI18n() ng vue-i18n—parehong istruktura, isinaling mga value, at puwede nang ilagay sa iyong proyekto."
+        },
+        "parallel": {
+          "title": "Sabay-sabay na pagsasalin",
+          "description": "Sabay-sabay na isinasalin ang lahat ng wika. Karamihan ng mga trabaho ay natatapos sa loob ng wala pang 5 minuto."
+        },
+        "oneTimePayment": {
+          "title": "Isahang bayad",
+          "description": "Walang subscription, walang buwanang bayarin. Magbayad nang isang beses bawat job, i-download magpakailanman."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Paano nagkakaugnay ang mga vue-i18n locale file",
+      "description": "Ang mga proyektong vue-i18n ay nagtatago ng mga locale message sa JSON o YAML files sa ilalim ng locales/. Gumagawa ang LocalePack ng parehong istruktura para sa bawat wikang pipiliin mo.",
+      "folderTitle": "Folder structure ng locales/",
+      "usageTitle": "Paggamit ng $t() sa mga template",
+      "infoCards": {
+        "runtime": "Template API",
+        "config": "Config",
+        "placeholders": "Mga placeholder",
+        "plurals": "Mga plural"
+      }
+    },
+    "comparison": {
+      "title": "Bakit hindi na lang gumamit ng mga pangkalahatang tool?",
+      "description": "Madalas masira ng mga pangkalahatang translation tool ang vue-i18n pipe plurals, mga token na '{placeholder}', at mga nested na istruktura ng mensahe.",
+      "rows": {
+        "setupTime": "Oras ng pag-setup",
+        "costTransparency": "Kalinaawan sa gastos",
+        "nestedJson": "Suporta para sa nested JSON/YAML",
+        "pluralSafety": "'{placeholder}' at kaligtasan sa plural",
+        "speed": "Bilis (52 wika)",
+        "bestFor": "Pinakamainam para sa"
+      },
+      "values": {
+        "twoMinutes": "2 minuto",
+        "hoursPerLanguage": "Mga oras bawat wika",
+        "thirtyMinutes": "30+ minuto",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Mga linggo",
+        "hours": "Mga oras",
+        "vueApps": "Mga app na Vue.js at Nuxt",
+        "smallProjects": "Maliliit na proyekto",
+        "enterpriseCms": "Enterprise CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Pinagkakatiwalaan ng mga Vue.js developer",
+      "quotes": {
+        "quote1": {
+          "text": "Ang aming Vue app ay mula sa English-only naging 12 wika sa loob lang ng isang hapon. Bumalik na buo ang pipe plurals at mga placeholder na '{name}'.",
+          "author": "Marco S.",
+          "role": "Full-stack developer, Vue SPA"
+        },
+        "quote2": {
+          "text": "Sa wakas, isang tool na nakakaunawa sa format ng vue-i18n. Diretso nang nailagay ang output sa aming locales/ folder—walang manu-manong pag-aayos.",
+          "author": "Claire D.",
+          "role": "Frontend engineer, Nuxt app"
+        },
+        "quote3": {
+          "text": "Nabenta ako ng malinaw na pagpepresyo. Nakita ko ang estimate bago pa mag-upload ng kahit isang locale file.",
+          "author": "Jin K.",
+          "role": "Open source contributor"
+        }
+      },
+      "stats": {
+        "localesSupported": "Mga locale na sinusuportahan",
+        "placeholderPluralSafe": "Ligtas sa placeholder at plural",
+        "readyOutput": "Handa nang output"
+      }
+    },
+    "faq": {
+      "title": "Mga madalas itanong",
+      "description": "Lahat ng kailangan mong malaman tungkol sa LocalePack para sa vue-i18n.",
+      "browserLinksTitle": "Available din para sa mga browser extension:",
+      "items": {
+        "plurals": {
+          "question": "Paano ninyo hinahawakan ang mga vue-i18n pipe plural?",
+          "answer": "Pina-parse at isinasalin namin ang bawat plural form na pinaghihiwalay ng pipe (hal. \"car | cars\" o \"no items | one item | '{n}' items\") bilang magkapares na unit para manatiling valid ang mga grammar. Ang mas kumplikadong plural rules kada wika ay hinahawakan sa model pass."
+        },
+        "placeholders": {
+          "question": "Napapanatili ba ang mga token na '{placeholder}'?",
+          "answer": "Oo, siguradong-sigurado. Ang mga interpolation token gaya ng '{name}', '{count}', at mga linked locale message (@:key) ay pinananatiling byte-for-byte kung saan dapat lumitaw ang mga ito sa isinaling teksto."
+        },
+        "yaml": {
+          "question": "Sinusuportahan ba ninyo ang mga YAML locale file?",
+          "answer": "Oo. Mag-upload ng alinman sa JSON o YAML—awtomatiko naming nade-detect ang format. Ibinabalik ang output sa parehong format na in-upload mo para maipasok mo ito diretso sa iyong proyekto."
+        },
+        "pricing": {
+          "question": "Paano kinakalkula ang pagpepresyo?",
+          "answer": "Ang pagpepresyo ay nakabatay sa minimum na bayad na $9.99 plus isang per-language na gastos na nag-i-scale ayon sa token count ng iyong file. Ang mas malalaki o mas kumplikadong file ay maaaring bahagyang mas mahal. Makikita mo ang eksaktong presyo pagkatapos i-upload ang iyong file."
+        },
+        "translationTime": {
+          "question": "Gaano katagal ang pagsasalin?",
+          "answer": "Karamihan ng mga job ay natatapos sa loob ng wala pang 5 minuto. Pinoproseso namin ang lahat ng wika nang sabay-sabay gamit ang GPT-5. Ang mga priority job ay pinoproseso bago ang pila at karaniwang natatapos sa loob ng 1-2 minuto."
+        },
+        "outputFormat": {
+          "question": "Ano ang output format?",
+          "answer": "Makakakuha ka ng mga locale file na tumutugma sa format ng iyong in-upload (JSON o YAML). Bawat file ay kumpletong salin na handa para sa createI18n() configuration ng vue-i18n."
+        },
+        "nuxt": {
+          "question": "Gumagana ba ito sa Nuxt i18n?",
+          "answer": "Oo. Ginagamit ng Nuxt i18n ang vue-i18n sa ilalim ng hood. Hangga't sumusunod ang iyong mga source file sa vue-i18n message format, ang aming output ay ganap na compatible sa configuration ng @nuxtjs/i18n module."
+        },
+        "browserExtensions": {
+          "question": "Sinusuportahan din ba ninyo ang mga browser extension?",
+          "answer": "Oo! Sinusuportahan din ng LocalePack ang messages.json format ng Chrome, Firefox, Edge, Opera, at Safari extension, na may buong proteksyon sa placeholder at _locales/ ZIP output."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Handa ka na bang i-ship ang iyong Vue.js app sa buong mundo?",
+      "description": "Magbayad nang isang beses • I-download ang mga locale file • Mag-ship sa buong mundo"
+    },
+    "exampleModal": {
+      "title": "Halimbawang output",
+      "description": "Tingnan kung paano binabago ng LocalePack ang mga vue-i18n locale file tungo sa mga saling handa nang gamitin.",
+      "inputLabel": "Input",
+      "outputLabel": "Output",
+      "inputFile": "locales/en.json",
+      "outputFile": "locales/de.json",
+      "outputStructure": "Istruktura ng output file",
+      "outputNote": "Ilagay ang mga locale file sa locales/ directory ng iyong proyekto. Bawat file ay tumutugma sa istruktura ng iyong in-upload."
+    }
+  },
+  "browserTech": {
+    "title": "Paano gumagana ang i18n ng {browserName} extension",
+    "folderStructureLabel": "Istruktura ng _locales/ folder",
+    "runtimeApiLabel": "Runtime API",
+    "exampleCallLabel": "Halimbawang tawag",
+    "requiredInManifestLabel": "Kinakailangan sa manifest"
+  },
+  "browserConfig": {
+    "chrome": {
+      "extensionTerm": "Mga extension ng Chrome",
+      "extensionTermSingular": "Extension ng Chrome",
+      "storeName": "Chrome Web Store",
+      "badge": "Sadyang ginawa para sa mga extension ng Chrome",
+      "heroHighlight": "Mga extension ng Chrome",
+      "bestFor": "Mga extension ng Chrome",
+      "formatNote": "Format ng Chrome extension lang. Max 500KB.",
+      "testimonialQuote": "Sa wakas, isang tool na nakakaunawa sa format ng Chrome extension. Wala nang pag-aayos ng mga sirang placeholder pagkatapos ng pagsasalin.",
+      "techSection": {
+        "formatNote": "Idinedeklara ng mga Chrome extension ang \"default_locale\" sa manifest.json para paganahin ang i18n. Pagkatapos, binabasa ng browser ang mga locale string mula sa _locales/{locale}/messages.json habang tumatakbo. Bawat key ay may field na \"message\", opsyonal na \"description\" para sa konteksto, at opsyonal na \"placeholders\" para sa mga dynamic na value — na lahat ay native na nauunawaan ng LocalePack.",
+        "storeNote": "Awtomatikong ipinapakita ng Chrome Web Store ang pangalan at paglalarawan ng iyong extension sa locale ng bisita kapag ang _locales/ ay naglalaman ng folder para sa kanilang wika.",
+        "blogLink": {
+          "label": "Alamin ang format ng _locales →"
+        }
+      }
+    },
+    "firefox": {
+      "extensionTerm": "Mga add-on ng Firefox",
+      "extensionTermSingular": "Add-on ng Firefox",
+      "storeName": "Mga Add-on ng Firefox (AMO)",
+      "badge": "Sadyang ginawa para sa mga add-on ng Firefox",
+      "heroHighlight": "Mga add-on ng Firefox",
+      "bestFor": "Mga add-on ng Firefox",
+      "formatNote": "Format ng Firefox WebExtension lang. Max 500KB.",
+      "testimonialQuote": "Sa wakas, isang tool na nakakaunawa sa format ng Firefox add-on. Wala nang pag-aayos ng mga sirang placeholder pagkatapos ng pagsasalin.",
+      "techSection": {
+        "formatNote": "Ginagamit ng Firefox WebExtensions ang parehong format na messages.json sa ilalim ng _locales/. Kinakailangan ang field na \"default_locale\" sa manifest.json tuwing umiiral ang _locales/ directory — kapag inalis ito, mare-reject ang add-on. Binabasa ng browser.i18n API ang mga locale string habang tumatakbo, na may ganap na suporta para sa $PLACEHOLDER$ substitution.",
+        "storeNote": "Ipinapakita ng AMO (addons.mozilla.org) ang pangalan at paglalarawan ng iyong add-on sa locale ng reviewer kapag naroon ang _locales/. Ang pare-parehong mga salin sa lahat ng locale ay nagpapataas ng approval rate sa store.",
+        "blogLink": {
+          "label": "Mas malalim na pagtalakay sa Firefox i18n →"
+        }
+      }
+    },
+    "edge": {
+      "extensionTerm": "Mga extension ng Edge",
+      "extensionTermSingular": "Extension ng Edge",
+      "storeName": "Mga Add-on ng Microsoft Edge",
+      "badge": "Sadyang ginawa para sa mga extension ng Edge",
+      "heroHighlight": "Mga extension ng Edge",
+      "bestFor": "Mga extension ng Edge",
+      "formatNote": "Format ng Edge extension lang. Max 500KB.",
+      "testimonialQuote": "Sa wakas, isang tool na nakakaunawa sa format ng Edge extension. Wala nang pag-aayos ng mga sirang placeholder pagkatapos ng pagsasalin.",
+      "techSection": {
+        "formatNote": "Gumagamit ang mga Microsoft Edge extension ng kaparehong-kaparehong Chromium i18n format — ang parehong _locales/{locale}/messages.json na istruktura gaya ng Chrome. Kung naka-target na ang iyong extension sa Chrome, gagana ang output ng LocalePack para sa Edge nang walang anumang pagbabago.",
+        "chromiumCompatNote": "Nakabatay ang Edge sa Chromium. Anumang _locales ZIP na gumagana para sa Chrome ay gagana rin para sa Edge nang walang pagbabago.",
+        "storeNote": "Binabasa ng Microsoft Edge Add-ons store ang _locales/ para ipakita ang mga naka-localize na pangalan at paglalarawan ng extension sa mga user na nagba-browse ng store sa kanilang wika.",
+        "blogLink": {
+          "label": "Alamin ang Chromium i18n format →"
+        }
+      }
+    },
+    "opera": {
+      "extensionTerm": "Mga extension ng Opera",
+      "extensionTermSingular": "Extension ng Opera",
+      "storeName": "Mga Addon ng Opera",
+      "badge": "Sadyang ginawa para sa mga extension ng Opera",
+      "heroHighlight": "Mga extension ng Opera",
+      "bestFor": "Mga extension ng Opera",
+      "formatNote": "Format ng Opera extension lang. Max 500KB.",
+      "testimonialQuote": "Sa wakas, isang tool na nakakaunawa sa format ng Opera extension. Wala nang pag-aayos ng mga sirang placeholder pagkatapos ng pagsasalin.",
+      "techSection": {
+        "formatNote": "Ang mga extension ng Opera ay binuo sa Chromium WebExtension platform — kaparehong _locales/{locale}/messages.json na istruktura gaya ng Chrome. Available ang chrome.i18n API sa Opera nang walang pagbabago, at ang ZIP output ng LocalePack ay drop-in compatible.",
+        "chromiumCompatNote": "Ang Opera ay nakabatay sa Chromium. Anumang _locales ZIP na gumagana para sa Chrome ay gagana rin para sa Opera nang as-is.",
+        "storeNote": "Ang Opera Addons store ay nagsisilbi sa mga user sa maraming locale. Ang kumpletong _locales/ folder ay malaking nagpapahusay sa discoverability para sa mga user na hindi nagsasalita ng Ingles.",
+        "blogLink": {
+          "label": "Alamin ang Chromium i18n format →"
+        }
+      }
+    },
+    "safari": {
+      "extensionTerm": "Mga extension ng Safari",
+      "extensionTermSingular": "Extension ng Safari",
+      "storeName": "App Store (Mga Extension ng Safari)",
+      "badge": "Sadyang ginawa para sa mga extension ng Safari",
+      "heroHighlight": "Mga extension ng Safari",
+      "bestFor": "Mga extension ng Safari",
+      "formatNote": "Safari WebExtension format lang. Max 500KB.",
+      "testimonialQuote": "Sa wakas, isang tool na nakakaunawa sa format ng Safari extension. Wala nang pag-aayos ng mga sirang placeholder pagkatapos ng pagsasalin.",
+      "techSection": {
+        "formatNote": "Gumagamit ang Safari Web Extensions ng kaparehong WebExtension format gaya ng Chrome at Firefox — magkaparehong _locales/{locale}/messages.json na istruktura. Inampon ng Apple ang standard na format para gawing madali ang pag-port ng mga umiiral na extension. Available ang browser.i18n API sa Safari Web Extensions, at ganap na compatible ang output ng LocalePack.",
+        "storeNote": "Ipinapakita ng Mac App Store at iOS App Store ang naka-localize na pangalan at paglalarawan ng iyong extension kapag ang _locales/ ay naglalaman ng wika ng user. Iginagalang ng App Store Connect ang mga locale code sa iyong _locales/ folder.",
+        "blogLink": {
+          "label": "Mga tala sa i18n ng Safari Web Extensions →"
+        }
+      }
+    },
+    "nextjs": {
+      "extensionTerm": "Mga Next.js app",
+      "extensionTermSingular": "Next.js app",
+      "storeName": "Vercel / self-hosted",
+      "badge": "Sadyang ginawa para sa next-intl & react-i18next",
+      "heroHighlight": "Mga Next.js app",
+      "bestFor": "Next.js / React i18n",
+      "formatNote": "next-intl, react-i18next, i18next, simpleng JSON. Max 500KB.",
+      "testimonialQuote": "In-upload namin ang aming next-intl messages.json at nakakuha kami ng perpektong naka-istrukturang mga locale file sa loob ng ilang minuto.",
+      "techSection": {
+        "formatNote": "Gumagamit ang Next.js i18n ng mga nested JSON file sa ilalim ng messages/ o locales/. Awtomatikong nade-detect ng LocalePack ang mga format na next-intl, react-i18next, at i18next, pinapanatili ang '{variable}' at '{{variable}}' na mga placeholder, at hinahawakan ang mga ICU plural message.",
+        "storeNote": "I-deploy ang mga locale file sa iyong messages/ o public/locales/ directory. Binabasa ng next-intl mula sa messages/{locale}.json bilang default.",
+        "blogLink": {
+          "label": "Unawain ang messages.json format →"
+        }
+      }
+    }
+  },
+  "breadcrumbs": {
+    "home": "Home",
+    "guides": "Mga Gabay",
+    "successCases": "Mga Kaso ng Tagumpay",
+    "browserLabels": {
+      "chrome": "Mga Extension ng Chrome",
+      "firefox": "Mga Add-on ng Firefox",
+      "edge": "Mga Extension ng Edge",
+      "safari": "Mga Extension ng Safari",
+      "opera": "Mga Extension ng Opera",
+      "nextjs": "Mga Next.js App",
+      "i18next": "i18next JSON Lokalisasyon",
+      "vue": "Mga Vue.js App",
+      "react-i18next": "react-i18next Lokalisasyon",
+      "react-native": "Lokalisasyon ng React Native"
+    }
+  },
+  "privacy": {
+    "title": "Patakaran sa Privacy"
+  },
+  "terms": {
+    "title": "Mga Tuntunin ng Serbisyo"
+  },
+  "support": {
+    "title": "Makipag-ugnayan sa Suporta",
+    "backToHome": "Bumalik sa home",
+    "messageSent": "Naipadala na ang mensahe!",
+    "messageSentDesc": "Babalikan ka namin sa lalong madaling panahon.",
+    "sendAnother": "Magpadala ng isa pang mensahe",
+    "cardDesc": "May tanong o isyu? Nandito kami para tumulong.",
+    "nameLabel": "Pangalan",
+    "nameOptional": "(opsyonal)",
+    "namePlaceholder": "Iyong pangalan",
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "Mangyaring maglagay ng wastong email address",
+    "orderIdLabel": "ID ng Order",
+    "orderIdPlaceholder": "hal., abc123-def456",
+    "orderIdHelp": "Kung ang iyong katanungan ay tungkol sa isang partikular na order, pakilagay ang order ID",
+    "messageLabel": "Mensahe",
+    "messagePlaceholder": "Ilarawan ang iyong isyu o tanong...",
+    "recaptchaRequired": "Pakikumpleto ang pag-verify ng reCAPTCHA.",
+    "sending": "Ipinapadala...",
+    "sendButton": "Ipadala ang Mensahe",
+    "directEmailText": "Maaari mo rin kaming i-email nang direkta sa"
+  },
+  "auth": {
+    "signInTitle": "Mag-sign in sa iyong account",
+    "signUpTitle": "Gumawa ng iyong account",
+    "emailLabel": "Email",
+    "emailPlaceholder": "Ilagay ang iyong email",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "Ilagay ang iyong password",
+    "loading": "Naglo-load...",
+    "signInButton": "Mag-sign in",
+    "signUpButton": "Mag-sign up",
+    "orContinueWith": "O magpatuloy gamit ang",
+    "newToPlatform": "Bago sa aming platform?",
+    "alreadyHaveAccount": "May account ka na?",
+    "createAccount": "Gumawa ng account",
+    "signInToExisting": "Mag-sign in sa kasalukuyang account",
+    "errors": {
+      "authRequired": "Kailangan ang authentication",
+      "invalidCredentials": "Hindi wasto ang email o password. Pakisubukan muli.",
+      "signUpFailed": "Hindi nagawang gumawa ng account. Pakisubukan muli.",
+      "googleSignInFailed": "Nabigo ang pag-sign in gamit ang Google. Pakisubukan muli.",
+      "generic": "May naganap na error. Pakisubukang muli.",
+      "passwordSameAsCurrent": "Dapat iba ang bagong password sa kasalukuyang password.",
+      "passwordMismatch": "Hindi magkatugma ang bagong password at ang password sa kumpirmasyon.",
+      "updatePasswordFailed": "Hindi na-update ang password.",
+      "incorrectPasswordDelete": "Maling password. Nabigo ang pagbura ng account.",
+      "deleteAccountFailed": "Hindi nabura ang account. Pakisubukang muli.",
+      "updateAccountFailed": "Hindi na-update ang account."
+    },
+    "success": {
+      "passwordUpdated": "Matagumpay na na-update ang password.",
+      "accountUpdated": "Matagumpay na na-update ang account."
+    }
+  },
+  "dashboard": {
+    "copyToClipboard": "Kopyahin sa clipboard",
+    "loading": "Naglo-load...",
+    "getStarted": "Magsimula"
+  },
+  "storeListing": {
+    "hero": {
+      "badge": "Pagsasalin ng listing sa Chrome Web Store",
+      "title": "Isalin ang iyong",
+      "titleHighlight": "listing sa Chrome Web Store",
+      "description": "Ilagay ang pangalan ng iyong extension, maikling paglalarawan, at paglalarawan sa store. Kumuha ng mga pagsasalin para sa 52 locale sa isang ZIP na handa nang i-upload.",
+      "tryItNow": "Subukan ngayon",
+      "trustBullets": {
+        "cwsReady": "Output na handa para sa CWS",
+        "charLimits": "Ipinapatupad ang mga limitasyon sa karakter",
+        "transparentPricing": "Malinaw na pagpepresyo"
+      },
+      "codePreview": {
+        "source": "Source (Ingles)",
+        "output": "Aleman (output)"
+      },
+      "localesBadge": "52 locale"
+    },
+    "howItWorks": {
+      "title": "Paano ito gumagana",
+      "description": "Tatlong simpleng hakbang para i-localize ang iyong listing sa Chrome Web Store. Walang kailangang i-upload na file — i-type lang ang teksto ng iyong listing.",
+      "steps": {
+        "enterListing": {
+          "title": "Ilagay ang iyong listing",
+          "description": "Punan ang 3 field: Pangalan ng Extension (75 chars), Maikling Paglalarawan (132 chars), at Paglalarawan sa Store (16,000 chars). Vina-validate namin ang mga limitasyon sa karakter nang real time."
+        },
+        "selectLanguages": {
+          "title": "Pumili ng mga wika at tingnan ang presyo",
+          "description": "Pumili mula sa 52 wika. Tingnan ang malinaw na pagpepresyo batay sa haba ng iyong teksto bago ka magbayad."
+        },
+        "downloadZip": {
+          "title": "I-download ang ZIP",
+          "description": "Magbayad nang isang beses sa pamamagitan ng Stripe. Gumagawa kami ng _locales/'{lang}'/messages.json files na may appName, shortDesc, at storeDesc keys — naka-bundle sa isang ZIP."
+        }
+      }
+    },
+    "features": {
+      "title": "Ginawa para sa mga CWS publisher",
+      "description": "Sadyang ginawa para sa pagsasalin ng listing sa Chrome Web Store. Hindi ito pangkalahatang translation tool.",
+      "items": {
+        "cwsFormatAware": {
+          "title": "Alam ang format ng CWS",
+          "description": "Ginawa partikular para sa mga field ng listing sa Chrome Web Store: Pangalan ng Extension (75 chars), Maikling Paglalarawan (132 chars), at Paglalarawan sa Store (16,000 chars)."
+        },
+        "charLimitEnforcement": {
+          "title": "Pagpapatupad ng limitasyon sa bilang ng karakter",
+          "description": "Bawat pagsasalin ay vina-validate laban sa mga limitasyon sa karakter ng CWS kada field at kada wika. Walang kailangang manu-manong pag-check."
+        },
+        "marketingQuality": {
+          "title": "Mga pagsasaling pang-marketing ang kalidad",
+          "description": "Naka-tune ang AI para sa marketing copy — natural at nakakahikayat na mga pagsasalin na pinananatili ang emoji, formatting, at mga pangalan ng brand."
+        },
+        "zipExport": {
+          "title": "ZIP export + automation script",
+          "description": "Mag-download ng ZIP na may _locales/'{lang}'/messages.json na istruktura kasama ang automation script para sa maramihang pag-upload sa CWS Dashboard."
+        },
+        "parallelProcessing": {
+          "title": "Sabay-sabay na pagproseso",
+          "description": "Sabay-sabay na isinasalin ang lahat ng 52 wika. Karamihan sa mga trabaho ay natatapos sa loob ng wala pang 5 minuto."
+        },
+        "oneTimePayment": {
+          "title": "Isahang bayad",
+          "description": "Walang subscription, walang buwanang bayarin. Magbayad nang isang beses bawat job, i-download magpakailanman."
+        }
+      }
+    },
+    "comparison": {
+      "title": "Bakit hindi na lang magsalin nang mano-mano?",
+      "description": "52 wika × 3 field = 156 na magkakahiwalay na salin. Ginagawa ito ng LocalePack sa loob ng ilang minuto.",
+      "rows": {
+        "setupTime": "Oras ng pag-setup",
+        "charLimitEnforcement": "Pagpapatupad ng limitasyon sa bilang ng karakter",
+        "cwsFormatOutput": "Output na nasa format ng CWS",
+        "automationScript": "May kasamang automation script",
+        "speed": "Bilis (52 wika)",
+        "bestFor": "Pinakamainam para sa"
+      },
+      "values": {
+        "twoMinutes": "2 minuto",
+        "hoursPerLanguage": "Mga oras bawat wika",
+        "thirtyMinutes": "30+ minuto",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Mga linggo",
+        "hours": "Mga oras",
+        "cwsListings": "Mga listing sa CWS",
+        "oneToTwoLanguages": "1-2 wika",
+        "enterpriseWebApps": "Mga web app para sa enterprise"
+      }
+    },
+    "faq": {
+      "title": "Mga madalas itanong",
+      "description": "Lahat ng kailangan mong malaman tungkol sa pagsasalin ng CWS listing.",
+      "crossLinksTitle": "Available din:",
+      "crossLinks": {
+        "chromeExtension": "Extension ng Chrome",
+        "nextjs": "Next.js"
+      },
+      "items": {
+        "differenceVsExtension": {
+          "question": "Ano ang pagkakaiba nito kumpara sa pagsasalin gamit ang Chrome extension?",
+          "answer": "Isinasalin ng module ng Chrome extension ang messages.json file sa loob ng extension mo (mga UI string). Isinasalin naman ng module na ito ang listing mo sa Chrome Web Store — ang pangalan, maikling paglalarawan, at buong store description na nakikita ng mga user sa store page. Pareho silang gumagawa ng parehong _locales/ ZIP format."
+        },
+        "charLimits": {
+          "question": "Ano ang mga limitasyon sa bilang ng karakter?",
+          "answer": "Pangalan ng Extension: max 75 karakter, Maikling Paglalarawan: max 132 karakter, Store Description: max 16,000 karakter. Ipinapatupad ang mga limitasyong ito kada wika — tinitiyak naming pasok ang bawat salin sa mga limitasyon ng CWS."
+        },
+        "uploadTranslations": {
+          "question": "Paano ko ia-upload ang mga salin sa Chrome Web Store?",
+          "answer": "Kasama sa ZIP mo ang automation script (automate.js). Buksan ang CWS Developer Dashboard → tab na Store Listing, i-paste ang script sa DevTools console, piliin ang _locales folder, at awtomatiko nitong pinupunan ang lahat ng wika. May kasamang step-by-step na gabay."
+        },
+        "storeDescManifest": {
+          "question": "Ano ang mangyayari sa storeDesc sa manifest.json?",
+          "answer": "HINDI ginagamit ang storeDesc key sa manifest.json — para lang ito sa CWS Dashboard. Tinutukoy ng manifest.json mo ang appName at shortDesc gamit ang __MSG_appName__ at __MSG_shortDesc__ na mga placeholder. Hiwalay na ina-upload ang store description sa pamamagitan ng CWS UI."
+        },
+        "pricing": {
+          "question": "Paano kinakalkula ang pagpepresyo?",
+          "answer": "Nakabatay ang pagpepresyo sa minimum na bayad na $9.99 plus gastos kada wika na nag-i-scale ayon sa token count ng text mo. Mas mahahabang store description = mas mataas na presyo. Makikita mo ang eksaktong presyo bago ka magbayad."
+        },
+        "emojiFormatting": {
+          "question": "Napapanatili ba ang emoji at formatting?",
+          "answer": "Oo. Pinapanatili ng aming AI ang mga emoji character (🔥, ⭐, atbp.), mga line break, bullet point, numbered list, at mga brand name nang eksakto gaya ng pagkakasulat mo. Ang naisasa-translate lang na text ang kino-convert."
+        },
+        "supportedLanguages": {
+          "question": "Anong mga wika ang sinusuportahan?",
+          "answer": "Sinusuportahan namin ang lahat ng 52 locale ng Chrome Web Store: German, French, Spanish, Japanese, Korean, Chinese (Simplified & Traditional), Arabic, Hindi, Russian, at marami pang iba. Bawat locale ay gumagamit ng tamang CWS locale code."
+        },
+        "inExtensionStrings": {
+          "question": "Puwede ko rin bang isalin ang mga in-extension string ko?",
+          "answer": "Oo! Gamitin ang aming Chrome extension module para isalin ang iyong messages.json file para sa mga in-extension UI string. Pareho ang output format ng dalawang module na _locales/ ZIP, kaya puwede mong pagsamahin ang mga output."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "Pinagkakatiwalaan ng mga CWS publisher",
+      "quotes": {
+        "quote1": {
+          "text": "Ang manu-manong pagsasalin ng CWS listing ko sa 20 wika ay inabot ako ng isang buong araw. Ginawa ng LocalePack ang lahat ng 52 sa loob ng wala pang 5 minuto.",
+          "author": "Alex R.",
+          "role": "Indie dev, Tab Manager extension"
+        },
+        "quote2": {
+          "text": "Ang automation script pa lang ay nakatipid na sa akin ng ilang oras ng pag-click sa CWS Dashboard language switcher. Talagang game-changer.",
+          "author": "Priya M.",
+          "role": "Publisher ng extension"
+        },
+        "quote3": {
+          "text": "Palaging sakit sa ulo ang mga character limit sa isinaling teksto. Awtomatikong hinahandle ito ng LocalePack — wala nang napuputol na store description.",
+          "author": "Jonas K.",
+          "role": "Ahensya ng Chrome extension"
+        }
+      },
+      "stats": {
+        "localesSupported": "Mga locale na sinusuportahan",
+        "fieldsPerLocale": "Mga field bawat locale",
+        "readyToUpload": "Handa nang i-upload"
+      }
+    },
+    "finalCta": {
+      "title": "Handa ka na bang i-localize ang iyong Chrome Web Store listing?",
+      "description": "Isang beses magbayad • I-download ang ZIP • I-upload sa CWS sa loob ng ilang segundo",
+      "tryLocalePack": "Subukan ang LocalePack"
+    },
+    "codeExample": {
+      "title": "Paano gumagana ang CWS listing i18n",
+      "descriptionPart1": "Ginagamit ng Chrome Web Store ang parehong",
+      "descriptionPart2": "istruktura ng folder gaya ng in-extension i18n. Ang pangalan ng listing mo at maikling paglalarawan ay nire-reference sa",
+      "descriptionPart3": "sa pamamagitan ng",
+      "descriptionPart4": "mga placeholder, habang ang buong store description ay direktang ina-upload sa CWS Dashboard.",
+      "folderStructureLabel": "Istruktura ng _locales/ folder",
+      "messagesJsonLabel": "messages.json (bawat locale)",
+      "manifestJsonLabel": "manifest.json",
+      "charLimits": {
+        "appName": "appName",
+        "shortDesc": "shortDesc",
+        "storeDesc": "storeDesc",
+        "appNameLimit": "max 75 character",
+        "shortDescLimit": "max 132 character",
+        "storeDescLimit": "max 16,000 character"
+      },
+      "footerNote": "Awtomatikong ipinapakita ng Chrome Web Store ang pangalan ng extension mo at maikling paglalarawan sa locale ng bisita. Ang store description ay kailangang i-upload kada wika sa pamamagitan ng CWS Dashboard — may kasamang automation script ang LocalePack para magawa ito sa loob ng ilang segundo."
+    }
+  },
+  "storeListingEstimator": {
+    "badge": "Live na demo ng pagpepresyo",
+    "title": "Estimator ng malinaw na pagpepresyo",
+    "description": "Ilagay ang teksto ng listing mo, pumili ng mga wika, at makita ang presyo bago ka magbayad.",
+    "enterListingTitle": "1. Ilagay ang listing mo",
+    "selectLanguagesTitle": "2. Piliin ang mga wika",
+    "estimateTitle": "3. Ang iyong tantiya",
+    "extensionNameLabel": "Pangalan ng Extension",
+    "shortDescLabel": "Maikling Paglalarawan",
+    "storeDescLabel": "Paglalarawan sa Store",
+    "extensionNamePlaceholder": "hal. Dark Mode",
+    "shortDescPlaceholder": "hal. I-on ang Dark Mode sa isang click lang.",
+    "storeDescPlaceholder": "Buong paglalarawan sa store...",
+    "fieldsNote": "3 field → isasalin sa lahat ng napiling wika",
+    "fields": "Mga Field",
+    "fieldsValue": "3 (pangalan, maikli, buo)",
+    "finalPriceNote": "Ang pinal na presyo ay kakalkulahin pagkatapos ng pagsusumite sa checkout page",
+    "selectedCount": "{selected} sa {total} na wika ang napili",
+    "languagesSelected": "Mga wikang napili",
+    "oneTimePaymentNote": "Isang beses na bayad • Walang subscription"
+  },
+  "server": {
+    "error": {
+      "ORDER_NOT_FOUND": "Hindi nahanap ang order",
+      "FILE_REQUIRED": "Kailangan ang file",
+      "FILE_NOT_UPLOADED": "Paki-upload muna ang isang file",
+      "FILE_UPLOAD_FAILED": "Hindi na-upload ang file. Pakisubukan muli.",
+      "INVALID_LANGUAGES": "Mangyaring pumili ng kahit isang target na wika",
+      "PRICE_MISMATCH": "Nagbago ang presyo. Paki-refresh at subukang muli.",
+      "ZIP_NOT_READY": "Hindi pa handa ang iyong ZIP. Pakihintay.",
+      "ORDER_RETRY_AFTER_DOWNLOAD": "Hindi na maaaring subukang muli ang order pagkatapos ma-download",
+      "ORDER_ALREADY_PAID": "Nabayaran na ang order na ito",
+      "ORDER_ALREADY_REFUNDED": "Na-refund na ang order na ito",
+      "NO_PAYMENT_RECORD": "Walang payment record ang order",
+      "INVALID_ORDER_STATUS": "Wala sa kinakailangang status ang order para sa aksyong ito",
+      "STRIPE_SESSION_NOT_FOUND": "Walang nahanap na bayad na payment session para sa order na ito",
+      "RECAPTCHA_REQUIRED": "Kailangan ang reCAPTCHA verification",
+      "RECAPTCHA_FAILED": "Nabigo ang reCAPTCHA verification",
+      "TOKEN_NOT_AUTHORIZED": "Wala kang awtorisasyon para ma-access ang order na ito",
+      "INVALID_TOKEN": "Hindi wasto o nag-expire na session token",
+      "ADMIN_KEY_NOT_CONFIGURED": "Hindi naka-configure ang admin access",
+      "INVALID_ADMIN_KEY": "Hindi wasto ang admin credentials",
+      "MISSING_STRIPE_SIGNATURE": "Nawawala ang payment signature",
+      "MISSING_RAW_BODY": "Hindi wastong payment request",
+      "WEBHOOK_PROCESSING_FAILED": "Nabigo ang pagproseso ng bayad",
+      "UNKNOWN": "May naganap na hindi inaasahang error. Pakisubukan muli."
+    }
+  }
+}

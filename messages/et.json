@@ -1,0 +1,1912 @@
+{
+  "metadata": {
+    "title": "LocalePack – tehisintellektil põhinev lokaliseerimine Chrome’i laiendustele",
+    "description": "Laadi üles oma lähtefail messages.json, vali keeled, maksa üks kord ja laadi alla valmis _locales ZIP. Loodud spetsiaalselt Chrome’i laienduste jaoks."
+  },
+  "common": {
+    "cookieConsent": {
+      "links": {
+        "privacyPolicy": "Privaatsuspoliitika",
+        "cookiePolicy": "Küpsiste poliitika"
+      },
+      "consentModal": {
+        "title": "Me kasutame küpsiseid",
+        "description": "Kasutame küpsiseid, et parandada teie sirvimiskogemust ja analüüsida saidi liiklust. Klõpsates „Nõustu kõigega“, annate nõusoleku küpsiste kasutamiseks.",
+        "acceptAllBtn": "Nõustu kõigiga",
+        "acceptNecessaryBtn": "Keeldu kõigist",
+        "showPreferencesBtn": "Halda eelistusi"
+      },
+      "preferencesModal": {
+        "title": "Küpsiste eelistused",
+        "acceptAllBtn": "Nõustu kõigiga",
+        "acceptNecessaryBtn": "Keeldu kõigist",
+        "savePreferencesBtn": "Salvesta eelistused",
+        "closeIconLabel": "Sulge",
+        "sections": {
+          "usage": {
+            "title": "Küpsiste kasutamine",
+            "description": "Kasutame küpsiseid, et tagada veebisaidi põhifunktsioonid ja parandada teie veebikogemust. Saate igal ajal valida, kas nõustute iga kategooriaga või keeldute sellest."
+          },
+          "necessary": {
+            "title": "Rangelt vajalikud küpsised",
+            "description": "Need küpsised on meie veebisaidi korrektseks toimimiseks hädavajalikud. Ilma nende küpsisteta ei töötaks veebisait korralikult."
+          },
+          "analytics": {
+            "title": "Analüütikaküpsised",
+            "description": "Need küpsised aitavad meil mõista, kuidas külastajad meie veebisaidiga suhtlevad, kogudes ja edastades teavet anonüümselt Google Analyticsi kaudu."
+          }
+        }
+      }
+    },
+    "brandName": "LocalePack",
+    "tryItNow": "Proovi kohe",
+    "seeExample": "Vaata näidet",
+    "continueToCheckout": "Jätka kassasse",
+    "tryLocalePack": "Proovi LocalePacki",
+    "learnMore": "Loe lähemalt",
+    "all": "Kõik",
+    "clear": "Tühjenda",
+    "searchLanguages": "Otsi keeli...",
+    "localesCount": "{count} lokaati",
+    "privacyLink": "Privaatsus",
+    "termsLink": "Tingimused",
+    "supportLink": "Tugi",
+    "blogLink": "Juhendid",
+    "devGuidesLink": "Arendajajuhendid",
+    "successCasesLink": "Edulood",
+    "browserDropdown": "Brauserilaiendus",
+    "chromeLink": "Chrome",
+    "firefoxLink": "Firefox",
+    "edgeLink": "Edge",
+    "operaLink": "Opera",
+    "safariLink": "Safari",
+    "nextjsLink": "Next.js",
+    "i18nextLink": "i18next",
+    "vueLink": "Vue.js",
+    "reactLink": "React",
+    "reactNativeLink": "React Native",
+    "frontEndDropdown": "Front-end",
+    "cwsListingLink": "CWS-i kirje",
+    "menuOpen": "Ava menüü",
+    "menuClose": "Sulge menüü",
+    "mainNavLabel": "Peamine navigeerimine",
+    "mobileNavLabel": "Mobiilinavigeerimine",
+    "toggleTheme": "Vaheta teemat",
+    "noLanguageFound": "Keelevalikut ei leitud.",
+    "statusLink": "Olek",
+    "copyright": "© {year} LocalePack. Kõik õigused kaitstud.",
+    "translatedWith": "See projekt tõlgiti tööriistaga",
+    "selectLanguage": "Vali keel",
+    "localeLabels": {
+      "en": "Inglise"
+    }
+  },
+  "hero": {
+    "badge": "Loodud spetsiaalselt Chrome'i laiendustele",
+    "title": "AI-lokaliseerimine",
+    "titleHighlight": "Chrome'i laiendused",
+    "description": "Laadi üles oma lähtefail messages.json, vali sihtkeeled, maksa üks kord ja laadi alla valmis _locales ZIP.",
+    "trustBullets": {
+      "placeholderSafe": "Kohatäidete suhtes turvalised tõlked",
+      "browserCompliant": "Vastab {browserName} messages.json nõuetele",
+      "transparentPricing": "Läbipaistev hinnastamine"
+    },
+    "codePreview": {
+      "source": "Lähtekeel (näide)",
+      "output": "Saksa (väljund)"
+    }
+  },
+  "howItWorks": {
+    "title": "Kuidas see töötab",
+    "description": "Kolm lihtsat sammu, et lokaliseerida oma {extensionTermSingular}. Tõlked käivituvad pärast makset — paneme tööd järjekorda ja genereerime ZIP-i minutitega.",
+    "steps": {
+      "upload": {
+        "title": "Laadi üles",
+        "description": "Lohista oma lähtefail messages.json siia. Parsime selle kohe ja valideerime {extensionTermSingular} vormingu."
+      },
+      "selectLanguages": {
+        "title": "Vali keeled ja vaata hinda",
+        "description": "Vali 52 keele hulgast. Näed enne maksmist läbipaistvat hinnastamist, mis põhineb sinu faili suurusel."
+      },
+      "downloadZip": {
+        "title": "Laadi ZIP alla",
+        "description": "Maksa üks kord Stripe'i kaudu. Genereerime kõik _locales/'{lang}'/messages.json failid ja pakime need ZIP-i."
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Reaalajas hinnademo",
+    "title": "Läbipaistev hinnakalkulaator",
+    "description": "Näe täpselt, kui palju maksad, enne üleslaadimist. Lõplik pakkumine arvutatakse pärast üleslaadimist stringide pikkuse ja valitud keelte põhjal.",
+    "uploadStep": {
+      "title": "1. Laadi fail üles",
+      "dropzone": "Lohista messages.json siia",
+      "clickToBrowse": "või klõpsa sirvimiseks",
+      "formatNote": "Ainult Chrome'i laienduse vorming. Max 500KB."
+    },
+    "languageStep": {
+      "title": "2. Vali keeled",
+      "selectedCount": "Valitud {selected} / {total} keelt"
+    },
+    "estimateStep": {
+      "title": "3. Sinu hinnang",
+      "languagesSelected": "Valitud keeled",
+      "finalPriceNote": "Lõplik hind arvutatakse kassalehel pärast faili üleslaadimist",
+      "oneTimePayment": "Ühekordne makse",
+      "noSubscription": "Tellimuseta"
+    }
+  },
+  "features": {
+    "title": "Loodud arendajatele",
+    "description": "Spetsiaalselt loodud {extensionTermSingular} lokaadivormingu jaoks. Mitte üldotstarbeline tõlketööriist.",
+    "items": {
+      "chromeFormat": {
+        "title": "Teadlik {browserName} vormingust",
+        "description": "Loodud spetsiaalselt {extensionTermSingular} messages.json struktuuri jaoks, toetades message, description ja placeholders välju."
+      },
+      "placeholderProtection": {
+        "title": "Kohatäidete kaitse",
+        "description": "Säilitab $PLACEHOLDER$ süntaksi täpselt muutmata. Sinu muutujad jäävad kõigis keeltes puutumata."
+      },
+      "descriptionContext": {
+        "title": "Kirjelduse kontekst",
+        "description": "Loeme sinu description välju ja kasutame neid kontekstivihjetena täpsemate AI-tõlgete jaoks."
+      },
+      "zipExport": {
+        "title": "ZIP-eksport valmis",
+        "description": "Laadi alla ZIP õige _locales/'{'lang'}'/messages.json kaustastruktuuriga. Lisa see oma laiendusse."
+      },
+      "parallelProcessing": {
+        "title": "Paralleeltöötlus",
+        "description": "Kõik keeled tõlgitakse samaaegselt. Enamik töid valmib vähem kui 5 minutiga."
+      },
+      "oneTimePayment": {
+        "title": "Ühekordne makse",
+        "description": "Ei mingeid tellimusi ega kuutasusid. Maksa üks kord töö eest, laadi alla igavesti."
+      }
+    }
+  },
+  "comparison": {
+    "title": "Miks mitte kasutada lihtsalt üldotstarbelisi tööriistu?",
+    "description": "Üldotstarbelised tõlketööriistad ei mõista {extensionTermSingular} vormingut.",
+    "columns": {
+      "localePack": "LocalePack",
+      "manualTranslation": "Käsitsi tõlkimine",
+      "genericTms": "Üldine TMS"
+    },
+    "rows": {
+      "setupTime": "Seadistusaeg",
+      "costTransparency": "Kulude läbipaistvus",
+      "formatSafety": "{browserName} vormingu turvalisus",
+      "placeholderProtection": "Kohatäidete kaitse",
+      "speed": "Kiirus (52 keelt)",
+      "bestFor": "Parim"
+    },
+    "values": {
+      "twoMinutes": "2 minutit",
+      "hoursPerLanguage": "Tunde keele kohta",
+      "thirtyMinutes": "30+ minutit",
+      "lessThanFiveMin": "< 5 min",
+      "weeks": "Nädalad",
+      "hours": "Tunnid",
+      "chromeExtensions": "Chrome'i laiendused",
+      "smallProjects": "Väikesed projektid",
+      "enterpriseWebApps": "Ettevõtte veebirakendused"
+    }
+  },
+  "notFound": {
+    "title": "Lehte ei leitud",
+    "description": "Leht, mida otsite, võib olla eemaldatud, selle nimi muudetud või see on ajutiselt kättesaamatu.",
+    "backHome": "Tagasi avalehele"
+  },
+  "successCasesSection": {
+    "title": "Edulood",
+    "subtitle": "Päris projektid, mis kasutasid LocalePacki, et jõuda ülemaailmse publikuni kuni 52 keeles.",
+    "viewAll": "Vaata kõiki edulugusid"
+  },
+  "testimonials": {
+    "title": "Laienduste arendajate usaldus",
+    "quotes": {
+      "quote1": {
+        "text": "Säästis mulle tunde tüütut tööd. Laadisin üles oma messages.json-i ja sain tagasi täiuslikud tõlked täpselt selles formaadis, mida vajasin.",
+        "author": "Sarah K.",
+        "role": "Indie arendaja, AdBlocki laiendus"
+      },
+      "quote2": {
+        "text": "Lõpuks ometi tööriist, mis mõistab Chrome'i laienduse formaati. Enam ei pea pärast tõlkimist katkiseid kohatäiteid parandama.",
+        "author": "Marcus T.",
+        "role": "Laienduse haldaja"
+      },
+      "quote3": {
+        "text": "Läbipaistev hinnastamine oli otsustav argument. Teadsin täpselt, kui palju maksan, enne kui midagi üles laadisin.",
+        "author": "Dev J.",
+        "role": "Avatud lähtekoodi kaasautor"
+      }
+    },
+    "stats": {
+      "localesSupported": "Toetatud lokaadid",
+      "placeholderSafe": "Kohatäidete-kindel väljund",
+      "readyToShip": "Valmis kasutuselevõtuks"
+    }
+  },
+  "faq": {
+    "title": "Korduma kippuvad küsimused",
+    "description": "Kõik, mida pead LocalePacki kohta teadma.",
+    "items": {
+      "fileFormat": {
+        "question": "Millist failiformaati te toetate?",
+        "answer": "Toetame {extensionTermSingular} messages.json formaati. Laadi üles mis tahes lähtekeeles—meie AI tuvastab selle automaatselt. Iga fail peaks sisaldama sõnumivõtmeid väljadega 'message', valikuline 'description' ja valikuline 'placeholders'. Kontrollime formaati üleslaadimisel ja lükkame vigased failid tagasi."
+      },
+      "placeholders": {
+        "question": "Kas te tõlgite kohatäiteid nagu $PLACEHOLDER$?",
+        "answer": "Ei—säilitame need täpselt muutmata. Meie AI on treenitud ära tundma Chrome'i kohatäidete süntaksit ($PLACEHOLDER$) ja jätma need kõigis tõlgetes puutumata. Ümbritsev tekst tõlgitakse, samal ajal kui kohatäited jäävad terveks."
+      },
+      "pricing": {
+        "question": "Kuidas hinnastamine arvutatakse?",
+        "answer": "Hind põhineb $9.99 miinimumtasul ning keelepõhisel kulul, mis skaleerub sinu faili tokenite arvu järgi. Suuremad failid = kõrgem hind. Pakume ka valikulist Prioriteetset töötlemist (+$5), et järjekord vahele jätta ja lõpetada 1 tunni jooksul. Näed täpset hinda pärast faili üleslaadimist."
+      },
+      "translationTime": {
+        "question": "Kui kaua tõlkimine aega võtab?",
+        "answer": "Enamik töid valmib vähem kui 5 minutiga. Töötleme kõiki keeli paralleelselt, kasutades GPT-5. Prioriteetsed tööd töödeldakse järjekorras ettepoole ja valmivad tavaliselt 1–2 minutiga."
+      },
+      "fileStorage": {
+        "question": "Kas te salvestate mu faile?",
+        "answer": "Salvestame sinu lähtefaili ja genereeritud tõlked 7 päevaks, et saaksid need uuesti alla laadida. Pärast 7 päeva kustutatakse kõik failid jäädavalt. Me ei jaga sinu sisu kolmandate osapooltega peale OpenAI API (mis on tõlkimiseks vajalik)."
+      },
+      "supportedLanguages": {
+        "question": "Milliseid keeli toetatakse?",
+        "answer": "Toetame 52 lokaati, mis katavad kõik peamised {storeName} keeled: saksa, prantsuse, hispaania, itaalia, portugali (Brasiilia ja Portugal), jaapani, korea, hiina (lihtsustatud ja traditsiooniline), araabia, hindi, vene ja palju muud. Iga lokaat kasutab õiget lokaadikoodi (nt pt_BR, zh_CN)."
+      },
+      "otherBrowsers": {
+        "question": "Kas te toetate ka teisi brausereid peale {browserName}?",
+        "answer": "Jah! LocalePack toetab laienduste lokaliseerimist kõigis peamistes brauserites. messages.json formaat on ühine kõigi brauserilaienduste platvormide vahel."
+      }
+    },
+    "comingSoon": "Varsti saadaval"
+  },
+  "finalCta": {
+    "title": "Kas oled valmis oma {extensionTermSingular} üle maailma välja andma?",
+    "description": "Maksa üks kord – Laadi ZIP alla – Avalda üle maailma"
+  },
+  "exampleModal": {
+    "title": "Näidisväljund",
+    "description": "Vaata, kuidas LocalePack muudab sinu lähtefaili messages.json valmis ZIP-iks.",
+    "input": "Sisend",
+    "output": "Väljund",
+    "inputFile": "messages.json (lähtefail)",
+    "outputFile": "de/messages.json (saksa keel)",
+    "zipStructure": "ZIP-faili struktuur",
+    "zipInstruction": "Paki ZIP-i sisu lahti otse oma laienduse juurkausta. Kaust _locales on kasutusvalmis.",
+    "moreFolders": "... (veel {count} kausta)"
+  },
+  "checkout": {
+    "title": "Kassa",
+    "description": "Vali, mida soovid tõlkida",
+    "tabExtension": "Brauserilaiendus",
+    "tabStoreListing": "Poe kirje",
+    "backToHome": "Tagasi avalehele",
+    "orderType": {
+      "label": "Tellimuse tüüp",
+      "browser": "Brauserilaiendus",
+      "nextjs": "Next.js (next-intl)",
+      "i18next": "i18next / React Native",
+      "vue": "Vue (vue-i18n)"
+    },
+    "fileUpload": {
+      "dragAndDrop": "Lohista ja kukuta oma messages.json siia või klõpsa sirvimiseks",
+      "dragAndDropMultiple": "Lohista ja kukuta oma nimeruumi .json-failid siia või klõpsa sirvimiseks",
+      "dragAndDropVue": "Lohista ja kukuta oma lokaadifail (.json või .yaml) siia või klõpsa sirvimiseks",
+      "dropHere": "Kukuta oma fail siia...",
+      "accepted": "Lubatud: .json-failid kuni 50 MB",
+      "acceptedMultiple": "Lubatud: mitu .json nimeruumifaili (nt common.json, auth.json)",
+      "acceptedVue": "Lubatud: .json või .yaml lokaadifailid kuni 50 MB",
+      "uploading": "Üleslaadimine...",
+      "processing": "Faili töötlemine...",
+      "success": "{fileName} – tuvastati {tokenCount} tokenit",
+      "clickToReupload": "Klõpsa või lohista, et laadida üles teine fail",
+      "clickToRetry": "Klõpsa või lohista, et proovida uuesti",
+      "retry": "Proovi üleslaadimist uuesti",
+      "errorInvalidJson": "Palun laadi üles .json-fail",
+      "errorFileTooLarge": "Faili suurus peab olema alla 50 MB",
+      "errorInvalidFormat": "Vigane JSON-vorming",
+      "errorUploadFailed": "Faili üleslaadimine ebaõnnestus. Palun proovi uuesti.",
+      "errorValidationFailed": "Sinu failis on valideerimisvead:",
+      "restoring": "Taastame teie tellimust...",
+      "restorationFailed": "Teie eelmist tellimust ei õnnestunud taastada. Palun laadige fail uuesti üles.",
+      "sessionError": "Serveriga ühenduse loomine ebaõnnestus. Palun proovige uuesti või värskendage lehte."
+    },
+    "sourceLanguage": {
+      "label": "Lähtekeel",
+      "placeholder": "Valige lähtekeel",
+      "autoDetected": "(AI tuvastas automaatselt)"
+    },
+    "extensionName": {
+      "label": "Laienduse nimi (valikuline)",
+      "projectLabel": "Projekti nimi (valikuline)",
+      "placeholder": "Minu laiendus",
+      "projectPlaceholder": "Minu projekti nimi",
+      "translateCheckbox": "Tõlgi laienduse nimi",
+      "projectTranslateCheckbox": "Tõlgi projekti nimi"
+    },
+    "targetLanguages": {
+      "title": "Sihtkeeled",
+      "selectedCount": "Valitud: {selected}/{total}",
+      "selectAll": "Vali kõik",
+      "deselectAll": "Tühista kõigi valik",
+      "minRequired": "Palun valige vähemalt üks sihtkeel"
+    },
+    "priority": {
+      "label": "Eelisjärjekorras töötlemine +$5.00",
+      "description": "Teie tõlked töödeldakse kiiremini (1 tunni jooksul)"
+    },
+    "priceSummary": {
+      "title": "Hinna kokkuvõte",
+      "tokensDetected": "Tuvastatud tokenid",
+      "languagesSelected": "Valitud keeled",
+      "pricePerLanguage": "Hind keele kohta",
+      "priorityProcessing": "Eelisjärjekorras töötlemine",
+      "total": "Kokku"
+    },
+    "payment": {
+      "emailLabel": "E-post tellimuse kinnituse jaoks",
+      "emailPlaceholder": "you@example.com",
+      "emailHelp": "Saadame sellele e-postile teie allalaadimislingi ja tellimuse uuendused",
+      "emailError": "Palun sisestage kehtiv e-posti aadress",
+      "payButton": "Maksa Stripe'iga",
+      "payButtonWithPrice": "Maksa Stripe'iga - ${price}",
+      "uploadFirst": "Jätkamiseks laadige fail üles",
+      "redirecting": "Suuname Stripe'i...",
+      "errorPriceMismatch": "Hind on muutunud. Palun värskendage ja proovige uuesti.",
+      "errorNoOrder": "Tellimust ei leitud. Palun laadige kõigepealt fail üles.",
+      "errorInvalidOrder": "Vigane tellimus. Palun proovige uuesti.",
+      "errorAlreadyPaid": "See tellimus on juba tasutud.",
+      "errorCheckoutFailed": "Kassaprotsessi töötlemine ebaõnnestus. Palun proovige uuesti.",
+      "retry": "Proovi makset uuesti"
+    },
+    "detectedFormat": {
+      "label": "Tuvastatud vorming",
+      "chrome": "Chrome'i laiendus",
+      "next-intl": "next-intl",
+      "react-i18next": "react-i18next",
+      "i18next": "i18next",
+      "simple-json": "Lihtne JSON",
+      "vue-i18n": "Vue i18n"
+    },
+    "icuWarning": {
+      "title": "Tuvastati ICU mitmuse sõnumid",
+      "description": "Sisaldab 5 $ keerukustasu — ICU süntaks säilitatakse kõigis tõlgetes."
+    },
+    "outputStructure": {
+      "title": "Väljundi struktuur",
+      "singleFile": "Üks fail lokaadi kohta",
+      "singleFileDesc": "{locale}.json — lisa messages/ kausta",
+      "localeFolders": "Lokaadikaustad",
+      "localeFoldersDesc": "{locale}/messages.json"
+    },
+    "reuploadDialog": {
+      "title": "Kas asendada praegune fail?",
+      "description": "Sul on juba fail üles laaditud. Uue faili üleslaadimine asendab praeguse ja lähtestab sinu tellimuse.",
+      "cancel": "Tühista",
+      "replace": "Asenda fail"
+    },
+    "storeListing": {
+      "extensionNameLabel": "Laienduse nimi",
+      "extensionNamePlaceholder": "nt Dark Mode for Chrome",
+      "extensionNameHelper": "Kuvatakse Chrome Web Store'is ja brauseri tööriistaribal",
+      "shortDescLabel": "Lühikirjeldus",
+      "shortDescPlaceholder": "nt Lülita Chrome'i brauseris tume režiim sisse ühe klõpsuga.",
+      "shortDescHelper": "Kuvatakse otsingutulemustes laienduse nime all",
+      "storeDescLabel": "Poe kirjeldus",
+      "storeDescPlaceholder": "Laienduse täielik kirjeldus, nagu see kuvatakse Chrome Web Store'i loendi lehel...",
+      "storeDescHelper": "Täielik loendi kirjeldus, mis on nähtav sinu laienduse poe lehel",
+      "estimatingPrice": "Hinna hindamine...",
+      "downloadScriptText": "Laadi automatiseerimisskript siit alla.",
+      "readHowToUsePrefix": "Loe, kuidas seda kasutada",
+      "readHowToUseLinkText": "allpool"
+    }
+  },
+  "checkoutSuccess": {
+    "title": "Makse õnnestus",
+    "heading": "Makse õnnestus!",
+    "description": "Sinu makse töödeldi edukalt. Suuname sind sinu tellimuse juurde...",
+    "redirectingTo": "Suunamine tellimuse lehele...",
+    "manualRedirect": "Kui sind automaatselt edasi ei suunata, klõpsa siia"
+  },
+  "checkoutCancel": {
+    "title": "Makse tühistati",
+    "heading": "Makse tühistati",
+    "description": "Sinu makse tühistati. Sinu kontolt tasu ei võetud.",
+    "returnToCheckout": "Tagasi kassasse",
+    "settingsPreserved": "Sinu faili- ja keelevalikud on säilitatud."
+  },
+  "order": {
+    "title": "Tellimuse olek",
+    "description": "Jälgi oma tõlke edenemist ja laadi alla oma localepack",
+    "backToHome": "Tagasi avalehele",
+    "status": {
+      "loading": "Tellimuse oleku laadimine...",
+      "inProgress": {
+        "title": "Tõlkimine käib",
+        "subtitle": "Tõlgime sinu laienduse mitmesse keelde"
+      },
+      "preparingZip": {
+        "title": "Sinu ZIP-i ettevalmistamine...",
+        "subtitle": "Peaaegu valmis! Pakendame sinu tõlked"
+      },
+      "complete": {
+        "title": "Tõlge valmis!",
+        "subtitle": "Sinu localepack on allalaadimiseks valmis"
+      },
+      "failed": {
+        "title": "Tõlkimine ebaõnnestus",
+        "subtitle": "Sinu tellimusega läks midagi valesti",
+        "message": "Sinu tõlketellimusega läks midagi valesti. Saad allpool tõlkimist uuesti proovida.",
+        "retry": "Proovi tõlkimist uuesti",
+        "retrying": "Uuesti proovimine...",
+        "retryError": "Uuesti proovimine ebaõnnestus. Palun proovi hiljem uuesti."
+      },
+      "canceled": {
+        "title": "Tellimus tühistatud",
+        "subtitle": "See tellimus on tühistatud",
+        "message": "See tõlketellimus on tühistatud. Kui arvad, et tegu on veaga, võta palun ühendust toega."
+      }
+    },
+    "progress": {
+      "count": "{completed} / {total} keelt valmis"
+    },
+    "languages": {
+      "title": "Keelte edenemine"
+    },
+    "download": {
+      "preparing": "Sinu ZIP-i ettevalmistamine...",
+      "button": "Laadi alla localepack.zip",
+      "downloading": "Allalaadimine...",
+      "error": "Allalaadimine ebaõnnestus. Palun proovi uuesti.",
+      "zipContains": {
+        "title": "Sinu ZIP sisaldab:",
+        "files": "• {count} keelefaili _locales/ struktuuris",
+        "ready": "• Valmis Chrome Web Store'i esitamiseks"
+      }
+    },
+    "info": {
+      "canClose": {
+        "title": "Võid selle lehe sulgeda ja hiljem tagasi tulla",
+        "description": "Saadame sulle ka e-kirja, kui tõlked on valmis."
+      }
+    },
+    "orderUrl": {
+      "label": "Sinu tellimuse URL:"
+    },
+    "error": {
+      "title": "Ühenduse viga",
+      "retry": "Proovi uuesti"
+    }
+  },
+  "nextjs": {
+    "hero": {
+      "badge": "Loodud spetsiaalselt Next.js i18n jaoks",
+      "title": "AI-lokaliseerimine",
+      "titleHighlight": "Next.js rakendused",
+      "description": "Laadi üles oma JSON-tõlkefail, vali sihtkeeled, maksa üks kord ja laadi alla kasutusvalmis locale-failid.",
+      "trustBullets": {
+        "icuSafe": "ICU- ja kohatäiteohutu",
+        "formats": "next-intl / react-i18next",
+        "pricing": "Läbipaistev hinnastamine"
+      },
+      "codePreview": {
+        "source": "Allikas (inglise keel)",
+        "output": "Saksa (väljund)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kuidas see töötab",
+      "description": "Kolm lihtsat sammu oma Next.js-i rakenduse lokaliseerimiseks. Tõlked käivituvad pärast makset — paneme tööd järjekorda ja genereerime failid minutitega.",
+      "steps": {
+        "upload": {
+          "title": "Laadi üles",
+          "description": "Lohista oma JSON-tõlkefail (next-intl, react-i18next või lihtne JSON). Tuvastame vormingu automaatselt."
+        },
+        "selectLanguages": {
+          "title": "Vali keeled ja vaata hinda",
+          "description": "Vali 52 keele hulgast. Näed enne maksmist läbipaistvat hinnastust, mis põhineb sinu faili suurusel ja keerukusel."
+        },
+        "downloadTranslations": {
+          "title": "Laadi tõlked alla",
+          "description": "Maksa üks kord Stripe'i kaudu. Genereerime lokaadifailid, säilitades sinu pesastatud struktuuri, ICU-sõnumid ja kohatäited."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Reaalajas hinnademo",
+      "title": "Läbipaistev hinnakalkulaator",
+      "description": "Näe täpselt, kui palju maksad enne üleslaadimist. Lõplik pakkumine arvutatakse pärast üleslaadimist faili keerukuse ja valitud keelte põhjal.",
+      "uploadStep": {
+        "title": "1. Laadi fail üles",
+        "dropzone": "Lohista JSON-fail siia",
+        "clickToBrowse": "või klõpsa sirvimiseks",
+        "formatNote": "next-intl, react-i18next või lame JSON. Maksimaalselt 500KB."
+      },
+      "languageStep": {
+        "title": "2. Vali keeled",
+        "selectedCount": "Valitud {selected} / {total} keelt"
+      },
+      "estimateStep": {
+        "title": "3. Sinu hinnang",
+        "languagesSelected": "Valitud keeled",
+        "finalPriceNote": "Lõplik hind arvutatakse kassalehel pärast faili üleslaadimist",
+        "oneTimePayment": "Ühekordne makse",
+        "noSubscription": "Tellimuseta"
+      }
+    },
+    "features": {
+      "title": "Loodud Next.js-i arendajatele",
+      "description": "Spetsiaalselt Next.js-i i18n tõlkefailide jaoks. Mitte üldine tõlketööriist.",
+      "items": {
+        "multiFormat": {
+          "title": "Mitme vormingu tugi",
+          "description": "Toetab next-intl-i, react-i18next-i, i18next-i ja lihtsat lamedat JSON-i. Tuvastame vormingu üleslaadimisel automaatselt."
+        },
+        "icuSafety": {
+          "title": "ICU-sõnumite ohutus",
+          "description": "Säilitab ICU mitmuse/valiku süntaksi nagu '{count, plural, one {# item} other {# items}}' kõigis tõlgetes."
+        },
+        "nestedJson": {
+          "title": "Pesastatud JSON-i tugi",
+          "description": "Käsitleb sügavalt pesastatud JSON-struktuure. Sinu nimeruumi hierarhia säilitatakse väljundfailides täpselt."
+        },
+        "readyOutput": {
+          "title": "Kohe kasutusvalmis väljund",
+          "description": "Laadi alla tõlgitud JSON-failid iga lokaadi jaoks. Pane need oma messages/ või locales/ kausta ja avalda."
+        },
+        "parallel": {
+          "title": "Paralleeltöötlus",
+          "description": "Kõik keeled tõlgitakse samaaegselt. Enamik töid valmib vähem kui 5 minutiga."
+        },
+        "oneTimePayment": {
+          "title": "Ühekordne makse",
+          "description": "Ei mingeid tellimusi ega kuutasusid. Maksa üks kord töö eest, laadi alla igavesti."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kuidas Next.js i18n töötab",
+      "description": "Next.js-i rakendused, mis kasutavad next-intl-i või react-i18next-i, salvestavad tõlked lokaadipõhistes JSON-failides. LocalePack genereerib need kõik sinu lähtefailist.",
+      "folderTitle": "messages/ kaustastruktuur",
+      "usageTitle": "next-intl kasutamine",
+      "infoCards": {
+        "runtime": "Käitusaegne API",
+        "config": "Konfiguratsioonifail",
+        "placeholders": "Kohatäited",
+        "plurals": "Mitmus"
+      }
+    },
+    "comparison": {
+      "title": "Miks mitte kasutada lihtsalt üldotstarbelisi tööriistu?",
+      "description": "Üldotstarbelised tõlketööriistad ei mõista Next.js-i i18n-vormingut, ICU-sõnumeid ega pesastatud JSON-struktuure.",
+      "rows": {
+        "setupTime": "Seadistusaeg",
+        "costTransparency": "Kulude läbipaistvus",
+        "nestedJson": "Pesastatud JSON-i tugi",
+        "icuSafety": "ICU-sõnumite ohutus",
+        "speed": "Kiirus (52 keelt)",
+        "bestFor": "Parim"
+      },
+      "values": {
+        "twoMinutes": "2 minutit",
+        "hoursPerLanguage": "Tunde keele kohta",
+        "thirtyMinutes": "30+ minutit",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Nädalad",
+        "hours": "Tunnid",
+        "nextjsApps": "Next.js rakendused",
+        "smallProjects": "Väikesed projektid",
+        "enterpriseCms": "Ettevõtte CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Next.js-i arendajate usaldus",
+      "quotes": {
+        "quote1": {
+          "text": "Säästis mul päevi tööd. Laadisin üles oma next-intl JSON-i ja sain tagasi täiuslikult struktureeritud tõlked, kus ICU mitmused jäid puutumata.",
+          "author": "Alex R.",
+          "role": "Full-stack arendaja, SaaS-rakendus"
+        },
+        "quote2": {
+          "text": "Lõpuks ometi tööriist, mis mõistab pesastatud JSON-i ega lõhu mu ICU-sõnumeid. Väljund sobib otse minu messages/ kausta.",
+          "author": "Lisa M.",
+          "role": "Next.js-i arendaja"
+        },
+        "quote3": {
+          "text": "Läbipaistev hinnastamine oli otsustav argument. Teadsin täpselt, kui palju maksan, enne kui midagi üles laadisin.",
+          "author": "Dev J.",
+          "role": "Avatud lähtekoodi kaasautor"
+        }
+      },
+      "stats": {
+        "localesSupported": "Toetatud lokaadid",
+        "icuSafe": "ICU-ohutu väljund",
+        "readyToShip": "Valmis kasutuselevõtuks"
+      }
+    },
+    "faq": {
+      "title": "Korduma kippuvad küsimused",
+      "description": "Kõik, mida pead teadma LocalePacki kohta Next.js-i jaoks.",
+      "browserLinksTitle": "Saadaval ka brauserilaiendustele:",
+      "items": {
+        "formats": {
+          "question": "Milliseid i18n-vorminguid te toetate?",
+          "answer": "Toetame next-intl-i, react-i18next-i, i18next-i ja lihtsaid lamedaid JSON-võtme-väärtuse faile. Laadi üles mis tahes lähtekeeles—meie AI tuvastab vormingu ja lähtekeele automaatselt. Kontrollime faili struktuuri üleslaadimisel ja lükkame vigased failid tagasi."
+        },
+        "icuPlurals": {
+          "question": "Kas käsitlete ICU mitmuse ja valiku sõnumeid?",
+          "answer": "Jah—toetame täielikult ICU sõnumivormingut. Mitmusereeglid nagu '{count, plural, one {# item} other {# items}}' tõlgitakse korrektselt, säilitades ICU süntaksi. Pärast tõlget valideerime struktuuri, et miski ei läheks katki."
+        },
+        "nestedJson": {
+          "question": "Aga pesastatud JSON-struktuurid?",
+          "answer": "Käsitleme sügavalt pesastatud JSON-objekte mis tahes sügavuseni. Sinu nimeruumi hierarhia säilitatakse väljundis täpselt. Võtmeid ei tõlgita kunagi—ainult lehtede stringiväärtused."
+        },
+        "placeholders": {
+          "question": "Kas säilitate kohatäited nagu '{name}' ja '{{variable}}'?",
+          "answer": "Absoluutselt. Tuvastame sinu vormingu kohatäidete süntaksi ('{name}' next-intl-i jaoks, '{{name}}' react-i18next-i jaoks) ja säilitame need kõigis tõlgetes täpselt muutmata."
+        },
+        "pricing": {
+          "question": "Kuidas hinnastamine arvutatakse?",
+          "answer": "Hinnastus põhineb 9,99 $ miinimumtasul ning keelepõhisel hinnal, mis skaleerub sinu faili tokenite arvu järgi. Suuremad või keerukamad failid (ICU sõnumid, sügav pesastus) võivad maksta veidi rohkem. Näed täpset hinda pärast faili üleslaadimist."
+        },
+        "translationTime": {
+          "question": "Kui kaua tõlkimine aega võtab?",
+          "answer": "Enamik töid valmib vähem kui 5 minutiga. Töötleme kõiki keeli paralleelselt, kasutades GPT-5. Prioriteetsed tööd töödeldakse järjekorras ettepoole ja valmivad tavaliselt 1–2 minutiga."
+        },
+        "outputFormat": {
+          "question": "Mis on väljundformaat?",
+          "answer": "Saad ühe JSON-faili iga lokaadi kohta (nt de.json, fr.json, ja.json) täpselt sama pesastatud struktuuriga nagu sinu lähtefail. Pane need oma messages/ või locales/ kausta ja need on kasutamiseks valmis."
+        },
+        "browserExtensions": {
+          "question": "Kas toetate ka brauserilaiendusi?",
+          "answer": "Jah! LocalePack toetab ka Chrome'i, Firefoxi, Edge'i, Opera ja Safari laienduste messages.json formaati, täieliku placeholder'ite kaitsega ning _locales/ ZIP-väljundiga."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Valmis oma Next.js rakenduse üle maailma välja andma?",
+      "description": "Maksa üks kord • Laadi alla lokaadifailid • Vii ülemaailmselt turule"
+    },
+    "exampleModal": {
+      "title": "Näidisväljund",
+      "description": "Vaata, kuidas LocalePack muudab sinu Next.js i18n JSON-i kasutusvalmis lokaadifailideks.",
+      "inputLabel": "Sisend",
+      "outputLabel": "Väljund",
+      "inputFile": "messages/en.json",
+      "outputFile": "messages/de.json",
+      "outputStructure": "Väljundfailide struktuur",
+      "outputNote": "Pane JSON-failid oma messages/ kausta. Iga fail säilitab sinu täpse pesastatud struktuuri."
+    }
+  },
+  "i18next": {
+    "hero": {
+      "badge": "Spetsiaalselt i18next-i jaoks loodud",
+      "title": "AI-lokaliseerimine",
+      "titleHighlight": "i18next rakendused",
+      "description": "Laadi üles oma nimeruumi JSON-failid, vali sihtkeeled, maksa üks kord ja laadi alla kasutusvalmis locales ZIP.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' ja mitmusekindel",
+        "formats": "Mitu nimeruumi",
+        "pricing": "Läbipaistev hinnastamine"
+      },
+      "codePreview": {
+        "source": "Allikas (inglise keel)",
+        "output": "Saksa (väljund)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kuidas see töötab",
+      "description": "Kolm lihtsat sammu oma i18next projekti lokaliseerimiseks. Tõlked käivituvad pärast makset—paneme tööd järjekorda ja genereerime nimeruumi failid minutitega.",
+      "steps": {
+        "upload": {
+          "title": "Laadi üles nimeruumi failid",
+          "description": "Lisa oma JSON-nimeruumid (nt locales/en/common.json). Tuvastame i18next-i struktuuri ja mitmuse võtmed automaatselt."
+        },
+        "selectLanguages": {
+          "title": "Vali keeled",
+          "description": "Vali 52 keele hulgast. Näed enne maksmist läbipaistvat hinnastust, mis põhineb sinu faili suurusel ja keerukusel."
+        },
+        "downloadTranslations": {
+          "title": "Laadi alla",
+          "description": "Maksa üks kord Stripe’i kaudu. Tagastame ZIP-faili, mis peegeldab locales/'{lang}'/ struktuuri, säilitades topeltlooksulgude kohatäited ja _one/_other võtmed."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Reaalajas hinnademo",
+      "title": "Läbipaistev hinnakalkulaator",
+      "description": "Näe täpselt, kui palju maksad enne üleslaadimist. Lõplik pakkumine arvutatakse pärast üleslaadimist faili keerukuse ja valitud keelte põhjal.",
+      "uploadStep": {
+        "title": "1. Laadi fail üles",
+        "dropzone": "Lohista JSON-fail siia",
+        "clickToBrowse": "või klõpsa sirvimiseks",
+        "formatNote": "i18nexti nimeruumi JSON (locales/**). Maksimaalselt 500KB."
+      },
+      "languageStep": {
+        "title": "2. Vali keeled",
+        "selectedCount": "Valitud {selected} / {total} keelt"
+      },
+      "estimateStep": {
+        "title": "3. Sinu hinnang",
+        "languagesSelected": "Valitud keeled",
+        "finalPriceNote": "Lõplik hind arvutatakse kassalehel pärast faili üleslaadimist",
+        "oneTimePayment": "Ühekordne makse",
+        "noSubscription": "Tellimuseta"
+      }
+    },
+    "features": {
+      "title": "Loodud i18nexti arendajatele",
+      "description": "Spetsiaalselt i18nexti JSON-nimeruumide, topeltlooksulgude kohatäidete ja mitmuse võtmete jaoks—mitte üldotstarbeline tõlketööriist.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Nimeruumide tugi",
+          "description": "Hoiab common.json-i, auth.json-i ja pesastatud nimeruumid sinu ZIP-is igas sihtkeeles joondatuna."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' turvalisus",
+          "description": "Säilitab i18nexti interpolatsioonitokenid nagu '{{name}}' ja '{{count}}' täpselt—pärast tõlkimist ei teki katkiseid stringe."
+        },
+        "pluralKeys": {
+          "title": "Mitmuse võtmete käsitlemine (_one/_other)",
+          "description": "Käsitleb i18nexti stiilis mitmuse jaotusi nagu key_one ja key_other, et grammatika püsiks igas keeles korrektne."
+        },
+        "readyOutput": {
+          "title": "Valmis väljund (nimeruumi ZIP)",
+          "description": "Laadi alla locales/ puu, mis on valmis i18next.init() või react-i18next jaoks—samad teed, tõlgitud väärtused."
+        },
+        "parallel": {
+          "title": "Paralleeltõlge",
+          "description": "Kõik keeled tõlgitakse samaaegselt. Enamik töid valmib vähem kui 5 minutiga."
+        },
+        "oneTimePayment": {
+          "title": "Ühekordne makse",
+          "description": "Ei mingeid tellimusi ega kuutasusid. Maksa üks kord töö eest, laadi alla igavesti."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kuidas i18nexti JSON kokku sobitub",
+      "description": "i18nexti projektid jagavad stringid sageli nimeruumide kaupa kausta locales/'{lang}'/ alla. LocalePack loob sama struktuuri iga valitud keele jaoks.",
+      "folderTitle": "locales/ kaustastruktuur",
+      "usageTitle": "i18next.t() kasutus",
+      "infoCards": {
+        "runtime": "Käitusaegne API",
+        "config": "Konfiguratsioonifail",
+        "placeholders": "Kohatäited",
+        "plurals": "Mitmus"
+      }
+    },
+    "comparison": {
+      "title": "Miks mitte kasutada lihtsalt üldotstarbelisi tööriistu?",
+      "description": "Üldotstarbelised tõlketööriistad rikuvad sageli i18nexti nimeruumid, topeltlooksulgude kohatäited ja _one/_other mitmuse konventsioonid.",
+      "rows": {
+        "setupTime": "Seadistusaeg",
+        "costTransparency": "Kulude läbipaistvus",
+        "nestedJson": "Nimeruumi JSON-i tugi",
+        "icuSafety": "'{{placeholder}}' ja mitmuse ohutus",
+        "speed": "Kiirus (52 keelt)",
+        "bestFor": "Parim"
+      },
+      "values": {
+        "twoMinutes": "2 minutit",
+        "hoursPerLanguage": "Tunde keele kohta",
+        "thirtyMinutes": "30+ minutit",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Nädalad",
+        "hours": "Tunnid",
+        "i18nextApps": "i18next ja Reacti rakendused",
+        "smallProjects": "Väikesed projektid",
+        "enterpriseCms": "Ettevõtte CMS"
+      }
+    },
+    "testimonials": {
+      "title": "i18next arendajate usaldus",
+      "quotes": {
+        "quote1": {
+          "text": "Meie locales/en kaust sai ühe pärastlõunaga 12 keelt. '{{variables}}' ja mitmuse võtmed tulid tagasi puutumatult.",
+          "author": "Alex R.",
+          "role": "Full-stack arendaja, SaaS-rakendus"
+        },
+        "quote2": {
+          "text": "Lõpuks ometi töövoog, mis austab nimeruume. ZIP läheb otse meie reposse—ilma käsitsi liitmiseta.",
+          "author": "Lisa M.",
+          "role": "Frontend-insener"
+        },
+        "quote3": {
+          "text": "Läbipaistev hinnastamine veenis mind. Nägin hinnangut enne, kui laadisin üles ainsagi common.json-i.",
+          "author": "Dev J.",
+          "role": "Avatud lähtekoodi kaasautor"
+        }
+      },
+      "stats": {
+        "localesSupported": "Toetatud lokaadid",
+        "placeholderPluralSafe": "Mustache-stiilis ja mitmusekindel",
+        "namespaceZip": "Nimeruumi ZIP"
+      }
+    },
+    "faq": {
+      "title": "Korduma kippuvad küsimused",
+      "description": "Kõik, mida pead teadma LocalePacki kohta i18nexti jaoks.",
+      "browserLinksTitle": "Saadaval ka brauserilaiendustele:",
+      "items": {
+        "namespaces": {
+          "question": "Kuidas te käsitlete i18nexti nimeruume?",
+          "answer": "Laadi üles JSON, mis vastab sinu locales/'{lang}'/ paigutusele—üks fail nimeruumi kohta (nt common.json, auth.json) või koondatud eksport. Säilitame väljund-ZIPis failinimed ja kaustastruktuuri, et i18next saaks neid laadida samamoodi nagu praegu."
+        },
+        "plurals": {
+          "question": "Kas toetate i18nexti mitmuse võtmeid (_one / _other)?",
+          "answer": "Jah. Tõlgime key_one, key_other ja seotud sufiksid paarisüksustena, et grammatika jääks korrektseks. Keerukad mitmusereeglid keelte lõikes käsitletakse mudeli etapis ning valideerime, et sufiksikomplektid oleksid pärast tõlget endiselt kooskõlas."
+        },
+        "placeholders": {
+          "question": "Kas topeltsulgudes kohahoidjad säilitatakse?",
+          "answer": "Absoluutselt. Interpolatsioonitokenid nagu '{{name}}', '{{count}}' ning HTML-i sarnased ümbrised, mida sa stringides kasutad, säilitatakse bait-baidilt seal, kus need peavad tõlgitud tekstis olema."
+        },
+        "pricing": {
+          "question": "Kuidas hinnastamine arvutatakse?",
+          "answer": "Hind põhineb $9.99 miinimumtasul ning keelepõhisel kulul, mis skaleerub sinu faili tokenite arvu järgi. Suuremad või keerukamad failid (palju nimeruume, pikad stringid) võivad maksta veidi rohkem. Näed täpset hinda pärast faili üleslaadimist."
+        },
+        "translationTime": {
+          "question": "Kui kaua tõlkimine aega võtab?",
+          "answer": "Enamik töid valmib vähem kui 5 minutiga. Töötleme kõiki keeli paralleelselt, kasutades GPT-5. Prioriteetsed tööd töödeldakse järjekorras ettepoole ja valmivad tavaliselt 1–2 minutiga."
+        },
+        "outputFormat": {
+          "question": "Mis on väljundformaat?",
+          "answer": "Saad ZIP-faili, kus locales/'{lang}'/** peegeldab sinu nimeruume — näiteks locales/de/common.json asub locales/en/common.json kõrval. Lisa kaust oma projekti või CI artefaktide hoidlasse."
+        },
+        "reactI18next": {
+          "question": "Kas see töötab react-i18nextiga?",
+          "answer": "Jah. react-i18next kasutab samu JSON-resursse. Kui sinu lähtefailid järgivad nimeruume, mille annad useTranslation('ns')-ile, jääb meie väljund ühilduvaks I18nextProvideri ja backend-pluginate jaoks."
+        },
+        "browserExtensions": {
+          "question": "Kas toetate ka brauserilaiendusi?",
+          "answer": "Jah! LocalePack toetab ka Chrome'i, Firefoxi, Edge'i, Opera ja Safari laienduste messages.json formaati, täieliku placeholder'ite kaitsega ning _locales/ ZIP-väljundiga."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Kas oled valmis oma i18nexti rakenduse üle maailma välja andma?",
+      "description": "Maksa üks kord • Laadi alla nimeruumi ZIP • Avalda üle maailma"
+    },
+    "exampleModal": {
+      "title": "Näidisväljund",
+      "description": "Vaata, kuidas LocalePack muudab i18nexti nimeruumi JSON-i kasutusvalmis locale-failideks.",
+      "inputLabel": "Sisend",
+      "outputLabel": "Väljund",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Väljundfailide struktuur",
+      "outputNote": "Paki lahti oma projekti juurkausta. Iga locales/'{lang}'/ tee vastab sinu üleslaadimise paigutusele."
+    }
+  },
+  "reactI18next": {
+    "hero": {
+      "badge": "Loodud spetsiaalselt react-i18nexti jaoks",
+      "title": "AI-lokaliseerimine",
+      "titleHighlight": "react-i18nexti rakendused",
+      "description": "Laadi üles oma nimeruumi JSON-failid, vali sihtkeeled, maksa üks kord ja laadi alla locale-failid, mis on useTranslation() jaoks valmis.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' ja mitmusekindel",
+        "formats": "useTranslation() ühilduv",
+        "pricing": "Läbipaistev hinnastamine"
+      },
+      "codePreview": {
+        "source": "Allikas (inglise keel)",
+        "output": "Saksa (väljund)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kuidas see töötab",
+      "description": "Kolm lihtsat sammu oma react-i18nexti projekti lokaliseerimiseks. Laadi üles nimeruumi JSON, maksa üks kord ja laadi alla failid, mis on I18nextProvideri jaoks valmis.",
+      "steps": {
+        "upload": {
+          "title": "Laadi üles nimeruumi JSON",
+          "description": "Lohista oma locales/ nimeruumi failid (nt locales/en/common.json). Tuvastame '{{placeholders}}' ja _one/_other mitmuse võtmed automaatselt."
+        },
+        "selectLanguages": {
+          "title": "Vali keeled",
+          "description": "Vali 52 keele hulgast. Näed enne maksmist läbipaistvat hinnastust, mis põhineb sinu faili suurusel ja keerukusel."
+        },
+        "downloadTranslations": {
+          "title": "Laadi alla",
+          "description": "Maksa üks kord Stripe'i kaudu. Saad locales/ ZIP-i, mis on valmis I18nextProviderile ette andmiseks — sama nimeruumi struktuur, tõlgitud väärtused."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Reaalajas hinnademo",
+      "title": "Läbipaistev hinnakalkulaator",
+      "description": "Näe täpselt, kui palju maksad enne üleslaadimist. Lõplik pakkumine arvutatakse pärast üleslaadimist faili keerukuse ja valitud keelte põhjal.",
+      "uploadStep": {
+        "title": "1. Laadi fail üles",
+        "dropzone": "Lohista JSON-fail siia",
+        "clickToBrowse": "või klõpsa sirvimiseks",
+        "formatNote": "react-i18next nimeruumi JSON (locales/**). Maksimaalselt 500 KB."
+      },
+      "languageStep": {
+        "title": "2. Vali keeled",
+        "selectedCount": "Valitud {selected} / {total} keelt"
+      },
+      "estimateStep": {
+        "title": "3. Sinu hinnang",
+        "languagesSelected": "Valitud keeled",
+        "finalPriceNote": "Lõplik hind arvutatakse kassalehel pärast faili üleslaadimist",
+        "oneTimePayment": "Ühekordne makse",
+        "noSubscription": "Tellimuseta"
+      }
+    },
+    "features": {
+      "title": "Loodud react-i18next arendajatele",
+      "description": "Spetsiaalselt loodud useTranslation(), I18nextProvideri ja nimeruumi JSON-i jaoks — mitte üldotstarbeline tõlketööriist.",
+      "items": {
+        "namespaceSupport": {
+          "title": "useTranslation() nimeruumi tugi",
+          "description": "Hoiab common.json-i, auth.json-i ja kõik nimeruumid igas lokaadis sünkroonis, et useTranslation('ns') töötaks ilma muudatusteta."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' turvalisus",
+          "description": "Säilitab interpolatsioonitokenid nagu '{{name}}' ja '{{count}}' bait-baidilt — Reacti komponentides ei teki katkiseid stringe."
+        },
+        "pluralKeys": {
+          "title": "Mitmuse võtmete käsitlemine (_one/_other)",
+          "description": "Käsitleb react-i18nexti mitmuse jaotusi nagu key_one ja key_other, et grammatika püsiks korrektne kõigis sihtkeeltes."
+        },
+        "readyOutput": {
+          "title": "Valmis I18nextProvideri jaoks",
+          "description": "Laadi alla locales/ ZIP sama kaustastruktuuriga — lisa see oma reposse ja anna see otse I18nextProviderile."
+        },
+        "parallel": {
+          "title": "Paralleeltõlge",
+          "description": "Kõik keeled tõlgitakse samaaegselt. Enamik töid valmib vähem kui 5 minutiga."
+        },
+        "oneTimePayment": {
+          "title": "Ühekordne makse",
+          "description": "Ei mingeid tellimusi ega kuutasusid. Maksa üks kord töö eest, laadi alla igavesti."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kuidas react-i18nexti JSON kokku sobitub",
+      "description": "react-i18next laadib lokaadifailid I18nextProvideri kaudu. LocalePack genereerib kõik nimeruumifailid samas struktuuris, mida sinu rakendus juba eeldab.",
+      "folderTitle": "locales/ kaustastruktuur",
+      "usageTitle": "useTranslation() hook'i kasutus",
+      "infoCards": {
+        "runtime": "Hook'i API",
+        "config": "I18nextProvider",
+        "placeholders": "Kohatäited",
+        "plurals": "Mitmus"
+      }
+    },
+    "comparison": {
+      "title": "Miks mitte kasutada lihtsalt üldotstarbelisi tööriistu?",
+      "description": "Üldotstarbelised tõlketööriistad lõhuvad useTranslation() nimeruumi JSON-i, topeltsulgudes kohatäited ja _one/_other mitmuse konventsioonid.",
+      "rows": {
+        "setupTime": "Seadistusaeg",
+        "costTransparency": "Kulude läbipaistvus",
+        "nestedJson": "Nimeruumi JSON-i tugi",
+        "icuSafety": "'{{placeholder}}' ja mitmuse ohutus",
+        "speed": "Kiirus (52 keelt)",
+        "bestFor": "Parim"
+      },
+      "values": {
+        "twoMinutes": "2 minutit",
+        "hoursPerLanguage": "Tunde keele kohta",
+        "thirtyMinutes": "30+ minutit",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Nädalad",
+        "hours": "Tunnid",
+        "i18nextApps": "react-i18nexti rakendused",
+        "smallProjects": "Väikesed projektid",
+        "enterpriseCms": "Ettevõtte CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Usaldavad react-i18nexti arendajad",
+      "quotes": {
+        "quote1": {
+          "text": "Meie Reacti rakendus läks ühest ingliskeelsest versioonist 12 keeleni ühe pärastlõunaga. useTranslation() nimeruumid jäid terviklikuks.",
+          "author": "Sam K.",
+          "role": "Reacti arendaja, SaaS-idufirma"
+        },
+        "quote2": {
+          "text": "I18nextProvider töötas kohe pärast ZIP-i lisamist. Ei mingit käsitsi ühendamist ega katki läinud '{{variables}}'.",
+          "author": "Priya M.",
+          "role": "Frontend-insener"
+        },
+        "quote3": {
+          "text": "Nägin hinnapakkumist enne, kui laadisin üles ainsagi faili. Täpselt see, mida vajasin ühekordseks lokaliseerimistööks.",
+          "author": "Chris D.",
+          "role": "Vabakutseline Reacti arendaja"
+        }
+      },
+      "stats": {
+        "localesSupported": "Toetatud lokaadid",
+        "placeholderPluralSafe": "'{{placeholder}}' ja mitmusekindel",
+        "namespaceZip": "Nimeruumi ZIP"
+      }
+    },
+    "faq": {
+      "title": "Korduma kippuvad küsimused",
+      "description": "Kõik, mida pead teadma LocalePacki kohta react-i18nexti jaoks.",
+      "browserLinksTitle": "Saadaval ka brauserilaiendustele:",
+      "items": {
+        "namespaces": {
+          "question": "Kuidas te käsitlete react-i18nexti nimeruume?",
+          "answer": "Laadi üles JSON, mis vastab sinu locales/'{lang}'/ paigutusele—üks fail nimeruumi kohta (nt common.json, auth.json). Säilitame väljund-ZIP-is failinimed ja kaustastruktuuri, et useTranslation('common') ja useTranslation('auth') töötaksid ilma muudatusteta."
+        },
+        "plurals": {
+          "question": "Kas toetate react-i18nexti mitmuse võtmeid (_one / _other)?",
+          "answer": "Jah. Tõlgime key_one, key_other ja seotud sufiksid paaridena, et grammatika püsiks igas keeles korrektne. Sufiksikomplektid valideeritakse pärast tõlkimist."
+        },
+        "placeholders": {
+          "question": "Kas topeltsulgudes '{{placeholders}}' säilitatakse?",
+          "answer": "Absoluutselt. Interpoleerimistokenid nagu '{{name}}', '{{count}}' ja kõik sinu lisatud ümbrised hoitakse tõlgitud väljundis bait-baidilt samad—pärast tõlkimist ei lähe JSX katki."
+        },
+        "pricing": {
+          "question": "Kuidas hinnastamine arvutatakse?",
+          "answer": "Hind põhineb $9.99 miinimumtasul ning keelepõhisel kulul, mis skaleerub vastavalt sinu faili tokenite arvule. Täpset hinda näed pärast faili üleslaadimist."
+        },
+        "translationTime": {
+          "question": "Kui kaua tõlkimine aega võtab?",
+          "answer": "Enamik töid valmib vähem kui 5 minutiga. Töötleme kõiki keeli paralleelselt, kasutades GPT-5. Prioriteetsed tööd saavad tavaliselt valmis 1–2 minutiga."
+        },
+        "outputFormat": {
+          "question": "Mis on väljundformaat?",
+          "answer": "Saad ZIP-i, kus locales/'{lang}'/** peegeldab sinu nimeruume—näiteks locales/de/common.json kõrval locales/en/common.json. Pane see oma projekti juurkausta ja anna see I18nextProviderile."
+        },
+        "reactI18next": {
+          "question": "Kas see töötab useTranslation hook'iga?",
+          "answer": "Jah. Väljund-ZIP säilitab täpse nimeruumide struktuuri, mida sinu useTranslation() väljakutsed eeldavad. Lihtsalt uuenda oma i18nexti resources-konfiguratsiooni, et see hõlmaks uusi locale-kaustu."
+        },
+        "browserExtensions": {
+          "question": "Kas toetate ka brauserilaiendusi?",
+          "answer": "Jah! LocalePack toetab ka Chrome'i, Firefoxi, Edge'i, Opera ja Safari laienduste messages.json formaati, täieliku placeholder'ite kaitsega ning _locales/ ZIP-väljundiga."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Kas oled valmis oma react-i18nexti rakenduse globaalselt välja andma?",
+      "description": "Maksa üks kord • Laadi alla nimeruumi ZIP • Avalda üle maailma"
+    },
+    "exampleModal": {
+      "title": "Näidisväljund",
+      "description": "Vaata, kuidas LocalePack muudab react-i18next nimeruumi JSON-i kasutusvalmis lokaalfailideks.",
+      "inputLabel": "Sisend",
+      "outputLabel": "Väljund",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Väljundfailide struktuur",
+      "outputNote": "Paki lahti oma projekti juurkausta. Iga locales/'{lang}'/ tee vastab sinu üleslaadimise struktuurile—valmis I18nextProvideri jaoks."
+    }
+  },
+  "reactNative": {
+    "hero": {
+      "badge": "Loodud spetsiaalselt React Native i18nexti jaoks",
+      "title": "AI-lokaliseerimine",
+      "titleHighlight": "React Native’i rakendused",
+      "description": "Laadi üles oma i18nexti lokaadi JSON-failid, vali sihtkeeled, maksa üks kord ja laadi alla mobiilivalmid tõlked oma React Native'i rakenduse jaoks.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' ja mitmusekindel",
+        "formats": "Mobiilivalmis lokaadipakett",
+        "pricing": "Läbipaistev hinnastamine"
+      },
+      "codePreview": {
+        "source": "Allikas (inglise keel)",
+        "output": "Hispaania (väljund)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kuidas see töötab",
+      "description": "Kolm lihtsat sammu oma React Native'i rakenduse lokaliseerimiseks. Laadi üles i18nexti lokaadi JSON, maksa üks kord ja laadi alla tõlked, mis on valmis react-native-localize'i jaoks.",
+      "steps": {
+        "upload": {
+          "title": "Laadi üles lokaadi JSON",
+          "description": "Lohista oma i18nexti lokaadifailid (nt locales/en.json või locales/en/translation.json). Tuvastame '{{placeholders}}' ja mitmuse võtmed automaatselt."
+        },
+        "selectLanguages": {
+          "title": "Vali keeled",
+          "description": "Vali 52 keele hulgast. Näed enne maksmist läbipaistvat hinnastust, mis põhineb sinu faili suurusel ja keerukusel."
+        },
+        "downloadTranslations": {
+          "title": "Laadi alla",
+          "description": "Maksa üks kord Stripe'i kaudu. Saa lokaadi ZIP, mis on valmis react-native-localize'i või expo-localizationi jaoks—sama struktuur, tõlgitud väärtused."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Reaalajas hinnademo",
+      "title": "Läbipaistev hinnakalkulaator",
+      "description": "Näe täpselt, kui palju maksad enne üleslaadimist. Lõplik pakkumine arvutatakse pärast üleslaadimist faili keerukuse ja valitud keelte põhjal.",
+      "uploadStep": {
+        "title": "1. Laadi fail üles",
+        "dropzone": "Lohista JSON-fail siia",
+        "clickToBrowse": "või klõpsa sirvimiseks",
+        "formatNote": "React Native'i i18nexti lokaadi JSON. Maksimaalselt 500KB."
+      },
+      "languageStep": {
+        "title": "2. Vali keeled",
+        "selectedCount": "Valitud {selected} / {total} keelt"
+      },
+      "estimateStep": {
+        "title": "3. Sinu hinnang",
+        "languagesSelected": "Valitud keeled",
+        "finalPriceNote": "Lõplik hind arvutatakse kassalehel pärast faili üleslaadimist",
+        "oneTimePayment": "Ühekordne makse",
+        "noSubscription": "Tellimuseta"
+      }
+    },
+    "features": {
+      "title": "Loodud React Native’i arendajatele",
+      "description": "Spetsiaalselt mobiili i18nexti locale JSON-i jaoks—käsitleb '{{placeholders}}', mitmuse võtmeid ja väljastab failid, mis on valmis react-native-localize’i ja Expo jaoks.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Nimeruumi ja ühe faili tugi",
+          "description": "Töötab nii nimeruum-faili kaupa seadistustega kui ka ühe translation.json koondpaketiga. Väljund peegeldab täpselt seda, mida sinu rakendus käitusajal laadib."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' turvalisus",
+          "description": "Säilitab interpolatsiooni tokenid nagu '{{name}}' ja '{{count}}' bait-baidilt—ei mingeid katkiseid stringe sinu React Native’i komponentides."
+        },
+        "pluralKeys": {
+          "title": "Mitmuse võtmete käsitlemine (_one/_other)",
+          "description": "Käsitleb i18nexti stiilis mitmuse jaotusi, et grammatika püsiks korrektne kõigis sihtkeeltes sinu mobiilirakenduses."
+        },
+        "readyOutput": {
+          "title": "Valmis react-native-localize’i jaoks",
+          "description": "Laadi alla locale ZIP, mis ühildub react-native-localize’i, expo-localizationi ja i18nextiga—sama failistruktuur, tõlgitud väärtused."
+        },
+        "parallel": {
+          "title": "Paralleeltõlge",
+          "description": "Kõik keeled tõlgitakse samaaegselt. Enamik töid valmib vähem kui 5 minutiga—saada oma mobiiliversioon välja graafikus."
+        },
+        "oneTimePayment": {
+          "title": "Ühekordne makse",
+          "description": "Ei mingeid tellimusi ega kuutasusid. Maksa üks kord töö eest, laadi alla igavesti."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kuidas React Native i18next kokku sobitub",
+      "description": "React Native’i i18nexti projektid laadivad locale JSON-i käivitamisel i18next.init() kaudu. LocalePack genereerib kõik locale-failid samas struktuuris, mida sinu rakendus juba eeldab.",
+      "folderTitle": "locales/ kaustastruktuur",
+      "usageTitle": "i18next.t() React Native’is",
+      "infoCards": {
+        "runtime": "Hook'i API",
+        "config": "i18next.init()",
+        "placeholders": "Kohatäited",
+        "plurals": "Mitmus"
+      }
+    },
+    "comparison": {
+      "title": "Miks mitte kasutada lihtsalt üldotstarbelisi tööriistu?",
+      "description": "Üldised tõlketööriistad lõhuvad i18nexti nimeruumi JSON-i, topeltsulgudes kohatäited ja _one/_other mitmuse konventsioonid, mida React Native’i rakendused eeldavad.",
+      "rows": {
+        "setupTime": "Seadistusaeg",
+        "costTransparency": "Kulude läbipaistvus",
+        "nestedJson": "Nimeruumi JSON-i tugi",
+        "icuSafety": "'{{placeholder}}' ja mitmuse ohutus",
+        "speed": "Kiirus (52 keelt)",
+        "bestFor": "Parim"
+      },
+      "values": {
+        "twoMinutes": "2 minutit",
+        "hoursPerLanguage": "Tunde keele kohta",
+        "thirtyMinutes": "30+ minutit",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Nädalad",
+        "hours": "Tunnid",
+        "i18nextApps": "React Native’i rakendused",
+        "smallProjects": "Väikesed projektid",
+        "enterpriseCms": "Ettevõtte CMS"
+      }
+    },
+    "testimonials": {
+      "title": "React Native’i arendajate usaldus",
+      "quotes": {
+        "quote1": {
+          "text": "Meie React Native’i rakendus jõudis ühe pärastlõunaga välja 10 keeles. Locale ZIP läks otse meie Expo projekti.",
+          "author": "Jordan T.",
+          "role": "React Native’i arendaja"
+        },
+        "quote2": {
+          "text": "react-native-localize tuvastas tõlgitud failid ilma ühegi seadistuse muutmiseta. '{{variables}}' ja mitmuse võtmed tulid tagasi puutumatult.",
+          "author": "Mei L.",
+          "role": "Mobiiliarendaja"
+        },
+        "quote3": {
+          "text": "Ühekordne hinnastamine sobib ideaalselt indie-rakenduste väljalaseteks. Ühekordse lokaliseerimistöö jaoks pole TMS-i tellimust vaja.",
+          "author": "Alex R.",
+          "role": "Indie mobiiliarendaja"
+        }
+      },
+      "stats": {
+        "localesSupported": "Toetatud lokaadid",
+        "placeholderPluralSafe": "'{{placeholder}}' ja mitmusekindel",
+        "namespaceZip": "Mobiilivalmis ZIP"
+      }
+    },
+    "faq": {
+      "title": "Korduma kippuvad küsimused",
+      "description": "Kõik, mida pead teadma LocalePacki kohta React Native’i i18nexti jaoks.",
+      "browserLinksTitle": "Saadaval ka brauserilaiendustele:",
+      "items": {
+        "namespaces": {
+          "question": "Milliseid React Native’i i18nexti failipaigutusi te toetate?",
+          "answer": "Toetame nii ühe faili lahendust (locales/en.json) kui ka nimeruumi-põhist paigutust (locales/en/translation.json, locales/en/common.json). Väljund peegeldab täpselt sinu lähtefailide struktuuri."
+        },
+        "plurals": {
+          "question": "Kas toetate i18nexti mitmuse võtmeid (_one / _other) mobiilis?",
+          "answer": "Jah. Tõlgime key_one, key_other ja seotud sufiksid paaridena, et grammatika püsiks korrektne igas sihtkeeles, milles sinu rakendus välja antakse."
+        },
+        "placeholders": {
+          "question": "Kas '{{placeholders}}' säilivad React Native’i stringides?",
+          "answer": "Kindlasti. Interpolatsioonitokenid nagu '{{name}}', '{{count}}' ja kõik kohandatud tokenid säilitatakse kõigis tõlgitud failides bait-baidilt—ei mingeid katki läinud runtime-stringe."
+        },
+        "pricing": {
+          "question": "Kuidas hinnastamine arvutatakse?",
+          "answer": "Hind põhineb $9.99 miinimumtasul ning keelepõhisel kulul, mis skaleerub vastavalt sinu faili tokenite arvule. Täpset hinda näed pärast faili üleslaadimist."
+        },
+        "translationTime": {
+          "question": "Kui kaua tõlkimine aega võtab?",
+          "answer": "Enamik töid valmib vähem kui 5 minutiga. Töötleme kõiki keeli paralleelselt, kasutades GPT-5—piisavalt kiiresti, et mahtuda sinu väljalasketorusse."
+        },
+        "outputFormat": {
+          "question": "Mis on väljundformaat?",
+          "answer": "Saad ZIP-faili locale-failidega samas struktuuris nagu sinu lähtefailid. Lisa see oma projekti ja laadi see i18next.init() kaudu koos react-native-localize’i või expo-localization’iga."
+        },
+        "reactI18next": {
+          "question": "Kas see töötab Expo’ga?",
+          "answer": "Jah. Väljundi locale-failid on tavaline JSON, mis ühildub expo-localization’i ja i18nextiga. Natiivmooduleid pole vaja—töötab nii Expo Go kui ka bare workflow’ga."
+        },
+        "browserExtensions": {
+          "question": "Kas toetate ka brauserilaiendusi?",
+          "answer": "Jah! LocalePack toetab ka Chrome'i, Firefoxi, Edge'i, Opera ja Safari laienduste messages.json formaati, täieliku placeholder'ite kaitsega ning _locales/ ZIP-väljundiga."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Kas oled valmis oma React Native’i rakenduse ülemaailmselt välja andma?",
+      "description": "Maksa üks kord • Laadi alla locale ZIP • Anna välja iOS-is ja Androidis"
+    },
+    "exampleModal": {
+      "title": "Näidisväljund",
+      "description": "Vaata, kuidas LocalePack muudab React Native’i i18nexti locale JSON-i kasutusvalmis tõlkefailideks.",
+      "inputLabel": "Sisend",
+      "outputLabel": "Väljund",
+      "inputFile": "locales/en/translation.json",
+      "outputFile": "locales/es/translation.json",
+      "outputStructure": "Väljundfailide struktuur",
+      "outputNote": "Paki lahti oma projekti juurkausta. Iga locales/'{lang}'/ tee on valmis i18next.init() jaoks koos react-native-localize'iga."
+    }
+  },
+  "vue": {
+    "hero": {
+      "badge": "Loodud spetsiaalselt vue-i18n jaoks",
+      "title": "AI-lokaliseerimine",
+      "titleHighlight": "Vue.js rakendused",
+      "description": "Laadi üles oma vue-i18n JSON või YAML, vali sihtkeeled, maksa üks kord ja laadi alla kohe kasutusvalmis lokaliseerimisfailid.",
+      "trustBullets": {
+        "icuSafe": "Toruga eraldatud mitmused ja '{name}' kohatäited",
+        "formats": "vue-i18n JSON ja YAML",
+        "pricing": "Läbipaistev hinnastamine"
+      },
+      "codePreview": {
+        "source": "Allikas (inglise keel)",
+        "output": "Saksa (väljund)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kuidas see töötab",
+      "description": "Kolm lihtsat sammu oma Vue.js projekti lokaliseerimiseks. Tõlked käivituvad pärast makset — paneme tööd järjekorda ja genereerime lokaliseerimisfailid minutitega.",
+      "steps": {
+        "upload": {
+          "title": "Laadi üles lokaliseerimisfail",
+          "description": "Lohista oma vue-i18n JSON või YAML fail (nt locales/en.json). Tuvastame toruga eraldatud mitmused ja '{placeholder}' tokenid automaatselt."
+        },
+        "selectLanguages": {
+          "title": "Vali keeled",
+          "description": "Vali 52 keele hulgast. Näed enne maksmist läbipaistvat hinnastust, mis põhineb sinu faili suurusel ja keerukusel."
+        },
+        "downloadTranslations": {
+          "title": "Laadi alla",
+          "description": "Maksa üks kord Stripe'i kaudu. Tagastame lokaliseerimisfailid, kus toruga eraldatud mitmused ja '{variable}' kohatäited on säilitatud."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Reaalajas hinnademo",
+      "title": "Läbipaistev hinnakalkulaator",
+      "description": "Näe täpselt, kui palju maksad enne üleslaadimist. Lõplik pakkumine arvutatakse pärast üleslaadimist faili keerukuse ja valitud keelte põhjal.",
+      "uploadStep": {
+        "title": "1. Laadi fail üles",
+        "dropzone": "Lohista JSON või YAML siia",
+        "clickToBrowse": "või klõpsa sirvimiseks",
+        "formatNote": "vue-i18n lokaliseerimisfailid (JSON või YAML). Maksimaalselt 500 KB."
+      },
+      "languageStep": {
+        "title": "2. Vali keeled",
+        "selectedCount": "Valitud {selected} / {total} keelt"
+      },
+      "estimateStep": {
+        "title": "3. Sinu hinnang",
+        "languagesSelected": "Valitud keeled",
+        "finalPriceNote": "Lõplik hind arvutatakse kassalehel pärast faili üleslaadimist",
+        "oneTimePayment": "Ühekordne makse",
+        "noSubscription": "Tellimuseta"
+      }
+    },
+    "features": {
+      "title": "Loodud vue-i18n arendajatele",
+      "description": "Loodud spetsiaalselt vue-i18n toruga eraldatud mitmuste, '{placeholder}' tokenite ja pesastatud sõnumiobjektide jaoks — mitte üldotstarbeline tõlketööriist.",
+      "items": {
+        "pluralPipes": {
+          "title": "Toruga eraldatud mitmuste tugi",
+          "description": "Käsitleb vue-i18n toruga eraldatud mitmusi nagu \"car | cars\" ja \"no items | one item | '{n}' items\" korrektselt vastavalt sihtkeelele."
+        },
+        "placeholderSafety": {
+          "title": "'{placeholder}' ohutus",
+          "description": "Säilitab vue-i18n interpolatsioonitokenid nagu '{name}', '{count}' ja nimelise vorminduse täpselt — pärast tõlget ei teki katkiseid stringe."
+        },
+        "jsonYaml": {
+          "title": "JSON ja YAML tugi",
+          "description": "Laadi üles kas JSON- või YAML-lokaliseerimisfailid. Tuvastame vormingu ja tagastame tõlked samas vormingus, mille üles laadisid."
+        },
+        "readyOutput": {
+          "title": "Valmis väljund",
+          "description": "Laadi alla vue-i18n-i createI18n() jaoks valmis lokaalfailid—sama struktuur, tõlgitud väärtused, lisa oma projekti."
+        },
+        "parallel": {
+          "title": "Paralleeltõlge",
+          "description": "Kõik keeled tõlgitakse samaaegselt. Enamik töid valmib vähem kui 5 minutiga."
+        },
+        "oneTimePayment": {
+          "title": "Ühekordne makse",
+          "description": "Ei mingeid tellimusi ega kuutasusid. Maksa üks kord töö eest, laadi alla igavesti."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kuidas vue-i18n-i lokaalfailid kokku sobituvad",
+      "description": "vue-i18n projektid hoiavad lokaalsõnumeid JSON- või YAML-failides kaustas locales/. LocalePack genereerib sama struktuuri iga sinu valitud keele jaoks.",
+      "folderTitle": "locales/ kaustastruktuur",
+      "usageTitle": "$t() kasutus mallides",
+      "infoCards": {
+        "runtime": "Malli API",
+        "config": "Seadistus",
+        "placeholders": "Kohatäited",
+        "plurals": "Mitmus"
+      }
+    },
+    "comparison": {
+      "title": "Miks mitte kasutada lihtsalt üldotstarbelisi tööriistu?",
+      "description": "Üldotstarbelised tõlketööriistad rikuvad sageli vue-i18n-i pipe-mitmust, '{placeholder}' tokeneid ja pesastatud sõnumistruktuure.",
+      "rows": {
+        "setupTime": "Seadistusaeg",
+        "costTransparency": "Kulude läbipaistvus",
+        "nestedJson": "Pesastatud JSON/YAML tugi",
+        "pluralSafety": "'{placeholder}' & mitmuse turvalisus",
+        "speed": "Kiirus (52 keelt)",
+        "bestFor": "Parim"
+      },
+      "values": {
+        "twoMinutes": "2 minutit",
+        "hoursPerLanguage": "Tunde keele kohta",
+        "thirtyMinutes": "30+ minutit",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Nädalad",
+        "hours": "Tunnid",
+        "vueApps": "Vue.js ja Nuxt rakendused",
+        "smallProjects": "Väikesed projektid",
+        "enterpriseCms": "Ettevõtte CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Vue.js arendajate usaldus",
+      "quotes": {
+        "quote1": {
+          "text": "Meie Vue rakendus läks ingliskeelsest 12 keeleni ühe pärastlõunaga. Pipe-mitmus ja '{name}' kohatäited tulid tagasi puutumatult.",
+          "author": "Marco S.",
+          "role": "Full-stack arendaja, Vue SPA"
+        },
+        "quote2": {
+          "text": "Lõpuks tööriist, mis mõistab vue-i18n-i vormingut. Väljund läks otse meie locales/ kausta—ilma käsitsi parandamiseta.",
+          "author": "Claire D.",
+          "role": "Frontend-arendaja, Nuxt rakendus"
+        },
+        "quote3": {
+          "text": "Läbipaistev hinnastamine veenis mind. Nägin hinnangut enne, kui laadisin üles ainsagi lokaalfaili.",
+          "author": "Jin K.",
+          "role": "Avatud lähtekoodi kaasautor"
+        }
+      },
+      "stats": {
+        "localesSupported": "Toetatud lokaadid",
+        "placeholderPluralSafe": "Kohatäite ja mitmusekindel",
+        "readyOutput": "Valmis väljund"
+      }
+    },
+    "faq": {
+      "title": "Korduma kippuvad küsimused",
+      "description": "Kõik, mida pead teadma LocalePacki kohta vue-i18n jaoks.",
+      "browserLinksTitle": "Saadaval ka brauserilaiendustele:",
+      "items": {
+        "plurals": {
+          "question": "Kuidas te käsitlete vue-i18n toru-mitmuseid?",
+          "answer": "Me parsime ja tõlgime iga püstkriipsuga eraldatud mitmusevormi (nt \"car | cars\" või \"no items | one item | '{n}' items\") paarisüksustena, et grammatika püsiks korrektne. Keerukamad mitmusereeglid keelepõhiselt käsitletakse mudeli etapis."
+        },
+        "placeholders": {
+          "question": "Kas '{placeholder}' tokenid säilitatakse?",
+          "answer": "Absoluutselt. Interpolatsioonitokenid nagu '{name}', '{count}' ja lingitud lokaalsõnumid (@:key) säilitatakse bait-baidilt täpselt seal, kus need peavad tõlgitud tekstis olema."
+        },
+        "yaml": {
+          "question": "Kas te toetate YAML-i lokaalfailide jaoks?",
+          "answer": "Jah. Laadi üles kas JSON või YAML — tuvastame vormingu automaatselt. Väljund tagastatakse samas vormingus, mille üles laadisid, nii et saad selle otse oma projekti lisada."
+        },
+        "pricing": {
+          "question": "Kuidas hinnastamine arvutatakse?",
+          "answer": "Hinnastus põhineb 9,99 $ miinimumtasul ning keelepõhisel kulul, mis skaleerub sinu faili tokenite arvu järgi. Suuremad või keerukamad failid võivad maksta veidi rohkem. Täpset hinda näed pärast faili üleslaadimist."
+        },
+        "translationTime": {
+          "question": "Kui kaua tõlkimine aega võtab?",
+          "answer": "Enamik töid valmib vähem kui 5 minutiga. Töötleme kõiki keeli paralleelselt, kasutades GPT-5. Prioriteetsed tööd töödeldakse järjekorras ettepoole ja valmivad tavaliselt 1–2 minutiga."
+        },
+        "outputFormat": {
+          "question": "Mis on väljundformaat?",
+          "answer": "Saad lokaalfailid, mis vastavad sinu üleslaadimise vormingule (JSON või YAML). Iga fail on täielik tõlge, mis on valmis vue-i18n createI18n() seadistuseks."
+        },
+        "nuxt": {
+          "question": "Kas see töötab Nuxt i18n-iga?",
+          "answer": "Jah. Nuxt i18n kasutab taustal vue-i18n-i. Kui sinu lähtefailid järgivad vue-i18n sõnumivormingut, on meie väljund täielikult ühilduv @nuxtjs/i18n mooduli konfiguratsiooniga."
+        },
+        "browserExtensions": {
+          "question": "Kas toetate ka brauserilaiendusi?",
+          "answer": "Jah! LocalePack toetab ka Chrome'i, Firefoxi, Edge'i, Opera ja Safari laienduste messages.json formaati, täieliku placeholder'ite kaitsega ning _locales/ ZIP-väljundiga."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Kas oled valmis oma Vue.js rakenduse ülemaailmselt välja andma?",
+      "description": "Maksa üks kord • Laadi alla lokaadifailid • Vii ülemaailmselt turule"
+    },
+    "exampleModal": {
+      "title": "Näidisväljund",
+      "description": "Vaata, kuidas LocalePack muudab vue-i18n lokaalfailid kasutusvalmis tõlgeteks.",
+      "inputLabel": "Sisend",
+      "outputLabel": "Väljund",
+      "inputFile": "locales/en.json",
+      "outputFile": "locales/de.json",
+      "outputStructure": "Väljundfailide struktuur",
+      "outputNote": "Aseta lokaalfailid oma projekti locales/ kataloogi. Iga fail vastab sinu üleslaaditud struktuurile."
+    }
+  },
+  "browserTech": {
+    "title": "Kuidas {browserName} laienduse i18n töötab",
+    "folderStructureLabel": "_locales/ kaustastruktuur",
+    "runtimeApiLabel": "Käitusaegne API",
+    "exampleCallLabel": "Näidiskutse",
+    "requiredInManifestLabel": "Nõutav manifestis"
+  },
+  "browserConfig": {
+    "chrome": {
+      "extensionTerm": "Chrome'i laiendused",
+      "extensionTermSingular": "Chrome'i laiendus",
+      "storeName": "Chrome'i veebipood",
+      "badge": "Loodud spetsiaalselt Chrome'i laiendustele",
+      "heroHighlight": "Chrome'i laiendused",
+      "bestFor": "Chrome'i laiendused",
+      "formatNote": "Ainult Chrome'i laienduse vorming. Max 500KB.",
+      "testimonialQuote": "Lõpuks ometi tööriist, mis mõistab Chrome'i laienduse formaati. Enam ei pea pärast tõlkimist katkiseid kohatäiteid parandama.",
+      "techSection": {
+        "formatNote": "Chrome'i laiendused deklareerivad i18n-i lubamiseks manifest.json-is välja \"default_locale\". Seejärel loeb brauser käitusajal lokaaditekstid failist _locales/{locale}/messages.json. Igal võtmel on väli \"message\", konteksti jaoks valikuline \"description\" ning dünaamiliste väärtuste jaoks valikulised \"placeholders\" — kõike seda mõistab LocalePack natiivselt.",
+        "storeNote": "Chrome'i veebipood kuvab teie laienduse nime ja kirjelduse automaatselt külastaja lokaadis, kui _locales/ sisaldab nende keele kausta.",
+        "blogLink": {
+          "label": "Õpi _locales vormingut →"
+        }
+      }
+    },
+    "firefox": {
+      "extensionTerm": "Firefoxi lisad",
+      "extensionTermSingular": "Firefoxi lisa",
+      "storeName": "Firefoxi lisad (AMO)",
+      "badge": "Spetsiaalselt Firefoxi lisade jaoks",
+      "heroHighlight": "Firefoxi lisad",
+      "bestFor": "Firefoxi lisad",
+      "formatNote": "Ainult Firefoxi WebExtensioni vorming. Maksimaalselt 500 KB.",
+      "testimonialQuote": "Lõpuks ometi tööriist, mis mõistab Firefoxi lisa vormingut. Enam ei pea pärast tõlkimist katkiseid kohatäiteid parandama.",
+      "techSection": {
+        "formatNote": "Firefoxi WebExtensions kasutavad sama messages.json vormingut kataloogis _locales/. Väli \"default_locale\" manifest.json-is on nõutav alati, kui kataloog _locales/ eksisteerib — selle väljajätmine põhjustab lisa tagasilükkamise. browser.i18n API loeb lokaaditekstid käitusajal, toetades täielikult $PLACEHOLDER$ asendust.",
+        "storeNote": "AMO (addons.mozilla.org) kuvab teie lisa nime ja kirjelduse ülevaataja lokaadis, kui _locales/ on olemas. Järjepidevad tõlked kõigis lokaadides parandavad poe heakskiidu määra.",
+        "blogLink": {
+          "label": "Firefoxi i18n põhjalik ülevaade →"
+        }
+      }
+    },
+    "edge": {
+      "extensionTerm": "Edge'i laiendused",
+      "extensionTermSingular": "Edge'i laiendus",
+      "storeName": "Microsoft Edge'i lisad",
+      "badge": "Spetsiaalselt Edge'i laienduste jaoks",
+      "heroHighlight": "Edge'i laiendused",
+      "bestFor": "Edge'i laiendused",
+      "formatNote": "Ainult Edge'i laienduse vorming. Maksimaalselt 500 KB.",
+      "testimonialQuote": "Lõpuks ometi tööriist, mis mõistab Edge'i laienduse vormingut. Enam ei pea pärast tõlkimist katkiseid kohatäiteid parandama.",
+      "techSection": {
+        "formatNote": "Microsoft Edge'i laiendused kasutavad identset Chromiumi i18n-vormingut — sama _locales/{locale}/messages.json struktuuri nagu Chrome. Kui teie laiendus on juba Chrome'i jaoks, töötab LocalePacki väljund Edge'is ilma igasuguste muudatusteta.",
+        "chromiumCompatNote": "Edge põhineb Chromiumil. Iga _locales ZIP, mis töötab Chrome'is, töötab Edge'is muutmata kujul.",
+        "storeNote": "Microsoft Edge'i lisade pood loeb _locales/ sisu, et kuvada lokaliseeritud laienduste nimesid ja kirjeldusi kasutajatele, kes sirvivad poodi oma keeles.",
+        "blogLink": {
+          "label": "Õpi Chromiumi i18n-vormingut →"
+        }
+      }
+    },
+    "opera": {
+      "extensionTerm": "Opera laiendused",
+      "extensionTermSingular": "Opera laiendus",
+      "storeName": "Opera lisad",
+      "badge": "Spetsiaalselt Opera laienduste jaoks",
+      "heroHighlight": "Opera laiendused",
+      "bestFor": "Opera laiendused",
+      "formatNote": "Ainult Opera laienduse vorming. Maksimaalselt 500 KB.",
+      "testimonialQuote": "Lõpuks ometi tööriist, mis mõistab Opera laienduse vormingut. Enam ei pea pärast tõlkimist katkiseid kohatäiteid parandama.",
+      "techSection": {
+        "formatNote": "Opera laiendused on ehitatud Chromiumi WebExtensioni platvormile — sama _locales/{locale}/messages.json struktuur nagu Chromel. chrome.i18n API on Operas saadaval ilma muudatusteta ning LocalePacki ZIP-väljund on otseühilduv.",
+        "chromiumCompatNote": "Opera põhineb Chromiumil. Iga Chrome'i jaoks töötav _locales ZIP töötab muutmata kujul ka Operas.",
+        "storeNote": "Opera Addonsi pood teenindab kasutajaid paljudes keeltes. Täielik _locales/ kaust parandab oluliselt leitavust mitte-inglise keelt kõnelevate kasutajate seas.",
+        "blogLink": {
+          "label": "Õpi Chromiumi i18n-vormingut →"
+        }
+      }
+    },
+    "safari": {
+      "extensionTerm": "Safari laiendused",
+      "extensionTermSingular": "Safari laiendus",
+      "storeName": "App Store (Safari laiendused)",
+      "badge": "Loodud spetsiaalselt Safari laiendustele",
+      "heroHighlight": "Safari laiendused",
+      "bestFor": "Safari laiendused",
+      "formatNote": "Ainult Safari WebExtensioni vorming. Maks 500KB.",
+      "testimonialQuote": "Lõpuks tööriist, mis mõistab Safari laienduse vormingut. Enam ei pea pärast tõlkimist katkiseid kohatäiteid parandama.",
+      "techSection": {
+        "formatNote": "Safari Web Extensions kasutavad sama WebExtensioni vormingut nagu Chrome ja Firefox — identne _locales/{locale}/messages.json struktuur. Apple võttis standardse vormingu kasutusele, et olemasolevaid laiendusi oleks lihtne portida. browser.i18n API on Safari Web Extensionsis saadaval ning LocalePacki väljund on täielikult ühilduv.",
+        "storeNote": "Mac App Store ja iOS App Store kuvavad sinu laienduse lokaliseeritud nime ja kirjelduse, kui _locales/ sisaldab kasutaja keelt. App Store Connect arvestab sinu _locales/ kaustas olevaid lokaadikoodid.",
+        "blogLink": {
+          "label": "Safari Web Extensions i18n märkmed →"
+        }
+      }
+    },
+    "nextjs": {
+      "extensionTerm": "Next.js rakendused",
+      "extensionTermSingular": "Next.js rakendus",
+      "storeName": "Vercel / ise hostitud",
+      "badge": "Loodud spetsiaalselt next-intl & react-i18next jaoks",
+      "heroHighlight": "Next.js rakendused",
+      "bestFor": "Next.js / React i18n",
+      "formatNote": "next-intl, react-i18next, i18next, lihtne JSON. Maks 500KB.",
+      "testimonialQuote": "Laadisime üles oma next-intl messages.json faili ja saime mõne minutiga tagasi täiuslikult struktureeritud lokaadifailid.",
+      "techSection": {
+        "formatNote": "Next.js i18n kasutab pesastatud JSON-faile kaustas messages/ või locales/. LocalePack tuvastab next-intl, react-i18next ja i18next vormingud automaatselt, säilitab '{variable}' ja '{{variable}}' kohatäited ning käsitleb ICU mitmuse sõnumeid.",
+        "storeNote": "Paiguta lokaadifailid oma messages/ või public/locales/ kataloogi. next-intl loeb vaikimisi failist messages/{locale}.json.",
+        "blogLink": {
+          "label": "Mõista messages.json vormingut →"
+        }
+      }
+    }
+  },
+  "breadcrumbs": {
+    "home": "Avaleht",
+    "guides": "Juhendid",
+    "successCases": "Edulood",
+    "browserLabels": {
+      "chrome": "Chrome'i laiendused",
+      "firefox": "Firefoxi lisad",
+      "edge": "Edge'i laiendused",
+      "safari": "Safari laiendused",
+      "opera": "Opera laiendused",
+      "nextjs": "Next.js rakendused",
+      "i18next": "i18next JSON lokaliseerimine",
+      "vue": "Vue.js rakendused",
+      "react-i18next": "react-i18next lokaliseerimine",
+      "react-native": "React Native lokaliseerimine"
+    }
+  },
+  "privacy": {
+    "title": "Privaatsuspoliitika"
+  },
+  "terms": {
+    "title": "Teenuse tingimused"
+  },
+  "support": {
+    "title": "Võta ühendust kasutajatoega",
+    "backToHome": "Tagasi avalehele",
+    "messageSent": "Sõnum saadetud!",
+    "messageSentDesc": "Vastame teile esimesel võimalusel.",
+    "sendAnother": "Saada veel üks sõnum",
+    "cardDesc": "Kas teil on küsimus või probleem? Oleme siin, et aidata.",
+    "nameLabel": "Nimi",
+    "nameOptional": "(valikuline)",
+    "namePlaceholder": "Teie nimi",
+    "emailLabel": "E-post",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "Palun sisestage kehtiv e-posti aadress",
+    "orderIdLabel": "Tellimuse ID",
+    "orderIdPlaceholder": "nt abc123-def456",
+    "orderIdHelp": "Kui teie päring puudutab konkreetset tellimust, lisage palun tellimuse ID",
+    "messageLabel": "Sõnum",
+    "messagePlaceholder": "Kirjeldage oma probleemi või küsimust...",
+    "recaptchaRequired": "Palun läbige reCAPTCHA kinnitamine.",
+    "sending": "Saatmine...",
+    "sendButton": "Saada sõnum",
+    "directEmailText": "Võite meile ka otse e-kirja saata aadressil"
+  },
+  "auth": {
+    "signInTitle": "Logige oma kontole sisse",
+    "signUpTitle": "Looge oma konto",
+    "emailLabel": "E-post",
+    "emailPlaceholder": "Sisestage oma e-posti aadress",
+    "passwordLabel": "Parool",
+    "passwordPlaceholder": "Sisestage oma parool",
+    "loading": "Laadimine...",
+    "signInButton": "Logi sisse",
+    "signUpButton": "Registreeru",
+    "orContinueWith": "Või jätkake",
+    "newToPlatform": "Uus meie platvormil?",
+    "alreadyHaveAccount": "Kas teil on juba konto?",
+    "createAccount": "Loo konto",
+    "signInToExisting": "Logi sisse olemasolevale kontole",
+    "errors": {
+      "authRequired": "Autentimine on vajalik",
+      "invalidCredentials": "Vale e-posti aadress või parool. Palun proovige uuesti.",
+      "signUpFailed": "Konto loomine ebaõnnestus. Palun proovige uuesti.",
+      "googleSignInFailed": "Google'iga sisselogimine ebaõnnestus. Palun proovige uuesti.",
+      "generic": "Tekkis viga. Palun proovi uuesti.",
+      "passwordSameAsCurrent": "Uus parool peab erinema praegusest paroolist.",
+      "passwordMismatch": "Uus parool ja kinnituse parool ei ühti.",
+      "updatePasswordFailed": "Parooli uuendamine ebaõnnestus.",
+      "incorrectPasswordDelete": "Vale parool. Konto kustutamine ebaõnnestus.",
+      "deleteAccountFailed": "Konto kustutamine ebaõnnestus. Palun proovi uuesti.",
+      "updateAccountFailed": "Konto uuendamine ebaõnnestus."
+    },
+    "success": {
+      "passwordUpdated": "Parool on edukalt uuendatud.",
+      "accountUpdated": "Konto on edukalt uuendatud."
+    }
+  },
+  "dashboard": {
+    "copyToClipboard": "Kopeeri lõikelauale",
+    "loading": "Laadimine...",
+    "getStarted": "Alusta"
+  },
+  "storeListing": {
+    "hero": {
+      "badge": "Chrome Web Store'i kirje tõlge",
+      "title": "Tõlgi oma",
+      "titleHighlight": "Chrome Web Store'i kirje",
+      "description": "Sisesta oma laienduse nimi, lühikirjeldus ja poe kirjeldus. Saa tõlked 52 lokaadi jaoks üleslaadimiseks valmis ZIP-failina.",
+      "tryItNow": "Proovi kohe",
+      "trustBullets": {
+        "cwsReady": "CWS-iks valmis väljund",
+        "charLimits": "Märgipiirangud jõustatud",
+        "transparentPricing": "Läbipaistev hinnastamine"
+      },
+      "codePreview": {
+        "source": "Allikas (inglise keel)",
+        "output": "Saksa (väljund)"
+      },
+      "localesBadge": "52 lokaati"
+    },
+    "howItWorks": {
+      "title": "Kuidas see töötab",
+      "description": "Kolm lihtsat sammu oma Chrome Web Store'i kirje lokaliseerimiseks. Faili üleslaadimine pole vajalik — lihtsalt sisesta oma kirje tekst.",
+      "steps": {
+        "enterListing": {
+          "title": "Sisesta oma kirje",
+          "description": "Täida 3 välja: laienduse nimi (75 märki), lühikirjeldus (132 märki) ja poe kirjeldus (16 000 märki). Kontrollime märgipiiranguid reaalajas."
+        },
+        "selectLanguages": {
+          "title": "Vali keeled ja vaata hinda",
+          "description": "Vali 52 keele hulgast. Enne maksmist näed läbipaistvat hinnastust, mis põhineb sinu teksti pikkusel."
+        },
+        "downloadZip": {
+          "title": "Laadi ZIP alla",
+          "description": "Maksa üks kord Stripe'i kaudu. Genereerime _locales/'{lang}'/messages.json failid võtmetega appName, shortDesc ja storeDesc — pakituna ZIP-i."
+        }
+      }
+    },
+    "features": {
+      "title": "Loodud CWS-i avaldajatele",
+      "description": "Spetsiaalselt Chrome Web Store'i kirje tõlkimiseks loodud. Mitte üldine tõlketööriist.",
+      "items": {
+        "cwsFormatAware": {
+          "title": "CWS-i vormingut arvestav",
+          "description": "Loodud spetsiaalselt Chrome Web Store'i kirje väljade jaoks: laienduse nimi (75 märki), lühikirjeldus (132 märki) ja poe kirjeldus (16 000 märki)."
+        },
+        "charLimitEnforcement": {
+          "title": "Märgipiirangute jõustamine",
+          "description": "Iga tõlge valideeritakse CWS-i märgipiirangute järgi välja ja keele kaupa. Käsitsi kontrollimine pole vajalik."
+        },
+        "marketingQuality": {
+          "title": "Turunduskvaliteediga tõlked",
+          "description": "Tehisintellekt on häälestatud turundustekstide jaoks — loomulikud, veenvad tõlked, mis säilitavad emotikonid, vormingu ja brändinimed."
+        },
+        "zipExport": {
+          "title": "ZIP-eksport + automatiseerimisskript",
+          "description": "Laadi alla ZIP, millel on _locales/'{lang}'/messages.json struktuur, ning automaatikaskript hulgilaadimiseks CWS Dashboardi."
+        },
+        "parallelProcessing": {
+          "title": "Paralleeltöötlus",
+          "description": "Kõik 52 keelt tõlgitakse samaaegselt. Enamik töid valmib vähem kui 5 minutiga."
+        },
+        "oneTimePayment": {
+          "title": "Ühekordne makse",
+          "description": "Ei mingeid tellimusi ega kuutasusid. Maksa üks kord töö eest, laadi alla igavesti."
+        }
+      }
+    },
+    "comparison": {
+      "title": "Miks mitte tõlkida käsitsi?",
+      "description": "52 keelt × 3 välja = 156 eraldi tõlget. LocalePack teeb selle minutitega.",
+      "rows": {
+        "setupTime": "Seadistusaeg",
+        "charLimitEnforcement": "Märgipiirangute jõustamine",
+        "cwsFormatOutput": "CWS-vormingus väljund",
+        "automationScript": "Automaatikaskript kaasas",
+        "speed": "Kiirus (52 keelt)",
+        "bestFor": "Parim"
+      },
+      "values": {
+        "twoMinutes": "2 minutit",
+        "hoursPerLanguage": "Tunde keele kohta",
+        "thirtyMinutes": "30+ minutit",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Nädalad",
+        "hours": "Tunnid",
+        "cwsListings": "CWS-i loendid",
+        "oneToTwoLanguages": "1–2 keelt",
+        "enterpriseWebApps": "Ettevõtte veebirakendused"
+      }
+    },
+    "faq": {
+      "title": "Korduma kippuvad küsimused",
+      "description": "Kõik, mida pead teadma CWS-i loendi tõlkimise kohta.",
+      "crossLinksTitle": "Saadaval ka:",
+      "crossLinks": {
+        "chromeExtension": "Chrome'i laiendus",
+        "nextjs": "Next.js"
+      },
+      "items": {
+        "differenceVsExtension": {
+          "question": "Mis vahe on sellel ja Chrome'i laienduse tõlkimisel?",
+          "answer": "Chrome'i laienduse moodul tõlgib sinu laienduses oleva messages.json faili (UI-tekstiread). See moodul tõlgib sinu Chrome Web Store'i loendi — nime, lühikirjelduse ja täieliku poe kirjelduse, mida kasutajad näevad poe lehel. Mõlemad annavad sama _locales/ ZIP-vormingu."
+        },
+        "charLimits": {
+          "question": "Millised on märgipiirangud?",
+          "answer": "Laienduse nimi: maksimaalselt 75 märki, lühikirjeldus: maksimaalselt 132 märki, poe kirjeldus: maksimaalselt 16 000 märki. Neid piire rakendatakse keelepõhiselt — tagame, et iga tõlge mahub CWS-i piirangutesse."
+        },
+        "uploadTranslations": {
+          "question": "Kuidas ma laen tõlked Chrome Web Store'i üles?",
+          "answer": "Sinu ZIP sisaldab automaatikaskripti (automate.js). Ava CWS Developer Dashboard → Store Listing vahekaart, kleebi skript DevToolsi konsooli, vali _locales kaust ja see täidab kõik keeled automaatselt. Samm-sammuline juhend on kaasas."
+        },
+        "storeDescManifest": {
+          "question": "Mis juhtub storeDesc-iga failis manifest.json?",
+          "answer": "Võtit storeDesc EI kasutata failis manifest.json — see on ainult CWS Dashboardi jaoks. Sinu manifest.json viitab appName ja shortDesc väärtustele __MSG_appName__ ja __MSG_shortDesc__ kohatäidete kaudu. Poe kirjeldus laaditakse eraldi üles CWS-i kasutajaliidese kaudu."
+        },
+        "pricing": {
+          "question": "Kuidas hinnastamine arvutatakse?",
+          "answer": "Hind põhineb minimaalsel tasul $9.99 ning keelepõhisel kulul, mis skaleerub sinu teksti tokenite arvu järgi. Pikemad poe kirjeldused = kõrgem hind. Näed täpset hinda enne maksmist."
+        },
+        "emojiFormatting": {
+          "question": "Kas emotikonid ja vormindus säilivad?",
+          "answer": "Jah. Meie tehisintellekt säilitab emotikonid (🔥, ⭐ jne), reavahetused, täpploendid, nummerdatud loendid ja brändinimed täpselt nii, nagu sa need kirjutasid. Teisendatakse ainult tõlgitav tekst."
+        },
+        "supportedLanguages": {
+          "question": "Milliseid keeli toetatakse?",
+          "answer": "Toetame kõiki 52 Chrome Web Store’i lokaati: saksa, prantsuse, hispaania, jaapani, korea, hiina (lihtsustatud ja traditsiooniline), araabia, hindi, vene ja palju muud. Iga lokaat kasutab õiget CWS-i lokaadikoodi."
+        },
+        "inExtensionStrings": {
+          "question": "Kas ma saan tõlkida ka oma laienduse-siseseid stringe?",
+          "answer": "Jah! Kasuta meie Chrome’i laienduse moodulit, et tõlkida oma messages.json fail laienduse-siseste kasutajaliidese stringide jaoks. Mõlemad moodulid annavad sama _locales/ ZIP-vormingu, seega saad väljundeid kombineerida."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "CWS-i avaldajate usaldus",
+      "quotes": {
+        "quote1": {
+          "text": "Oma CWS-i kirje käsitsi tõlkimine 20 keelde võttis mul terve päeva. LocalePack tegi kõik 52 vähem kui 5 minutiga.",
+          "author": "Alex R.",
+          "role": "Sõltumatu arendaja, Tab Manageri laiendus"
+        },
+        "quote2": {
+          "text": "Ainuüksi automaatikaskript säästis mul tunde CWS Dashboardi keelevahetajas klõpsimisest. Täielik mängumuutja.",
+          "author": "Priya M.",
+          "role": "Laienduse avaldaja"
+        },
+        "quote3": {
+          "text": "Tõlgitud teksti märgipiirangud olid alati peavalu. LocalePack tegeleb sellega automaatselt — enam ei ole kärbitud poe kirjeldusi.",
+          "author": "Jonas K.",
+          "role": "Chrome’i laienduste agentuur"
+        }
+      },
+      "stats": {
+        "localesSupported": "Toetatud lokaadid",
+        "fieldsPerLocale": "Välju lokaadi kohta",
+        "readyToUpload": "Valmis üleslaadimiseks"
+      }
+    },
+    "finalCta": {
+      "title": "Kas oled valmis oma Chrome Web Store’i kirjet lokaliseerima?",
+      "description": "Maksa üks kord • Laadi ZIP alla • Laadi CWS-i üles sekunditega",
+      "tryLocalePack": "Proovi LocalePacki"
+    },
+    "codeExample": {
+      "title": "Kuidas CWS-i kirje i18n töötab",
+      "descriptionPart1": "Chrome Web Store kasutab sama",
+      "descriptionPart2": "kaustastruktuuri nagu laienduse-sisene i18n. Sinu kirje nimi ja lühikirjeldus viidatakse",
+      "descriptionPart3": "kaudu",
+      "descriptionPart4": "kohatäidete abil, samas kui täielik poe kirjeldus laaditakse otse CWS Dashboardi üles.",
+      "folderStructureLabel": "_locales/ kaustastruktuur",
+      "messagesJsonLabel": "messages.json (lokaadi kohta)",
+      "manifestJsonLabel": "manifest.json",
+      "charLimits": {
+        "appName": "appName",
+        "shortDesc": "shortDesc",
+        "storeDesc": "storeDesc",
+        "appNameLimit": "maksimaalselt 75 märki",
+        "shortDescLimit": "maksimaalselt 132 märki",
+        "storeDescLimit": "maksimaalselt 16 000 märki"
+      },
+      "footerNote": "Chrome Web Store kuvab sinu laienduse nime ja lühikirjelduse automaatselt külastaja lokaadis. Poe kirjeldus tuleb üles laadida keele kaupa CWS Dashboardi kaudu — LocalePack sisaldab automaatikaskripti, et teha seda sekunditega."
+    }
+  },
+  "storeListingEstimator": {
+    "badge": "Reaalajas hinnademo",
+    "title": "Läbipaistev hinnakalkulaator",
+    "description": "Sisesta oma kirje tekst, vali keeled ja vaata hinda enne maksmist.",
+    "enterListingTitle": "1. Sisesta oma kirje",
+    "selectLanguagesTitle": "2. Vali keeled",
+    "estimateTitle": "3. Sinu hinnang",
+    "extensionNameLabel": "Laienduse nimi",
+    "shortDescLabel": "Lühikirjeldus",
+    "storeDescLabel": "Poe kirjeldus",
+    "extensionNamePlaceholder": "nt. Tume režiim",
+    "shortDescPlaceholder": "nt. Lülita tume režiim sisse ühe klõpsuga.",
+    "storeDescPlaceholder": "Täielik poe kirjeldus...",
+    "fieldsNote": "3 välja → tõlgitakse kõikidesse valitud keeltesse",
+    "fields": "Väljad",
+    "fieldsValue": "3 (nimi, lühike, täielik)",
+    "finalPriceNote": "Lõplik hind arvutatakse pärast esitamist kassalehel",
+    "selectedCount": "Valitud {selected} / {total} keelt",
+    "languagesSelected": "Valitud keeled",
+    "oneTimePaymentNote": "Ühekordne makse • Tellimust pole"
+  },
+  "server": {
+    "error": {
+      "ORDER_NOT_FOUND": "Tellimust ei leitud",
+      "FILE_REQUIRED": "Fail on nõutav",
+      "FILE_NOT_UPLOADED": "Palun laadi esmalt fail üles",
+      "FILE_UPLOAD_FAILED": "Faili üleslaadimine ebaõnnestus. Palun proovi uuesti.",
+      "INVALID_LANGUAGES": "Palun valige vähemalt üks sihtkeel",
+      "PRICE_MISMATCH": "Hind on muutunud. Palun värskendage ja proovige uuesti.",
+      "ZIP_NOT_READY": "Sinu ZIP ei ole veel valmis. Palun oota.",
+      "ORDER_RETRY_AFTER_DOWNLOAD": "Tellimust ei saa pärast allalaadimist uuesti proovida",
+      "ORDER_ALREADY_PAID": "See tellimus on juba tasutud",
+      "ORDER_ALREADY_REFUNDED": "See tellimus on juba tagastatud",
+      "NO_PAYMENT_RECORD": "Tellimusel puudub maksekirje",
+      "INVALID_ORDER_STATUS": "Tellimus ei ole selle toimingu jaoks nõutavas olekus",
+      "STRIPE_SESSION_NOT_FOUND": "Selle tellimuse jaoks ei leitud tasutud maksesessiooni",
+      "RECAPTCHA_REQUIRED": "reCAPTCHA kinnitamine on nõutav",
+      "RECAPTCHA_FAILED": "reCAPTCHA kinnitamine ebaõnnestus",
+      "TOKEN_NOT_AUTHORIZED": "Sul puudub õigus sellele tellimusele ligi pääseda",
+      "INVALID_TOKEN": "Kehtetu või aegunud seansitoken",
+      "ADMIN_KEY_NOT_CONFIGURED": "Administraatori ligipääs ei ole seadistatud",
+      "INVALID_ADMIN_KEY": "Kehtetud administraatori sisselogimisandmed",
+      "MISSING_STRIPE_SIGNATURE": "Puudub makseallkiri",
+      "MISSING_RAW_BODY": "Kehtetu maksepäring",
+      "WEBHOOK_PROCESSING_FAILED": "Makse töötlemine ebaõnnestus",
+      "UNKNOWN": "Ilmnes ootamatu viga. Palun proovi uuesti."
+    }
+  }
+}

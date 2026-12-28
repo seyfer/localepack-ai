@@ -1,0 +1,1912 @@
+{
+  "metadata": {
+    "title": "LocalePack - Localizare AI pentru extensii Chrome",
+    "description": "Încarcă messages.json sursă, alege limbile, plătește o singură dată și descarcă un ZIP _locales gata de livrare. Creat special pentru extensii Chrome."
+  },
+  "common": {
+    "cookieConsent": {
+      "links": {
+        "privacyPolicy": "Politica de confidențialitate",
+        "cookiePolicy": "Politica privind cookie-urile"
+      },
+      "consentModal": {
+        "title": "Folosim cookie-uri",
+        "description": "Folosim cookie-uri pentru a-ți îmbunătăți experiența de navigare și pentru a analiza traficul pe site. Făcând clic pe „Acceptă toate”, îți dai consimțământul pentru utilizarea cookie-urilor.",
+        "acceptAllBtn": "Acceptă toate",
+        "acceptNecessaryBtn": "Respinge toate",
+        "showPreferencesBtn": "Gestionează preferințele"
+      },
+      "preferencesModal": {
+        "title": "Preferințe pentru cookie-uri",
+        "acceptAllBtn": "Acceptă toate",
+        "acceptNecessaryBtn": "Respinge toate",
+        "savePreferencesBtn": "Salvează preferințele",
+        "closeIconLabel": "Închide",
+        "sections": {
+          "usage": {
+            "title": "Utilizarea cookie-urilor",
+            "description": "Folosim cookie-uri pentru a asigura funcționalitățile de bază ale site-ului și pentru a-ți îmbunătăți experiența online. Poți alege să accepți sau să refuzi fiecare categorie oricând dorești."
+          },
+          "necessary": {
+            "title": "Cookie-uri strict necesare",
+            "description": "Aceste cookie-uri sunt esențiale pentru funcționarea corectă a site-ului nostru. Fără aceste cookie-uri, site-ul nu ar funcționa corespunzător."
+          },
+          "analytics": {
+            "title": "Cookie-uri de analiză",
+            "description": "Aceste cookie-uri ne ajută să înțelegem cum interacționează vizitatorii cu site-ul nostru prin colectarea și raportarea anonimă a informațiilor prin Google Analytics."
+          }
+        }
+      }
+    },
+    "brandName": "LocalePack",
+    "tryItNow": "Încearcă acum",
+    "seeExample": "Vezi exemplu",
+    "continueToCheckout": "Continuă către finalizarea comenzii",
+    "tryLocalePack": "Încearcă LocalePack",
+    "learnMore": "Află mai multe",
+    "all": "Toate",
+    "clear": "Șterge",
+    "searchLanguages": "Caută limbi...",
+    "localesCount": "{count} limbi",
+    "privacyLink": "Confidențialitate",
+    "termsLink": "Termeni",
+    "supportLink": "Asistență",
+    "blogLink": "Ghiduri",
+    "devGuidesLink": "Ghiduri pentru dezvoltatori",
+    "successCasesLink": "Studii de caz de succes",
+    "browserDropdown": "Extensie de browser",
+    "chromeLink": "Chrome",
+    "firefoxLink": "Firefox",
+    "edgeLink": "Edge",
+    "operaLink": "Opera",
+    "safariLink": "Safari",
+    "nextjsLink": "Next.js",
+    "i18nextLink": "i18next",
+    "vueLink": "Vue.js",
+    "reactLink": "React",
+    "reactNativeLink": "React Native",
+    "frontEndDropdown": "Front-end",
+    "cwsListingLink": "Listare CWS",
+    "menuOpen": "Deschide meniul",
+    "menuClose": "Închide meniul",
+    "mainNavLabel": "Navigare principală",
+    "mobileNavLabel": "Navigare mobilă",
+    "toggleTheme": "Comută tema",
+    "noLanguageFound": "Nu a fost găsită nicio limbă.",
+    "statusLink": "Stare",
+    "copyright": "© {year} LocalePack. Toate drepturile rezervate.",
+    "translatedWith": "Acest proiect a fost tradus cu",
+    "selectLanguage": "Selectează limba",
+    "localeLabels": {
+      "en": "Engleză"
+    }
+  },
+  "hero": {
+    "badge": "Creat special pentru extensii Chrome",
+    "title": "Localizare AI pentru",
+    "titleHighlight": "Extensii Chrome",
+    "description": "Încarcă messages.json sursă, alege limbile țintă, plătește o singură dată și descarcă un ZIP _locales gata de livrare.",
+    "trustBullets": {
+      "placeholderSafe": "Traduceri sigure pentru placeholder-e",
+      "browserCompliant": "Compatibil cu messages.json pentru {browserName}",
+      "transparentPricing": "Prețuri transparente"
+    },
+    "codePreview": {
+      "source": "Limba sursă (exemplu)",
+      "output": "Germană (rezultat)"
+    }
+  },
+  "howItWorks": {
+    "title": "Cum funcționează",
+    "description": "Trei pași simpli pentru a localiza {extensionTermSingular}. Traducerile rulează după plată — punem cererile la coadă și generăm ZIP-ul în câteva minute.",
+    "steps": {
+      "upload": {
+        "title": "Încarcă",
+        "description": "Trage și plasează fișierul messages.json sursă. Îl analizăm instant și validăm formatul pentru {extensionTermSingular}."
+      },
+      "selectLanguages": {
+        "title": "Selectează limbile și vezi prețul",
+        "description": "Alege din 52 de limbi. Vezi prețuri transparente în funcție de dimensiunea fișierului înainte să plătești."
+      },
+      "downloadZip": {
+        "title": "Descarcă ZIP-ul",
+        "description": "Plătește o singură dată prin Stripe. Generăm toate fișierele _locales/'{'lang'}'/messages.json și le împachetăm într-un ZIP."
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Demo de prețuri în timp real",
+    "title": "Estimator de prețuri transparente",
+    "description": "Vezi exact cât vei plăti înainte de încărcare. Oferta finală este calculată după încărcare, în funcție de lungimea șirurilor și de limbile selectate.",
+    "uploadStep": {
+      "title": "1. Încarcă fișierul",
+      "dropzone": "Trage messages.json aici",
+      "clickToBrowse": "sau fă clic pentru a răsfoi",
+      "formatNote": "Doar formatul extensiei Chrome. Max. 500KB."
+    },
+    "languageStep": {
+      "title": "2. Selectează limbile",
+      "selectedCount": "{selected} din {total} limbi selectate"
+    },
+    "estimateStep": {
+      "title": "3. Estimarea ta",
+      "languagesSelected": "Limbi selectate",
+      "finalPriceNote": "Prețul final este calculat după încărcarea fișierului pe pagina de finalizare a comenzii",
+      "oneTimePayment": "Plată unică",
+      "noSubscription": "Fără abonament"
+    }
+  },
+  "features": {
+    "title": "Creat pentru dezvoltatori",
+    "description": "Creat special pentru formatul de localizare {extensionTermSingular}. Nu este un instrument de traducere generic.",
+    "items": {
+      "chromeFormat": {
+        "title": "Compatibil cu formatul {browserName}",
+        "description": "Creat special pentru structura {extensionTermSingular} messages.json, cu suport pentru message, description și placeholders."
+      },
+      "placeholderProtection": {
+        "title": "Protecția placeholder-elor",
+        "description": "Păstrează sintaxa $PLACEHOLDER$ exact așa cum este. Variabilele tale rămân intacte în toate limbile."
+      },
+      "descriptionContext": {
+        "title": "Context din descriere",
+        "description": "Citim câmpurile tale description și le folosim ca indicii de context pentru traduceri AI mai precise."
+      },
+      "zipExport": {
+        "title": "Export ZIP gata de folosit",
+        "description": "Descarcă un ZIP cu structura corectă de foldere _locales/'{'lang'}'/messages.json. Pune-l în extensia ta."
+      },
+      "parallelProcessing": {
+        "title": "Procesare în paralel",
+        "description": "Toate limbile sunt traduse simultan. Majoritatea lucrărilor se finalizează în mai puțin de 5 minute."
+      },
+      "oneTimePayment": {
+        "title": "Plată unică",
+        "description": "Fără abonamente, fără taxe lunare. Plătești o singură dată per lucrare, descarci pentru totdeauna."
+      }
+    }
+  },
+  "comparison": {
+    "title": "De ce să nu folosești pur și simplu instrumente generice?",
+    "description": "Instrumentele de traducere de uz general nu înțeleg formatul {extensionTermSingular}.",
+    "columns": {
+      "localePack": "LocalePack",
+      "manualTranslation": "Traducere manuală",
+      "genericTms": "TMS generic"
+    },
+    "rows": {
+      "setupTime": "Timp de configurare",
+      "costTransparency": "Transparența costurilor",
+      "formatSafety": "Siguranța formatului {browserName}",
+      "placeholderProtection": "Protecția placeholder-elor",
+      "speed": "Viteză (52 de limbi)",
+      "bestFor": "Cel mai potrivit pentru"
+    },
+    "values": {
+      "twoMinutes": "2 minute",
+      "hoursPerLanguage": "Ore per limbă",
+      "thirtyMinutes": "30+ minute",
+      "lessThanFiveMin": "< 5 min",
+      "weeks": "Săptămâni",
+      "hours": "Ore",
+      "chromeExtensions": "Extensii Chrome",
+      "smallProjects": "Proiecte mici",
+      "enterpriseWebApps": "Aplicații web enterprise"
+    }
+  },
+  "notFound": {
+    "title": "Pagina nu a fost găsită",
+    "description": "Pagina pe care o cauți ar fi putut fi eliminată, i s-ar fi putut schimba numele sau este temporar indisponibilă.",
+    "backHome": "Înapoi la pagina principală"
+  },
+  "successCasesSection": {
+    "title": "Studii de caz de succes",
+    "subtitle": "Proiecte reale care au folosit LocalePack pentru a ajunge la o audiență globală în până la 52 de limbi.",
+    "viewAll": "Vezi toate studiile de caz de succes"
+  },
+  "testimonials": {
+    "title": "De încredere pentru dezvoltatorii de extensii",
+    "quotes": {
+      "quote1": {
+        "text": "Mi-a economisit ore de muncă plictisitoare. Am încărcat messages.json și am primit înapoi traduceri perfecte, în exact formatul de care aveam nevoie.",
+        "author": "Sarah K.",
+        "role": "Dezvoltator independent, extensie AdBlock"
+      },
+      "quote2": {
+        "text": "În sfârșit un instrument care înțelege formatul extensiilor Chrome. Gata cu repararea placeholderelor stricate după traducere.",
+        "author": "Marcus T.",
+        "role": "Responsabil de mentenanță pentru extensii"
+      },
+      "quote3": {
+        "text": "Prețurile transparente au fost argumentul decisiv. Am știut exact cât voi plăti înainte să încarc ceva.",
+        "author": "Dev J.",
+        "role": "Contributor open source"
+      }
+    },
+    "stats": {
+      "localesSupported": "Locale-uri acceptate",
+      "placeholderSafe": "Rezultat sigur pentru placeholder-e",
+      "readyToShip": "Gata de livrare"
+    }
+  },
+  "faq": {
+    "title": "Întrebări frecvente",
+    "description": "Tot ce trebuie să știi despre LocalePack.",
+    "items": {
+      "fileFormat": {
+        "question": "Ce format de fișier acceptați?",
+        "answer": "Acceptăm formatul messages.json pentru {extensionTermSingular}. Încarcă în orice limbă sursă — AI-ul nostru o detectează automat. Fiecare fișier ar trebui să conțină chei de mesaj cu câmpul 'message', opțional 'description' și opțional 'placeholders'. Validăm formatul la încărcare și respingem fișierele nevalide."
+      },
+      "placeholders": {
+        "question": "Traduceți placeholder-e precum $PLACEHOLDER$?",
+        "answer": "Nu — le păstrăm exact așa cum sunt. AI-ul nostru este antrenat să recunoască sintaxa placeholderelor Chrome ($PLACEHOLDER$) și să le păstreze neatinse în toate traducerile. Textul din jur este tradus, în timp ce placeholder-ele rămân intacte."
+      },
+      "pricing": {
+        "question": "Cum se calculează prețul?",
+        "answer": "Prețul se bazează pe o taxă minimă de 9,99 $ plus un cost per limbă care crește odată cu numărul de tokeni din fișier. Fișiere mai mari = prețuri mai mari. Oferim și opțional Procesare prioritară (+5 $) pentru a sări peste coadă și a finaliza în 1 oră. Vezi prețul exact după ce îți încarci fișierul."
+      },
+      "translationTime": {
+        "question": "Cât durează traducerea?",
+        "answer": "Majoritatea lucrărilor se finalizează în mai puțin de 5 minute. Procesăm toate limbile în paralel folosind GPT-5. Lucrările prioritare sunt procesate înaintea cozii și, de obicei, se termină în 1-2 minute."
+      },
+      "fileStorage": {
+        "question": "Îmi stocați fișierele?",
+        "answer": "Stocăm fișierul sursă și traducerile generate timp de 7 zile, ca să le poți descărca din nou. După 7 zile, toate fișierele sunt șterse permanent. Nu partajăm niciodată conținutul tău cu terți, în afară de API-ul OpenAI (care este necesar pentru traducere)."
+      },
+      "supportedLanguages": {
+        "question": "Ce limbi sunt acceptate?",
+        "answer": "Acceptăm 52 de locale-uri care acoperă toate limbile majore din {storeName}: germană, franceză, spaniolă, italiană, portugheză (Brazilia și Portugalia), japoneză, coreeană, chineză (simplificată și tradițională), arabă, hindi, rusă și multe altele. Fiecare locale folosește codul corect (de ex., pt_BR, zh_CN)."
+      },
+      "otherBrowsers": {
+        "question": "Acceptați și alte browsere în afară de {browserName}?",
+        "answer": "Da! LocalePack acceptă localizarea extensiilor pentru toate browserele importante. Formatul messages.json este comun pe platformele de extensii pentru browsere."
+      }
+    },
+    "comingSoon": "În curând"
+  },
+  "finalCta": {
+    "title": "Ești gata să livrezi {extensionTermSingular} la nivel global?",
+    "description": "Plătești o singură dată - Descarci ZIP - Livrezi global"
+  },
+  "exampleModal": {
+    "title": "Exemplu de rezultat",
+    "description": "Vezi cum LocalePack transformă messages.json sursă într-un ZIP gata de livrare.",
+    "input": "Intrare",
+    "output": "Ieșire",
+    "inputFile": "messages.json (sursă)",
+    "outputFile": "de/messages.json (germană)",
+    "zipStructure": "Structura fișierului ZIP",
+    "zipInstruction": "Extrage conținutul ZIP-ului direct în rădăcina extensiei tale. Folderul _locales este gata de utilizare.",
+    "moreFolders": "... (încă {count} foldere)"
+  },
+  "checkout": {
+    "title": "Finalizare comandă",
+    "description": "Alege ce ai dori să traduci",
+    "tabExtension": "Extensie de browser",
+    "tabStoreListing": "Listare în magazin",
+    "backToHome": "Înapoi la pagina principală",
+    "orderType": {
+      "label": "Tip comandă",
+      "browser": "Extensie de browser",
+      "nextjs": "Next.js (next-intl)",
+      "i18next": "i18next / React Native",
+      "vue": "Vue (vue-i18n)"
+    },
+    "fileUpload": {
+      "dragAndDrop": "Trage și plasează aici fișierul tău messages.json sau fă clic pentru a răsfoi",
+      "dragAndDropMultiple": "Trage și plasează aici fișierele tale .json de namespace sau fă clic pentru a răsfoi",
+      "dragAndDropVue": "Trage și plasează aici fișierul tău de localizare (.json sau .yaml) sau fă clic pentru a răsfoi",
+      "dropHere": "Plasează fișierul aici...",
+      "accepted": "Acceptat: fișiere .json de până la 50MB",
+      "acceptedMultiple": "Acceptat: mai multe fișiere .json de namespace (de ex. common.json, auth.json)",
+      "acceptedVue": "Acceptat: fișiere de localizare .json sau .yaml de până la 50MB",
+      "uploading": "Se încarcă...",
+      "processing": "Se procesează fișierul...",
+      "success": "{fileName} - {tokenCount} tokenuri detectate",
+      "clickToReupload": "Fă clic sau trage pentru a încărca un alt fișier",
+      "clickToRetry": "Fă clic sau trage pentru a încerca din nou",
+      "retry": "Reîncearcă încărcarea",
+      "errorInvalidJson": "Te rugăm să încarci un fișier .json",
+      "errorFileTooLarge": "Dimensiunea fișierului trebuie să fie mai mică de 50MB",
+      "errorInvalidFormat": "Format JSON invalid",
+      "errorUploadFailed": "Încărcarea fișierului a eșuat. Te rugăm să încerci din nou.",
+      "errorValidationFailed": "Fișierul tău are erori de validare:",
+      "restoring": "Se restaurează comanda ta...",
+      "restorationFailed": "Nu am putut restaura comanda ta anterioară. Te rugăm să încarci din nou fișierul.",
+      "sessionError": "Nu s-a putut realiza conexiunea la server. Te rugăm să reîncerci sau să reîmprospătezi pagina."
+    },
+    "sourceLanguage": {
+      "label": "Limba sursă",
+      "placeholder": "Selectează limba sursă",
+      "autoDetected": "(Detectată automat de AI)"
+    },
+    "extensionName": {
+      "label": "Numele extensiei (opțional)",
+      "projectLabel": "Numele proiectului (opțional)",
+      "placeholder": "Extensia mea",
+      "projectPlaceholder": "Numele proiectului meu",
+      "translateCheckbox": "Tradu numele extensiei",
+      "projectTranslateCheckbox": "Tradu numele proiectului"
+    },
+    "targetLanguages": {
+      "title": "Limbi țintă",
+      "selectedCount": "Selectate: {selected}/{total}",
+      "selectAll": "Selectează toate",
+      "deselectAll": "Deselectează toate",
+      "minRequired": "Te rugăm să selectezi cel puțin o limbă țintă"
+    },
+    "priority": {
+      "label": "Procesare prioritară +$5.00",
+      "description": "Traducerile tale vor fi procesate mai rapid (în decurs de 1 oră)"
+    },
+    "priceSummary": {
+      "title": "Sumar preț",
+      "tokensDetected": "Tokenuri detectate",
+      "languagesSelected": "Limbi selectate",
+      "pricePerLanguage": "Preț per limbă",
+      "priorityProcessing": "Procesare prioritară",
+      "total": "Total"
+    },
+    "payment": {
+      "emailLabel": "Email pentru confirmarea comenzii",
+      "emailPlaceholder": "you@example.com",
+      "emailHelp": "Îți vom trimite linkul de descărcare și actualizările comenzii la acest email",
+      "emailError": "Te rugăm să introduci o adresă de email validă",
+      "payButton": "Plătește cu Stripe",
+      "payButtonWithPrice": "Plătește cu Stripe - ${price}",
+      "uploadFirst": "Încarcă un fișier pentru a continua",
+      "redirecting": "Redirecționare către Stripe...",
+      "errorPriceMismatch": "Prețul s-a schimbat. Te rugăm să reîmprospătezi și să încerci din nou.",
+      "errorNoOrder": "Nu a fost găsită nicio comandă. Te rugăm să încarci mai întâi un fișier.",
+      "errorInvalidOrder": "Comandă invalidă. Te rugăm să încerci din nou.",
+      "errorAlreadyPaid": "Această comandă a fost deja plătită.",
+      "errorCheckoutFailed": "Nu s-a putut procesa finalizarea comenzii. Te rugăm să încerci din nou.",
+      "retry": "Reîncearcă plata"
+    },
+    "detectedFormat": {
+      "label": "Format detectat",
+      "chrome": "Extensie Chrome",
+      "next-intl": "next-intl",
+      "react-i18next": "react-i18next",
+      "i18next": "i18next",
+      "simple-json": "JSON simplu",
+      "vue-i18n": "Vue i18n"
+    },
+    "icuWarning": {
+      "title": "Au fost detectate mesaje plural ICU",
+      "description": "Taxă de complexitate de 5 $ inclusă — sintaxa ICU este păstrată în toate traducerile."
+    },
+    "outputStructure": {
+      "title": "Structura de ieșire",
+      "singleFile": "Un singur fișier per limbă",
+      "singleFileDesc": "{locale}.json — puneți-l în folderul messages/",
+      "localeFolders": "Foldere pe limbă",
+      "localeFoldersDesc": "{locale}/messages.json"
+    },
+    "reuploadDialog": {
+      "title": "Înlocuiți fișierul curent?",
+      "description": "Aveți deja un fișier încărcat. Încărcarea unui fișier nou îl va înlocui pe cel curent și vă va reseta comanda.",
+      "cancel": "Anulează",
+      "replace": "Înlocuiește fișierul"
+    },
+    "storeListing": {
+      "extensionNameLabel": "Numele extensiei",
+      "extensionNamePlaceholder": "de ex. Dark Mode pentru Chrome",
+      "extensionNameHelper": "Afișat în Chrome Web Store și în bara de instrumente a browserului",
+      "shortDescLabel": "Descriere scurtă",
+      "shortDescPlaceholder": "de ex. Activează Dark Mode pentru browserul Chrome cu un singur clic.",
+      "shortDescHelper": "Afișată sub numele extensiei în rezultatele căutării",
+      "storeDescLabel": "Descriere în magazin",
+      "storeDescPlaceholder": "Descrierea completă a extensiei tale, așa cum apare pe pagina de listare din Chrome Web Store...",
+      "storeDescHelper": "Descrierea completă a listării, vizibilă pe pagina extensiei tale din magazin",
+      "estimatingPrice": "Se estimează prețul...",
+      "downloadScriptText": "Descarcă scriptul de automatizare de aici.",
+      "readHowToUsePrefix": "Citește cum să îl folosești",
+      "readHowToUseLinkText": "mai jos"
+    }
+  },
+  "checkoutSuccess": {
+    "title": "Plată reușită",
+    "heading": "Plată reușită!",
+    "description": "Plata ta a fost procesată cu succes. Te redirecționăm către comanda ta...",
+    "redirectingTo": "Se redirecționează către pagina comenzii...",
+    "manualRedirect": "Dacă nu ești redirecționat automat, apasă aici"
+  },
+  "checkoutCancel": {
+    "title": "Plată anulată",
+    "heading": "Plată anulată",
+    "description": "Plata ta a fost anulată. Nu s-au efectuat debitări din contul tău.",
+    "returnToCheckout": "Înapoi la finalizarea comenzii",
+    "settingsPreserved": "Fișierul și selecțiile de limbă au fost păstrate."
+  },
+  "order": {
+    "title": "Starea comenzii",
+    "description": "Urmărește progresul traducerii și descarcă localepack-ul tău",
+    "backToHome": "Înapoi la pagina principală",
+    "status": {
+      "loading": "Se încarcă starea comenzii...",
+      "inProgress": {
+        "title": "Traducere în desfășurare",
+        "subtitle": "Îți traducem extensia în mai multe limbi"
+      },
+      "preparingZip": {
+        "title": "Se pregătește ZIP-ul tău...",
+        "subtitle": "Aproape gata! Îți împachetăm traducerile"
+      },
+      "complete": {
+        "title": "Traducere finalizată!",
+        "subtitle": "Localepack-ul tău este gata de descărcare"
+      },
+      "failed": {
+        "title": "Traducerea a eșuat",
+        "subtitle": "Ceva nu a mers bine cu comanda ta",
+        "message": "Ceva nu a mers bine cu comanda ta de traducere. Poți reîncerca traducerea mai jos.",
+        "retry": "Reîncearcă traducerea",
+        "retrying": "Se reîncearcă...",
+        "retryError": "Reîncercarea a eșuat. Te rugăm să încerci din nou mai târziu."
+      },
+      "canceled": {
+        "title": "Comandă anulată",
+        "subtitle": "Această comandă a fost anulată",
+        "message": "Această comandă de traducere a fost anulată. Dacă crezi că este o eroare, te rugăm să contactezi suportul."
+      }
+    },
+    "progress": {
+      "count": "{completed} din {total} limbi finalizate"
+    },
+    "languages": {
+      "title": "Progres pe limbi"
+    },
+    "download": {
+      "preparing": "Se pregătește ZIP-ul tău...",
+      "button": "Descarcă localepack.zip",
+      "downloading": "Se descarcă...",
+      "error": "Descărcarea a eșuat. Te rugăm să încerci din nou.",
+      "zipContains": {
+        "title": "ZIP-ul tău conține:",
+        "files": "• {count} fișiere de limbă în structura _locales/",
+        "ready": "• Gata pentru trimitere în Chrome Web Store"
+      }
+    },
+    "info": {
+      "canClose": {
+        "title": "Poți închide această pagină și reveni mai târziu",
+        "description": "Îți vom trimite și un email când traducerile tale sunt gata."
+      }
+    },
+    "orderUrl": {
+      "label": "URL-ul comenzii tale:"
+    },
+    "error": {
+      "title": "Eroare de conexiune",
+      "retry": "Reîncearcă"
+    }
+  },
+  "nextjs": {
+    "hero": {
+      "badge": "Creat special pentru i18n în Next.js",
+      "title": "Localizare AI pentru",
+      "titleHighlight": "Aplicații Next.js",
+      "description": "Încarcă fișierul tău JSON de traduceri, alege limbile țintă, plătește o singură dată și descarcă fișiere locale gata de utilizare.",
+      "trustBullets": {
+        "icuSafe": "Sigur pentru ICU și placeholder-e",
+        "formats": "next-intl / react-i18next",
+        "pricing": "Prețuri transparente"
+      },
+      "codePreview": {
+        "source": "Sursă (engleză)",
+        "output": "Germană (rezultat)"
+      }
+    },
+    "howItWorks": {
+      "title": "Cum funcționează",
+      "description": "Trei pași simpli pentru a localiza aplicația ta Next.js. Traducerile rulează după plată — punem joburile la coadă și generăm fișierele în câteva minute.",
+      "steps": {
+        "upload": {
+          "title": "Încarcă",
+          "description": "Trage și plasează fișierul tău JSON de traduceri (next-intl, react-i18next sau JSON simplu). Detectăm automat formatul."
+        },
+        "selectLanguages": {
+          "title": "Selectează limbile și vezi prețul",
+          "description": "Alege dintre 52 de limbi. Vezi un preț transparent, bazat pe dimensiunea și complexitatea fișierului, înainte să plătești."
+        },
+        "downloadTranslations": {
+          "title": "Descarcă traducerile",
+          "description": "Plătești o singură dată prin Stripe. Generăm fișierele de localizare păstrând structura imbricată, mesajele ICU și placeholder-ele."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo de prețuri în timp real",
+      "title": "Estimator de prețuri transparente",
+      "description": "Vezi exact cât vei plăti înainte de încărcare. Oferta finală este calculată după încărcare, în funcție de complexitatea fișierelor și limbile selectate.",
+      "uploadStep": {
+        "title": "1. Încarcă fișierul",
+        "dropzone": "Trage fișierul JSON aici",
+        "clickToBrowse": "sau fă clic pentru a răsfoi",
+        "formatNote": "next-intl, react-i18next sau JSON plat. Max. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Selectează limbile",
+        "selectedCount": "{selected} din {total} limbi selectate"
+      },
+      "estimateStep": {
+        "title": "3. Estimarea ta",
+        "languagesSelected": "Limbi selectate",
+        "finalPriceNote": "Prețul final este calculat după încărcarea fișierului pe pagina de finalizare a comenzii",
+        "oneTimePayment": "Plată unică",
+        "noSubscription": "Fără abonament"
+      }
+    },
+    "features": {
+      "title": "Creat pentru dezvoltatorii Next.js",
+      "description": "Conceput special pentru fișierele de traducere i18n din Next.js. Nu este un instrument de traducere generic.",
+      "items": {
+        "multiFormat": {
+          "title": "Suport multi-format",
+          "description": "Suportă next-intl, react-i18next, i18next și JSON simplu plat. Îți detectăm automat formatul la încărcare."
+        },
+        "icuSafety": {
+          "title": "Siguranța mesajelor ICU",
+          "description": "Păstrează sintaxa ICU pentru plural/select, precum '{count, plural, one {# item} other {# items}}', în toate traducerile."
+        },
+        "nestedJson": {
+          "title": "Compatibil cu JSON imbricat",
+          "description": "Gestionează structuri JSON profund imbricate. Ierarhia ta de namespace este păstrată exact în fișierele de ieșire."
+        },
+        "readyOutput": {
+          "title": "Output gata de folosit",
+          "description": "Descarcă fișiere JSON traduse pentru fiecare locale. Pune-le în folderul messages/ sau locales/ și livrează."
+        },
+        "parallel": {
+          "title": "Procesare în paralel",
+          "description": "Toate limbile sunt traduse simultan. Majoritatea lucrărilor se finalizează în mai puțin de 5 minute."
+        },
+        "oneTimePayment": {
+          "title": "Plată unică",
+          "description": "Fără abonamente, fără taxe lunare. Plătești o singură dată per lucrare, descarci pentru totdeauna."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Cum funcționează i18n în Next.js",
+      "description": "Aplicațiile Next.js care folosesc next-intl sau react-i18next stochează traducerile în fișiere JSON pentru fiecare locale. LocalePack le generează pe toate din fișierul tău sursă.",
+      "folderTitle": "Structura folderului messages/",
+      "usageTitle": "Utilizare next-intl",
+      "infoCards": {
+        "runtime": "API la rulare",
+        "config": "Fișier de configurare",
+        "placeholders": "Placeholder-e",
+        "plurals": "Pluraluri"
+      }
+    },
+    "comparison": {
+      "title": "De ce să nu folosești pur și simplu instrumente generice?",
+      "description": "Instrumentele de traducere de uz general nu înțeleg formatul i18n din Next.js, mesajele ICU sau structurile JSON imbricate.",
+      "rows": {
+        "setupTime": "Timp de configurare",
+        "costTransparency": "Transparența costurilor",
+        "nestedJson": "Suport pentru JSON imbricat",
+        "icuSafety": "Siguranța mesajelor ICU",
+        "speed": "Viteză (52 de limbi)",
+        "bestFor": "Cel mai potrivit pentru"
+      },
+      "values": {
+        "twoMinutes": "2 minute",
+        "hoursPerLanguage": "Ore per limbă",
+        "thirtyMinutes": "30+ minute",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Săptămâni",
+        "hours": "Ore",
+        "nextjsApps": "Aplicații Next.js",
+        "smallProjects": "Proiecte mici",
+        "enterpriseCms": "CMS enterprise"
+      }
+    },
+    "testimonials": {
+      "title": "De încredere pentru dezvoltatorii Next.js",
+      "quotes": {
+        "quote1": {
+          "text": "Mi-a economisit zile întregi de muncă. Am încărcat JSON-ul meu next-intl și am primit înapoi traduceri perfect structurate, cu pluralurile ICU intacte.",
+          "author": "Alex R.",
+          "role": "Dezvoltator full-stack, aplicație SaaS"
+        },
+        "quote2": {
+          "text": "În sfârșit, un instrument care înțelege JSON-ul imbricat și nu îmi strică mesajele ICU. Rezultatul se potrivește perfect în folderul meu messages/.",
+          "author": "Lisa M.",
+          "role": "Dezvoltator Next.js"
+        },
+        "quote3": {
+          "text": "Prețurile transparente au fost argumentul decisiv. Am știut exact cât voi plăti înainte să încarc ceva.",
+          "author": "Dev J.",
+          "role": "Contributor open source"
+        }
+      },
+      "stats": {
+        "localesSupported": "Locale-uri acceptate",
+        "icuSafe": "Rezultat compatibil cu ICU",
+        "readyToShip": "Gata de livrare"
+      }
+    },
+    "faq": {
+      "title": "Întrebări frecvente",
+      "description": "Tot ce trebuie să știi despre LocalePack pentru Next.js.",
+      "browserLinksTitle": "Disponibil și pentru extensii de browser:",
+      "items": {
+        "formats": {
+          "question": "Ce formate i18n suportați?",
+          "answer": "Acceptăm next-intl, react-i18next, i18next și fișiere JSON simple, plate, de tip cheie-valoare. Încarcă în orice limbă sursă — AI-ul nostru detectează automat formatul și limba sursă. Validăm structura fișierului la încărcare și respingem fișierele nevalide."
+        },
+        "icuPlurals": {
+          "question": "Gestionați mesajele ICU de tip plural și select?",
+          "answer": "Da — oferim suport complet pentru formatul de mesaje ICU. Reguli de plural precum '{count, plural, one {# item} other {# items}}' sunt traduse corect, păstrând sintaxa ICU. Validăm structura după traducere pentru a ne asigura că nimic nu este deteriorat."
+        },
+        "nestedJson": {
+          "question": "Dar structurile JSON imbricate?",
+          "answer": "Gestionăm obiecte JSON profund imbricate, de orice adâncime. Ierarhia ta de namespace este păstrată exact în output. Cheile nu sunt niciodată traduse — doar valorile string de la frunze."
+        },
+        "placeholders": {
+          "question": "Păstrați placeholder-ele precum '{name}' și '{{variable}}'?",
+          "answer": "Absolut. Detectăm sintaxa placeholder-elor din formatul tău (\"'{name}'\" pentru next-intl, \"'{{name}}'\" pentru react-i18next) și le păstrăm exact, așa cum sunt, în toate traducerile."
+        },
+        "pricing": {
+          "question": "Cum se calculează prețul?",
+          "answer": "Prețul se bazează pe o taxă minimă de 9,99 $ plus un cost per limbă care crește în funcție de numărul de token-uri din fișierul tău. Fișierele mai mari sau mai complexe (mesaje ICU, imbricare profundă) pot costa puțin mai mult. Vezi prețul exact după ce încarci fișierul."
+        },
+        "translationTime": {
+          "question": "Cât durează traducerea?",
+          "answer": "Majoritatea lucrărilor se finalizează în mai puțin de 5 minute. Procesăm toate limbile în paralel folosind GPT-5. Lucrările prioritare sunt procesate înaintea cozii și, de obicei, se termină în 1-2 minute."
+        },
+        "outputFormat": {
+          "question": "Care este formatul de ieșire?",
+          "answer": "Primești câte un fișier JSON pentru fiecare locale (de ex., de.json, fr.json, ja.json) cu exact aceeași structură imbricată ca fișierul sursă. Pune-le în folderul messages/ sau locales/ și sunt gata de folosit."
+        },
+        "browserExtensions": {
+          "question": "Suportați și extensii de browser?",
+          "answer": "Da! LocalePack suportă și formatul messages.json pentru extensii Chrome, Firefox, Edge, Opera și Safari, cu protecție completă pentru placeholder-e și ieșire ZIP în _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Ești gata să lansezi aplicația ta Next.js la nivel global?",
+      "description": "Plătești o singură dată • Descarci fișierele de locale • Lansezi global"
+    },
+    "exampleModal": {
+      "title": "Exemplu de rezultat",
+      "description": "Vezi cum LocalePack transformă JSON-ul tău i18n pentru Next.js în fișiere de locale gata de folosit.",
+      "inputLabel": "Intrare",
+      "outputLabel": "Ieșire",
+      "inputFile": "messages/en.json",
+      "outputFile": "messages/de.json",
+      "outputStructure": "Structura fișierelor de ieșire",
+      "outputNote": "Pune fișierele JSON în folderul messages/. Fiecare fișier îți păstrează exact structura imbricată."
+    }
+  },
+  "i18next": {
+    "hero": {
+      "badge": "Creat special pentru i18next",
+      "title": "Localizare AI pentru",
+      "titleHighlight": "aplicații i18next",
+      "description": "Încarcă fișierele JSON de namespace, alege limbile țintă, plătește o singură dată și descarcă un ZIP cu locale gata de folosit.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & sigur pentru plural",
+        "formats": "Mai multe namespace-uri",
+        "pricing": "Prețuri transparente"
+      },
+      "codePreview": {
+        "source": "Sursă (engleză)",
+        "output": "Germană (rezultat)"
+      }
+    },
+    "howItWorks": {
+      "title": "Cum funcționează",
+      "description": "Trei pași simpli pentru a localiza proiectul tău i18next. Traducerile rulează după plată — punem joburile în coadă și generăm fișierele de namespace în câteva minute.",
+      "steps": {
+        "upload": {
+          "title": "Încarcă fișierele de namespace",
+          "description": "Adaugă namespace-urile tale JSON (de ex. locales/en/common.json). Detectăm automat structura i18next și cheile de plural."
+        },
+        "selectLanguages": {
+          "title": "Selectează limbile",
+          "description": "Alege dintre 52 de limbi. Vezi un preț transparent, bazat pe dimensiunea și complexitatea fișierului, înainte să plătești."
+        },
+        "downloadTranslations": {
+          "title": "Descarcă",
+          "description": "Plătești o singură dată prin Stripe. Îți returnăm un ZIP care oglindește locales/'{lang}'/, cu placeholder-ele cu acolade duble și cheile _one/_other păstrate."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo de prețuri în timp real",
+      "title": "Estimator de prețuri transparente",
+      "description": "Vezi exact cât vei plăti înainte de încărcare. Oferta finală este calculată după încărcare, în funcție de complexitatea fișierelor și limbile selectate.",
+      "uploadStep": {
+        "title": "1. Încarcă fișierul",
+        "dropzone": "Trage fișierul JSON aici",
+        "clickToBrowse": "sau fă clic pentru a răsfoi",
+        "formatNote": "JSON de namespace i18next (locales/**). Max. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Selectează limbile",
+        "selectedCount": "{selected} din {total} limbi selectate"
+      },
+      "estimateStep": {
+        "title": "3. Estimarea ta",
+        "languagesSelected": "Limbi selectate",
+        "finalPriceNote": "Prețul final este calculat după încărcarea fișierului pe pagina de finalizare a comenzii",
+        "oneTimePayment": "Plată unică",
+        "noSubscription": "Fără abonament"
+      }
+    },
+    "features": {
+      "title": "Creat pentru dezvoltatorii i18next",
+      "description": "Conceput special pentru namespace-urile JSON i18next, placeholder-ele cu acolade duble și cheile de plural—nu un instrument de traducere generic.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Suport pentru namespace-uri",
+          "description": "Păstrează common.json, auth.json și namespace-urile imbricate aliniate în fiecare locale țintă din ZIP-ul tău."
+        },
+        "placeholderSafety": {
+          "title": "Siguranță pentru '{{placeholder}}'",
+          "description": "Păstrează exact token-urile de interpolare i18next precum '{{name}}' și '{{count}}'—fără șiruri stricate după traducere."
+        },
+        "pluralKeys": {
+          "title": "Gestionarea cheilor de plural (_one/_other)",
+          "description": "Gestionează împărțirile de plural în stil i18next, precum key_one și key_other, astfel încât gramatica să rămână corectă pentru fiecare limbă."
+        },
+        "readyOutput": {
+          "title": "Output gata de folosit (ZIP cu namespace-uri)",
+          "description": "Descarcă un arbore locales/ gata pentru i18next.init() sau react-i18next—aceleași căi, valori traduse."
+        },
+        "parallel": {
+          "title": "Traducere în paralel",
+          "description": "Toate limbile sunt traduse simultan. Majoritatea lucrărilor se finalizează în mai puțin de 5 minute."
+        },
+        "oneTimePayment": {
+          "title": "Plată unică",
+          "description": "Fără abonamente, fără taxe lunare. Plătești o singură dată per lucrare, descarci pentru totdeauna."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Cum se leagă JSON-ul i18next",
+      "description": "Proiectele i18next împart adesea șirurile pe namespace-uri sub locales/'{lang}'/. LocalePack generează aceeași structură pentru fiecare limbă pe care o alegi.",
+      "folderTitle": "Structura folderului locales/",
+      "usageTitle": "Utilizare i18next.t()",
+      "infoCards": {
+        "runtime": "API la rulare",
+        "config": "Fișier de configurare",
+        "placeholders": "Placeholder-e",
+        "plurals": "Pluraluri"
+      }
+    },
+    "comparison": {
+      "title": "De ce să nu folosești pur și simplu instrumente generice?",
+      "description": "Instrumentele de traducere de uz general strică adesea namespace-urile i18next, placeholder-ele cu acolade duble și convențiile de plural _one/_other.",
+      "rows": {
+        "setupTime": "Timp de configurare",
+        "costTransparency": "Transparența costurilor",
+        "nestedJson": "Suport pentru JSON de namespace",
+        "icuSafety": "Siguranță pentru '{{placeholder}}' și plural",
+        "speed": "Viteză (52 de limbi)",
+        "bestFor": "Cel mai potrivit pentru"
+      },
+      "values": {
+        "twoMinutes": "2 minute",
+        "hoursPerLanguage": "Ore per limbă",
+        "thirtyMinutes": "30+ minute",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Săptămâni",
+        "hours": "Ore",
+        "i18nextApps": "i18next și aplicații React",
+        "smallProjects": "Proiecte mici",
+        "enterpriseCms": "CMS enterprise"
+      }
+    },
+    "testimonials": {
+      "title": "De încredere pentru dezvoltatorii i18next",
+      "quotes": {
+        "quote1": {
+          "text": "Folderul nostru locales/en a ajuns la 12 limbi într-o singură după-amiază. '{{variables}}' și cheile de plural au revenit intacte.",
+          "author": "Alex R.",
+          "role": "Dezvoltator full-stack, aplicație SaaS"
+        },
+        "quote2": {
+          "text": "În sfârșit, un pipeline care respectă namespace-urile. ZIP-ul ajunge direct în repo-ul nostru — fără îmbinări manuale.",
+          "author": "Lisa M.",
+          "role": "Inginer frontend"
+        },
+        "quote3": {
+          "text": "Prețurile transparente m-au convins. Am văzut estimarea înainte să încarc măcar un singur common.json.",
+          "author": "Dev J.",
+          "role": "Contributor open source"
+        }
+      },
+      "stats": {
+        "localesSupported": "Locale-uri acceptate",
+        "placeholderPluralSafe": "Stil mustache și sigur pentru plural",
+        "namespaceZip": "ZIP de namespace-uri"
+      }
+    },
+    "faq": {
+      "title": "Întrebări frecvente",
+      "description": "Tot ce trebuie să știi despre LocalePack pentru i18next.",
+      "browserLinksTitle": "Disponibil și pentru extensii de browser:",
+      "items": {
+        "namespaces": {
+          "question": "Cum gestionați namespace-urile i18next?",
+          "answer": "Încarcă JSON care se potrivește cu structura ta locales/'{lang}'/ — un fișier per namespace (de ex. common.json, auth.json) sau un export la pachet. Păstrăm numele fișierelor și structura folderelor în ZIP-ul de ieșire, astfel încât i18next să le poată încărca la fel ca până acum."
+        },
+        "plurals": {
+          "question": "Suportați cheile de plural i18next (_one / _other)?",
+          "answer": "Da. Traducem key_one, key_other și sufixele aferente ca unități pereche, astfel încât gramatica să rămână validă. Regulile complexe de plural pentru fiecare limbă sunt gestionate în etapa modelului, iar noi validăm că seturile de sufixe încă se aliniază după traducere."
+        },
+        "placeholders": {
+          "question": "Sunt păstrate placeholder-ele cu acolade duble?",
+          "answer": "Absolut. Token-urile de interpolare precum '{{name}}', '{{count}}' și wrapper-ele de tip HTML pe care le incluzi în șiruri sunt păstrate byte-cu-byte acolo unde trebuie să apară în textul tradus."
+        },
+        "pricing": {
+          "question": "Cum se calculează prețul?",
+          "answer": "Prețul se bazează pe o taxă minimă de 9,99 $ plus un cost per limbă care se scalează în funcție de numărul de token-uri din fișierul tău. Fișierele mai mari sau mai complexe (multe namespace-uri, șiruri lungi) pot costa puțin mai mult. Vezi prețul exact după ce încarci fișierul."
+        },
+        "translationTime": {
+          "question": "Cât durează traducerea?",
+          "answer": "Majoritatea lucrărilor se finalizează în mai puțin de 5 minute. Procesăm toate limbile în paralel folosind GPT-5. Lucrările prioritare sunt procesate înaintea cozii și, de obicei, se termină în 1-2 minute."
+        },
+        "outputFormat": {
+          "question": "Care este formatul de ieșire?",
+          "answer": "Primești un ZIP cu locales/'{lang}'/** care oglindește namespace-urile tale—de exemplu locales/de/common.json lângă locales/en/common.json. Pune folderul în proiectul tău sau în depozitul de artefacte CI."
+        },
+        "reactI18next": {
+          "question": "Funcționează cu react-i18next?",
+          "answer": "Da. react-i18next folosește aceleași resurse JSON. Atâta timp cât fișierele tale sursă respectă namespace-urile pe care le transmiți către useTranslation('ns'), ieșirea noastră rămâne compatibilă cu I18nextProvider și pluginurile backend."
+        },
+        "browserExtensions": {
+          "question": "Suportați și extensii de browser?",
+          "answer": "Da! LocalePack suportă și formatul messages.json pentru extensii Chrome, Firefox, Edge, Opera și Safari, cu protecție completă pentru placeholder-e și ieșire ZIP în _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Ești gata să lansezi aplicația ta i18next la nivel global?",
+      "description": "Plătești o singură dată • Descarci ZIP-ul cu namespace-uri • Livrezi global"
+    },
+    "exampleModal": {
+      "title": "Exemplu de rezultat",
+      "description": "Vezi cum LocalePack transformă JSON-ul de namespace i18next în fișiere locale gata de utilizare.",
+      "inputLabel": "Intrare",
+      "outputLabel": "Ieșire",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Structura fișierelor de ieșire",
+      "outputNote": "Dezarhivează în rădăcina proiectului. Fiecare cale locales/'{lang}'/ corespunde structurii încărcate."
+    }
+  },
+  "reactI18next": {
+    "hero": {
+      "badge": "Creat special pentru react-i18next",
+      "title": "Localizare AI pentru",
+      "titleHighlight": "aplicații react-i18next",
+      "description": "Încarcă fișierele JSON de namespace, alege limbile țintă, plătește o singură dată și descarcă fișiere locale gata pentru useTranslation().",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & sigur pentru plural",
+        "formats": "compatibil cu useTranslation()",
+        "pricing": "Prețuri transparente"
+      },
+      "codePreview": {
+        "source": "Sursă (engleză)",
+        "output": "Germană (rezultat)"
+      }
+    },
+    "howItWorks": {
+      "title": "Cum funcționează",
+      "description": "Trei pași simpli pentru a localiza proiectul tău react-i18next. Încarcă JSON-ul de namespace, plătește o singură dată și descarcă fișiere gata pentru I18nextProvider.",
+      "steps": {
+        "upload": {
+          "title": "Încarcă JSON-ul de namespace",
+          "description": "Adaugă fișierele tale de namespace din locales/ (de ex. locales/en/common.json). Detectăm automat '{{placeholders}}' și cheile de plural _one/_other."
+        },
+        "selectLanguages": {
+          "title": "Selectează limbile",
+          "description": "Alege dintre 52 de limbi. Vezi un preț transparent, bazat pe dimensiunea și complexitatea fișierului, înainte să plătești."
+        },
+        "downloadTranslations": {
+          "title": "Descarcă",
+          "description": "Plătești o singură dată prin Stripe. Primești un ZIP locales/ gata de transmis către I18nextProvider—aceeași structură de namespace, valori traduse."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo de prețuri în timp real",
+      "title": "Estimator de prețuri transparente",
+      "description": "Vezi exact cât vei plăti înainte de încărcare. Oferta finală este calculată după încărcare, în funcție de complexitatea fișierelor și limbile selectate.",
+      "uploadStep": {
+        "title": "1. Încarcă fișierul",
+        "dropzone": "Trage fișierul JSON aici",
+        "clickToBrowse": "sau fă clic pentru a răsfoi",
+        "formatNote": "JSON de namespace react-i18next (locales/**). Max. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Selectează limbile",
+        "selectedCount": "{selected} din {total} limbi selectate"
+      },
+      "estimateStep": {
+        "title": "3. Estimarea ta",
+        "languagesSelected": "Limbi selectate",
+        "finalPriceNote": "Prețul final este calculat după încărcarea fișierului pe pagina de finalizare a comenzii",
+        "oneTimePayment": "Plată unică",
+        "noSubscription": "Fără abonament"
+      }
+    },
+    "features": {
+      "title": "Creat pentru dezvoltatorii react-i18next",
+      "description": "Conceput special pentru useTranslation(), I18nextProvider și JSON-urile de namespace — nu un instrument de traducere generic.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Suport de namespace pentru useTranslation()",
+          "description": "Păstrează common.json, auth.json și toate namespace-urile aliniate în fiecare limbă, astfel încât useTranslation('ns') să funcționeze fără modificări."
+        },
+        "placeholderSafety": {
+          "title": "Siguranță pentru '{{placeholder}}'",
+          "description": "Păstrează token-urile de interpolare precum '{{name}}' și '{{count}}' byte cu byte — fără șiruri stricate în componentele tale React."
+        },
+        "pluralKeys": {
+          "title": "Gestionarea cheilor de plural (_one/_other)",
+          "description": "Gestionează separările de plural react-i18next precum key_one și key_other, astfel încât gramatica să rămână corectă în toate limbile țintă."
+        },
+        "readyOutput": {
+          "title": "Gata pentru I18nextProvider",
+          "description": "Descarcă un ZIP locales/ cu aceeași structură de foldere — adaugă-l în repo și transmite-l direct către I18nextProvider."
+        },
+        "parallel": {
+          "title": "Traducere în paralel",
+          "description": "Toate limbile sunt traduse simultan. Majoritatea lucrărilor se finalizează în mai puțin de 5 minute."
+        },
+        "oneTimePayment": {
+          "title": "Plată unică",
+          "description": "Fără abonamente, fără taxe lunare. Plătești o singură dată per lucrare, descarci pentru totdeauna."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Cum se îmbină JSON-urile react-i18next",
+      "description": "react-i18next încarcă fișierele de localizare prin I18nextProvider. LocalePack generează toate fișierele de namespace în aceeași structură pe care aplicația ta o așteaptă deja.",
+      "folderTitle": "Structura folderului locales/",
+      "usageTitle": "Utilizarea hook-ului useTranslation()",
+      "infoCards": {
+        "runtime": "API de hook",
+        "config": "I18nextProvider",
+        "placeholders": "Placeholder-e",
+        "plurals": "Pluraluri"
+      }
+    },
+    "comparison": {
+      "title": "De ce să nu folosești pur și simplu instrumente generice?",
+      "description": "Instrumentele de traducere generice strică JSON-urile de namespace pentru useTranslation(), placeholder-ele cu acolade duble și convențiile de plural _one/_other.",
+      "rows": {
+        "setupTime": "Timp de configurare",
+        "costTransparency": "Transparența costurilor",
+        "nestedJson": "Suport pentru JSON de namespace",
+        "icuSafety": "Siguranță pentru '{{placeholder}}' și plural",
+        "speed": "Viteză (52 de limbi)",
+        "bestFor": "Cel mai potrivit pentru"
+      },
+      "values": {
+        "twoMinutes": "2 minute",
+        "hoursPerLanguage": "Ore per limbă",
+        "thirtyMinutes": "30+ minute",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Săptămâni",
+        "hours": "Ore",
+        "i18nextApps": "aplicații react-i18next",
+        "smallProjects": "Proiecte mici",
+        "enterpriseCms": "CMS enterprise"
+      }
+    },
+    "testimonials": {
+      "title": "De încredere pentru dezvoltatorii react-i18next",
+      "quotes": {
+        "quote1": {
+          "text": "Aplicația noastră React a trecut de la doar engleză la 12 limbi într-o singură după-amiază. Namespace-urile useTranslation() au rămas intacte.",
+          "author": "Sam K.",
+          "role": "Dezvoltator React, startup SaaS"
+        },
+        "quote2": {
+          "text": "I18nextProvider a funcționat pur și simplu după ce am adăugat ZIP-ul. Fără îmbinare manuală, fără '{{variables}}' stricate.",
+          "author": "Priya M.",
+          "role": "Inginer frontend"
+        },
+        "quote3": {
+          "text": "Am văzut estimarea de preț înainte să încarc măcar un singur fișier. Exact ce aveam nevoie pentru o localizare punctuală.",
+          "author": "Chris D.",
+          "role": "Dezvoltator React freelance"
+        }
+      },
+      "stats": {
+        "localesSupported": "Locale-uri acceptate",
+        "placeholderPluralSafe": "'{{placeholder}}' & sigur pentru plural",
+        "namespaceZip": "ZIP de namespace-uri"
+      }
+    },
+    "faq": {
+      "title": "Întrebări frecvente",
+      "description": "Tot ce trebuie să știi despre LocalePack pentru react-i18next.",
+      "browserLinksTitle": "Disponibil și pentru extensii de browser:",
+      "items": {
+        "namespaces": {
+          "question": "Cum gestionați namespace-urile react-i18next?",
+          "answer": "Încarcă JSON care se potrivește cu structura ta locales/'{lang}'/—un fișier per namespace (de ex. common.json, auth.json). Păstrăm numele fișierelor și structura folderelor în ZIP-ul de ieșire, astfel încât useTranslation('common') și useTranslation('auth') să funcționeze fără nicio modificare."
+        },
+        "plurals": {
+          "question": "Suportați cheile de plural react-i18next (_one / _other)?",
+          "answer": "Da. Traducem key_one, key_other și sufixele aferente ca unități pereche, astfel încât gramatica să rămână validă pentru fiecare limbă. Seturile de sufixe sunt validate după traducere."
+        },
+        "placeholders": {
+          "question": "Sunt păstrate '{{placeholders}}' cu acolade duble?",
+          "answer": "Absolut. Token-urile de interpolare precum '{{name}}', '{{count}}' și orice wrapper-e pe care le incluzi sunt păstrate byte-cu-byte în rezultatul tradus—fără JSX stricat după traducere."
+        },
+        "pricing": {
+          "question": "Cum se calculează prețul?",
+          "answer": "Prețul se bazează pe o taxă minimă de 9,99 $ plus un cost per limbă care se scalează în funcție de numărul de tokenuri din fișierul tău. Vezi prețul exact după ce încarci fișierul."
+        },
+        "translationTime": {
+          "question": "Cât durează traducerea?",
+          "answer": "Majoritatea lucrărilor se finalizează în mai puțin de 5 minute. Procesăm toate limbile în paralel folosind GPT-5. Lucrările prioritare se termină de obicei în 1-2 minute."
+        },
+        "outputFormat": {
+          "question": "Care este formatul de ieșire?",
+          "answer": "Primești un ZIP cu locales/'{lang}'/** care reflectă namespace-urile tale—de exemplu locales/de/common.json lângă locales/en/common.json. Pune-l în rădăcina proiectului și transmite-l către I18nextProvider."
+        },
+        "reactI18next": {
+          "question": "Funcționează cu hook-ul useTranslation?",
+          "answer": "Da. ZIP-ul de ieșire păstrează structura exactă de namespace-uri pe care o așteaptă apelurile tale useTranslation(). Doar actualizează configurația resurselor i18next ca să includă noile foldere de locale."
+        },
+        "browserExtensions": {
+          "question": "Suportați și extensii de browser?",
+          "answer": "Da! LocalePack suportă și formatul messages.json pentru extensii Chrome, Firefox, Edge, Opera și Safari, cu protecție completă pentru placeholder-e și ieșire ZIP în _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Ești gata să lansezi global aplicația ta react-i18next?",
+      "description": "Plătești o singură dată • Descarci ZIP-ul cu namespace-uri • Livrezi global"
+    },
+    "exampleModal": {
+      "title": "Exemplu de rezultat",
+      "description": "Vezi cum LocalePack transformă JSON-ul de namespace react-i18next în fișiere locale gata de folosit.",
+      "inputLabel": "Intrare",
+      "outputLabel": "Ieșire",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Structura fișierelor de ieșire",
+      "outputNote": "Dezarhivează în rădăcina proiectului. Fiecare cale locales/'{lang}'/ corespunde structurii încărcate—gata pentru I18nextProvider."
+    }
+  },
+  "reactNative": {
+    "hero": {
+      "badge": "Creat special pentru i18next în React Native",
+      "title": "Localizare AI pentru",
+      "titleHighlight": "Aplicații React Native",
+      "description": "Încarcă fișierele tale JSON de locale i18next, alege limbile țintă, plătește o singură dată și descarcă traduceri pregătite pentru mobil pentru aplicația ta React Native.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & sigur pentru plural",
+        "formats": "Pachet de locale pregătit pentru mobil",
+        "pricing": "Prețuri transparente"
+      },
+      "codePreview": {
+        "source": "Sursă (engleză)",
+        "output": "Spaniolă (ieșire)"
+      }
+    },
+    "howItWorks": {
+      "title": "Cum funcționează",
+      "description": "Trei pași simpli pentru a-ți localiza aplicația React Native. Încarcă JSON-ul de locale i18next, plătește o singură dată și descarcă traduceri gata pentru react-native-localize.",
+      "steps": {
+        "upload": {
+          "title": "Încarcă JSON-ul de locale",
+          "description": "Trage și plasează fișierele tale de locale i18next (de ex. locales/en.json sau locales/en/translation.json). Detectăm automat '{{placeholders}}' și cheile de plural."
+        },
+        "selectLanguages": {
+          "title": "Selectează limbile",
+          "description": "Alege dintre 52 de limbi. Vezi un preț transparent, bazat pe dimensiunea și complexitatea fișierului, înainte să plătești."
+        },
+        "downloadTranslations": {
+          "title": "Descarcă",
+          "description": "Plătești o singură dată prin Stripe. Primești un ZIP de locale gata pentru react-native-localize sau expo-localization—aceeași structură, valori traduse."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo de prețuri în timp real",
+      "title": "Estimator de prețuri transparente",
+      "description": "Vezi exact cât vei plăti înainte de încărcare. Oferta finală este calculată după încărcare, în funcție de complexitatea fișierelor și limbile selectate.",
+      "uploadStep": {
+        "title": "1. Încarcă fișierul",
+        "dropzone": "Trage fișierul JSON aici",
+        "clickToBrowse": "sau fă clic pentru a răsfoi",
+        "formatNote": "JSON de locale i18next pentru React Native. Maxim 500KB."
+      },
+      "languageStep": {
+        "title": "2. Selectează limbile",
+        "selectedCount": "{selected} din {total} limbi selectate"
+      },
+      "estimateStep": {
+        "title": "3. Estimarea ta",
+        "languagesSelected": "Limbi selectate",
+        "finalPriceNote": "Prețul final este calculat după încărcarea fișierului pe pagina de finalizare a comenzii",
+        "oneTimePayment": "Plată unică",
+        "noSubscription": "Fără abonament"
+      }
+    },
+    "features": {
+      "title": "Creat pentru dezvoltatorii React Native",
+      "description": "Creat special pentru JSON-ul de localizare i18next pe mobil—gestionează '{{placeholders}}', cheile de plural și generează fișiere gata pentru react-native-localize și Expo.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Suport pentru namespace și fișier unic",
+          "description": "Funcționează atât cu configurații cu namespace-per-fișier, cât și cu pachete unice translation.json. Ieșirea reflectă exact ce încarcă aplicația ta la rulare."
+        },
+        "placeholderSafety": {
+          "title": "Siguranță pentru '{{placeholder}}'",
+          "description": "Păstrează token-urile de interpolare precum '{{name}}' și '{{count}}' byte-cu-byte—fără șiruri stricate în componentele tale React Native."
+        },
+        "pluralKeys": {
+          "title": "Gestionarea cheilor de plural (_one/_other)",
+          "description": "Gestionează separările de plural în stil i18next, astfel încât gramatica să rămână corectă în toate limbile țintă din aplicația ta mobilă."
+        },
+        "readyOutput": {
+          "title": "Gata pentru react-native-localize",
+          "description": "Descarcă un ZIP de localizare compatibil cu react-native-localize, expo-localization și i18next—aceeași structură de fișiere, valori traduse."
+        },
+        "parallel": {
+          "title": "Traducere în paralel",
+          "description": "Toate limbile sunt traduse simultan. Majoritatea sarcinilor se finalizează în mai puțin de 5 minute—lansează versiunea ta mobilă la timp."
+        },
+        "oneTimePayment": {
+          "title": "Plată unică",
+          "description": "Fără abonamente, fără taxe lunare. Plătești o singură dată per lucrare, descarci pentru totdeauna."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Cum se leagă i18next în React Native",
+      "description": "Proiectele React Native cu i18next încarcă JSON-ul de localizare la pornire prin i18next.init(). LocalePack generează toate fișierele de localizare în aceeași structură pe care aplicația ta o așteaptă deja.",
+      "folderTitle": "Structura folderului locales/",
+      "usageTitle": "i18next.t() în React Native",
+      "infoCards": {
+        "runtime": "API de hook",
+        "config": "i18next.init()",
+        "placeholders": "Placeholder-e",
+        "plurals": "Pluraluri"
+      }
+    },
+    "comparison": {
+      "title": "De ce să nu folosești pur și simplu instrumente generice?",
+      "description": "Instrumentele generice de traducere strică JSON-ul de namespace i18next, placeholder-ele cu acolade duble și convențiile de plural _one/_other așteptate de aplicațiile React Native.",
+      "rows": {
+        "setupTime": "Timp de configurare",
+        "costTransparency": "Transparența costurilor",
+        "nestedJson": "Suport pentru JSON de namespace",
+        "icuSafety": "Siguranță pentru '{{placeholder}}' și plural",
+        "speed": "Viteză (52 de limbi)",
+        "bestFor": "Cel mai potrivit pentru"
+      },
+      "values": {
+        "twoMinutes": "2 minute",
+        "hoursPerLanguage": "Ore per limbă",
+        "thirtyMinutes": "30+ minute",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Săptămâni",
+        "hours": "Ore",
+        "i18nextApps": "Aplicații React Native",
+        "smallProjects": "Proiecte mici",
+        "enterpriseCms": "CMS enterprise"
+      }
+    },
+    "testimonials": {
+      "title": "De încredere pentru dezvoltatorii React Native",
+      "quotes": {
+        "quote1": {
+          "text": "Aplicația noastră React Native a fost livrată în 10 limbi într-o singură după-amiază. ZIP-ul de locale a intrat direct în proiectul nostru Expo.",
+          "author": "Jordan T.",
+          "role": "Dezvoltator React Native"
+        },
+        "quote2": {
+          "text": "react-native-localize a preluat fișierele traduse fără nicio modificare de configurare. '{{variables}}' și cheile de plural au rămas intacte.",
+          "author": "Mei L.",
+          "role": "Inginer mobile"
+        },
+        "quote3": {
+          "text": "Prețul cu plată unică este perfect pentru lansările de aplicații indie. Nu ai nevoie de abonament TMS pentru o localizare punctuală.",
+          "author": "Alex R.",
+          "role": "Dezvoltator mobile indie"
+        }
+      },
+      "stats": {
+        "localesSupported": "Locale-uri acceptate",
+        "placeholderPluralSafe": "'{{placeholder}}' & sigur pentru plural",
+        "namespaceZip": "ZIP pregătit pentru mobil"
+      }
+    },
+    "faq": {
+      "title": "Întrebări frecvente",
+      "description": "Tot ce trebuie să știi despre LocalePack pentru React Native i18next.",
+      "browserLinksTitle": "Disponibil și pentru extensii de browser:",
+      "items": {
+        "namespaces": {
+          "question": "Ce structuri de fișiere React Native i18next suportați?",
+          "answer": "Suportăm atât structuri cu un singur fișier (locales/en.json), cât și structuri cu un namespace per fișier (locales/en/translation.json, locales/en/common.json). Rezultatul reflectă exact structura sursă."
+        },
+        "plurals": {
+          "question": "Suportați cheile de plural i18next (_one / _other) pentru mobile?",
+          "answer": "Da. Traducem key_one, key_other și sufixele aferente ca unități pereche, astfel încât gramatica să rămână corectă pentru fiecare limbă țintă în care îți lansezi aplicația."
+        },
+        "placeholders": {
+          "question": "Sunt păstrate '{{placeholders}}' în șirurile React Native?",
+          "answer": "Absolut. Tokenurile de interpolare precum '{{name}}', '{{count}}' și orice tokenuri personalizate sunt păstrate byte-cu-byte în toate fișierele traduse—fără șiruri defecte la rulare."
+        },
+        "pricing": {
+          "question": "Cum se calculează prețul?",
+          "answer": "Prețul se bazează pe o taxă minimă de 9,99 $ plus un cost per limbă care se scalează în funcție de numărul de tokenuri din fișierul tău. Vezi prețul exact după ce încarci fișierul."
+        },
+        "translationTime": {
+          "question": "Cât durează traducerea?",
+          "answer": "Majoritatea lucrărilor se finalizează în mai puțin de 5 minute. Procesăm toate limbile în paralel folosind GPT-5—suficient de rapid pentru a se integra în pipeline-ul tău de lansare."
+        },
+        "outputFormat": {
+          "question": "Care este formatul de ieșire?",
+          "answer": "Primești un ZIP cu fișierele de locale în aceeași structură ca sursa. Îl pui în proiect și îl încarci prin i18next.init() cu react-native-localize sau expo-localization."
+        },
+        "reactI18next": {
+          "question": "Funcționează cu Expo?",
+          "answer": "Da. Fișierele de locale rezultate sunt JSON simplu, compatibil cu expo-localization și i18next. Nu sunt necesare module native—funcționează atât cu Expo Go, cât și cu bare workflow."
+        },
+        "browserExtensions": {
+          "question": "Suportați și extensii de browser?",
+          "answer": "Da! LocalePack suportă și formatul messages.json pentru extensii Chrome, Firefox, Edge, Opera și Safari, cu protecție completă pentru placeholder-e și ieșire ZIP în _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Ești gata să-ți lansezi aplicația React Native la nivel global?",
+      "description": "Plătești o singură dată • Descarci ZIP-ul de locale • Lansezi pe iOS și Android"
+    },
+    "exampleModal": {
+      "title": "Exemplu de rezultat",
+      "description": "Vezi cum LocalePack transformă JSON-ul de locale React Native i18next în fișiere de traducere gata de folosit.",
+      "inputLabel": "Intrare",
+      "outputLabel": "Ieșire",
+      "inputFile": "locales/en/translation.json",
+      "outputFile": "locales/es/translation.json",
+      "outputStructure": "Structura fișierelor de ieșire",
+      "outputNote": "Dezarhivează în rădăcina proiectului tău. Fiecare cale locales/'{lang}'/ este pregătită pentru i18next.init() cu react-native-localize."
+    }
+  },
+  "vue": {
+    "hero": {
+      "badge": "Creat special pentru vue-i18n",
+      "title": "Localizare AI pentru",
+      "titleHighlight": "Aplicații Vue.js",
+      "description": "Încarcă JSON-ul sau YAML-ul tău vue-i18n, alege limbile țintă, plătește o singură dată și descarcă fișiere locale gata de folosit.",
+      "trustBullets": {
+        "icuSafe": "Pluraluri cu pipe și substituenți '{name}'",
+        "formats": "JSON și YAML pentru vue-i18n",
+        "pricing": "Prețuri transparente"
+      },
+      "codePreview": {
+        "source": "Sursă (engleză)",
+        "output": "Germană (rezultat)"
+      }
+    },
+    "howItWorks": {
+      "title": "Cum funcționează",
+      "description": "Trei pași simpli pentru a localiza proiectul tău Vue.js. Traducerile rulează după plată—punem joburile la coadă și generăm fișierele locale în câteva minute.",
+      "steps": {
+        "upload": {
+          "title": "Încarcă fișierul de localizare",
+          "description": "Trage fișierul tău JSON sau YAML vue-i18n (de ex. locales/en.json). Detectăm automat pluralurile cu pipe și token-urile '{placeholder}'."
+        },
+        "selectLanguages": {
+          "title": "Selectează limbile",
+          "description": "Alege dintre 52 de limbi. Vezi un preț transparent, bazat pe dimensiunea și complexitatea fișierului, înainte să plătești."
+        },
+        "downloadTranslations": {
+          "title": "Descarcă",
+          "description": "Plătește o singură dată prin Stripe. Îți returnăm fișiere locale cu pluraluri separate prin pipe și substituenți '{variable}' păstrați."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo de prețuri în timp real",
+      "title": "Estimator de prețuri transparente",
+      "description": "Vezi exact cât vei plăti înainte de încărcare. Oferta finală este calculată după încărcare, în funcție de complexitatea fișierelor și limbile selectate.",
+      "uploadStep": {
+        "title": "1. Încarcă fișierul",
+        "dropzone": "Trage JSON sau YAML aici",
+        "clickToBrowse": "sau fă clic pentru a răsfoi",
+        "formatNote": "Fișiere de localizare vue-i18n (JSON sau YAML). Max. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Selectează limbile",
+        "selectedCount": "{selected} din {total} limbi selectate"
+      },
+      "estimateStep": {
+        "title": "3. Estimarea ta",
+        "languagesSelected": "Limbi selectate",
+        "finalPriceNote": "Prețul final este calculat după încărcarea fișierului pe pagina de finalizare a comenzii",
+        "oneTimePayment": "Plată unică",
+        "noSubscription": "Fără abonament"
+      }
+    },
+    "features": {
+      "title": "Creat pentru dezvoltatorii vue-i18n",
+      "description": "Creat special pentru pluralurile cu pipe din vue-i18n, token-urile '{placeholder}' și obiectele de mesaje imbricate—nu un instrument de traducere generic.",
+      "items": {
+        "pluralPipes": {
+          "title": "Gestionarea pluralurilor cu pipe",
+          "description": "Gestionează corect, pentru fiecare limbă țintă, pluralurile vue-i18n separate prin pipe precum \"car | cars\" și \"no items | one item | '{n}' items\"."
+        },
+        "placeholderSafety": {
+          "title": "Siguranță pentru '{placeholder}'",
+          "description": "Păstrează exact token-urile de interpolare vue-i18n precum '{name}', '{count}' și formatarea numită—fără șiruri stricate după traducere."
+        },
+        "jsonYaml": {
+          "title": "Suport JSON și YAML",
+          "description": "Încarcă fișiere locale fie JSON, fie YAML. Detectăm formatul și returnăm traducerile în același format pe care l-ai încărcat."
+        },
+        "readyOutput": {
+          "title": "Rezultat gata de folosit",
+          "description": "Descarcă fișierele de localizare gata pentru createI18n() din vue-i18n — aceeași structură, valori traduse, le pui direct în proiect."
+        },
+        "parallel": {
+          "title": "Traducere în paralel",
+          "description": "Toate limbile sunt traduse simultan. Majoritatea lucrărilor se finalizează în mai puțin de 5 minute."
+        },
+        "oneTimePayment": {
+          "title": "Plată unică",
+          "description": "Fără abonamente, fără taxe lunare. Plătești o singură dată per lucrare, descarci pentru totdeauna."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Cum se potrivesc între ele fișierele de localizare vue-i18n",
+      "description": "Proiectele vue-i18n păstrează mesajele de localizare în fișiere JSON sau YAML în locales/. LocalePack generează aceeași structură pentru fiecare limbă pe care o alegi.",
+      "folderTitle": "Structura folderului locales/",
+      "usageTitle": "Utilizarea $t() în template-uri",
+      "infoCards": {
+        "runtime": "API pentru template",
+        "config": "Configurare",
+        "placeholders": "Placeholder-e",
+        "plurals": "Pluraluri"
+      }
+    },
+    "comparison": {
+      "title": "De ce să nu folosești pur și simplu instrumente generice?",
+      "description": "Instrumentele de traducere de uz general strică adesea pluralurile cu pipe din vue-i18n, token-urile '{placeholder}' și structurile de mesaje imbricate.",
+      "rows": {
+        "setupTime": "Timp de configurare",
+        "costTransparency": "Transparența costurilor",
+        "nestedJson": "Suport pentru JSON/YAML imbricat",
+        "pluralSafety": "Siguranță pentru '{placeholder}' și plural",
+        "speed": "Viteză (52 de limbi)",
+        "bestFor": "Cel mai potrivit pentru"
+      },
+      "values": {
+        "twoMinutes": "2 minute",
+        "hoursPerLanguage": "Ore per limbă",
+        "thirtyMinutes": "30+ minute",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Săptămâni",
+        "hours": "Ore",
+        "vueApps": "Aplicații Vue.js și Nuxt",
+        "smallProjects": "Proiecte mici",
+        "enterpriseCms": "CMS enterprise"
+      }
+    },
+    "testimonials": {
+      "title": "De încredere pentru dezvoltatorii Vue.js",
+      "quotes": {
+        "quote1": {
+          "text": "Aplicația noastră Vue a trecut de la doar engleză la 12 limbi într-o singură după-amiază. Pluralurile cu pipe și placeholder-ele '{name}' au rămas intacte.",
+          "author": "Marco S.",
+          "role": "Dezvoltator full-stack, SPA Vue"
+        },
+        "quote2": {
+          "text": "În sfârșit un instrument care înțelege formatul vue-i18n. Outputul a intrat direct în folderul nostru locales/ — fără corecturi manuale.",
+          "author": "Claire D.",
+          "role": "Inginer frontend, aplicație Nuxt"
+        },
+        "quote3": {
+          "text": "Prețurile transparente m-au convins. Am văzut estimarea înainte să încarc măcar un singur fișier de localizare.",
+          "author": "Jin K.",
+          "role": "Contributor open source"
+        }
+      },
+      "stats": {
+        "localesSupported": "Locale-uri acceptate",
+        "placeholderPluralSafe": "Sigur pentru placeholder-e și plural",
+        "readyOutput": "Rezultat gata de folosit"
+      }
+    },
+    "faq": {
+      "title": "Întrebări frecvente",
+      "description": "Tot ce trebuie să știi despre LocalePack pentru vue-i18n.",
+      "browserLinksTitle": "Disponibil și pentru extensii de browser:",
+      "items": {
+        "plurals": {
+          "question": "Cum gestionați pluralurile cu separatorul pipe în vue-i18n?",
+          "answer": "Analizăm și traducem fiecare formă de plural separată prin pipe (de ex. \"car | cars\" sau \"no items | one item | '{n}' items\") ca unități pereche, astfel încât gramatica să rămână validă. Regulile complexe de plural pe limbă sunt gestionate în etapa de model."
+        },
+        "placeholders": {
+          "question": "Sunt păstrate token-urile '{placeholder}'?",
+          "answer": "Absolut. Token-urile de interpolare precum '{name}', '{count}' și mesajele locale legate (@:key) sunt păstrate byte-cu-byte acolo unde trebuie să apară în textul tradus."
+        },
+        "yaml": {
+          "question": "Suportați fișiere locale YAML?",
+          "answer": "Da. Încarcă fie JSON, fie YAML—detectăm automat formatul. Rezultatul este returnat în același format pe care l-ai încărcat, ca să-l poți integra direct în proiect."
+        },
+        "pricing": {
+          "question": "Cum se calculează prețul?",
+          "answer": "Prețul se bazează pe o taxă minimă de 9,99 $ plus un cost per limbă care se scalează în funcție de numărul de token-uri din fișierul tău. Fișierele mai mari sau mai complexe pot costa puțin mai mult. Vezi prețul exact după încărcarea fișierului."
+        },
+        "translationTime": {
+          "question": "Cât durează traducerea?",
+          "answer": "Majoritatea lucrărilor se finalizează în mai puțin de 5 minute. Procesăm toate limbile în paralel folosind GPT-5. Lucrările prioritare sunt procesate înaintea cozii și, de obicei, se termină în 1-2 minute."
+        },
+        "outputFormat": {
+          "question": "Care este formatul de ieșire?",
+          "answer": "Primești fișiere de localizare care corespund formatului încărcat (JSON sau YAML). Fiecare fișier este o traducere completă, gata pentru configurarea createI18n() din vue-i18n."
+        },
+        "nuxt": {
+          "question": "Funcționează cu Nuxt i18n?",
+          "answer": "Da. Nuxt i18n folosește vue-i18n în fundal. Atât timp cât fișierele sursă respectă formatul de mesaje vue-i18n, rezultatul nostru este complet compatibil cu configurarea modulului @nuxtjs/i18n."
+        },
+        "browserExtensions": {
+          "question": "Suportați și extensii de browser?",
+          "answer": "Da! LocalePack suportă și formatul messages.json pentru extensii Chrome, Firefox, Edge, Opera și Safari, cu protecție completă pentru placeholder-e și ieșire ZIP în _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Ești gata să lansezi aplicația ta Vue.js la nivel global?",
+      "description": "Plătești o singură dată • Descarci fișierele de locale • Lansezi global"
+    },
+    "exampleModal": {
+      "title": "Exemplu de rezultat",
+      "description": "Vezi cum LocalePack transformă fișierele de localizare vue-i18n în traduceri gata de folosit.",
+      "inputLabel": "Intrare",
+      "outputLabel": "Ieșire",
+      "inputFile": "locales/en.json",
+      "outputFile": "locales/de.json",
+      "outputStructure": "Structura fișierelor de ieșire",
+      "outputNote": "Pune fișierele de localizare în directorul locales/ al proiectului tău. Fiecare fișier respectă structura încărcată."
+    }
+  },
+  "browserTech": {
+    "title": "Cum funcționează i18n pentru extensia {browserName}",
+    "folderStructureLabel": "Structura folderului _locales/",
+    "runtimeApiLabel": "API la rulare",
+    "exampleCallLabel": "Apel exemplu",
+    "requiredInManifestLabel": "Necesar în manifest"
+  },
+  "browserConfig": {
+    "chrome": {
+      "extensionTerm": "Extensii Chrome",
+      "extensionTermSingular": "Extensie Chrome",
+      "storeName": "Chrome Web Store",
+      "badge": "Creat special pentru extensii Chrome",
+      "heroHighlight": "Extensii Chrome",
+      "bestFor": "Extensii Chrome",
+      "formatNote": "Doar formatul extensiei Chrome. Max. 500KB.",
+      "testimonialQuote": "În sfârșit un instrument care înțelege formatul extensiilor Chrome. Gata cu repararea placeholderelor stricate după traducere.",
+      "techSection": {
+        "formatNote": "Extensiile Chrome declară „default_locale” în manifest.json pentru a activa i18n. Apoi, browserul citește șirurile de localizare din _locales/{locale}/messages.json la rulare. Fiecare cheie are un câmp „message”, un „description” opțional pentru context și „placeholders” opționale pentru valori dinamice — toate acestea fiind înțelese nativ de LocalePack.",
+        "storeNote": "Chrome Web Store afișează automat numele și descrierea extensiei tale în limba vizitatorului atunci când _locales/ conține folderul pentru limba acestuia.",
+        "blogLink": {
+          "label": "Află formatul _locales →"
+        }
+      }
+    },
+    "firefox": {
+      "extensionTerm": "suplimente Firefox",
+      "extensionTermSingular": "supliment Firefox",
+      "storeName": "Suplimente Firefox (AMO)",
+      "badge": "Creat special pentru suplimente Firefox",
+      "heroHighlight": "suplimente Firefox",
+      "bestFor": "suplimente Firefox",
+      "formatNote": "Doar format Firefox WebExtension. Max. 500KB.",
+      "testimonialQuote": "În sfârșit un instrument care înțelege formatul suplimentelor Firefox. Gata cu repararea placeholderelor stricate după traducere.",
+      "techSection": {
+        "formatNote": "Firefox WebExtensions folosesc același format messages.json în _locales/. Câmpul „default_locale” din manifest.json este obligatoriu ori de câte ori există directorul _locales/ — omiterea lui duce la respingerea suplimentului. API-ul browser.i18n citește șirurile de localizare la rulare, cu suport complet pentru substituirea $PLACEHOLDER$.",
+        "storeNote": "AMO (addons.mozilla.org) afișează numele și descrierea suplimentului tău în limba recenzorului atunci când _locales/ este prezent. Traducerile consecvente în toate limbile îmbunătățesc ratele de aprobare în magazin.",
+        "blogLink": {
+          "label": "Analiză aprofundată a i18n în Firefox →"
+        }
+      }
+    },
+    "edge": {
+      "extensionTerm": "extensii Edge",
+      "extensionTermSingular": "extensie Edge",
+      "storeName": "Suplimente Microsoft Edge",
+      "badge": "Creat special pentru extensii Edge",
+      "heroHighlight": "extensii Edge",
+      "bestFor": "extensii Edge",
+      "formatNote": "Doar format de extensie Edge. Max. 500KB.",
+      "testimonialQuote": "În sfârșit un instrument care înțelege formatul extensiilor Edge. Gata cu repararea placeholderelor stricate după traducere.",
+      "techSection": {
+        "formatNote": "Extensiile Microsoft Edge folosesc formatul i18n identic cu Chromium — aceeași structură _locales/{locale}/messages.json ca în Chrome. Dacă extensia ta vizează deja Chrome, rezultatul LocalePack funcționează pentru Edge fără nicio modificare.",
+        "chromiumCompatNote": "Edge este construit pe Chromium. Orice ZIP _locales care funcționează pentru Chrome va funcționa pentru Edge ca atare.",
+        "storeNote": "Magazinul Microsoft Edge Add-ons citește _locales/ pentru a afișa utilizatorilor nume și descrieri de extensii localizate, atunci când navighează în magazin în limba lor.",
+        "blogLink": {
+          "label": "Află formatul i18n Chromium →"
+        }
+      }
+    },
+    "opera": {
+      "extensionTerm": "extensii Opera",
+      "extensionTermSingular": "extensie Opera",
+      "storeName": "Suplimente Opera",
+      "badge": "Creat special pentru extensii Opera",
+      "heroHighlight": "extensii Opera",
+      "bestFor": "extensii Opera",
+      "formatNote": "Doar format de extensie Opera. Max. 500KB.",
+      "testimonialQuote": "În sfârșit un instrument care înțelege formatul extensiilor Opera. Gata cu repararea placeholderelor stricate după traducere.",
+      "techSection": {
+        "formatNote": "Extensiile Opera sunt construite pe platforma Chromium WebExtension — aceeași structură _locales/{locale}/messages.json ca în Chrome. API-ul chrome.i18n este disponibil în Opera fără modificări, iar ieșirea ZIP a LocalePack este compatibilă direct (drop-in).",
+        "chromiumCompatNote": "Opera este construit pe Chromium. Orice ZIP _locales care funcționează pentru Chrome va funcționa pentru Opera exact așa cum este.",
+        "storeNote": "Magazinul Opera Addons deservește utilizatori din multe regiuni lingvistice. Un folder _locales/ complet îmbunătățește semnificativ descoperirea pentru utilizatorii care nu vorbesc engleza.",
+        "blogLink": {
+          "label": "Află formatul i18n Chromium →"
+        }
+      }
+    },
+    "safari": {
+      "extensionTerm": "Extensii Safari",
+      "extensionTermSingular": "Extensie Safari",
+      "storeName": "App Store (Extensii Safari)",
+      "badge": "Creat special pentru extensii Safari",
+      "heroHighlight": "Extensii Safari",
+      "bestFor": "Extensii Safari",
+      "formatNote": "Doar format Safari WebExtension. Max. 500KB.",
+      "testimonialQuote": "În sfârșit un instrument care înțelege formatul extensiilor Safari. Gata cu repararea placeholderelor stricate după traducere.",
+      "techSection": {
+        "formatNote": "Safari Web Extensions folosesc același format WebExtension ca Chrome și Firefox — structură _locales/{locale}/messages.json identică. Apple a adoptat formatul standard pentru a face ușoară portarea extensiilor existente. API-ul browser.i18n este disponibil în Safari Web Extensions, iar ieșirea LocalePack este complet compatibilă.",
+        "storeNote": "Mac App Store și iOS App Store afișează numele și descrierea localizate ale extensiei tale atunci când _locales/ conține limba utilizatorului. App Store Connect respectă codurile de localizare din folderul tău _locales/.",
+        "blogLink": {
+          "label": "Note i18n pentru Safari Web Extensions →"
+        }
+      }
+    },
+    "nextjs": {
+      "extensionTerm": "Aplicații Next.js",
+      "extensionTermSingular": "Aplicație Next.js",
+      "storeName": "Vercel / găzduit pe cont propriu",
+      "badge": "Creat special pentru next-intl & react-i18next",
+      "heroHighlight": "Aplicații Next.js",
+      "bestFor": "i18n pentru Next.js / React",
+      "formatNote": "next-intl, react-i18next, i18next, JSON simplu. Max. 500KB.",
+      "testimonialQuote": "Am încărcat messages.json din next-intl și am primit înapoi fișiere de localizare perfect structurate în câteva minute.",
+      "techSection": {
+        "formatNote": "i18n în Next.js folosește fișiere JSON imbricate în messages/ sau locales/. LocalePack detectează automat formatele next-intl, react-i18next și i18next, păstrează placeholder-ele '{variable}' și '{{variable}}' și gestionează mesajele ICU pentru plural.",
+        "storeNote": "Publică fișierele de localizare în directorul tău messages/ sau public/locales/. next-intl citește implicit din messages/{locale}.json.",
+        "blogLink": {
+          "label": "Înțelege formatul messages.json →"
+        }
+      }
+    }
+  },
+  "breadcrumbs": {
+    "home": "Acasă",
+    "guides": "Ghiduri",
+    "successCases": "Studii de caz de succes",
+    "browserLabels": {
+      "chrome": "Extensii Chrome",
+      "firefox": "Add-on-uri Firefox",
+      "edge": "Extensii Edge",
+      "safari": "Extensii Safari",
+      "opera": "Extensii Opera",
+      "nextjs": "Aplicații Next.js",
+      "i18next": "Localizare JSON i18next",
+      "vue": "Aplicații Vue.js",
+      "react-i18next": "Localizare react-i18next",
+      "react-native": "Localizare React Native"
+    }
+  },
+  "privacy": {
+    "title": "Politica de confidențialitate"
+  },
+  "terms": {
+    "title": "Termeni și condiții"
+  },
+  "support": {
+    "title": "Contactați asistența",
+    "backToHome": "Înapoi la pagina principală",
+    "messageSent": "Mesaj trimis!",
+    "messageSentDesc": "Vă vom răspunde cât mai curând posibil.",
+    "sendAnother": "Trimiteți un alt mesaj",
+    "cardDesc": "Aveți o întrebare sau o problemă? Suntem aici să vă ajutăm.",
+    "nameLabel": "Nume",
+    "nameOptional": "(opțional)",
+    "namePlaceholder": "Numele dvs.",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "Te rugăm să introduci o adresă de email validă",
+    "orderIdLabel": "ID comandă",
+    "orderIdPlaceholder": "de ex., abc123-def456",
+    "orderIdHelp": "Dacă solicitarea dvs. se referă la o anumită comandă, vă rugăm să includeți ID-ul comenzii",
+    "messageLabel": "Mesaj",
+    "messagePlaceholder": "Descrieți problema sau întrebarea dvs...",
+    "recaptchaRequired": "Vă rugăm să finalizați verificarea reCAPTCHA.",
+    "sending": "Se trimite...",
+    "sendButton": "Trimite mesajul",
+    "directEmailText": "Ne puteți trimite și un e-mail direct la"
+  },
+  "auth": {
+    "signInTitle": "Conectați-vă la contul dvs.",
+    "signUpTitle": "Creați-vă contul",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "Introduceți adresa de e-mail",
+    "passwordLabel": "Parolă",
+    "passwordPlaceholder": "Introduceți parola",
+    "loading": "Se încarcă...",
+    "signInButton": "Conectare",
+    "signUpButton": "Înregistrare",
+    "orContinueWith": "Sau continuați cu",
+    "newToPlatform": "Sunteți nou pe platforma noastră?",
+    "alreadyHaveAccount": "Aveți deja un cont?",
+    "createAccount": "Creați un cont",
+    "signInToExisting": "Conectați-vă la un cont existent",
+    "errors": {
+      "authRequired": "Este necesară autentificarea",
+      "invalidCredentials": "Adresă de e-mail sau parolă incorectă. Vă rugăm să încercați din nou.",
+      "signUpFailed": "Nu s-a putut crea contul. Vă rugăm să încercați din nou.",
+      "googleSignInFailed": "Autentificarea cu Google a eșuat. Vă rugăm să încercați din nou.",
+      "generic": "A apărut o eroare. Te rugăm să încerci din nou.",
+      "passwordSameAsCurrent": "Parola nouă trebuie să fie diferită de parola curentă.",
+      "passwordMismatch": "Parola nouă și parola de confirmare nu se potrivesc.",
+      "updatePasswordFailed": "Actualizarea parolei a eșuat.",
+      "incorrectPasswordDelete": "Parolă incorectă. Ștergerea contului a eșuat.",
+      "deleteAccountFailed": "Ștergerea contului a eșuat. Te rugăm să încerci din nou.",
+      "updateAccountFailed": "Actualizarea contului a eșuat."
+    },
+    "success": {
+      "passwordUpdated": "Parola a fost actualizată cu succes.",
+      "accountUpdated": "Contul a fost actualizat cu succes."
+    }
+  },
+  "dashboard": {
+    "copyToClipboard": "Copiază în clipboard",
+    "loading": "Se încarcă...",
+    "getStarted": "Începe"
+  },
+  "storeListing": {
+    "hero": {
+      "badge": "Traducere pentru listarea din Chrome Web Store",
+      "title": "Tradu",
+      "titleHighlight": "listarea din Chrome Web Store",
+      "description": "Introdu numele extensiei, descrierea scurtă și descrierea din magazin. Obține traduceri pentru 52 de locale într-un ZIP gata de încărcat.",
+      "tryItNow": "Încearcă acum",
+      "trustBullets": {
+        "cwsReady": "Rezultat gata pentru CWS",
+        "charLimits": "Limite de caractere aplicate",
+        "transparentPricing": "Prețuri transparente"
+      },
+      "codePreview": {
+        "source": "Sursă (engleză)",
+        "output": "Germană (rezultat)"
+      },
+      "localesBadge": "52 de locale"
+    },
+    "howItWorks": {
+      "title": "Cum funcționează",
+      "description": "Trei pași simpli pentru a-ți localiza listarea din Chrome Web Store. Nu este nevoie să încarci fișiere — doar introdu textul listării.",
+      "steps": {
+        "enterListing": {
+          "title": "Introdu listarea",
+          "description": "Completează 3 câmpuri: Numele extensiei (75 caractere), Descriere scurtă (132 caractere) și Descriere în magazin (16.000 caractere). Validăm limitele de caractere în timp real."
+        },
+        "selectLanguages": {
+          "title": "Selectează limbile și vezi prețul",
+          "description": "Alege din 52 de limbi. Vezi prețuri transparente în funcție de lungimea textului înainte să plătești."
+        },
+        "downloadZip": {
+          "title": "Descarcă ZIP-ul",
+          "description": "Plătești o singură dată prin Stripe. Generăm fișiere _locales/'{lang}'/messages.json cu cheile appName, shortDesc și storeDesc — împachetate într-un ZIP."
+        }
+      }
+    },
+    "features": {
+      "title": "Creat pentru editorii CWS",
+      "description": "Conceput special pentru traducerea listărilor din Chrome Web Store. Nu este un instrument de traducere generic.",
+      "items": {
+        "cwsFormatAware": {
+          "title": "Compatibil cu formatul CWS",
+          "description": "Creat special pentru câmpurile listării din Chrome Web Store: Numele extensiei (75 caractere), Descriere scurtă (132 caractere) și Descriere în magazin (16.000 caractere)."
+        },
+        "charLimitEnforcement": {
+          "title": "Aplicarea limitelor de caractere",
+          "description": "Fiecare traducere este validată în raport cu limitele de caractere CWS pentru fiecare câmp și pentru fiecare limbă. Nu este nevoie de verificare manuală."
+        },
+        "marketingQuality": {
+          "title": "Traduceri de calitate pentru marketing",
+          "description": "AI-ul este optimizat pentru texte de marketing — traduceri naturale, convingătoare, care păstrează emoji-urile, formatarea și numele de brand."
+        },
+        "zipExport": {
+          "title": "Export ZIP + script de automatizare",
+          "description": "Descarcă un ZIP cu structura _locales/'{lang}'/messages.json plus un script de automatizare pentru încărcare în masă în CWS Dashboard."
+        },
+        "parallelProcessing": {
+          "title": "Procesare în paralel",
+          "description": "Toate cele 52 de limbi sunt traduse simultan. Majoritatea joburilor se finalizează în mai puțin de 5 minute."
+        },
+        "oneTimePayment": {
+          "title": "Plată unică",
+          "description": "Fără abonamente, fără taxe lunare. Plătești o singură dată per lucrare, descarci pentru totdeauna."
+        }
+      }
+    },
+    "comparison": {
+      "title": "De ce să nu traduci manual?",
+      "description": "52 de limbi × 3 câmpuri = 156 de traduceri individuale. LocalePack o face în câteva minute.",
+      "rows": {
+        "setupTime": "Timp de configurare",
+        "charLimitEnforcement": "Aplicarea limitelor de caractere",
+        "cwsFormatOutput": "Ieșire în format CWS",
+        "automationScript": "Script de automatizare inclus",
+        "speed": "Viteză (52 de limbi)",
+        "bestFor": "Cel mai potrivit pentru"
+      },
+      "values": {
+        "twoMinutes": "2 minute",
+        "hoursPerLanguage": "Ore per limbă",
+        "thirtyMinutes": "30+ minute",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Săptămâni",
+        "hours": "Ore",
+        "cwsListings": "Listări CWS",
+        "oneToTwoLanguages": "1-2 limbi",
+        "enterpriseWebApps": "Aplicații web enterprise"
+      }
+    },
+    "faq": {
+      "title": "Întrebări frecvente",
+      "description": "Tot ce trebuie să știi despre traducerea listării CWS.",
+      "crossLinksTitle": "Disponibil și:",
+      "crossLinks": {
+        "chromeExtension": "Extensie Chrome",
+        "nextjs": "Next.js"
+      },
+      "items": {
+        "differenceVsExtension": {
+          "question": "Care este diferența dintre acesta și traducerea prin extensia Chrome?",
+          "answer": "Modulul din extensia Chrome traduce fișierul tău messages.json din extensie (șirurile UI). Acest modul traduce listarea ta din Chrome Web Store — numele, descrierea scurtă și descrierea completă din magazin pe care utilizatorii le văd pe pagina din store. Ambele produc același format ZIP _locales/."
+        },
+        "charLimits": {
+          "question": "Care sunt limitele de caractere?",
+          "answer": "Nume extensie: max. 75 de caractere, Descriere scurtă: max. 132 de caractere, Descriere în store: max. 16.000 de caractere. Aceste limite sunt aplicate per limbă — ne asigurăm că fiecare traducere se încadrează în limitele CWS."
+        },
+        "uploadTranslations": {
+          "question": "Cum încarc traducerile în Chrome Web Store?",
+          "answer": "ZIP-ul tău include un script de automatizare (automate.js). Deschide CWS Developer Dashboard → fila Store Listing, lipește scriptul în consola DevTools, selectează folderul _locales și acesta completează automat toate limbile. Ghid pas cu pas inclus."
+        },
+        "storeDescManifest": {
+          "question": "Ce se întâmplă cu storeDesc în manifest.json?",
+          "answer": "Cheia storeDesc NU este folosită în manifest.json — este doar pentru CWS Dashboard. manifest.json face referire la appName și shortDesc prin placeholder-ele __MSG_appName__ și __MSG_shortDesc__. Descrierea din store este încărcată separat prin interfața CWS."
+        },
+        "pricing": {
+          "question": "Cum se calculează prețul?",
+          "answer": "Prețul se bazează pe o taxă minimă de 9,99 $ plus un cost per limbă care se scalează în funcție de numărul de token-uri din textul tău. Descrieri mai lungi în store = prețuri mai mari. Vezi prețul exact înainte să plătești."
+        },
+        "emojiFormatting": {
+          "question": "Sunt păstrate emoji-urile și formatarea?",
+          "answer": "Da. AI-ul nostru păstrează exact caracterele emoji (🔥, ⭐ etc.), întreruperile de linie, punctele cu marcatori, listele numerotate și numele de brand, exact așa cum le-ai scris. Doar textul traductibil este convertit."
+        },
+        "supportedLanguages": {
+          "question": "Ce limbi sunt acceptate?",
+          "answer": "Acceptăm toate cele 52 de limbi locale din Chrome Web Store: germană, franceză, spaniolă, japoneză, coreeană, chineză (simplificată și tradițională), arabă, hindi, rusă și multe altele. Fiecare limbă locală folosește codul corect de localizare CWS."
+        },
+        "inExtensionStrings": {
+          "question": "Pot traduce și șirurile din extensie?",
+          "answer": "Da! Folosește modulul nostru de extensie Chrome pentru a traduce fișierul tău messages.json pentru șirurile UI din extensie. Ambele module produc același format ZIP _locales/, astfel încât poți combina rezultatele."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "De încredere pentru publisherii CWS",
+      "quotes": {
+        "quote1": {
+          "text": "Să-mi traduc manual listarea CWS în 20 de limbi mi-a luat o zi întreagă. LocalePack le-a făcut pe toate cele 52 în mai puțin de 5 minute.",
+          "author": "Alex R.",
+          "role": "Dezvoltator indie, extensia Tab Manager"
+        },
+        "quote2": {
+          "text": "Doar scriptul de automatizare mi-a economisit ore întregi de click-uri prin comutatorul de limbă din CWS Dashboard. O schimbare totală de joc.",
+          "author": "Priya M.",
+          "role": "Publisher de extensii"
+        },
+        "quote3": {
+          "text": "Limitele de caractere pentru textele traduse au fost mereu o bătaie de cap. LocalePack se ocupă automat — gata cu descrierile de magazin trunchiate.",
+          "author": "Jonas K.",
+          "role": "Agenție de extensii Chrome"
+        }
+      },
+      "stats": {
+        "localesSupported": "Locale-uri acceptate",
+        "fieldsPerLocale": "Câmpuri per limbă locală",
+        "readyToUpload": "Gata de încărcat"
+      }
+    },
+    "finalCta": {
+      "title": "Ești gata să-ți localizezi listarea din Chrome Web Store?",
+      "description": "Plătești o singură dată • Descarci ZIP • Încarci în CWS în câteva secunde",
+      "tryLocalePack": "Încearcă LocalePack"
+    },
+    "codeExample": {
+      "title": "Cum funcționează i18n pentru listarea CWS",
+      "descriptionPart1": "Chrome Web Store folosește aceeași",
+      "descriptionPart2": "structură de foldere ca i18n din extensie. Numele listării și descrierea scurtă sunt referențiate în",
+      "descriptionPart3": "prin",
+      "descriptionPart4": "placeholder-e, în timp ce descrierea completă din magazin este încărcată direct în CWS Dashboard.",
+      "folderStructureLabel": "Structura folderului _locales/",
+      "messagesJsonLabel": "messages.json (per limbă locală)",
+      "manifestJsonLabel": "manifest.json",
+      "charLimits": {
+        "appName": "appName",
+        "shortDesc": "shortDesc",
+        "storeDesc": "storeDesc",
+        "appNameLimit": "maxim 75 de caractere",
+        "shortDescLimit": "maxim 132 de caractere",
+        "storeDescLimit": "maxim 16.000 de caractere"
+      },
+      "footerNote": "Chrome Web Store afișează automat numele extensiei și descrierea scurtă în limba vizitatorului. Descrierea din magazin trebuie încărcată pentru fiecare limbă prin CWS Dashboard — LocalePack include un script de automatizare care face asta în câteva secunde."
+    }
+  },
+  "storeListingEstimator": {
+    "badge": "Demo de prețuri în timp real",
+    "title": "Estimator de prețuri transparente",
+    "description": "Introdu textul listării, alege limbile și vezi prețul înainte să plătești.",
+    "enterListingTitle": "1. Introdu listarea",
+    "selectLanguagesTitle": "2. Selectează limbile",
+    "estimateTitle": "3. Estimarea ta",
+    "extensionNameLabel": "Numele extensiei",
+    "shortDescLabel": "Descriere scurtă",
+    "storeDescLabel": "Descriere în magazin",
+    "extensionNamePlaceholder": "de ex. Mod întunecat",
+    "shortDescPlaceholder": "de ex. Activează modul întunecat cu un singur clic.",
+    "storeDescPlaceholder": "Descriere completă pentru magazin...",
+    "fieldsNote": "3 câmpuri → traduse în toate limbile selectate",
+    "fields": "Câmpuri",
+    "fieldsValue": "3 (nume, scurt, complet)",
+    "finalPriceNote": "Prețul final este calculat după trimitere, pe pagina de finalizare a comenzii",
+    "selectedCount": "{selected} din {total} limbi selectate",
+    "languagesSelected": "Limbi selectate",
+    "oneTimePaymentNote": "Plată unică • Fără abonament"
+  },
+  "server": {
+    "error": {
+      "ORDER_NOT_FOUND": "Comanda nu a fost găsită",
+      "FILE_REQUIRED": "Fișierul este obligatoriu",
+      "FILE_NOT_UPLOADED": "Te rugăm să încarci mai întâi un fișier",
+      "FILE_UPLOAD_FAILED": "Încărcarea fișierului a eșuat. Te rugăm să încerci din nou.",
+      "INVALID_LANGUAGES": "Te rugăm să selectezi cel puțin o limbă țintă",
+      "PRICE_MISMATCH": "Prețul s-a schimbat. Te rugăm să reîmprospătezi și să încerci din nou.",
+      "ZIP_NOT_READY": "Fișierul tău ZIP nu este încă gata. Te rugăm să aștepți.",
+      "ORDER_RETRY_AFTER_DOWNLOAD": "Comanda nu poate fi reîncercată după descărcare",
+      "ORDER_ALREADY_PAID": "Această comandă a fost deja plătită",
+      "ORDER_ALREADY_REFUNDED": "Această comandă a fost deja rambursată",
+      "NO_PAYMENT_RECORD": "Comanda nu are nicio înregistrare de plată",
+      "INVALID_ORDER_STATUS": "Comanda nu are starea necesară pentru această acțiune",
+      "STRIPE_SESSION_NOT_FOUND": "Nu a fost găsită nicio sesiune de plată achitată pentru această comandă",
+      "RECAPTCHA_REQUIRED": "Este necesară verificarea reCAPTCHA",
+      "RECAPTCHA_FAILED": "Verificarea reCAPTCHA a eșuat",
+      "TOKEN_NOT_AUTHORIZED": "Nu ești autorizat(ă) să accesezi această comandă",
+      "INVALID_TOKEN": "Token de sesiune invalid sau expirat",
+      "ADMIN_KEY_NOT_CONFIGURED": "Accesul de administrator nu este configurat",
+      "INVALID_ADMIN_KEY": "Credențiale de administrator invalide",
+      "MISSING_STRIPE_SIGNATURE": "Lipsește semnătura plății",
+      "MISSING_RAW_BODY": "Cerere de plată invalidă",
+      "WEBHOOK_PROCESSING_FAILED": "Procesarea plății a eșuat",
+      "UNKNOWN": "A apărut o eroare neașteptată. Te rugăm să încerci din nou."
+    }
+  }
+}

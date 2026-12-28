@@ -1,0 +1,1912 @@
+{
+  "metadata": {
+    "title": "LocalePack - AI-lokalisatie voor Chrome-extensies",
+    "description": "Upload je bronbestand messages.json, kies talen, betaal eenmalig en download een kant-en-klare _locales-ZIP. Speciaal gemaakt voor Chrome-extensies."
+  },
+  "common": {
+    "cookieConsent": {
+      "links": {
+        "privacyPolicy": "Privacybeleid",
+        "cookiePolicy": "Cookiebeleid"
+      },
+      "consentModal": {
+        "title": "We gebruiken cookies",
+        "description": "We gebruiken cookies om je browse-ervaring te verbeteren en het siteverkeer te analyseren. Door op \"Alles accepteren\" te klikken, geef je toestemming voor ons gebruik van cookies.",
+        "acceptAllBtn": "Alles accepteren",
+        "acceptNecessaryBtn": "Alles weigeren",
+        "showPreferencesBtn": "Voorkeuren beheren"
+      },
+      "preferencesModal": {
+        "title": "Cookievoorkeuren",
+        "acceptAllBtn": "Alles accepteren",
+        "acceptNecessaryBtn": "Alles weigeren",
+        "savePreferencesBtn": "Voorkeuren opslaan",
+        "closeIconLabel": "Sluiten",
+        "sections": {
+          "usage": {
+            "title": "Cookiegebruik",
+            "description": "We gebruiken cookies om de basisfunctionaliteiten van de website te garanderen en om je online ervaring te verbeteren. Je kunt op elk moment per categorie kiezen om cookies toe te staan of te weigeren."
+          },
+          "necessary": {
+            "title": "Strikt noodzakelijke cookies",
+            "description": "Deze cookies zijn essentieel voor het goed functioneren van onze website. Zonder deze cookies zou de website niet goed werken."
+          },
+          "analytics": {
+            "title": "Analytische cookies",
+            "description": "Deze cookies helpen ons te begrijpen hoe bezoekers met onze website omgaan door informatie anoniem te verzamelen en te rapporteren via Google Analytics."
+          }
+        }
+      }
+    },
+    "brandName": "LocalePack",
+    "tryItNow": "Probeer het nu",
+    "seeExample": "Bekijk voorbeeld",
+    "continueToCheckout": "Doorgaan naar afrekenen",
+    "tryLocalePack": "Probeer LocalePack",
+    "learnMore": "Meer informatie",
+    "all": "Alles",
+    "clear": "Wissen",
+    "searchLanguages": "Zoek talen...",
+    "localesCount": "{count} locales",
+    "privacyLink": "Privacy",
+    "termsLink": "Voorwaarden",
+    "supportLink": "Ondersteuning",
+    "blogLink": "Handleidingen",
+    "devGuidesLink": "Dev-handleidingen",
+    "successCasesLink": "Succesverhalen",
+    "browserDropdown": "Browserextensie",
+    "chromeLink": "Chrome",
+    "firefoxLink": "Firefox",
+    "edgeLink": "Edge",
+    "operaLink": "Opera",
+    "safariLink": "Safari",
+    "nextjsLink": "Next.js",
+    "i18nextLink": "i18next",
+    "vueLink": "Vue.js",
+    "reactLink": "React",
+    "reactNativeLink": "React Native",
+    "frontEndDropdown": "Front-end",
+    "cwsListingLink": "CWS-vermelding",
+    "menuOpen": "Menu openen",
+    "menuClose": "Menu sluiten",
+    "mainNavLabel": "Hoofdnavigatie",
+    "mobileNavLabel": "Mobiele navigatie",
+    "toggleTheme": "Thema wisselen",
+    "noLanguageFound": "Geen taal gevonden.",
+    "statusLink": "Status",
+    "copyright": "© {year} LocalePack. Alle rechten voorbehouden.",
+    "translatedWith": "Dit project is vertaald met",
+    "selectLanguage": "Taal selecteren",
+    "localeLabels": {
+      "en": "Engels"
+    }
+  },
+  "hero": {
+    "badge": "Speciaal gebouwd voor Chrome-extensies",
+    "title": "AI-lokalisatie voor",
+    "titleHighlight": "Chrome-extensies",
+    "description": "Upload je bronbestand messages.json, kies doeltalen, betaal eenmalig en download een kant-en-klare _locales ZIP.",
+    "trustBullets": {
+      "placeholderSafe": "Placeholder-veilige vertalingen",
+      "browserCompliant": "Compatibel met {browserName} messages.json",
+      "transparentPricing": "Transparante prijzen"
+    },
+    "codePreview": {
+      "source": "Brontaal (voorbeeld)",
+      "output": "Duits (output)"
+    }
+  },
+  "howItWorks": {
+    "title": "Hoe het werkt",
+    "description": "Drie eenvoudige stappen om je {extensionTermSingular} te lokaliseren. Vertalingen starten na betaling—we zetten taken in de wachtrij en genereren de ZIP binnen enkele minuten.",
+    "steps": {
+      "upload": {
+        "title": "Uploaden",
+        "description": "Sleep je bronbestand messages.json hierheen. We parseren het direct en valideren het {extensionTermSingular}-formaat."
+      },
+      "selectLanguages": {
+        "title": "Selecteer talen en bekijk de prijs",
+        "description": "Kies uit 52 talen. Bekijk transparante prijzen op basis van je bestandsgrootte voordat je betaalt."
+      },
+      "downloadZip": {
+        "title": "ZIP downloaden",
+        "description": "Betaal eenmalig via Stripe. We genereren alle _locales/'{'lang'}'/messages.json-bestanden en bundelen ze in een ZIP."
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Live prijsdemo",
+    "title": "Transparante prijscalculator",
+    "description": "Zie precies wat je betaalt voordat je uploadt. De definitieve prijs wordt na het uploaden berekend op basis van tekenreekslengte en de geselecteerde talen.",
+    "uploadStep": {
+      "title": "1. Bestand uploaden",
+      "dropzone": "Sleep messages.json hierheen",
+      "clickToBrowse": "of klik om te bladeren",
+      "formatNote": "Alleen Chrome-extensieformaat. Max. 500KB."
+    },
+    "languageStep": {
+      "title": "2. Selecteer talen",
+      "selectedCount": "{selected} van {total} talen geselecteerd"
+    },
+    "estimateStep": {
+      "title": "3. Jouw schatting",
+      "languagesSelected": "Talen geselecteerd",
+      "finalPriceNote": "Definitieve prijs wordt berekend na het uploaden van het bestand op de afrekenpagina",
+      "oneTimePayment": "Eenmalige betaling",
+      "noSubscription": "Geen abonnement"
+    }
+  },
+  "features": {
+    "title": "Gemaakt voor ontwikkelaars",
+    "description": "Speciaal gebouwd voor het locale-formaat van {extensionTermSingular}. Geen generieke vertaaltool.",
+    "items": {
+      "chromeFormat": {
+        "title": "Compatibel met {browserName}-formaat",
+        "description": "Speciaal gebouwd voor de {extensionTermSingular} messages.json-structuur met ondersteuning voor message, description en placeholders."
+      },
+      "placeholderProtection": {
+        "title": "Placeholder-bescherming",
+        "description": "Behoudt de $PLACEHOLDER$-syntax exact zoals die is. Je variabelen blijven intact in alle talen."
+      },
+      "descriptionContext": {
+        "title": "Context via description",
+        "description": "We lezen je description-velden en gebruiken ze als context-hints voor nauwkeurigere AI-vertalingen."
+      },
+      "zipExport": {
+        "title": "ZIP-export klaar",
+        "description": "Download een ZIP met de juiste mapstructuur _locales/'{'lang'}'/messages.json. Sleep het in je extensie."
+      },
+      "parallelProcessing": {
+        "title": "Parallelle verwerking",
+        "description": "Alle talen worden tegelijkertijd vertaald. De meeste taken zijn binnen 5 minuten klaar."
+      },
+      "oneTimePayment": {
+        "title": "Eenmalige betaling",
+        "description": "Geen abonnementen, geen maandelijkse kosten. Betaal één keer per taak, download voor altijd."
+      }
+    }
+  },
+  "comparison": {
+    "title": "Waarom niet gewoon generieke tools gebruiken?",
+    "description": "Vertaaltools voor algemene doeleinden begrijpen het {extensionTermSingular}-formaat niet.",
+    "columns": {
+      "localePack": "LocalePack",
+      "manualTranslation": "Handmatige vertaling",
+      "genericTms": "Generieke TMS"
+    },
+    "rows": {
+      "setupTime": "Insteltijd",
+      "costTransparency": "Kostentransparantie",
+      "formatSafety": "{browserName}-formaatveiligheid",
+      "placeholderProtection": "Placeholder-bescherming",
+      "speed": "Snelheid (52 talen)",
+      "bestFor": "Beste voor"
+    },
+    "values": {
+      "twoMinutes": "2 minuten",
+      "hoursPerLanguage": "Uren per taal",
+      "thirtyMinutes": "30+ minuten",
+      "lessThanFiveMin": "< 5 min",
+      "weeks": "Weken",
+      "hours": "Uren",
+      "chromeExtensions": "Chrome-extensies",
+      "smallProjects": "Kleine projecten",
+      "enterpriseWebApps": "Enterprise-webapps"
+    }
+  },
+  "notFound": {
+    "title": "Pagina niet gevonden",
+    "description": "De pagina die je zoekt is mogelijk verwijderd, heeft een andere naam gekregen of is tijdelijk niet beschikbaar.",
+    "backHome": "Terug naar home"
+  },
+  "successCasesSection": {
+    "title": "Succesverhalen",
+    "subtitle": "Echte projecten die LocalePack gebruikten om een wereldwijd publiek te bereiken in maximaal 52 talen.",
+    "viewAll": "Bekijk alle succesverhalen"
+  },
+  "testimonials": {
+    "title": "Vertrouwd door extensieontwikkelaars",
+    "quotes": {
+      "quote1": {
+        "text": "Heeft me uren aan saai werk bespaard. Ik uploadde mijn messages.json en kreeg perfecte vertalingen terug in precies het formaat dat ik nodig had.",
+        "author": "Sarah K.",
+        "role": "Indie dev, AdBlock-extensie"
+      },
+      "quote2": {
+        "text": "Eindelijk een tool die het Chrome-extensieformaat begrijpt. Geen gedoe meer met kapotte placeholders na vertaling.",
+        "author": "Marcus T.",
+        "role": "Extensiebeheerder"
+      },
+      "quote3": {
+        "text": "Transparante prijzen waren de doorslaggevende factor. Ik wist precies wat ik zou betalen voordat ik iets uploadde.",
+        "author": "Dev J.",
+        "role": "Open-sourcebijdrager"
+      }
+    },
+    "stats": {
+      "localesSupported": "Ondersteunde locales",
+      "placeholderSafe": "Placeholder-veilige output",
+      "readyToShip": "Klaar om te shippen"
+    }
+  },
+  "faq": {
+    "title": "Veelgestelde vragen",
+    "description": "Alles wat je moet weten over LocalePack.",
+    "items": {
+      "fileFormat": {
+        "question": "Welk bestandsformaat ondersteunen jullie?",
+        "answer": "We ondersteunen het {extensionTermSingular} messages.json-formaat. Upload in elke brontaal—onze AI detecteert dit automatisch. Elk bestand moet message-keys bevatten met 'message', optioneel 'description' en optioneel 'placeholders'-velden. We valideren het formaat bij het uploaden en weigeren ongeldige bestanden."
+      },
+      "placeholders": {
+        "question": "Vertalen jullie placeholders zoals $PLACEHOLDER$?",
+        "answer": "Nee—we behouden ze precies zoals ze zijn. Onze AI is getraind om Chrome-placeholder-syntax ($PLACEHOLDER$) te herkennen en in alle vertalingen onaangetast te laten. De omringende tekst wordt vertaald terwijl placeholders intact blijven."
+      },
+      "pricing": {
+        "question": "Hoe wordt de prijs berekend?",
+        "answer": "De prijs is gebaseerd op een minimumtarief van $9.99 plus een prijs per taal die meegroeit met het aantal tokens in je bestand. Grotere bestanden = hogere prijzen. We bieden ook optioneel Priority Processing (+$5) om de wachtrij over te slaan en binnen 1 uur klaar te zijn. Je ziet de exacte prijs nadat je je bestand hebt geüpload."
+      },
+      "translationTime": {
+        "question": "Hoe lang duurt vertalen?",
+        "answer": "De meeste opdrachten zijn binnen 5 minuten klaar. We verwerken alle talen parallel met GPT-5. Priority-opdrachten worden vóór de wachtrij verwerkt en zijn doorgaans binnen 1-2 minuten klaar."
+      },
+      "fileStorage": {
+        "question": "Slaan jullie mijn bestanden op?",
+        "answer": "We slaan je bronbestand en de gegenereerde vertalingen 7 dagen op zodat je ze opnieuw kunt downloaden. Na 7 dagen worden alle bestanden permanent verwijderd. We delen je content nooit met derden, behalve via de API van OpenAI (die vereist is voor vertaling)."
+      },
+      "supportedLanguages": {
+        "question": "Welke talen worden ondersteund?",
+        "answer": "We ondersteunen 52 locales die alle belangrijke {storeName}-talen dekken: Duits, Frans, Spaans, Italiaans, Portugees (Brazilië & Portugal), Japans, Koreaans, Chinees (Vereenvoudigd & Traditioneel), Arabisch, Hindi, Russisch en nog veel meer. Elke locale gebruikt de juiste localecode (bijv. pt_BR, zh_CN)."
+      },
+      "otherBrowsers": {
+        "question": "Ondersteunen jullie andere browsers naast {browserName}?",
+        "answer": "Ja! LocalePack ondersteunt extensielokalisatie voor alle grote browsers. Het messages.json-formaat wordt gedeeld door browserextensieplatforms."
+      }
+    },
+    "comingSoon": "Binnenkort beschikbaar"
+  },
+  "finalCta": {
+    "title": "Klaar om je {extensionTermSingular} wereldwijd te lanceren?",
+    "description": "Betaal één keer - Download ZIP - Wereldwijd lanceren"
+  },
+  "exampleModal": {
+    "title": "Voorbeelduitvoer",
+    "description": "Bekijk hoe LocalePack je bronbestand messages.json omzet in een kant-en-klare ZIP.",
+    "input": "Invoer",
+    "output": "Uitvoer",
+    "inputFile": "messages.json (bron)",
+    "outputFile": "de/messages.json (Duits)",
+    "zipStructure": "ZIP-bestandsstructuur",
+    "zipInstruction": "Pak de ZIP-inhoud direct uit in de root van je extensie. De map _locales is klaar voor gebruik.",
+    "moreFolders": "... ({count} mappen meer)"
+  },
+  "checkout": {
+    "title": "Afrekenen",
+    "description": "Kies wat je wilt laten vertalen",
+    "tabExtension": "Browserextensie",
+    "tabStoreListing": "Storevermelding",
+    "backToHome": "Terug naar home",
+    "orderType": {
+      "label": "Besteltype",
+      "browser": "Browserextensie",
+      "nextjs": "Next.js (next-intl)",
+      "i18next": "i18next / React Native",
+      "vue": "Vue (vue-i18n)"
+    },
+    "fileUpload": {
+      "dragAndDrop": "Sleep je messages.json hierheen of klik om te bladeren",
+      "dragAndDropMultiple": "Sleep je namespace-.json-bestanden hierheen of klik om te bladeren",
+      "dragAndDropVue": "Sleep je locale-bestand (.json of .yaml) hierheen of klik om te bladeren",
+      "dropHere": "Laat je bestand hier vallen...",
+      "accepted": "Geaccepteerd: .json-bestanden tot 50MB",
+      "acceptedMultiple": "Geaccepteerd: meerdere .json-namespacebestanden (bijv. common.json, auth.json)",
+      "acceptedVue": "Geaccepteerd: .json- of .yaml-locale-bestanden tot 50MB",
+      "uploading": "Uploaden...",
+      "processing": "Bestand verwerken...",
+      "success": "{fileName} - {tokenCount} tokens gedetecteerd",
+      "clickToReupload": "Klik of sleep om een ander bestand te uploaden",
+      "clickToRetry": "Klik of sleep om het opnieuw te proberen",
+      "retry": "Upload opnieuw proberen",
+      "errorInvalidJson": "Upload een .json-bestand",
+      "errorFileTooLarge": "De bestandsgrootte moet kleiner zijn dan 50MB",
+      "errorInvalidFormat": "Ongeldig JSON-formaat",
+      "errorUploadFailed": "Uploaden van bestand mislukt. Probeer het opnieuw.",
+      "errorValidationFailed": "Je bestand bevat validatiefouten:",
+      "restoring": "Je bestelling wordt hersteld...",
+      "restorationFailed": "Je vorige bestelling kon niet worden hersteld. Upload je bestand opnieuw.",
+      "sessionError": "Kan geen verbinding maken met de server. Probeer het opnieuw of vernieuw de pagina."
+    },
+    "sourceLanguage": {
+      "label": "Brontaal",
+      "placeholder": "Selecteer brontaal",
+      "autoDetected": "(Automatisch gedetecteerd door AI)"
+    },
+    "extensionName": {
+      "label": "Extensienaam (optioneel)",
+      "projectLabel": "Projectnaam (optioneel)",
+      "placeholder": "Mijn extensie",
+      "projectPlaceholder": "Mijn projectnaam",
+      "translateCheckbox": "Extensienaam vertalen",
+      "projectTranslateCheckbox": "Projectnaam vertalen"
+    },
+    "targetLanguages": {
+      "title": "Doeltalen",
+      "selectedCount": "Geselecteerd: {selected}/{total}",
+      "selectAll": "Alles selecteren",
+      "deselectAll": "Alles deselecteren",
+      "minRequired": "Selecteer minstens één doeltaal"
+    },
+    "priority": {
+      "label": "Prioriteitsverwerking +$5.00",
+      "description": "Je vertalingen worden sneller verwerkt (binnen 1 uur)"
+    },
+    "priceSummary": {
+      "title": "Prijsoverzicht",
+      "tokensDetected": "Tokens gedetecteerd",
+      "languagesSelected": "Talen geselecteerd",
+      "pricePerLanguage": "Prijs per taal",
+      "priorityProcessing": "Prioriteitsverwerking",
+      "total": "Totaal"
+    },
+    "payment": {
+      "emailLabel": "E-mail voor bestelbevestiging",
+      "emailPlaceholder": "you@example.com",
+      "emailHelp": "We sturen je downloadlink en bestelupdates naar dit e-mailadres",
+      "emailError": "Voer een geldig e-mailadres in",
+      "payButton": "Betalen met Stripe",
+      "payButtonWithPrice": "Betalen met Stripe - ${price}",
+      "uploadFirst": "Upload een bestand om door te gaan",
+      "redirecting": "Doorsturen naar Stripe...",
+      "errorPriceMismatch": "De prijs is gewijzigd. Vernieuw de pagina en probeer het opnieuw.",
+      "errorNoOrder": "Geen bestelling gevonden. Upload eerst een bestand.",
+      "errorInvalidOrder": "Ongeldige bestelling. Probeer het opnieuw.",
+      "errorAlreadyPaid": "Deze bestelling is al betaald.",
+      "errorCheckoutFailed": "Het afrekenen is mislukt. Probeer het opnieuw.",
+      "retry": "Betaling opnieuw proberen"
+    },
+    "detectedFormat": {
+      "label": "Formaat gedetecteerd",
+      "chrome": "Chrome-extensie",
+      "next-intl": "next-intl",
+      "react-i18next": "react-i18next",
+      "i18next": "i18next",
+      "simple-json": "Eenvoudige JSON",
+      "vue-i18n": "Vue i18n"
+    },
+    "icuWarning": {
+      "title": "ICU-meervoudsberichten gedetecteerd",
+      "description": "$5 complexiteitstoeslag inbegrepen — ICU-syntaxis blijft behouden in alle vertalingen."
+    },
+    "outputStructure": {
+      "title": "Uitvoerstructuur",
+      "singleFile": "Eén bestand per locale",
+      "singleFileDesc": "{locale}.json — plaats in de map messages/",
+      "localeFolders": "Locale-mappen",
+      "localeFoldersDesc": "{locale}/messages.json"
+    },
+    "reuploadDialog": {
+      "title": "Huidig bestand vervangen?",
+      "description": "Je hebt al een bestand geüpload. Als je een nieuw bestand uploadt, wordt het huidige vervangen en wordt je bestelling opnieuw ingesteld.",
+      "cancel": "Annuleren",
+      "replace": "Bestand vervangen"
+    },
+    "storeListing": {
+      "extensionNameLabel": "Extensienaam",
+      "extensionNamePlaceholder": "bijv. Dark Mode for Chrome",
+      "extensionNameHelper": "Wordt weergegeven in de Chrome Web Store en de browserwerkbalk",
+      "shortDescLabel": "Korte beschrijving",
+      "shortDescPlaceholder": "bijv. Schakel Dark Mode in voor de Chrome-browser met één klik.",
+      "shortDescHelper": "Wordt onder de extensienaam weergegeven in zoekresultaten",
+      "storeDescLabel": "Store-beschrijving",
+      "storeDescPlaceholder": "Volledige beschrijving van je extensie zoals weergegeven op de vermeldingpagina in de Chrome Web Store...",
+      "storeDescHelper": "De volledige vermeldingbeschrijving die zichtbaar is op de storepagina van je extensie",
+      "estimatingPrice": "Prijs wordt berekend...",
+      "downloadScriptText": "Download hier het automatiseringsscript.",
+      "readHowToUsePrefix": "Lees hoe je het gebruikt",
+      "readHowToUseLinkText": "hieronder"
+    }
+  },
+  "checkoutSuccess": {
+    "title": "Betaling geslaagd",
+    "heading": "Betaling geslaagd!",
+    "description": "Je betaling is succesvol verwerkt. Je wordt doorgestuurd naar je bestelling...",
+    "redirectingTo": "Bezig met doorsturen naar de bestelpagina...",
+    "manualRedirect": "Als je niet automatisch wordt doorgestuurd, klik dan hier"
+  },
+  "checkoutCancel": {
+    "title": "Betaling geannuleerd",
+    "heading": "Betaling geannuleerd",
+    "description": "Je betaling is geannuleerd. Er zijn geen kosten in rekening gebracht op je account.",
+    "returnToCheckout": "Terug naar afrekenen",
+    "settingsPreserved": "Je bestands- en taalkeuzes zijn behouden."
+  },
+  "order": {
+    "title": "Bestelstatus",
+    "description": "Volg de voortgang van je vertaling en download je localepack",
+    "backToHome": "Terug naar home",
+    "status": {
+      "loading": "Bestelstatus laden...",
+      "inProgress": {
+        "title": "Vertaling bezig",
+        "subtitle": "We vertalen je extensie naar meerdere talen"
+      },
+      "preparingZip": {
+        "title": "Je ZIP voorbereiden...",
+        "subtitle": "Bijna klaar! Je vertalingen worden verpakt"
+      },
+      "complete": {
+        "title": "Vertaling voltooid!",
+        "subtitle": "Je localepack is klaar om te downloaden"
+      },
+      "failed": {
+        "title": "Vertaling mislukt",
+        "subtitle": "Er is iets misgegaan met je bestelling",
+        "message": "Er is iets misgegaan met je vertaalbestelling. Je kunt de vertaling hieronder opnieuw proberen.",
+        "retry": "Vertaling opnieuw proberen",
+        "retrying": "Opnieuw proberen...",
+        "retryError": "Opnieuw proberen mislukt. Probeer het later opnieuw."
+      },
+      "canceled": {
+        "title": "Bestelling geannuleerd",
+        "subtitle": "Deze bestelling is geannuleerd",
+        "message": "Deze vertaalbestelling is geannuleerd. Als je denkt dat dit een fout is, neem dan contact op met support."
+      }
+    },
+    "progress": {
+      "count": "{completed} van {total} talen voltooid"
+    },
+    "languages": {
+      "title": "Taalvoortgang"
+    },
+    "download": {
+      "preparing": "Je ZIP voorbereiden...",
+      "button": "Download localepack.zip",
+      "downloading": "Downloaden...",
+      "error": "Downloaden mislukt. Probeer het opnieuw.",
+      "zipContains": {
+        "title": "Je ZIP bevat:",
+        "files": "• {count} taalbestanden in _locales/-structuur",
+        "ready": "• Klaar voor inzending in de Chrome Web Store"
+      }
+    },
+    "info": {
+      "canClose": {
+        "title": "Je kunt deze pagina sluiten en later terugkomen",
+        "description": "We sturen je ook een e-mail wanneer je vertalingen klaar zijn."
+      }
+    },
+    "orderUrl": {
+      "label": "Je bestel-URL:"
+    },
+    "error": {
+      "title": "Verbindingsfout",
+      "retry": "Opnieuw proberen"
+    }
+  },
+  "nextjs": {
+    "hero": {
+      "badge": "Speciaal gebouwd voor Next.js i18n",
+      "title": "AI-lokalisatie voor",
+      "titleHighlight": "Next.js-apps",
+      "description": "Upload je JSON-vertaalbestand, kies doeltalen, betaal één keer en download kant-en-klare locale-bestanden.",
+      "trustBullets": {
+        "icuSafe": "ICU- & placeholder-veilig",
+        "formats": "next-intl / react-i18next",
+        "pricing": "Transparante prijzen"
+      },
+      "codePreview": {
+        "source": "Bron (Engels)",
+        "output": "Duits (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Hoe het werkt",
+      "description": "Drie eenvoudige stappen om je Next.js-app te lokaliseren. Vertalingen starten na betaling—we zetten taken in de wachtrij en genereren de bestanden binnen enkele minuten.",
+      "steps": {
+        "upload": {
+          "title": "Uploaden",
+          "description": "Sleep je JSON-vertaalbestand erin (next-intl, react-i18next of eenvoudige JSON). We detecteren het formaat automatisch."
+        },
+        "selectLanguages": {
+          "title": "Selecteer talen en bekijk de prijs",
+          "description": "Kies uit 52 talen. Bekijk transparante prijzen op basis van je bestandsgrootte en complexiteit voordat je betaalt."
+        },
+        "downloadTranslations": {
+          "title": "Vertalingen downloaden",
+          "description": "Betaal eenmalig via Stripe. We genereren locale-bestanden waarbij we je geneste structuur, ICU-berichten en placeholders behouden."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Live prijsdemo",
+      "title": "Transparante prijscalculator",
+      "description": "Zie precies wat je betaalt voordat je uploadt. De definitieve offerte wordt na het uploaden berekend op basis van bestandscomplexiteit en de geselecteerde talen.",
+      "uploadStep": {
+        "title": "1. Bestand uploaden",
+        "dropzone": "Sleep JSON-bestand hierheen",
+        "clickToBrowse": "of klik om te bladeren",
+        "formatNote": "next-intl, react-i18next of platte JSON. Max. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Selecteer talen",
+        "selectedCount": "{selected} van {total} talen geselecteerd"
+      },
+      "estimateStep": {
+        "title": "3. Jouw schatting",
+        "languagesSelected": "Talen geselecteerd",
+        "finalPriceNote": "Definitieve prijs wordt berekend na het uploaden van het bestand op de afrekenpagina",
+        "oneTimePayment": "Eenmalige betaling",
+        "noSubscription": "Geen abonnement"
+      }
+    },
+    "features": {
+      "title": "Gebouwd voor Next.js-ontwikkelaars",
+      "description": "Speciaal gemaakt voor Next.js i18n-vertaalbestanden. Geen generieke vertaaltool.",
+      "items": {
+        "multiFormat": {
+          "title": "Ondersteuning voor meerdere formaten",
+          "description": "Ondersteunt next-intl, react-i18next, i18next en eenvoudige platte JSON. We detecteren je formaat automatisch bij het uploaden."
+        },
+        "icuSafety": {
+          "title": "ICU-berichtveiligheid",
+          "description": "Behoudt ICU meervoud/select-syntax zoals '{count, plural, one {# item} other {# items}}' in alle vertalingen."
+        },
+        "nestedJson": {
+          "title": "Ondersteunt geneste JSON",
+          "description": "Kan overweg met diep geneste JSON-structuren. Je namespace-hiërarchie blijft exact behouden in de uitvoerbestanden."
+        },
+        "readyOutput": {
+          "title": "Direct te gebruiken output",
+          "description": "Download vertaalde JSON-bestanden per locale. Zet ze in je map messages/ of locales/ en publiceer."
+        },
+        "parallel": {
+          "title": "Parallelle verwerking",
+          "description": "Alle talen worden tegelijkertijd vertaald. De meeste taken zijn binnen 5 minuten klaar."
+        },
+        "oneTimePayment": {
+          "title": "Eenmalige betaling",
+          "description": "Geen abonnementen, geen maandelijkse kosten. Betaal één keer per taak, download voor altijd."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Hoe Next.js i18n werkt",
+      "description": "Next.js-apps die next-intl of react-i18next gebruiken, slaan vertalingen op in JSON-bestanden per locale. LocalePack genereert ze allemaal vanuit je bronbestand.",
+      "folderTitle": "messages/-mapstructuur",
+      "usageTitle": "next-intl-gebruik",
+      "infoCards": {
+        "runtime": "Runtime-API",
+        "config": "Configuratiebestand",
+        "placeholders": "Placeholders",
+        "plurals": "Meervoudsvormen"
+      }
+    },
+    "comparison": {
+      "title": "Waarom niet gewoon generieke tools gebruiken?",
+      "description": "Vertaaltools voor algemene doeleinden begrijpen het Next.js-i18n-formaat, ICU-berichten of geneste JSON-structuren niet.",
+      "rows": {
+        "setupTime": "Insteltijd",
+        "costTransparency": "Kostentransparantie",
+        "nestedJson": "Ondersteuning voor geneste JSON",
+        "icuSafety": "ICU-berichtveiligheid",
+        "speed": "Snelheid (52 talen)",
+        "bestFor": "Beste voor"
+      },
+      "values": {
+        "twoMinutes": "2 minuten",
+        "hoursPerLanguage": "Uren per taal",
+        "thirtyMinutes": "30+ minuten",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Weken",
+        "hours": "Uren",
+        "nextjsApps": "Next.js-apps",
+        "smallProjects": "Kleine projecten",
+        "enterpriseCms": "Enterprise-CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Vertrouwd door Next.js-ontwikkelaars",
+      "quotes": {
+        "quote1": {
+          "text": "Heeft me dagen werk bespaard. Ik uploadde mijn next-intl-JSON en kreeg perfect gestructureerde vertalingen terug, met ICU-meervouden intact.",
+          "author": "Alex R.",
+          "role": "Full-stack developer, SaaS-app"
+        },
+        "quote2": {
+          "text": "Eindelijk een tool die geneste JSON begrijpt en mijn ICU-berichten niet kapotmaakt. De output kan direct in mijn messages/-map.",
+          "author": "Lisa M.",
+          "role": "Next.js-ontwikkelaar"
+        },
+        "quote3": {
+          "text": "Transparante prijzen waren de doorslaggevende factor. Ik wist precies wat ik zou betalen voordat ik iets uploadde.",
+          "author": "Dev J.",
+          "role": "Open-sourcebijdrager"
+        }
+      },
+      "stats": {
+        "localesSupported": "Ondersteunde locales",
+        "icuSafe": "ICU-veilige output",
+        "readyToShip": "Klaar om te shippen"
+      }
+    },
+    "faq": {
+      "title": "Veelgestelde vragen",
+      "description": "Alles wat je moet weten over LocalePack voor Next.js.",
+      "browserLinksTitle": "Ook beschikbaar voor browserextensies:",
+      "items": {
+        "formats": {
+          "question": "Welke i18n-formaten ondersteunen jullie?",
+          "answer": "We ondersteunen next-intl, react-i18next, i18next en eenvoudige platte JSON-sleutel-waarde-bestanden. Upload in elke brontaal—onze AI detecteert het formaat en de brontaal automatisch. We valideren de bestandsstructuur bij het uploaden en weigeren ongeldige bestanden."
+        },
+        "icuPlurals": {
+          "question": "Ondersteunen jullie ICU-meervouds- en select-berichten?",
+          "answer": "Ja—we ondersteunen het ICU message format volledig. Meervoudsregels zoals '{count, plural, one {# item} other {# items}}' worden correct vertaald met behoud van de ICU-syntaxis. We valideren de structuur na de vertaling om te zorgen dat er niets kapot gaat."
+        },
+        "nestedJson": {
+          "question": "Hoe zit het met geneste JSON-structuren?",
+          "answer": "We verwerken diep geneste JSON-objecten van elke diepte. Je namespace-hiërarchie blijft exact behouden in de output. Sleutels worden nooit vertaald—alleen leaf-stringwaarden."
+        },
+        "placeholders": {
+          "question": "Behouden jullie placeholders zoals '{name}' en '{{variable}}'?",
+          "answer": "Absoluut. We detecteren de placeholder-syntaxis van je formaat (\"'{name}'\" voor next-intl, \"'{{name}}'\" voor react-i18next) en behouden die in alle vertalingen exact zoals ze zijn."
+        },
+        "pricing": {
+          "question": "Hoe wordt de prijs berekend?",
+          "answer": "De prijs is gebaseerd op een minimumbedrag van $9.99 plus een prijs per taal die meegroeit met het aantal tokens in je bestand. Grotere of complexere bestanden (ICU-berichten, diepe nesting) kunnen iets meer kosten. Je ziet de exacte prijs nadat je je bestand hebt geüpload."
+        },
+        "translationTime": {
+          "question": "Hoe lang duurt vertalen?",
+          "answer": "De meeste opdrachten zijn binnen 5 minuten klaar. We verwerken alle talen parallel met GPT-5. Priority-opdrachten worden vóór de wachtrij verwerkt en zijn doorgaans binnen 1-2 minuten klaar."
+        },
+        "outputFormat": {
+          "question": "Wat is het outputformaat?",
+          "answer": "Je krijgt één JSON-bestand per locale (bijv. de.json, fr.json, ja.json) met exact dezelfde geneste structuur als je bronbestand. Plaats ze in je messages/ of locales/ map en ze zijn klaar voor gebruik."
+        },
+        "browserExtensions": {
+          "question": "Ondersteunen jullie ook browserextensies?",
+          "answer": "Ja! LocalePack ondersteunt ook het messages.json-formaat voor extensies van Chrome, Firefox, Edge, Opera en Safari, met volledige placeholderbescherming en _locales/-ZIP-output."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Klaar om je Next.js-app wereldwijd te lanceren?",
+      "description": "Betaal één keer • Download locale-bestanden • Lanceer wereldwijd"
+    },
+    "exampleModal": {
+      "title": "Voorbeelduitvoer",
+      "description": "Bekijk hoe LocalePack je Next.js i18n-JSON omzet in direct te gebruiken locale-bestanden.",
+      "inputLabel": "Invoer",
+      "outputLabel": "Uitvoer",
+      "inputFile": "messages/en.json",
+      "outputFile": "messages/de.json",
+      "outputStructure": "Structuur van het outputbestand",
+      "outputNote": "Plaats de JSON-bestanden in je messages/ map. Elk bestand behoudt je exacte geneste structuur."
+    }
+  },
+  "i18next": {
+    "hero": {
+      "badge": "Speciaal gebouwd voor i18next",
+      "title": "AI-lokalisatie voor",
+      "titleHighlight": "i18next-apps",
+      "description": "Upload je namespace-JSON-bestanden, kies doeltalen, betaal één keer en download een kant-en-klare locales-ZIP.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & meervoud-veilig",
+        "formats": "Meerdere namespaces",
+        "pricing": "Transparante prijzen"
+      },
+      "codePreview": {
+        "source": "Bron (Engels)",
+        "output": "Duits (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Hoe het werkt",
+      "description": "Drie eenvoudige stappen om je i18next-project te lokaliseren. Vertalingen starten na betaling—we zetten opdrachten in de wachtrij en genereren namespace-bestanden binnen enkele minuten.",
+      "steps": {
+        "upload": {
+          "title": "Upload namespace-bestanden",
+          "description": "Sleep je JSON-namespaces (bijv. locales/en/common.json) erin. We detecteren de i18next-structuur en plural keys automatisch."
+        },
+        "selectLanguages": {
+          "title": "Selecteer talen",
+          "description": "Kies uit 52 talen. Bekijk transparante prijzen op basis van je bestandsgrootte en complexiteit voordat je betaalt."
+        },
+        "downloadTranslations": {
+          "title": "Downloaden",
+          "description": "Betaal eenmalig via Stripe. We leveren een ZIP terug die locales/'{lang}'/ spiegelt, met double-brace placeholders en _one/_other-sleutels behouden."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Live prijsdemo",
+      "title": "Transparante prijscalculator",
+      "description": "Zie precies wat je betaalt voordat je uploadt. De definitieve offerte wordt na het uploaden berekend op basis van bestandscomplexiteit en de geselecteerde talen.",
+      "uploadStep": {
+        "title": "1. Bestand uploaden",
+        "dropzone": "Sleep JSON-bestand hierheen",
+        "clickToBrowse": "of klik om te bladeren",
+        "formatNote": "i18next-namespace JSON (locales/**). Max 500KB."
+      },
+      "languageStep": {
+        "title": "2. Selecteer talen",
+        "selectedCount": "{selected} van {total} talen geselecteerd"
+      },
+      "estimateStep": {
+        "title": "3. Jouw schatting",
+        "languagesSelected": "Talen geselecteerd",
+        "finalPriceNote": "Definitieve prijs wordt berekend na het uploaden van het bestand op de afrekenpagina",
+        "oneTimePayment": "Eenmalige betaling",
+        "noSubscription": "Geen abonnement"
+      }
+    },
+    "features": {
+      "title": "Gebouwd voor i18next-ontwikkelaars",
+      "description": "Speciaal gemaakt voor i18next JSON-namespaces, double-brace placeholders en plural keys—geen generieke vertaaltool.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Namespace-ondersteuning",
+          "description": "Houdt common.json, auth.json en geneste namespaces uitgelijnd voor elke doeltaal in je ZIP."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}'-veiligheid",
+          "description": "Behoudt i18next-interpolatietokens zoals '{{name}}' en '{{count}}' exact—geen kapotte strings na vertaling."
+        },
+        "pluralKeys": {
+          "title": "Afhandeling van meervoudsleutels (_one/_other)",
+          "description": "Ondersteunt i18next-stijl plural splits zoals key_one en key_other, zodat grammatica per taal correct blijft."
+        },
+        "readyOutput": {
+          "title": "Kant-en-klare output (namespace ZIP)",
+          "description": "Download een locales/-boom die klaar is voor i18next.init() of react-i18next—dezelfde paden, vertaalde waarden."
+        },
+        "parallel": {
+          "title": "Parallel vertalen",
+          "description": "Alle talen worden tegelijkertijd vertaald. De meeste taken zijn binnen 5 minuten klaar."
+        },
+        "oneTimePayment": {
+          "title": "Eenmalige betaling",
+          "description": "Geen abonnementen, geen maandelijkse kosten. Betaal één keer per taak, download voor altijd."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Hoe i18next JSON in elkaar past",
+      "description": "i18next-projecten splitsen strings vaak per namespace onder locales/'{lang}'/. LocalePack genereert dezelfde structuur voor elke taal die je kiest.",
+      "folderTitle": "locales/-mapstructuur",
+      "usageTitle": "Gebruik van i18next.t()",
+      "infoCards": {
+        "runtime": "Runtime-API",
+        "config": "Configuratiebestand",
+        "placeholders": "Placeholders",
+        "plurals": "Meervoudsvormen"
+      }
+    },
+    "comparison": {
+      "title": "Waarom niet gewoon generieke tools gebruiken?",
+      "description": "Vertaaltools voor algemene doeleinden breken vaak i18next-namespaces, double-brace placeholders en _one/_other-meervoudsconventies.",
+      "rows": {
+        "setupTime": "Insteltijd",
+        "costTransparency": "Kostentransparantie",
+        "nestedJson": "Ondersteuning voor JSON-namespaces",
+        "icuSafety": "'{{placeholder}}' & meervoud-veilig",
+        "speed": "Snelheid (52 talen)",
+        "bestFor": "Beste voor"
+      },
+      "values": {
+        "twoMinutes": "2 minuten",
+        "hoursPerLanguage": "Uren per taal",
+        "thirtyMinutes": "30+ minuten",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Weken",
+        "hours": "Uren",
+        "i18nextApps": "i18next- & React-apps",
+        "smallProjects": "Kleine projecten",
+        "enterpriseCms": "Enterprise-CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Vertrouwd door i18next-ontwikkelaars",
+      "quotes": {
+        "quote1": {
+          "text": "Onze map locales/en ging in één middag naar 12 talen. '{{variables}}' en meervoudssleutels kwamen intact terug.",
+          "author": "Alex R.",
+          "role": "Full-stack developer, SaaS-app"
+        },
+        "quote2": {
+          "text": "Eindelijk een pipeline die namespaces respecteert. De ZIP belandt rechtstreeks in onze repo—geen handmatig samenvoegen.",
+          "author": "Lisa M.",
+          "role": "Frontend engineer"
+        },
+        "quote3": {
+          "text": "Transparante prijzen overtuigden me. Ik zag de schatting voordat ik ook maar één common.json uploadde.",
+          "author": "Dev J.",
+          "role": "Open-sourcebijdrager"
+        }
+      },
+      "stats": {
+        "localesSupported": "Ondersteunde locales",
+        "placeholderPluralSafe": "Mustache-stijl & meervoud-veilig",
+        "namespaceZip": "Namespace-ZIP"
+      }
+    },
+    "faq": {
+      "title": "Veelgestelde vragen",
+      "description": "Alles wat je moet weten over LocalePack voor i18next.",
+      "browserLinksTitle": "Ook beschikbaar voor browserextensies:",
+      "items": {
+        "namespaces": {
+          "question": "Hoe gaan jullie om met i18next-namespaces?",
+          "answer": "Upload JSON die overeenkomt met je locales/'{lang}'/-indeling—één bestand per namespace (bijv. common.json, auth.json) of een gebundelde export. We behouden bestandsnamen en mapstructuur in de output-ZIP zodat i18next ze op dezelfde manier kan laden als vandaag."
+        },
+        "plurals": {
+          "question": "Ondersteunen jullie i18next-meervoudssleutels (_one / _other)?",
+          "answer": "Ja. We vertalen key_one, key_other en verwante suffixen als gekoppelde eenheden zodat grammatica geldig blijft. Complexe meervoudsregels per taal worden in de modelpass afgehandeld, en we valideren dat suffix-sets na vertaling nog steeds op elkaar aansluiten."
+        },
+        "placeholders": {
+          "question": "Blijven placeholders met dubbele accolades behouden?",
+          "answer": "Absoluut. Interpolatietokens zoals '{{name}}', '{{count}}' en HTML-achtige wrappers die je in strings insluit, blijven byte-voor-byte staan waar ze in de vertaalde tekst horen."
+        },
+        "pricing": {
+          "question": "Hoe wordt de prijs berekend?",
+          "answer": "De prijs is gebaseerd op een minimumbedrag van $9.99 plus een prijs per taal die meegroeit met het aantal tokens in je bestand. Grotere of complexere bestanden (veel namespaces, lange strings) kunnen iets meer kosten. Je ziet de exacte prijs nadat je je bestand hebt geüpload."
+        },
+        "translationTime": {
+          "question": "Hoe lang duurt vertalen?",
+          "answer": "De meeste opdrachten zijn binnen 5 minuten klaar. We verwerken alle talen parallel met GPT-5. Priority-opdrachten worden vóór de wachtrij verwerkt en zijn doorgaans binnen 1-2 minuten klaar."
+        },
+        "outputFormat": {
+          "question": "Wat is het outputformaat?",
+          "answer": "Je krijgt een ZIP met locales/'{lang}'/** die je namespaces spiegelt—bijvoorbeeld locales/de/common.json naast locales/en/common.json. Plaats de map in je project of in je CI-artifact store."
+        },
+        "reactI18next": {
+          "question": "Werkt dit met react-i18next?",
+          "answer": "Ja. react-i18next gebruikt dezelfde JSON-resources. Zolang je bronbestanden de namespaces volgen die je doorgeeft aan useTranslation('ns'), blijft onze output compatibel met I18nextProvider en backend-plugins."
+        },
+        "browserExtensions": {
+          "question": "Ondersteunen jullie ook browserextensies?",
+          "answer": "Ja! LocalePack ondersteunt ook het messages.json-formaat voor extensies van Chrome, Firefox, Edge, Opera en Safari, met volledige placeholderbescherming en _locales/-ZIP-output."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Klaar om je i18next-app wereldwijd te lanceren?",
+      "description": "Betaal één keer • Download namespace-ZIP • Wereldwijd lanceren"
+    },
+    "exampleModal": {
+      "title": "Voorbeelduitvoer",
+      "description": "Bekijk hoe LocalePack i18next-namespace-JSON omzet in kant-en-klare locale-bestanden.",
+      "inputLabel": "Invoer",
+      "outputLabel": "Uitvoer",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Structuur van het outputbestand",
+      "outputNote": "Pak uit in de root van je project. Elk pad locales/'{lang}'/ komt overeen met de lay-out van je upload."
+    }
+  },
+  "reactI18next": {
+    "hero": {
+      "badge": "Speciaal gebouwd voor react-i18next",
+      "title": "AI-lokalisatie voor",
+      "titleHighlight": "react-i18next-apps",
+      "description": "Upload je namespace-JSON-bestanden, kies doeltalen, betaal één keer en download locale-bestanden die klaar zijn voor useTranslation().",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & meervoud-veilig",
+        "formats": "Compatibel met useTranslation()",
+        "pricing": "Transparante prijzen"
+      },
+      "codePreview": {
+        "source": "Bron (Engels)",
+        "output": "Duits (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Hoe het werkt",
+      "description": "Drie eenvoudige stappen om je react-i18next-project te lokaliseren. Upload namespace-JSON, betaal één keer en download bestanden die klaar zijn voor I18nextProvider.",
+      "steps": {
+        "upload": {
+          "title": "Upload namespace-JSON",
+          "description": "Sleep je locales/-namespacebestanden erin (bijv. locales/en/common.json). We detecteren '{{placeholders}}' en _one/_other-meervoudsleutels automatisch."
+        },
+        "selectLanguages": {
+          "title": "Selecteer talen",
+          "description": "Kies uit 52 talen. Bekijk transparante prijzen op basis van je bestandsgrootte en complexiteit voordat je betaalt."
+        },
+        "downloadTranslations": {
+          "title": "Downloaden",
+          "description": "Betaal één keer via Stripe. Ontvang een locales/-ZIP die klaar is om door te geven aan I18nextProvider—dezelfde namespace-structuur, vertaalde waarden."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Live prijsdemo",
+      "title": "Transparante prijscalculator",
+      "description": "Zie precies wat je betaalt voordat je uploadt. De definitieve offerte wordt na het uploaden berekend op basis van bestandscomplexiteit en de geselecteerde talen.",
+      "uploadStep": {
+        "title": "1. Bestand uploaden",
+        "dropzone": "Sleep JSON-bestand hierheen",
+        "clickToBrowse": "of klik om te bladeren",
+        "formatNote": "react-i18next namespace-JSON (locales/**). Max. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Selecteer talen",
+        "selectedCount": "{selected} van {total} talen geselecteerd"
+      },
+      "estimateStep": {
+        "title": "3. Jouw schatting",
+        "languagesSelected": "Talen geselecteerd",
+        "finalPriceNote": "Definitieve prijs wordt berekend na het uploaden van het bestand op de afrekenpagina",
+        "oneTimePayment": "Eenmalige betaling",
+        "noSubscription": "Geen abonnement"
+      }
+    },
+    "features": {
+      "title": "Gebouwd voor react-i18next-ontwikkelaars",
+      "description": "Speciaal gemaakt voor useTranslation(), I18nextProvider en namespace-JSON—geen generieke vertaaltool.",
+      "items": {
+        "namespaceSupport": {
+          "title": "useTranslation()-namespace-ondersteuning",
+          "description": "Houdt common.json, auth.json en alle namespaces uitgelijnd in elke locale, zodat useTranslation('ns') werkt zonder wijzigingen."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}'-veiligheid",
+          "description": "Behoudt interpolatietokens zoals '{{name}}' en '{{count}}' byte-voor-byte—geen kapotte strings in je React-componenten."
+        },
+        "pluralKeys": {
+          "title": "Afhandeling van meervoudsleutels (_one/_other)",
+          "description": "Verwerkt react-i18next-meervoudssplitsingen zoals key_one en key_other, zodat de grammatica correct blijft in alle doeltalen."
+        },
+        "readyOutput": {
+          "title": "Klaar voor I18nextProvider",
+          "description": "Download een locales/-ZIP met dezelfde mapstructuur—zet hem in je repo en geef hem direct door aan I18nextProvider."
+        },
+        "parallel": {
+          "title": "Parallel vertalen",
+          "description": "Alle talen worden tegelijkertijd vertaald. De meeste taken zijn binnen 5 minuten klaar."
+        },
+        "oneTimePayment": {
+          "title": "Eenmalige betaling",
+          "description": "Geen abonnementen, geen maandelijkse kosten. Betaal één keer per taak, download voor altijd."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Hoe react-i18next-JSON in elkaar zit",
+      "description": "react-i18next laadt locale-bestanden via I18nextProvider. LocalePack genereert alle namespace-bestanden in dezelfde structuur die je app al verwacht.",
+      "folderTitle": "locales/-mapstructuur",
+      "usageTitle": "Gebruik van de useTranslation()-hook",
+      "infoCards": {
+        "runtime": "Hook-API",
+        "config": "I18nextProvider",
+        "placeholders": "Placeholders",
+        "plurals": "Meervoudsvormen"
+      }
+    },
+    "comparison": {
+      "title": "Waarom niet gewoon generieke tools gebruiken?",
+      "description": "Generieke vertaaltools maken useTranslation()-namespace-JSON, placeholders met dubbele accolades en _one/_other-meervoudsconventies kapot.",
+      "rows": {
+        "setupTime": "Insteltijd",
+        "costTransparency": "Kostentransparantie",
+        "nestedJson": "Ondersteuning voor JSON-namespaces",
+        "icuSafety": "'{{placeholder}}' & meervoud-veilig",
+        "speed": "Snelheid (52 talen)",
+        "bestFor": "Beste voor"
+      },
+      "values": {
+        "twoMinutes": "2 minuten",
+        "hoursPerLanguage": "Uren per taal",
+        "thirtyMinutes": "30+ minuten",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Weken",
+        "hours": "Uren",
+        "i18nextApps": "react-i18next-apps",
+        "smallProjects": "Kleine projecten",
+        "enterpriseCms": "Enterprise-CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Vertrouwd door react-i18next-ontwikkelaars",
+      "quotes": {
+        "quote1": {
+          "text": "Onze React-app ging van alleen Engels naar 12 talen in één middag. useTranslation()-namespaces bleven intact.",
+          "author": "Sam K.",
+          "role": "React-ontwikkelaar, SaaS-startup"
+        },
+        "quote2": {
+          "text": "I18nextProvider werkte meteen nadat ik de ZIP had toegevoegd. Geen handmatig samenvoegen, geen kapotte '{{variables}}'.",
+          "author": "Priya M.",
+          "role": "Frontend engineer"
+        },
+        "quote3": {
+          "text": "Ik zag de prijsinschatting voordat ik ook maar één bestand uploadde. Precies wat ik nodig had voor een eenmalige lokalisatieklus.",
+          "author": "Chris D.",
+          "role": "Freelance React-ontwikkelaar"
+        }
+      },
+      "stats": {
+        "localesSupported": "Ondersteunde locales",
+        "placeholderPluralSafe": "'{{placeholder}}' & meervoud-veilig",
+        "namespaceZip": "Namespace-ZIP"
+      }
+    },
+    "faq": {
+      "title": "Veelgestelde vragen",
+      "description": "Alles wat je moet weten over LocalePack voor react-i18next.",
+      "browserLinksTitle": "Ook beschikbaar voor browserextensies:",
+      "items": {
+        "namespaces": {
+          "question": "Hoe gaan jullie om met react-i18next-namespaces?",
+          "answer": "Upload JSON dat overeenkomt met je locales/'{lang}'/-indeling—één bestand per namespace (bijv. common.json, auth.json). We behouden bestandsnamen en mapstructuur in de output-ZIP, zodat useTranslation('common') en useTranslation('auth') zonder wijzigingen werken."
+        },
+        "plurals": {
+          "question": "Ondersteunen jullie react-i18next meervoudssleutels (_one / _other)?",
+          "answer": "Ja. We vertalen key_one, key_other en gerelateerde suffixen als gekoppelde eenheden, zodat grammatica per taal geldig blijft. De suffix-sets worden na vertaling gevalideerd."
+        },
+        "placeholders": {
+          "question": "Blijven dubbele accolades '{{placeholders}}' behouden?",
+          "answer": "Absoluut. Interpolatietokens zoals '{{name}}', '{{count}}' en alle wrappers die je insluit, blijven byte-voor-byte behouden in de vertaalde output—geen kapotte JSX na vertaling."
+        },
+        "pricing": {
+          "question": "Hoe wordt de prijs berekend?",
+          "answer": "De prijs is gebaseerd op een minimumtarief van $9.99 plus een prijs per taal die meegroeit met het aantal tokens in je bestand. Je ziet de exacte prijs na het uploaden van je bestand."
+        },
+        "translationTime": {
+          "question": "Hoe lang duurt vertalen?",
+          "answer": "De meeste opdrachten zijn binnen 5 minuten klaar. We verwerken alle talen parallel met GPT-5. Prioriteitsopdrachten zijn doorgaans binnen 1-2 minuten klaar."
+        },
+        "outputFormat": {
+          "question": "Wat is het outputformaat?",
+          "answer": "Je krijgt een ZIP met locales/'{lang}'/** die je namespaces spiegelt—bijvoorbeeld locales/de/common.json naast locales/en/common.json. Zet het in de root van je project en geef het door aan I18nextProvider."
+        },
+        "reactI18next": {
+          "question": "Werkt dit met de useTranslation-hook?",
+          "answer": "Ja. De output-ZIP behoudt exact de namespacestructuur die je useTranslation()-aanroepen verwachten. Werk alleen je i18next resources-config bij om de nieuwe locale-mappen op te nemen."
+        },
+        "browserExtensions": {
+          "question": "Ondersteunen jullie ook browserextensies?",
+          "answer": "Ja! LocalePack ondersteunt ook het messages.json-formaat voor extensies van Chrome, Firefox, Edge, Opera en Safari, met volledige placeholderbescherming en _locales/-ZIP-output."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Klaar om je react-i18next-app wereldwijd te lanceren?",
+      "description": "Betaal één keer • Download namespace-ZIP • Wereldwijd lanceren"
+    },
+    "exampleModal": {
+      "title": "Voorbeelduitvoer",
+      "description": "Zie hoe LocalePack react-i18next namespace-JSON omzet in kant-en-klare locale-bestanden.",
+      "inputLabel": "Invoer",
+      "outputLabel": "Uitvoer",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Structuur van het outputbestand",
+      "outputNote": "Pak uit in de root van je project. Elk pad locales/'{lang}'/ komt overeen met de lay-out van je upload—klaar voor I18nextProvider."
+    }
+  },
+  "reactNative": {
+    "hero": {
+      "badge": "Speciaal gebouwd voor React Native i18next",
+      "title": "AI-lokalisatie voor",
+      "titleHighlight": "React Native-apps",
+      "description": "Upload je i18next locale-JSON-bestanden, kies doeltalen, betaal één keer en download mobielklare vertalingen voor je React Native-app.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' & meervoud-veilig",
+        "formats": "Mobielklare locale-bundel",
+        "pricing": "Transparante prijzen"
+      },
+      "codePreview": {
+        "source": "Bron (Engels)",
+        "output": "Spaans (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Hoe het werkt",
+      "description": "Drie eenvoudige stappen om je React Native-app te lokaliseren. Upload i18next locale-JSON, betaal één keer en download vertalingen die klaar zijn voor react-native-localize.",
+      "steps": {
+        "upload": {
+          "title": "Upload locale-JSON",
+          "description": "Sleep je i18next locale-bestanden erin (bijv. locales/en.json of locales/en/translation.json). We detecteren '{{placeholders}}' en meervoudssleutels automatisch."
+        },
+        "selectLanguages": {
+          "title": "Selecteer talen",
+          "description": "Kies uit 52 talen. Bekijk transparante prijzen op basis van je bestandsgrootte en complexiteit voordat je betaalt."
+        },
+        "downloadTranslations": {
+          "title": "Downloaden",
+          "description": "Betaal één keer via Stripe. Ontvang een locale-ZIP die klaar is voor react-native-localize of expo-localization—dezelfde structuur, vertaalde waarden."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Live prijsdemo",
+      "title": "Transparante prijscalculator",
+      "description": "Zie precies wat je betaalt voordat je uploadt. De definitieve offerte wordt na het uploaden berekend op basis van bestandscomplexiteit en de geselecteerde talen.",
+      "uploadStep": {
+        "title": "1. Bestand uploaden",
+        "dropzone": "Sleep JSON-bestand hierheen",
+        "clickToBrowse": "of klik om te bladeren",
+        "formatNote": "i18next locale-JSON voor React Native. Max. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Selecteer talen",
+        "selectedCount": "{selected} van {total} talen geselecteerd"
+      },
+      "estimateStep": {
+        "title": "3. Jouw schatting",
+        "languagesSelected": "Talen geselecteerd",
+        "finalPriceNote": "Definitieve prijs wordt berekend na het uploaden van het bestand op de afrekenpagina",
+        "oneTimePayment": "Eenmalige betaling",
+        "noSubscription": "Geen abonnement"
+      }
+    },
+    "features": {
+      "title": "Gemaakt voor React Native-ontwikkelaars",
+      "description": "Speciaal ontwikkeld voor i18next-locale JSON op mobiel—verwerkt '{{placeholders}}', meervoudssleutels en levert bestanden die klaar zijn voor react-native-localize en Expo.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Ondersteuning voor namespaces en één bestand",
+          "description": "Werkt met zowel namespace-per-bestand-opzetten als met één translation.json-bundel. De output weerspiegelt exact wat je app tijdens runtime laadt."
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}'-veiligheid",
+          "description": "Behoudt interpolatietokens zoals '{{name}}' en '{{count}}' byte-voor-byte—geen kapotte strings in je React Native-componenten."
+        },
+        "pluralKeys": {
+          "title": "Afhandeling van meervoudsleutels (_one/_other)",
+          "description": "Verwerkt i18next-stijl meervoudssplitsingen zodat de grammatica correct blijft in alle doeltalen in je mobiele app."
+        },
+        "readyOutput": {
+          "title": "Klaar voor react-native-localize",
+          "description": "Download een locale-ZIP die compatibel is met react-native-localize, expo-localization en i18next—dezelfde bestandsstructuur, vertaalde waarden."
+        },
+        "parallel": {
+          "title": "Parallel vertalen",
+          "description": "Alle talen worden gelijktijdig vertaald. De meeste opdrachten zijn binnen 5 minuten klaar—breng je mobiele release op tijd uit."
+        },
+        "oneTimePayment": {
+          "title": "Eenmalige betaling",
+          "description": "Geen abonnementen, geen maandelijkse kosten. Betaal één keer per taak, download voor altijd."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Hoe React Native i18next in elkaar zit",
+      "description": "React Native i18next-projecten laden locale JSON bij het opstarten via i18next.init(). LocalePack genereert alle locale-bestanden in dezelfde structuur die je app al verwacht.",
+      "folderTitle": "locales/-mapstructuur",
+      "usageTitle": "i18next.t() in React Native",
+      "infoCards": {
+        "runtime": "Hook-API",
+        "config": "i18next.init()",
+        "placeholders": "Placeholders",
+        "plurals": "Meervoudsvormen"
+      }
+    },
+    "comparison": {
+      "title": "Waarom niet gewoon generieke tools gebruiken?",
+      "description": "Generieke vertaaltools maken i18next-namespace-JSON, double-brace-placeholders en de _one/_other-meervoudsconventies kapot die React Native-apps verwachten.",
+      "rows": {
+        "setupTime": "Insteltijd",
+        "costTransparency": "Kostentransparantie",
+        "nestedJson": "Ondersteuning voor JSON-namespaces",
+        "icuSafety": "'{{placeholder}}' & meervoud-veilig",
+        "speed": "Snelheid (52 talen)",
+        "bestFor": "Beste voor"
+      },
+      "values": {
+        "twoMinutes": "2 minuten",
+        "hoursPerLanguage": "Uren per taal",
+        "thirtyMinutes": "30+ minuten",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Weken",
+        "hours": "Uren",
+        "i18nextApps": "React Native-apps",
+        "smallProjects": "Kleine projecten",
+        "enterpriseCms": "Enterprise-CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Vertrouwd door React Native-ontwikkelaars",
+      "quotes": {
+        "quote1": {
+          "text": "Onze React Native-app werd in één middag in 10 talen opgeleverd. De locale-ZIP kon je zo in ons Expo-project zetten.",
+          "author": "Jordan T.",
+          "role": "React Native-ontwikkelaar"
+        },
+        "quote2": {
+          "text": "react-native-localize pikte de vertaalde bestanden op zonder configuratiewijzigingen. '{{variables}}' en plural-sleutels bleven intact.",
+          "author": "Mei L.",
+          "role": "Mobiele engineer"
+        },
+        "quote3": {
+          "text": "Eenmalige prijzen zijn perfect voor indie app-releases. Geen TMS-abonnement nodig voor een eenmalige lokalisatieklus.",
+          "author": "Alex R.",
+          "role": "Indie mobiele ontwikkelaar"
+        }
+      },
+      "stats": {
+        "localesSupported": "Ondersteunde locales",
+        "placeholderPluralSafe": "'{{placeholder}}' & meervoud-veilig",
+        "namespaceZip": "Mobielklare ZIP"
+      }
+    },
+    "faq": {
+      "title": "Veelgestelde vragen",
+      "description": "Alles wat je moet weten over LocalePack voor React Native i18next.",
+      "browserLinksTitle": "Ook beschikbaar voor browserextensies:",
+      "items": {
+        "namespaces": {
+          "question": "Welke React Native i18next-bestandsindelingen ondersteunen jullie?",
+          "answer": "We ondersteunen zowel single-file (locales/en.json) als namespace-per-file-indelingen (locales/en/translation.json, locales/en/common.json). De output weerspiegelt je bronstructuur exact."
+        },
+        "plurals": {
+          "question": "Ondersteunen jullie i18next plural-sleutels (_one / _other) voor mobiel?",
+          "answer": "Ja. We vertalen key_one, key_other en gerelateerde suffixen als gekoppelde eenheden, zodat de grammatica geldig blijft voor elke doeltaal waarin je app wordt uitgebracht."
+        },
+        "placeholders": {
+          "question": "Blijven '{{placeholders}}' behouden in React Native-strings?",
+          "answer": "Zeker. Interpolatietokens zoals '{{name}}', '{{count}}' en alle aangepaste tokens blijven byte-for-byte behouden in alle vertaalde bestanden—geen kapotte runtime-strings."
+        },
+        "pricing": {
+          "question": "Hoe wordt de prijs berekend?",
+          "answer": "De prijs is gebaseerd op een minimumtarief van $9.99 plus een prijs per taal die meegroeit met het aantal tokens in je bestand. Je ziet de exacte prijs na het uploaden van je bestand."
+        },
+        "translationTime": {
+          "question": "Hoe lang duurt vertalen?",
+          "answer": "De meeste opdrachten zijn binnen 5 minuten klaar. We verwerken alle talen parallel met GPT-5—snel genoeg om in je release-pipeline te passen."
+        },
+        "outputFormat": {
+          "question": "Wat is het outputformaat?",
+          "answer": "Je krijgt een ZIP met locale-bestanden in dezelfde structuur als je bron. Zet die in je project en laad hem via i18next.init() met react-native-localize of expo-localization."
+        },
+        "reactI18next": {
+          "question": "Werkt dit met Expo?",
+          "answer": "Ja. De output locale-bestanden zijn gewone JSON die compatibel is met expo-localization en i18next. Geen native modules nodig—werkt met zowel Expo Go als de bare workflow."
+        },
+        "browserExtensions": {
+          "question": "Ondersteunen jullie ook browserextensies?",
+          "answer": "Ja! LocalePack ondersteunt ook het messages.json-formaat voor extensies van Chrome, Firefox, Edge, Opera en Safari, met volledige placeholderbescherming en _locales/-ZIP-output."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Klaar om je React Native-app wereldwijd uit te brengen?",
+      "description": "Betaal één keer • Download locale-ZIP • Publiceer op iOS & Android"
+    },
+    "exampleModal": {
+      "title": "Voorbeelduitvoer",
+      "description": "Bekijk hoe LocalePack React Native i18next locale-JSON omzet in kant-en-klare vertaalbestanden.",
+      "inputLabel": "Invoer",
+      "outputLabel": "Uitvoer",
+      "inputFile": "locales/en/translation.json",
+      "outputFile": "locales/es/translation.json",
+      "outputStructure": "Structuur van het outputbestand",
+      "outputNote": "Pak uit in de hoofdmap van je project. Elk locales/'{lang}'/-pad is klaar voor i18next.init() met react-native-localize."
+    }
+  },
+  "vue": {
+    "hero": {
+      "badge": "Speciaal gebouwd voor vue-i18n",
+      "title": "AI-lokalisatie voor",
+      "titleHighlight": "Vue.js-apps",
+      "description": "Upload je vue-i18n-JSON of -YAML, kies doeltalen, betaal één keer en download direct te gebruiken locale-bestanden.",
+      "trustBullets": {
+        "icuSafe": "Pipe-meervouden en '{name}'-placeholders",
+        "formats": "vue-i18n JSON & YAML",
+        "pricing": "Transparante prijzen"
+      },
+      "codePreview": {
+        "source": "Bron (Engels)",
+        "output": "Duits (output)"
+      }
+    },
+    "howItWorks": {
+      "title": "Hoe het werkt",
+      "description": "Drie eenvoudige stappen om je Vue.js-project te lokaliseren. Vertalingen starten na betaling—we zetten taken in de wachtrij en genereren locale-bestanden binnen enkele minuten.",
+      "steps": {
+        "upload": {
+          "title": "Locale-bestand uploaden",
+          "description": "Sleep je vue-i18n-JSON- of -YAML-bestand erin (bijv. locales/en.json). We detecteren pipe-meervouden en '{placeholder}'-tokens automatisch."
+        },
+        "selectLanguages": {
+          "title": "Selecteer talen",
+          "description": "Kies uit 52 talen. Bekijk transparante prijzen op basis van je bestandsgrootte en complexiteit voordat je betaalt."
+        },
+        "downloadTranslations": {
+          "title": "Downloaden",
+          "description": "Betaal één keer via Stripe. We leveren locale-bestanden terug met pipe-gescheiden meervouden en behouden '{variable}'-placeholders."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Live prijsdemo",
+      "title": "Transparante prijscalculator",
+      "description": "Zie precies wat je betaalt voordat je uploadt. De definitieve offerte wordt na het uploaden berekend op basis van bestandscomplexiteit en de geselecteerde talen.",
+      "uploadStep": {
+        "title": "1. Bestand uploaden",
+        "dropzone": "Sleep JSON of YAML hierheen",
+        "clickToBrowse": "of klik om te bladeren",
+        "formatNote": "vue-i18n-locale-bestanden (JSON of YAML). Max. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Selecteer talen",
+        "selectedCount": "{selected} van {total} talen geselecteerd"
+      },
+      "estimateStep": {
+        "title": "3. Jouw schatting",
+        "languagesSelected": "Talen geselecteerd",
+        "finalPriceNote": "Definitieve prijs wordt berekend na het uploaden van het bestand op de afrekenpagina",
+        "oneTimePayment": "Eenmalige betaling",
+        "noSubscription": "Geen abonnement"
+      }
+    },
+    "features": {
+      "title": "Gebouwd voor vue-i18n-ontwikkelaars",
+      "description": "Speciaal gebouwd voor vue-i18n pipe-meervouden, '{placeholder}'-tokens en geneste message-objecten—geen generieke vertaaltool.",
+      "items": {
+        "pluralPipes": {
+          "title": "Afhandeling van pipe-meervouden",
+          "description": "Verwerkt vue-i18n pipe-gescheiden meervouden zoals \"car | cars\" en \"no items | one item | '{n}' items\" correct per doeltaal."
+        },
+        "placeholderSafety": {
+          "title": "Veiligheid van '{placeholder}'",
+          "description": "Behoudt vue-i18n-interpolatietokens zoals '{name}', '{count}' en named formatting exact—geen kapotte strings na vertaling."
+        },
+        "jsonYaml": {
+          "title": "JSON- en YAML-ondersteuning",
+          "description": "Upload JSON- of YAML-locale-bestanden. We detecteren het formaat en leveren vertalingen terug in hetzelfde formaat als je hebt geüpload."
+        },
+        "readyOutput": {
+          "title": "Kant-en-klare output",
+          "description": "Download locale-bestanden die klaar zijn voor vue-i18n's createI18n()—dezelfde structuur, vertaalde waarden, en direct in je project te plaatsen."
+        },
+        "parallel": {
+          "title": "Parallel vertalen",
+          "description": "Alle talen worden tegelijkertijd vertaald. De meeste taken zijn binnen 5 minuten klaar."
+        },
+        "oneTimePayment": {
+          "title": "Eenmalige betaling",
+          "description": "Geen abonnementen, geen maandelijkse kosten. Betaal één keer per taak, download voor altijd."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Hoe vue-i18n-locale-bestanden in elkaar passen",
+      "description": "vue-i18n-projecten bewaren locale-berichten in JSON- of YAML-bestanden onder locales/. LocalePack genereert dezelfde structuur voor elke taal die je kiest.",
+      "folderTitle": "locales/-mapstructuur",
+      "usageTitle": "$t()-gebruik in templates",
+      "infoCards": {
+        "runtime": "Template-API",
+        "config": "Configuratie",
+        "placeholders": "Placeholders",
+        "plurals": "Meervoudsvormen"
+      }
+    },
+    "comparison": {
+      "title": "Waarom niet gewoon generieke tools gebruiken?",
+      "description": "Algemene vertaaltools maken vaak vue-i18n pipe-meervouden, '{placeholder}'-tokens en geneste berichtstructuren kapot.",
+      "rows": {
+        "setupTime": "Insteltijd",
+        "costTransparency": "Kostentransparantie",
+        "nestedJson": "Ondersteuning voor geneste JSON/YAML",
+        "pluralSafety": "'{placeholder}' & meervoud-veiligheid",
+        "speed": "Snelheid (52 talen)",
+        "bestFor": "Beste voor"
+      },
+      "values": {
+        "twoMinutes": "2 minuten",
+        "hoursPerLanguage": "Uren per taal",
+        "thirtyMinutes": "30+ minuten",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Weken",
+        "hours": "Uren",
+        "vueApps": "Vue.js- en Nuxt-apps",
+        "smallProjects": "Kleine projecten",
+        "enterpriseCms": "Enterprise-CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Vertrouwd door Vue.js-ontwikkelaars",
+      "quotes": {
+        "quote1": {
+          "text": "Onze Vue-app ging van alleen Engels naar 12 talen in één middag. Pipe-meervouden en '{name}'-placeholders kwamen intact terug.",
+          "author": "Marco S.",
+          "role": "Full-stack developer, Vue SPA"
+        },
+        "quote2": {
+          "text": "Eindelijk een tool die het vue-i18n-formaat begrijpt. De output kon direct in onze locales/-map—geen handmatige fixes.",
+          "author": "Claire D.",
+          "role": "Frontend engineer, Nuxt-app"
+        },
+        "quote3": {
+          "text": "Transparante prijzen overtuigden me. Ik zag de schatting voordat ik ook maar één locale-bestand uploadde.",
+          "author": "Jin K.",
+          "role": "Open-sourcebijdrager"
+        }
+      },
+      "stats": {
+        "localesSupported": "Ondersteunde locales",
+        "placeholderPluralSafe": "Placeholder- en meervoud-veilig",
+        "readyOutput": "Kant-en-klare output"
+      }
+    },
+    "faq": {
+      "title": "Veelgestelde vragen",
+      "description": "Alles wat je moet weten over LocalePack voor vue-i18n.",
+      "browserLinksTitle": "Ook beschikbaar voor browserextensies:",
+      "items": {
+        "plurals": {
+          "question": "Hoe gaan jullie om met vue-i18n pipe-meervouden?",
+          "answer": "We parsen en vertalen elke door pipes gescheiden meervoudsvorm (bijv. \"car | cars\" of \"no items | one item | '{n}' items\") als gekoppelde eenheden, zodat grammatica geldig blijft. Complexe meervoudsregels per taal worden afgehandeld in de model-pass."
+        },
+        "placeholders": {
+          "question": "Blijven '{placeholder}'-tokens behouden?",
+          "answer": "Absoluut. Interpolatietokens zoals '{name}', '{count}' en gelinkte locale-berichten (@:key) blijven byte-voor-byte staan waar ze in de vertaalde tekst horen."
+        },
+        "yaml": {
+          "question": "Ondersteunen jullie YAML-locale-bestanden?",
+          "answer": "Ja. Upload JSON of YAML—we detecteren het formaat automatisch. De output wordt teruggegeven in hetzelfde formaat als je upload, zodat je het direct in je project kunt zetten."
+        },
+        "pricing": {
+          "question": "Hoe wordt de prijs berekend?",
+          "answer": "De prijs is gebaseerd op een minimumtarief van $9.99 plus een prijs per taal die meegroeit met het aantal tokens in je bestand. Grotere of complexere bestanden kunnen iets meer kosten. Je ziet de exacte prijs nadat je je bestand hebt geüpload."
+        },
+        "translationTime": {
+          "question": "Hoe lang duurt vertalen?",
+          "answer": "De meeste opdrachten zijn binnen 5 minuten klaar. We verwerken alle talen parallel met GPT-5. Priority-opdrachten worden vóór de wachtrij verwerkt en zijn doorgaans binnen 1-2 minuten klaar."
+        },
+        "outputFormat": {
+          "question": "Wat is het outputformaat?",
+          "answer": "Je krijgt locale-bestanden die overeenkomen met het uploadformaat (JSON of YAML). Elk bestand is een complete vertaling, klaar voor de createI18n()-configuratie van vue-i18n."
+        },
+        "nuxt": {
+          "question": "Werkt dit met Nuxt i18n?",
+          "answer": "Ja. Nuxt i18n gebruikt vue-i18n onder de motorkap. Zolang je bronbestanden het vue-i18n-berichtformaat volgen, is onze output volledig compatibel met de configuratie van de @nuxtjs/i18n-module."
+        },
+        "browserExtensions": {
+          "question": "Ondersteunen jullie ook browserextensies?",
+          "answer": "Ja! LocalePack ondersteunt ook het messages.json-formaat voor extensies van Chrome, Firefox, Edge, Opera en Safari, met volledige placeholderbescherming en _locales/-ZIP-output."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Klaar om je Vue.js-app wereldwijd te lanceren?",
+      "description": "Betaal één keer • Download locale-bestanden • Lanceer wereldwijd"
+    },
+    "exampleModal": {
+      "title": "Voorbeelduitvoer",
+      "description": "Bekijk hoe LocalePack vue-i18n-locale-bestanden omzet in kant-en-klare vertalingen.",
+      "inputLabel": "Invoer",
+      "outputLabel": "Uitvoer",
+      "inputFile": "locales/en.json",
+      "outputFile": "locales/de.json",
+      "outputStructure": "Structuur van het outputbestand",
+      "outputNote": "Plaats locale-bestanden in de locales/-map van je project. Elk bestand komt overeen met de structuur van je upload."
+    }
+  },
+  "browserTech": {
+    "title": "Hoe i18n werkt in de {browserName}-extensie",
+    "folderStructureLabel": "_locales/-mapstructuur",
+    "runtimeApiLabel": "Runtime-API",
+    "exampleCallLabel": "Voorbeeldaanroep",
+    "requiredInManifestLabel": "Vereist in manifest"
+  },
+  "browserConfig": {
+    "chrome": {
+      "extensionTerm": "Chrome-extensies",
+      "extensionTermSingular": "Chrome-extensie",
+      "storeName": "Chrome Web Store",
+      "badge": "Speciaal gebouwd voor Chrome-extensies",
+      "heroHighlight": "Chrome-extensies",
+      "bestFor": "Chrome-extensies",
+      "formatNote": "Alleen Chrome-extensieformaat. Max. 500KB.",
+      "testimonialQuote": "Eindelijk een tool die het Chrome-extensieformaat begrijpt. Geen gedoe meer met kapotte placeholders na vertaling.",
+      "techSection": {
+        "formatNote": "Chrome-extensies declareren \"default_locale\" in manifest.json om i18n in te schakelen. De browser leest vervolgens tijdens runtime lokale strings uit _locales/{locale}/messages.json. Elke sleutel heeft een veld \"message\", een optionele \"description\" voor context en optionele \"placeholders\" voor dynamische waarden — allemaal zaken die LocalePack van nature ondersteunt.",
+        "storeNote": "De Chrome Web Store toont automatisch de naam en beschrijving van je extensie in de locale van de bezoeker wanneer _locales/ hun taalmap bevat.",
+        "blogLink": {
+          "label": "Leer het _locales-formaat →"
+        }
+      }
+    },
+    "firefox": {
+      "extensionTerm": "Firefox-add-ons",
+      "extensionTermSingular": "Firefox-add-on",
+      "storeName": "Firefox-add-ons (AMO)",
+      "badge": "Speciaal gebouwd voor Firefox-add-ons",
+      "heroHighlight": "Firefox-add-ons",
+      "bestFor": "Firefox-add-ons",
+      "formatNote": "Alleen Firefox WebExtension-formaat. Max. 500KB.",
+      "testimonialQuote": "Eindelijk een tool die het Firefox-add-on-formaat begrijpt. Geen kapotte placeholders meer repareren na vertaling.",
+      "techSection": {
+        "formatNote": "Firefox WebExtensions gebruiken hetzelfde messages.json-formaat onder _locales/. Het veld \"default_locale\" in manifest.json is verplicht zodra de map _locales/ bestaat — als je het weglaat, wordt de add-on afgekeurd. De browser.i18n API leest locale strings tijdens runtime, met volledige ondersteuning voor $PLACEHOLDER$-substitutie.",
+        "storeNote": "AMO (addons.mozilla.org) toont de naam en beschrijving van je add-on in de locale van de reviewer wanneer _locales/ aanwezig is. Consistente vertalingen in alle locales verbeteren de goedkeuringskans in de store.",
+        "blogLink": {
+          "label": "Diepgaande uitleg over Firefox i18n →"
+        }
+      }
+    },
+    "edge": {
+      "extensionTerm": "Edge-extensies",
+      "extensionTermSingular": "Edge-extensie",
+      "storeName": "Microsoft Edge-add-ons",
+      "badge": "Speciaal gebouwd voor Edge-extensies",
+      "heroHighlight": "Edge-extensies",
+      "bestFor": "Edge-extensies",
+      "formatNote": "Alleen Edge-extensieformaat. Max. 500KB.",
+      "testimonialQuote": "Eindelijk een tool die het Edge-extensieformaat begrijpt. Geen kapotte placeholders meer repareren na vertaling.",
+      "techSection": {
+        "formatNote": "Microsoft Edge-extensies gebruiken het identieke Chromium i18n-formaat — dezelfde _locales/{locale}/messages.json-structuur als Chrome. Als je extensie al op Chrome is gericht, werkt de LocalePack-output voor Edge zonder enige aanpassing.",
+        "chromiumCompatNote": "Edge is gebouwd op Chromium. Elke _locales-ZIP die voor Chrome werkt, werkt ongewijzigd voor Edge.",
+        "storeNote": "De Microsoft Edge Add-ons-store leest _locales/ om gelokaliseerde extensienamen en -beschrijvingen te tonen aan gebruikers die de store in hun taal bekijken.",
+        "blogLink": {
+          "label": "Leer het Chromium i18n-formaat →"
+        }
+      }
+    },
+    "opera": {
+      "extensionTerm": "Opera-extensies",
+      "extensionTermSingular": "Opera-extensie",
+      "storeName": "Opera-add-ons",
+      "badge": "Speciaal gebouwd voor Opera-extensies",
+      "heroHighlight": "Opera-extensies",
+      "bestFor": "Opera-extensies",
+      "formatNote": "Alleen Opera-extensieformaat. Max. 500KB.",
+      "testimonialQuote": "Eindelijk een tool die het Opera-extensieformaat begrijpt. Geen kapotte placeholders meer repareren na vertaling.",
+      "techSection": {
+        "formatNote": "Opera-extensies zijn gebouwd op het Chromium WebExtension-platform — dezelfde _locales/{locale}/messages.json-structuur als Chrome. De chrome.i18n API is in Opera beschikbaar zonder aanpassingen, en de ZIP-uitvoer van LocalePack is direct compatibel.",
+        "chromiumCompatNote": "Opera is gebouwd op Chromium. Elke _locales-ZIP die voor Chrome werkt, werkt ook ongewijzigd voor Opera.",
+        "storeNote": "De Opera Addons-store bedient gebruikers in veel verschillende talen. Een complete _locales/-map verbetert de vindbaarheid aanzienlijk voor niet-Engelstalige gebruikers.",
+        "blogLink": {
+          "label": "Leer het Chromium i18n-formaat →"
+        }
+      }
+    },
+    "safari": {
+      "extensionTerm": "Safari-extensies",
+      "extensionTermSingular": "Safari-extensie",
+      "storeName": "App Store (Safari-extensies)",
+      "badge": "Speciaal gebouwd voor Safari-extensies",
+      "heroHighlight": "Safari-extensies",
+      "bestFor": "Safari-extensies",
+      "formatNote": "Alleen Safari WebExtension-formaat. Max. 500KB.",
+      "testimonialQuote": "Eindelijk een tool die het Safari-extensieformaat begrijpt. Geen gedoe meer met kapotte placeholders na vertaling.",
+      "techSection": {
+        "formatNote": "Safari Web Extensions gebruiken hetzelfde WebExtension-formaat als Chrome en Firefox — identieke _locales/{locale}/messages.json-structuur. Apple heeft het standaardformaat overgenomen om het eenvoudig te maken bestaande extensies te porten. De browser.i18n API is beschikbaar in Safari Web Extensions, en de uitvoer van LocalePack is volledig compatibel.",
+        "storeNote": "De Mac App Store en iOS App Store tonen de gelokaliseerde naam en beschrijving van je extensie wanneer _locales/ de taal van de gebruiker bevat. App Store Connect respecteert de localecodes in je _locales/-map.",
+        "blogLink": {
+          "label": "i18n-notities voor Safari Web Extensions →"
+        }
+      }
+    },
+    "nextjs": {
+      "extensionTerm": "Next.js-apps",
+      "extensionTermSingular": "Next.js-app",
+      "storeName": "Vercel / zelf gehost",
+      "badge": "Speciaal gebouwd voor next-intl & react-i18next",
+      "heroHighlight": "Next.js-apps",
+      "bestFor": "Next.js / React i18n",
+      "formatNote": "next-intl, react-i18next, i18next, eenvoudige JSON. Max. 500KB.",
+      "testimonialQuote": "We hebben onze next-intl messages.json geüpload en kregen binnen enkele minuten perfect gestructureerde locale-bestanden terug.",
+      "techSection": {
+        "formatNote": "Next.js i18n gebruikt geneste JSON-bestanden onder messages/ of locales/. LocalePack detecteert next-intl-, react-i18next- en i18next-formaten automatisch, behoudt '{variable}' en '{{variable}}' placeholders en verwerkt ICU-meervoudsberichten.",
+        "storeNote": "Deploy locale-bestanden naar je messages/ of public/locales/-directory. next-intl leest standaard uit messages/{locale}.json.",
+        "blogLink": {
+          "label": "Begrijp het messages.json-formaat →"
+        }
+      }
+    }
+  },
+  "breadcrumbs": {
+    "home": "Startpagina",
+    "guides": "Handleidingen",
+    "successCases": "Succesverhalen",
+    "browserLabels": {
+      "chrome": "Chrome-extensies",
+      "firefox": "Firefox-add-ons",
+      "edge": "Edge-extensies",
+      "safari": "Safari-extensies",
+      "opera": "Opera-extensies",
+      "nextjs": "Next.js-apps",
+      "i18next": "i18next JSON-lokalisatie",
+      "vue": "Vue.js-apps",
+      "react-i18next": "react-i18next-lokalisatie",
+      "react-native": "React Native-lokalisatie"
+    }
+  },
+  "privacy": {
+    "title": "Privacybeleid"
+  },
+  "terms": {
+    "title": "Servicevoorwaarden"
+  },
+  "support": {
+    "title": "Contact opnemen met support",
+    "backToHome": "Terug naar home",
+    "messageSent": "Bericht verzonden!",
+    "messageSentDesc": "We nemen zo snel mogelijk contact met je op.",
+    "sendAnother": "Nog een bericht sturen",
+    "cardDesc": "Heb je een vraag of probleem? We helpen je graag.",
+    "nameLabel": "Naam",
+    "nameOptional": "(optioneel)",
+    "namePlaceholder": "Je naam",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "Voer een geldig e-mailadres in",
+    "orderIdLabel": "Bestel-ID",
+    "orderIdPlaceholder": "bijv. abc123-def456",
+    "orderIdHelp": "Als je vraag over een specifieke bestelling gaat, voeg dan het bestel-ID toe",
+    "messageLabel": "Bericht",
+    "messagePlaceholder": "Beschrijf je probleem of vraag...",
+    "recaptchaRequired": "Voltooi de reCAPTCHA-verificatie.",
+    "sending": "Bezig met verzenden...",
+    "sendButton": "Bericht verzenden",
+    "directEmailText": "Je kunt ons ook rechtstreeks e-mailen op"
+  },
+  "auth": {
+    "signInTitle": "Inloggen op je account",
+    "signUpTitle": "Maak je account aan",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "Voer je e-mailadres in",
+    "passwordLabel": "Wachtwoord",
+    "passwordPlaceholder": "Voer je wachtwoord in",
+    "loading": "Laden...",
+    "signInButton": "Inloggen",
+    "signUpButton": "Registreren",
+    "orContinueWith": "Of ga verder met",
+    "newToPlatform": "Nieuw op ons platform?",
+    "alreadyHaveAccount": "Heb je al een account?",
+    "createAccount": "Een account aanmaken",
+    "signInToExisting": "Inloggen op een bestaand account",
+    "errors": {
+      "authRequired": "Authenticatie vereist",
+      "invalidCredentials": "Ongeldig e-mailadres of wachtwoord. Probeer het opnieuw.",
+      "signUpFailed": "Account aanmaken mislukt. Probeer het opnieuw.",
+      "googleSignInFailed": "Inloggen met Google is mislukt. Probeer het opnieuw.",
+      "generic": "Er is een fout opgetreden. Probeer het opnieuw.",
+      "passwordSameAsCurrent": "Het nieuwe wachtwoord moet verschillen van het huidige wachtwoord.",
+      "passwordMismatch": "Het nieuwe wachtwoord en het bevestigingswachtwoord komen niet overeen.",
+      "updatePasswordFailed": "Wachtwoord bijwerken mislukt.",
+      "incorrectPasswordDelete": "Onjuist wachtwoord. Verwijderen van het account is mislukt.",
+      "deleteAccountFailed": "Account verwijderen mislukt. Probeer het opnieuw.",
+      "updateAccountFailed": "Account bijwerken mislukt."
+    },
+    "success": {
+      "passwordUpdated": "Wachtwoord succesvol bijgewerkt.",
+      "accountUpdated": "Account succesvol bijgewerkt."
+    }
+  },
+  "dashboard": {
+    "copyToClipboard": "Kopiëren naar klembord",
+    "loading": "Laden...",
+    "getStarted": "Aan de slag"
+  },
+  "storeListing": {
+    "hero": {
+      "badge": "Vertaling van Chrome Web Store-vermelding",
+      "title": "Vertaal je",
+      "titleHighlight": "Chrome Web Store-vermelding",
+      "description": "Voer de naam van je extensie, korte beschrijving en winkelbeschrijving in. Ontvang vertalingen voor 52 locales in een kant-en-klare ZIP om te uploaden.",
+      "tryItNow": "Probeer het nu",
+      "trustBullets": {
+        "cwsReady": "CWS-klare output",
+        "charLimits": "Tekenlimieten afgedwongen",
+        "transparentPricing": "Transparante prijzen"
+      },
+      "codePreview": {
+        "source": "Bron (Engels)",
+        "output": "Duits (output)"
+      },
+      "localesBadge": "52 talen"
+    },
+    "howItWorks": {
+      "title": "Hoe het werkt",
+      "description": "Drie eenvoudige stappen om je Chrome Web Store-vermelding te lokaliseren. Geen bestandsupload nodig — typ gewoon je vermeldingstekst.",
+      "steps": {
+        "enterListing": {
+          "title": "Voer je vermelding in",
+          "description": "Vul 3 velden in: Extensienaam (75 tekens), Korte beschrijving (132 tekens) en Winkelbeschrijving (16.000 tekens). We valideren tekenlimieten in realtime."
+        },
+        "selectLanguages": {
+          "title": "Selecteer talen en bekijk de prijs",
+          "description": "Kies uit 52 talen. Bekijk transparante prijzen op basis van de lengte van je tekst voordat je betaalt."
+        },
+        "downloadZip": {
+          "title": "ZIP downloaden",
+          "description": "Betaal eenmalig via Stripe. We genereren _locales/'{lang}'/messages.json-bestanden met de sleutels appName, shortDesc en storeDesc — gebundeld in een ZIP."
+        }
+      }
+    },
+    "features": {
+      "title": "Gebouwd voor CWS-uitgevers",
+      "description": "Speciaal ontwikkeld voor vertaling van Chrome Web Store-vermeldingen. Geen generieke vertaaltool.",
+      "items": {
+        "cwsFormatAware": {
+          "title": "CWS-formaatbewust",
+          "description": "Speciaal gebouwd voor velden van Chrome Web Store-vermeldingen: Extensienaam (75 tekens), Korte beschrijving (132 tekens) en Winkelbeschrijving (16.000 tekens)."
+        },
+        "charLimitEnforcement": {
+          "title": "Handhaving van tekenlimieten",
+          "description": "Elke vertaling wordt per veld en per taal gevalideerd tegen de CWS-tekenlimieten. Geen handmatige controle nodig."
+        },
+        "marketingQuality": {
+          "title": "Vertalingen van marketingkwaliteit",
+          "description": "AI is afgestemd op marketingteksten — natuurlijke, overtuigende vertalingen die emoji, opmaak en merknamen behouden."
+        },
+        "zipExport": {
+          "title": "ZIP-export + automatiseringsscript",
+          "description": "Download een ZIP met de structuur _locales/'{lang}'/messages.json plus een automatiseringsscript om in bulk te uploaden naar het CWS-dashboard."
+        },
+        "parallelProcessing": {
+          "title": "Parallelle verwerking",
+          "description": "Alle 52 talen worden gelijktijdig vertaald. De meeste taken zijn binnen 5 minuten klaar."
+        },
+        "oneTimePayment": {
+          "title": "Eenmalige betaling",
+          "description": "Geen abonnementen, geen maandelijkse kosten. Betaal één keer per taak, download voor altijd."
+        }
+      }
+    },
+    "comparison": {
+      "title": "Waarom niet handmatig vertalen?",
+      "description": "52 talen × 3 velden = 156 afzonderlijke vertalingen. LocalePack doet het in minuten.",
+      "rows": {
+        "setupTime": "Insteltijd",
+        "charLimitEnforcement": "Handhaving van tekenlimieten",
+        "cwsFormatOutput": "Uitvoer in CWS-formaat",
+        "automationScript": "Automatiseringsscript inbegrepen",
+        "speed": "Snelheid (52 talen)",
+        "bestFor": "Beste voor"
+      },
+      "values": {
+        "twoMinutes": "2 minuten",
+        "hoursPerLanguage": "Uren per taal",
+        "thirtyMinutes": "30+ minuten",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Weken",
+        "hours": "Uren",
+        "cwsListings": "CWS-listings",
+        "oneToTwoLanguages": "1-2 talen",
+        "enterpriseWebApps": "Enterprise-webapps"
+      }
+    },
+    "faq": {
+      "title": "Veelgestelde vragen",
+      "description": "Alles wat je moet weten over het vertalen van CWS-listings.",
+      "crossLinksTitle": "Ook beschikbaar:",
+      "crossLinks": {
+        "chromeExtension": "Chrome-extensie",
+        "nextjs": "Next.js"
+      },
+      "items": {
+        "differenceVsExtension": {
+          "question": "Wat is het verschil tussen dit en de vertaling via de Chrome-extensie?",
+          "answer": "De Chrome-extensiemodule vertaalt je messages.json-bestand in de extensie (UI-teksten). Deze module vertaalt je Chrome Web Store-listing — de naam, korte beschrijving en volledige storebeschrijving die gebruikers op de storepagina zien. Beide leveren hetzelfde _locales/ ZIP-formaat op."
+        },
+        "charLimits": {
+          "question": "Wat zijn de tekenlimieten?",
+          "answer": "Extensienaam: max. 75 tekens, Korte beschrijving: max. 132 tekens, Storebeschrijving: max. 16.000 tekens. Deze limieten worden per taal afgedwongen — we zorgen ervoor dat elke vertaling binnen de CWS-limieten past."
+        },
+        "uploadTranslations": {
+          "question": "Hoe upload ik vertalingen naar de Chrome Web Store?",
+          "answer": "Je ZIP bevat een automatiseringsscript (automate.js). Open het CWS Developer Dashboard → tab Store Listing, plak het script in de DevTools-console, selecteer de map _locales en het vult automatisch alle talen in. Inclusief stapsgewijze handleiding."
+        },
+        "storeDescManifest": {
+          "question": "Wat gebeurt er met storeDesc in manifest.json?",
+          "answer": "De sleutel storeDesc wordt NIET gebruikt in manifest.json — die is alleen voor het CWS-dashboard. Je manifest.json verwijst naar appName en shortDesc via de placeholders __MSG_appName__ en __MSG_shortDesc__. De storebeschrijving wordt afzonderlijk geüpload via de CWS-UI."
+        },
+        "pricing": {
+          "question": "Hoe wordt de prijs berekend?",
+          "answer": "De prijs is gebaseerd op een minimumbedrag van $9.99 plus een prijs per taal die meegroeit met het aantal tokens in je tekst. Langere storebeschrijvingen = hogere prijzen. Je ziet de exacte prijs voordat je betaalt."
+        },
+        "emojiFormatting": {
+          "question": "Blijven emoji en opmaak behouden?",
+          "answer": "Ja. Onze AI behoudt emoji-tekens (🔥, ⭐, enz.), regeleinden, opsommingstekens, genummerde lijsten en merknamen precies zoals je ze hebt geschreven. Alleen de vertaalbare tekst wordt omgezet."
+        },
+        "supportedLanguages": {
+          "question": "Welke talen worden ondersteund?",
+          "answer": "We ondersteunen alle 52 Chrome Web Store-locales: Duits, Frans, Spaans, Japans, Koreaans, Chinees (Vereenvoudigd & Traditioneel), Arabisch, Hindi, Russisch en nog veel meer. Elke locale gebruikt de juiste CWS-locale-code."
+        },
+        "inExtensionStrings": {
+          "question": "Kan ik ook mijn in-extension-strings vertalen?",
+          "answer": "Ja! Gebruik onze Chrome-extensiemodule om je messages.json-bestand te vertalen voor in-extension UI-strings. Beide modules leveren hetzelfde _locales/ ZIP-formaat op, dus je kunt de outputs combineren."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "Vertrouwd door CWS-uitgevers",
+      "quotes": {
+        "quote1": {
+          "text": "Mijn CWS-listing handmatig vertalen naar 20 talen kostte me een hele dag. LocalePack deed alle 52 in minder dan 5 minuten.",
+          "author": "Alex R.",
+          "role": "Indie dev, Tab Manager-extensie"
+        },
+        "quote2": {
+          "text": "Alleen al het automatiseringsscript bespaarde me uren aan doorklikken in de CWS Dashboard-taalswitcher. Een absolute game-changer.",
+          "author": "Priya M.",
+          "role": "Extensie-uitgever"
+        },
+        "quote3": {
+          "text": "Tekenlimieten op vertaalde tekst waren altijd een hoofdpijndossier. LocalePack regelt het automatisch — geen afgekorte storebeschrijvingen meer.",
+          "author": "Jonas K.",
+          "role": "Chrome-extensiebureau"
+        }
+      },
+      "stats": {
+        "localesSupported": "Ondersteunde locales",
+        "fieldsPerLocale": "Velden per locale",
+        "readyToUpload": "Klaar om te uploaden"
+      }
+    },
+    "finalCta": {
+      "title": "Klaar om je Chrome Web Store-listing te lokaliseren?",
+      "description": "Eenmalig betalen • ZIP downloaden • In seconden uploaden naar CWS",
+      "tryLocalePack": "Probeer LocalePack"
+    },
+    "codeExample": {
+      "title": "Hoe CWS-listing-i18n werkt",
+      "descriptionPart1": "Chrome Web Store gebruikt dezelfde",
+      "descriptionPart2": "mapstructuur als in-extension i18n. De naam en korte beschrijving van je listing worden gerefereerd in",
+      "descriptionPart3": "via",
+      "descriptionPart4": "placeholders, terwijl de volledige storebeschrijving rechtstreeks wordt geüpload naar het CWS Dashboard.",
+      "folderStructureLabel": "_locales/-mapstructuur",
+      "messagesJsonLabel": "messages.json (per taal)",
+      "manifestJsonLabel": "manifest.json",
+      "charLimits": {
+        "appName": "appName",
+        "shortDesc": "shortDesc",
+        "storeDesc": "storeDesc",
+        "appNameLimit": "max 75 tekens",
+        "shortDescLimit": "max 132 tekens",
+        "storeDescLimit": "max 16.000 tekens"
+      },
+      "footerNote": "De Chrome Web Store toont automatisch de naam en korte beschrijving van je extensie in de locale van de bezoeker. De storebeschrijving moet per taal worden geüpload via het CWS Dashboard — LocalePack bevat een automatiseringsscript om dit in seconden te doen."
+    }
+  },
+  "storeListingEstimator": {
+    "badge": "Live prijsdemo",
+    "title": "Transparante prijscalculator",
+    "description": "Voer je listingtekst in, kies talen en bekijk de prijs voordat je betaalt.",
+    "enterListingTitle": "1. Voer je listing in",
+    "selectLanguagesTitle": "2. Selecteer talen",
+    "estimateTitle": "3. Jouw schatting",
+    "extensionNameLabel": "Extensienaam",
+    "shortDescLabel": "Korte beschrijving",
+    "storeDescLabel": "Store-beschrijving",
+    "extensionNamePlaceholder": "bijv. Donkere modus",
+    "shortDescPlaceholder": "bijv. Schakel Donkere modus in met één klik.",
+    "storeDescPlaceholder": "Volledige winkelbeschrijving...",
+    "fieldsNote": "3 velden → vertaald naar alle geselecteerde talen",
+    "fields": "Velden",
+    "fieldsValue": "3 (naam, kort, volledig)",
+    "finalPriceNote": "Definitieve prijs wordt berekend na het indienen op de afrekenpagina",
+    "selectedCount": "{selected} van {total} talen geselecteerd",
+    "languagesSelected": "Talen geselecteerd",
+    "oneTimePaymentNote": "Eenmalige betaling • Geen abonnement"
+  },
+  "server": {
+    "error": {
+      "ORDER_NOT_FOUND": "Bestelling niet gevonden",
+      "FILE_REQUIRED": "Bestand is vereist",
+      "FILE_NOT_UPLOADED": "Upload eerst een bestand",
+      "FILE_UPLOAD_FAILED": "Uploaden van bestand mislukt. Probeer het opnieuw.",
+      "INVALID_LANGUAGES": "Selecteer minstens één doeltaal",
+      "PRICE_MISMATCH": "De prijs is gewijzigd. Vernieuw de pagina en probeer het opnieuw.",
+      "ZIP_NOT_READY": "Je ZIP is nog niet klaar. Even wachten.",
+      "ORDER_RETRY_AFTER_DOWNLOAD": "Bestelling kan niet opnieuw worden geprobeerd na downloaden",
+      "ORDER_ALREADY_PAID": "Deze bestelling is al betaald",
+      "ORDER_ALREADY_REFUNDED": "Deze bestelling is al terugbetaald",
+      "NO_PAYMENT_RECORD": "Bestelling heeft geen betalingsgegevens",
+      "INVALID_ORDER_STATUS": "Bestelling heeft niet de vereiste status voor deze actie",
+      "STRIPE_SESSION_NOT_FOUND": "Geen betaalde betalingssessie gevonden voor deze bestelling",
+      "RECAPTCHA_REQUIRED": "reCAPTCHA-verificatie is vereist",
+      "RECAPTCHA_FAILED": "reCAPTCHA-verificatie is mislukt",
+      "TOKEN_NOT_AUTHORIZED": "Je bent niet gemachtigd om deze bestelling te openen",
+      "INVALID_TOKEN": "Ongeldige of verlopen sessietoken",
+      "ADMIN_KEY_NOT_CONFIGURED": "Beheerderstoegang is niet geconfigureerd",
+      "INVALID_ADMIN_KEY": "Ongeldige beheerdersgegevens",
+      "MISSING_STRIPE_SIGNATURE": "Ontbrekende betalingshandtekening",
+      "MISSING_RAW_BODY": "Ongeldig betalingsverzoek",
+      "WEBHOOK_PROCESSING_FAILED": "Betalingsverwerking is mislukt",
+      "UNKNOWN": "Er is een onverwachte fout opgetreden. Probeer het opnieuw."
+    }
+  }
+}

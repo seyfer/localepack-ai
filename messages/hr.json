@@ -1,0 +1,1912 @@
+{
+  "metadata": {
+    "title": "LocalePack - AI lokalizacija za Chrome proširenja",
+    "description": "Učitajte svoj izvorni messages.json, odaberite jezike, platite jednom i preuzmite ZIP s _locales spreman za objavu. Namjenski izrađeno za Chrome proširenja."
+  },
+  "common": {
+    "cookieConsent": {
+      "links": {
+        "privacyPolicy": "Pravila privatnosti",
+        "cookiePolicy": "Pravila o kolačićima"
+      },
+      "consentModal": {
+        "title": "Koristimo kolačiće",
+        "description": "Koristimo kolačiće kako bismo poboljšali vaše iskustvo pregledavanja i analizirali promet na web-mjestu. Klikom na \"Prihvati sve\" pristajete na našu upotrebu kolačića.",
+        "acceptAllBtn": "Prihvati sve",
+        "acceptNecessaryBtn": "Odbij sve",
+        "showPreferencesBtn": "Upravljaj postavkama"
+      },
+      "preferencesModal": {
+        "title": "Postavke kolačića",
+        "acceptAllBtn": "Prihvati sve",
+        "acceptNecessaryBtn": "Odbij sve",
+        "savePreferencesBtn": "Spremi postavke",
+        "closeIconLabel": "Zatvori",
+        "sections": {
+          "usage": {
+            "title": "Upotreba kolačića",
+            "description": "Koristimo kolačiće kako bismo osigurali osnovne funkcionalnosti web-stranice i poboljšali vaše online iskustvo. Možete odabrati prihvatiti ili odbiti svaku kategoriju kad god želite."
+          },
+          "necessary": {
+            "title": "Strogo nužni kolačići",
+            "description": "Ovi kolačići su nužni za ispravno funkcioniranje naše web-stranice. Bez ovih kolačića web-stranica ne bi ispravno radila."
+          },
+          "analytics": {
+            "title": "Analitički kolačići",
+            "description": "Ovi kolačići pomažu nam razumjeti kako posjetitelji stupaju u interakciju s našom web-stranicom prikupljanjem i anonimnim izvještavanjem informacija putem Google Analyticsa."
+          }
+        }
+      }
+    },
+    "brandName": "LocalePack",
+    "tryItNow": "Isprobajte odmah",
+    "seeExample": "Pogledajte primjer",
+    "continueToCheckout": "Nastavi na naplatu",
+    "tryLocalePack": "Isprobajte LocalePack",
+    "learnMore": "Saznajte više",
+    "all": "Sve",
+    "clear": "Očisti",
+    "searchLanguages": "Pretraži jezike...",
+    "localesCount": "{count} lokalizacija",
+    "privacyLink": "Privatnost",
+    "termsLink": "Uvjeti",
+    "supportLink": "Podrška",
+    "blogLink": "Vodiči",
+    "devGuidesLink": "Vodiči za razvojne programere",
+    "successCasesLink": "Primjeri uspjeha",
+    "browserDropdown": "Proširenje preglednika",
+    "chromeLink": "Chrome",
+    "firefoxLink": "Firefox",
+    "edgeLink": "Edge",
+    "operaLink": "Opera",
+    "safariLink": "Safari",
+    "nextjsLink": "Next.js",
+    "i18nextLink": "i18next",
+    "vueLink": "Vue.js",
+    "reactLink": "React",
+    "reactNativeLink": "React Native",
+    "frontEndDropdown": "Front-end",
+    "cwsListingLink": "CWS popis",
+    "menuOpen": "Otvori izbornik",
+    "menuClose": "Zatvori izbornik",
+    "mainNavLabel": "Glavna navigacija",
+    "mobileNavLabel": "Mobilna navigacija",
+    "toggleTheme": "Promijeni temu",
+    "noLanguageFound": "Nije pronađen nijedan jezik.",
+    "statusLink": "Status",
+    "copyright": "© {year} LocalePack. Sva prava pridržana.",
+    "translatedWith": "Ovaj je projekt preveden uz pomoć",
+    "selectLanguage": "Odaberite jezik",
+    "localeLabels": {
+      "en": "Engleski"
+    }
+  },
+  "hero": {
+    "badge": "Namjenski izrađeno za Chrome proširenja",
+    "title": "AI lokalizacija za",
+    "titleHighlight": "Chrome proširenja",
+    "description": "Učitajte svoj izvorni messages.json, odaberite ciljne jezike, platite jednom i preuzmite ZIP _locales spreman za objavu.",
+    "trustBullets": {
+      "placeholderSafe": "Prijevodi sigurni za zamjenske varijable",
+      "browserCompliant": "Usklađeno s {browserName} messages.json",
+      "transparentPricing": "Transparentne cijene"
+    },
+    "codePreview": {
+      "source": "Izvorni jezik (primjer)",
+      "output": "Njemački (izlaz)"
+    }
+  },
+  "howItWorks": {
+    "title": "Kako funkcionira",
+    "description": "Tri jednostavna koraka za lokalizaciju vašeg {extensionTermSingular}. Prijevodi se pokreću nakon plaćanja — stavljamo zadatke u red i generiramo ZIP za nekoliko minuta.",
+    "steps": {
+      "upload": {
+        "title": "Prenesi",
+        "description": "Ispustite svoju izvornu datoteku messages.json. Odmah je analiziramo i provjeravamo format za {extensionTermSingular}."
+      },
+      "selectLanguages": {
+        "title": "Odaberite jezike i pogledajte cijenu",
+        "description": "Birajte između 52 jezika. Prije plaćanja pogledajte transparentnu cijenu na temelju veličine vaše datoteke."
+      },
+      "downloadZip": {
+        "title": "Preuzmite ZIP",
+        "description": "Platite jednom putem Stripea. Generiramo sve datoteke _locales/'{'lang'}'/messages.json i pakiramo ih u ZIP."
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Demo cijena uživo",
+    "title": "Transparentni kalkulator cijena",
+    "description": "Točno saznajte koliko ćete platiti prije učitavanja. Konačna ponuda izračunava se nakon učitavanja na temelju duljine nizova i odabranih jezika.",
+    "uploadStep": {
+      "title": "1. Učitaj datoteku",
+      "dropzone": "Ovdje ispustite messages.json",
+      "clickToBrowse": "ili kliknite za pregled",
+      "formatNote": "Samo format Chrome ekstenzije. Maks. 500 KB."
+    },
+    "languageStep": {
+      "title": "2. Odaberite jezike",
+      "selectedCount": "Odabrano {selected} od {total} jezika"
+    },
+    "estimateStep": {
+      "title": "3. Vaša procjena",
+      "languagesSelected": "Odabrani jezici",
+      "finalPriceNote": "Konačna cijena izračunava se nakon učitavanja datoteke na stranici naplate",
+      "oneTimePayment": "Jednokratno plaćanje",
+      "noSubscription": "Bez pretplate"
+    }
+  },
+  "features": {
+    "title": "Stvoreno za developere",
+    "description": "Namjenski izrađeno za format lokalizacije {extensionTermSingular}. Nije generički alat za prevođenje.",
+    "items": {
+      "chromeFormat": {
+        "title": "Podržava format {browserName}",
+        "description": "Izrađeno posebno za strukturu {extensionTermSingular} messages.json uz podršku za message, description i placeholders."
+      },
+      "placeholderProtection": {
+        "title": "Zaštita placeholdera",
+        "description": "Točno čuva $PLACEHOLDER$ sintaksu kakva jest. Vaše varijable ostaju netaknute na svim jezicima."
+      },
+      "descriptionContext": {
+        "title": "Kontekst opisa",
+        "description": "Čitamo vaša polja description i koristimo ih kao kontekstualne smjernice za preciznije AI prijevode."
+      },
+      "zipExport": {
+        "title": "Spremno za ZIP izvoz",
+        "description": "Preuzmite ZIP s ispravnom strukturom mapa _locales/'{'lang'}'/messages.json. Ubacite ga u svoju ekstenziju."
+      },
+      "parallelProcessing": {
+        "title": "Paralelna obrada",
+        "description": "Svi jezici prevode se istovremeno. Većina zadataka završi za manje od 5 minuta."
+      },
+      "oneTimePayment": {
+        "title": "Jednokratno plaćanje",
+        "description": "Bez pretplata, bez mjesečnih naknada. Platite jednom po zadatku, preuzmite zauvijek."
+      }
+    }
+  },
+  "comparison": {
+    "title": "Zašto ne koristiti generičke alate?",
+    "description": "Alati za prevođenje opće namjene ne razumiju format {extensionTermSingular}.",
+    "columns": {
+      "localePack": "LocalePack",
+      "manualTranslation": "Ručni prijevod",
+      "genericTms": "Generički TMS"
+    },
+    "rows": {
+      "setupTime": "Vrijeme postavljanja",
+      "costTransparency": "Transparentnost troškova",
+      "formatSafety": "Sigurnost formata {browserName}",
+      "placeholderProtection": "Zaštita placeholdera",
+      "speed": "Brzina (52 jezika)",
+      "bestFor": "Najbolje za"
+    },
+    "values": {
+      "twoMinutes": "2 minute",
+      "hoursPerLanguage": "Sati po jeziku",
+      "thirtyMinutes": "30+ minuta",
+      "lessThanFiveMin": "< 5 min",
+      "weeks": "Tjedni",
+      "hours": "Sati",
+      "chromeExtensions": "Chrome proširenja",
+      "smallProjects": "Mali projekti",
+      "enterpriseWebApps": "Enterprise web aplikacije"
+    }
+  },
+  "notFound": {
+    "title": "Stranica nije pronađena",
+    "description": "Stranica koju tražite možda je uklonjena, preimenovana ili je privremeno nedostupna.",
+    "backHome": "Natrag na početnu"
+  },
+  "successCasesSection": {
+    "title": "Primjeri uspjeha",
+    "subtitle": "Stvarni projekti koji su koristili LocalePack kako bi dosegli globalnu publiku na do 52 jezika.",
+    "viewAll": "Pogledajte sve primjere uspjeha"
+  },
+  "testimonials": {
+    "title": "Povjerenje developera proširenja",
+    "quotes": {
+      "quote1": {
+        "text": "Uštedjelo mi je sate zamornog posla. Učitao sam svoj messages.json i dobio savršene prijevode u točno onom formatu koji mi je trebao.",
+        "author": "Sarah K.",
+        "role": "Neovisna developerica, AdBlock proširenje"
+      },
+      "quote2": {
+        "text": "Napokon alat koji razumije format Chrome proširenja. Nema više popravljanja pokvarenih placeholdera nakon prijevoda.",
+        "author": "Marcus T.",
+        "role": "Održavatelj proširenja"
+      },
+      "quote3": {
+        "text": "Transparentne cijene bile su presudne. Točno sam znao koliko ću platiti prije nego što sam išta učitao.",
+        "author": "Dev J.",
+        "role": "Suradnik na open sourceu"
+      }
+    },
+    "stats": {
+      "localesSupported": "Podržani jezici",
+      "placeholderSafe": "Izlaz siguran za placeholder-e",
+      "readyToShip": "Spremno za isporuku"
+    }
+  },
+  "faq": {
+    "title": "Često postavljana pitanja",
+    "description": "Sve što trebate znati o LocalePacku.",
+    "items": {
+      "fileFormat": {
+        "question": "Koji format datoteke podržavate?",
+        "answer": "Podržavamo format {extensionTermSingular} messages.json. Učitajte na bilo kojem izvornom jeziku — naš AI ga automatski prepoznaje. Svaka datoteka treba sadržavati ključeve poruka s poljem 'message', opcionalnim poljem 'description' i opcionalnim poljem 'placeholders'. Validiramo format pri učitavanju i odbijamo neispravne datoteke."
+      },
+      "placeholders": {
+        "question": "Prevodi li se placeholderi poput $PLACEHOLDER$?",
+        "answer": "Ne — čuvamo ih točno onakvima kakvi jesu. Naš AI je treniran da prepozna Chrome sintaksu placeholdera ($PLACEHOLDER$) i ostavi je netaknutom u svim prijevodima. Okolni tekst se prevodi, dok placeholderi ostaju nepromijenjeni."
+      },
+      "pricing": {
+        "question": "Kako se izračunava cijena?",
+        "answer": "Cijena se temelji na minimalnoj naknadi od $9.99 plus trošku po jeziku koji se skalira s brojem tokena u vašoj datoteci. Veće datoteke = veće cijene. Također nudimo opcionalnu Prioritetnu obradu (+$5) kako biste preskočili red i završili unutar 1 sata. Točnu cijenu vidite nakon učitavanja datoteke."
+      },
+      "translationTime": {
+        "question": "Koliko traje prijevod?",
+        "answer": "Većina poslova završi za manje od 5 minuta. Sve jezike obrađujemo paralelno koristeći GPT-5. Prioritetni poslovi obrađuju se ispred reda i obično završe za 1–2 minute."
+      },
+      "fileStorage": {
+        "question": "Pohranjujete li moje datoteke?",
+        "answer": "Pohranjujemo vašu izvornu datoteku i generirane prijevode 7 dana kako biste ih mogli ponovno preuzeti. Nakon 7 dana sve se datoteke trajno brišu. Nikada ne dijelimo vaš sadržaj s trećim stranama osim putem OpenAI API-ja (koji je potreban za prijevod)."
+      },
+      "supportedLanguages": {
+        "question": "Koji su jezici podržani?",
+        "answer": "Podržavamo 52 lokaliteta koji pokrivaju sve glavne jezike {storeName} trgovine: njemački, francuski, španjolski, talijanski, portugalski (Brazil i Portugal), japanski, korejski, kineski (pojednostavljeni i tradicionalni), arapski, hindski, ruski i mnoge druge. Svaki lokalitet koristi ispravan kod lokaliteta (npr. pt_BR, zh_CN)."
+      },
+      "otherBrowsers": {
+        "question": "Podržavate li druge preglednike osim {browserName}?",
+        "answer": "Da! LocalePack podržava lokalizaciju proširenja za sve glavne preglednike. Format messages.json dijeli se među platformama za proširenja preglednika."
+      }
+    },
+    "comingSoon": "Uskoro"
+  },
+  "finalCta": {
+    "title": "Spremni poslati svoj {extensionTermSingular} globalno?",
+    "description": "Platite jednom - Preuzmite ZIP - Pošaljite globalno"
+  },
+  "exampleModal": {
+    "title": "Primjer izlaza",
+    "description": "Pogledajte kako LocalePack pretvara vaš izvorni messages.json u ZIP spreman za isporuku.",
+    "input": "Ulaz",
+    "output": "Izlaz",
+    "inputFile": "messages.json (izvor)",
+    "outputFile": "de/messages.json (njemački)",
+    "zipStructure": "Struktura ZIP datoteke",
+    "zipInstruction": "Raspakirajte sadržaj ZIP-a izravno u korijenski direktorij vaše ekstenzije. Mapa _locales spremna je za upotrebu.",
+    "moreFolders": "... ({count} dodatnih mapa)"
+  },
+  "checkout": {
+    "title": "Naplata",
+    "description": "Odaberite što želite prevesti",
+    "tabExtension": "Ekstenzija preglednika",
+    "tabStoreListing": "Opis u trgovini",
+    "backToHome": "Natrag na početnu",
+    "orderType": {
+      "label": "Vrsta narudžbe",
+      "browser": "Ekstenzija preglednika",
+      "nextjs": "Next.js (next-intl)",
+      "i18next": "i18next / React Native",
+      "vue": "Vue (vue-i18n)"
+    },
+    "fileUpload": {
+      "dragAndDrop": "Povucite i ispustite svoj messages.json ovdje ili kliknite za pregled",
+      "dragAndDropMultiple": "Povucite i ispustite svoje .json datoteke prostora imena ovdje ili kliknite za pregled",
+      "dragAndDropVue": "Povucite i ispustite svoju datoteku lokalizacije (.json ili .yaml) ovdje ili kliknite za pregled",
+      "dropHere": "Ispustite svoju datoteku ovdje...",
+      "accepted": "Prihvaćeno: .json datoteke do 50MB",
+      "acceptedMultiple": "Prihvaćeno: više .json datoteka prostora imena (npr. common.json, auth.json)",
+      "acceptedVue": "Prihvaćeno: .json ili .yaml datoteke lokalizacije do 50MB",
+      "uploading": "Učitavanje...",
+      "processing": "Obrada datoteke...",
+      "success": "{fileName} - otkriveno {tokenCount} tokena",
+      "clickToReupload": "Kliknite ili povucite za učitavanje druge datoteke",
+      "clickToRetry": "Kliknite ili povucite za ponovni pokušaj",
+      "retry": "Ponovno pokušaj učitavanje",
+      "errorInvalidJson": "Prenesite .json datoteku",
+      "errorFileTooLarge": "Veličina datoteke mora biti manja od 50MB",
+      "errorInvalidFormat": "Neispravan JSON format",
+      "errorUploadFailed": "Učitavanje datoteke nije uspjelo. Pokušajte ponovno.",
+      "errorValidationFailed": "Vaša datoteka ima pogreške provjere valjanosti:",
+      "restoring": "Vraćamo vašu narudžbu...",
+      "restorationFailed": "Nije moguće vratiti vašu prethodnu narudžbu. Molimo ponovno prenesite datoteku.",
+      "sessionError": "Povezivanje sa serverom nije uspjelo. Molimo pokušajte ponovno ili osvježite stranicu."
+    },
+    "sourceLanguage": {
+      "label": "Izvorni jezik",
+      "placeholder": "Odaberite izvorni jezik",
+      "autoDetected": "(Automatski prepoznato putem AI-ja)"
+    },
+    "extensionName": {
+      "label": "Naziv ekstenzije (neobavezno)",
+      "projectLabel": "Naziv projekta (neobavezno)",
+      "placeholder": "Moja ekstenzija",
+      "projectPlaceholder": "Moj naziv projekta",
+      "translateCheckbox": "Prevedi naziv ekstenzije",
+      "projectTranslateCheckbox": "Prevedi naziv projekta"
+    },
+    "targetLanguages": {
+      "title": "Ciljni jezici",
+      "selectedCount": "Odabrano: {selected}/{total}",
+      "selectAll": "Odaberi sve",
+      "deselectAll": "Poništi odabir svega",
+      "minRequired": "Molimo odaberite barem jedan ciljni jezik"
+    },
+    "priority": {
+      "label": "Prioritetna obrada +$5.00",
+      "description": "Vaši će se prijevodi obraditi brže (unutar 1 sata)"
+    },
+    "priceSummary": {
+      "title": "Sažetak cijene",
+      "tokensDetected": "Otkriveni tokeni",
+      "languagesSelected": "Odabrani jezici",
+      "pricePerLanguage": "Cijena po jeziku",
+      "priorityProcessing": "Prioritetna obrada",
+      "total": "Ukupno"
+    },
+    "payment": {
+      "emailLabel": "E-mail za potvrdu narudžbe",
+      "emailPlaceholder": "you@example.com",
+      "emailHelp": "Na ovaj e-mail poslat ćemo vam poveznicu za preuzimanje i novosti o narudžbi",
+      "emailError": "Molimo unesite valjanu e-mail adresu",
+      "payButton": "Plati putem Stripea",
+      "payButtonWithPrice": "Plati putem Stripea - ${price}",
+      "uploadFirst": "Prenesite datoteku za nastavak",
+      "redirecting": "Preusmjeravanje na Stripe...",
+      "errorPriceMismatch": "Cijena se promijenila. Molimo osvježite stranicu i pokušajte ponovno.",
+      "errorNoOrder": "Narudžba nije pronađena. Molimo prvo prenesite datoteku.",
+      "errorInvalidOrder": "Nevažeća narudžba. Molimo pokušajte ponovno.",
+      "errorAlreadyPaid": "Ova je narudžba već plaćena.",
+      "errorCheckoutFailed": "Obrada naplate nije uspjela. Molimo pokušajte ponovno.",
+      "retry": "Pokušaj ponovno s plaćanjem"
+    },
+    "detectedFormat": {
+      "label": "Otkriven format",
+      "chrome": "Chrome proširenje",
+      "next-intl": "next-intl",
+      "react-i18next": "react-i18next",
+      "i18next": "i18next",
+      "simple-json": "Jednostavni JSON",
+      "vue-i18n": "Vue i18n"
+    },
+    "icuWarning": {
+      "title": "Otkrivene su ICU poruke s množinom",
+      "description": "Uključena je naknada za složenost od 5 $ — ICU sintaksa je sačuvana u svim prijevodima."
+    },
+    "outputStructure": {
+      "title": "Struktura izlaza",
+      "singleFile": "Jedna datoteka po lokalizaciji",
+      "singleFileDesc": "{locale}.json — ubacite u mapu messages/",
+      "localeFolders": "Mape lokalizacija",
+      "localeFoldersDesc": "{locale}/messages.json"
+    },
+    "reuploadDialog": {
+      "title": "Zamijeniti trenutnu datoteku?",
+      "description": "Već imate učitanu datoteku. Učitavanje nove datoteke zamijenit će trenutnu i resetirati vašu narudžbu.",
+      "cancel": "Odustani",
+      "replace": "Zamijeni datoteku"
+    },
+    "storeListing": {
+      "extensionNameLabel": "Naziv proširenja",
+      "extensionNamePlaceholder": "npr. Dark Mode za Chrome",
+      "extensionNameHelper": "Prikazuje se u Chrome web-trgovini i na alatnoj traci preglednika",
+      "shortDescLabel": "Kratki opis",
+      "shortDescPlaceholder": "npr. Uključite tamni način rada za Chrome preglednik jednim klikom.",
+      "shortDescHelper": "Prikazuje se ispod naziva proširenja u rezultatima pretraživanja",
+      "storeDescLabel": "Opis u trgovini",
+      "storeDescPlaceholder": "Puni opis vašeg proširenja kako je prikazan na stranici s popisom u Chrome web-trgovini...",
+      "storeDescHelper": "Puni opis popisa vidljiv na stranici trgovine vašeg proširenja",
+      "estimatingPrice": "Procjenjujem cijenu...",
+      "downloadScriptText": "Ovdje preuzmite skriptu za automatizaciju.",
+      "readHowToUsePrefix": "Pročitajte kako je koristiti",
+      "readHowToUseLinkText": "u nastavku"
+    }
+  },
+  "checkoutSuccess": {
+    "title": "Plaćanje uspješno",
+    "heading": "Plaćanje uspješno!",
+    "description": "Vaše je plaćanje uspješno obrađeno. Preusmjeravamo vas na vašu narudžbu...",
+    "redirectingTo": "Preusmjeravanje na stranicu narudžbe...",
+    "manualRedirect": "Ako niste automatski preusmjereni, kliknite ovdje"
+  },
+  "checkoutCancel": {
+    "title": "Plaćanje otkazano",
+    "heading": "Plaćanje otkazano",
+    "description": "Vaše je plaćanje otkazano. S vašeg računa nije naplaćeno ništa.",
+    "returnToCheckout": "Povratak na naplatu",
+    "settingsPreserved": "Vaše odabrane datoteke i jezici su sačuvani."
+  },
+  "order": {
+    "title": "Status narudžbe",
+    "description": "Pratite napredak prijevoda i preuzmite svoj localepack",
+    "backToHome": "Natrag na početnu",
+    "status": {
+      "loading": "Učitavanje statusa narudžbe...",
+      "inProgress": {
+        "title": "Prijevod u tijeku",
+        "subtitle": "Prevodiмо vaše proširenje na više jezika"
+      },
+      "preparingZip": {
+        "title": "Pripremamo vaš ZIP...",
+        "subtitle": "Još malo! Pakiramo vaše prijevode"
+      },
+      "complete": {
+        "title": "Prijevod dovršen!",
+        "subtitle": "Vaš localepack je spreman za preuzimanje"
+      },
+      "failed": {
+        "title": "Prijevod nije uspio",
+        "subtitle": "Nešto je pošlo po zlu s vašom narudžbom",
+        "message": "Nešto je pošlo po zlu s vašom narudžbom prijevoda. U nastavku možete ponovno pokušati prevođenje.",
+        "retry": "Ponovno pokušaj prevođenje",
+        "retrying": "Ponovni pokušaj...",
+        "retryError": "Ponovni pokušaj nije uspio. Pokušajte ponovno kasnije."
+      },
+      "canceled": {
+        "title": "Narudžba otkazana",
+        "subtitle": "Ova narudžba je otkazana",
+        "message": "Ova narudžba prijevoda je otkazana. Ako smatrate da je ovo pogreška, kontaktirajte podršku."
+      }
+    },
+    "progress": {
+      "count": "{completed} od {total} jezika dovršeno"
+    },
+    "languages": {
+      "title": "Napredak po jezicima"
+    },
+    "download": {
+      "preparing": "Pripremamo vaš ZIP...",
+      "button": "Preuzmi localepack.zip",
+      "downloading": "Preuzimanje...",
+      "error": "Preuzimanje nije uspjelo. Pokušajte ponovno.",
+      "zipContains": {
+        "title": "Vaš ZIP sadrži:",
+        "files": "• {count} jezičnih datoteka u strukturi _locales/",
+        "ready": "• Spremno za predaju u Chrome Web Store"
+      }
+    },
+    "info": {
+      "canClose": {
+        "title": "Možete zatvoriti ovu stranicu i vratiti se kasnije",
+        "description": "Također ćemo vam poslati e-mail kada vaši prijevodi budu spremni."
+      }
+    },
+    "orderUrl": {
+      "label": "URL vaše narudžbe:"
+    },
+    "error": {
+      "title": "Pogreška veze",
+      "retry": "Pokušaj ponovno"
+    }
+  },
+  "nextjs": {
+    "hero": {
+      "badge": "Namjenski izrađeno za Next.js i18n",
+      "title": "AI lokalizacija za",
+      "titleHighlight": "Next.js aplikacije",
+      "description": "Učitajte svoju JSON datoteku prijevoda, odaberite ciljne jezike, platite jednom i preuzmite gotove locale datoteke spremne za upotrebu.",
+      "trustBullets": {
+        "icuSafe": "Sigurno za ICU i placeholder-e",
+        "formats": "next-intl / react-i18next",
+        "pricing": "Transparentne cijene"
+      },
+      "codePreview": {
+        "source": "Izvor (engleski)",
+        "output": "Njemački (izlaz)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kako funkcionira",
+      "description": "Tri jednostavna koraka za lokalizaciju vaše Next.js aplikacije. Prijevodi se pokreću nakon plaćanja—stavljamo zadatke u red i generiramo datoteke u nekoliko minuta.",
+      "steps": {
+        "upload": {
+          "title": "Prenesi",
+          "description": "Povucite i ispustite svoju JSON datoteku prijevoda (next-intl, react-i18next ili jednostavni JSON). Format prepoznajemo automatski."
+        },
+        "selectLanguages": {
+          "title": "Odaberite jezike i pogledajte cijenu",
+          "description": "Birajte između 52 jezika. Prije plaćanja vidite transparentnu cijenu na temelju veličine i složenosti vaše datoteke."
+        },
+        "downloadTranslations": {
+          "title": "Preuzmite prijevode",
+          "description": "Platite jednokratno putem Stripea. Generiramo datoteke lokalizacije uz očuvanje vaše ugniježđene strukture, ICU poruka i rezerviranih mjesta."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo cijena uživo",
+      "title": "Transparentni kalkulator cijena",
+      "description": "Točno vidite koliko ćete platiti prije učitavanja. Konačna ponuda izračunava se nakon učitavanja na temelju složenosti datoteka i odabranih jezika.",
+      "uploadStep": {
+        "title": "1. Učitaj datoteku",
+        "dropzone": "Ovdje ispustite JSON datoteku",
+        "clickToBrowse": "ili kliknite za pregled",
+        "formatNote": "next-intl, react-i18next ili ravni JSON. Maks. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Odaberite jezike",
+        "selectedCount": "Odabrano {selected} od {total} jezika"
+      },
+      "estimateStep": {
+        "title": "3. Vaša procjena",
+        "languagesSelected": "Odabrani jezici",
+        "finalPriceNote": "Konačna cijena izračunava se nakon učitavanja datoteke na stranici naplate",
+        "oneTimePayment": "Jednokratno plaćanje",
+        "noSubscription": "Bez pretplate"
+      }
+    },
+    "features": {
+      "title": "Izrađeno za Next.js developere",
+      "description": "Namjenski izrađeno za Next.js i18n datoteke prijevoda. Nije generički alat za prevođenje.",
+      "items": {
+        "multiFormat": {
+          "title": "Podrška za više formata",
+          "description": "Podržava next-intl, react-i18next, i18next i jednostavni ravni JSON. Format automatski prepoznajemo pri učitavanju."
+        },
+        "icuSafety": {
+          "title": "Sigurnost ICU poruka",
+          "description": "Očuva ICU plural/select sintaksu poput '{count, plural, one {# item} other {# items}}' u svim prijevodima."
+        },
+        "nestedJson": {
+          "title": "Svjesno ugniježđenog JSON-a",
+          "description": "Rukuje duboko ugniježđenim JSON strukturama. Hijerarhija vaših namespaceova u izlaznim datotekama ostaje točno očuvana."
+        },
+        "readyOutput": {
+          "title": "Izlaz spreman za upotrebu",
+          "description": "Preuzmite prevedene JSON datoteke po lokalizaciji. Ubacite ih u svoju mapu messages/ ili locales/ i objavite."
+        },
+        "parallel": {
+          "title": "Paralelna obrada",
+          "description": "Svi jezici prevode se istovremeno. Većina zadataka završi za manje od 5 minuta."
+        },
+        "oneTimePayment": {
+          "title": "Jednokratno plaćanje",
+          "description": "Bez pretplata, bez mjesečnih naknada. Platite jednom po zadatku, preuzmite zauvijek."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kako radi Next.js i18n",
+      "description": "Next.js aplikacije koje koriste next-intl ili react-i18next pohranjuju prijevode u JSON datotekama po lokalizaciji. LocalePack ih sve generira iz vaše izvorne datoteke.",
+      "folderTitle": "Struktura mape messages/",
+      "usageTitle": "Korištenje next-intl",
+      "infoCards": {
+        "runtime": "Runtime API",
+        "config": "Konfiguracijska datoteka",
+        "placeholders": "Placeholder-i",
+        "plurals": "Množina"
+      }
+    },
+    "comparison": {
+      "title": "Zašto ne koristiti generičke alate?",
+      "description": "Alati za prevođenje opće namjene ne razumiju Next.js i18n format, ICU poruke ni ugniježđene JSON strukture.",
+      "rows": {
+        "setupTime": "Vrijeme postavljanja",
+        "costTransparency": "Transparentnost troškova",
+        "nestedJson": "Podrška za ugniježđeni JSON",
+        "icuSafety": "Sigurnost ICU poruka",
+        "speed": "Brzina (52 jezika)",
+        "bestFor": "Najbolje za"
+      },
+      "values": {
+        "twoMinutes": "2 minute",
+        "hoursPerLanguage": "Sati po jeziku",
+        "thirtyMinutes": "30+ minuta",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Tjedni",
+        "hours": "Sati",
+        "nextjsApps": "Next.js aplikacije",
+        "smallProjects": "Mali projekti",
+        "enterpriseCms": "Enterprise CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Povjerenje Next.js developera",
+      "quotes": {
+        "quote1": {
+          "text": "Uštedjelo mi je dane posla. Učitao sam svoj next-intl JSON i dobio savršeno strukturirane prijevode s netaknutim ICU množinama.",
+          "author": "Alex R.",
+          "role": "Full-stack developer, SaaS aplikacija"
+        },
+        "quote2": {
+          "text": "Napokon alat koji razumije ugniježđeni JSON i ne kvari moje ICU poruke. Izlaz se odmah uklapa u moju mapu messages/.",
+          "author": "Lisa M.",
+          "role": "Next.js programer"
+        },
+        "quote3": {
+          "text": "Transparentne cijene bile su presudne. Točno sam znao koliko ću platiti prije nego što sam išta učitao.",
+          "author": "Dev J.",
+          "role": "Suradnik na open sourceu"
+        }
+      },
+      "stats": {
+        "localesSupported": "Podržani jezici",
+        "icuSafe": "ICU-siguran izlaz",
+        "readyToShip": "Spremno za isporuku"
+      }
+    },
+    "faq": {
+      "title": "Često postavljana pitanja",
+      "description": "Sve što trebate znati o LocalePacku za Next.js.",
+      "browserLinksTitle": "Dostupno i za proširenja preglednika:",
+      "items": {
+        "formats": {
+          "question": "Koje i18n formate podržavate?",
+          "answer": "Podržavamo next-intl, react-i18next, i18next i jednostavne ravne JSON datoteke s parovima ključ–vrijednost. Učitajte na bilo kojem izvornom jeziku—naš AI automatski prepoznaje format i izvorni jezik. Pri učitavanju provjeravamo strukturu datoteke i odbijamo neispravne datoteke."
+        },
+        "icuPlurals": {
+          "question": "Podržavate li ICU poruke za množinu i odabir?",
+          "answer": "Da—u potpunosti podržavamo ICU format poruka. Pravila množine poput '{count, plural, one {# item} other {# items}}' prevode se ispravno uz očuvanu ICU sintaksu. Nakon prijevoda provjeravamo strukturu kako bismo osigurali da ništa nije pokvareno."
+        },
+        "nestedJson": {
+          "question": "Što je s ugniježđenim JSON strukturama?",
+          "answer": "Podržavamo duboko ugniježđene JSON objekte bilo koje dubine. Hijerarhija vaših namespaceova u izlazu se čuva točno. Ključevi se nikad ne prevode—prevode se samo završne string vrijednosti."
+        },
+        "placeholders": {
+          "question": "Čuvate li placeholdere poput '{name}' i '{{variable}}'?",
+          "answer": "Apsolutno. Prepoznajemo sintaksu placeholdera vašeg formata ('{name}' za next-intl, '{{name}}' za react-i18next) i čuvamo ih točno onakvima kakvi jesu u svim prijevodima."
+        },
+        "pricing": {
+          "question": "Kako se izračunava cijena?",
+          "answer": "Cijena se temelji na minimalnoj naknadi od $9.99 plus trošak po jeziku koji se skalira s brojem tokena u vašoj datoteci. Veće ili složenije datoteke (ICU poruke, duboko ugniježđivanje) mogu koštati nešto više. Točnu cijenu vidite nakon učitavanja datoteke."
+        },
+        "translationTime": {
+          "question": "Koliko traje prijevod?",
+          "answer": "Većina poslova završi za manje od 5 minuta. Sve jezike obrađujemo paralelno koristeći GPT-5. Prioritetni poslovi obrađuju se ispred reda i obično završe za 1–2 minute."
+        },
+        "outputFormat": {
+          "question": "Koji je izlazni format?",
+          "answer": "Dobivate jednu JSON datoteku po lokalizaciji (npr. de.json, fr.json, ja.json) s potpuno istom ugniježđenom strukturom kao u vašoj izvornoj datoteci. Ubacite ih u mapu messages/ ili locales/ i spremne su za korištenje."
+        },
+        "browserExtensions": {
+          "question": "Podržavate li i proširenja preglednika?",
+          "answer": "Da! LocalePack također podržava format messages.json za proširenja Chromea, Firefoxa, Edgea, Opere i Safarija, uz potpunu zaštitu placeholdera i ZIP izlaz u _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Spremni lansirati svoju Next.js aplikaciju globalno?",
+      "description": "Platite jednom • Preuzmite locale datoteke • Lansirajte globalno"
+    },
+    "exampleModal": {
+      "title": "Primjer izlaza",
+      "description": "Pogledajte kako LocalePack pretvara vaš Next.js i18n JSON u locale datoteke spremne za korištenje.",
+      "inputLabel": "Ulaz",
+      "outputLabel": "Izlaz",
+      "inputFile": "messages/en.json",
+      "outputFile": "messages/de.json",
+      "outputStructure": "Struktura izlaznih datoteka",
+      "outputNote": "Ubacite JSON datoteke u mapu messages/. Svaka datoteka čuva vašu točnu ugniježđenu strukturu."
+    }
+  },
+  "i18next": {
+    "hero": {
+      "badge": "Namjenski izrađeno za i18next",
+      "title": "AI lokalizacija za",
+      "titleHighlight": "i18next aplikacije",
+      "description": "Učitajte svoje namespace JSON datoteke, odaberite ciljne jezike, platite jednom i preuzmite ZIP s locales datotekama spremnim za korištenje.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' i sigurno za množinu",
+        "formats": "Više namespaceova",
+        "pricing": "Transparentne cijene"
+      },
+      "codePreview": {
+        "source": "Izvor (engleski)",
+        "output": "Njemački (izlaz)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kako funkcionira",
+      "description": "Tri jednostavna koraka za lokalizaciju vašeg i18next projekta. Prijevodi se pokreću nakon plaćanja—stavljamo zadatke u red i generiramo namespace datoteke u nekoliko minuta.",
+      "steps": {
+        "upload": {
+          "title": "Učitajte namespace datoteke",
+          "description": "Ubacite svoje JSON namespaceove (npr. locales/en/common.json). Automatski prepoznajemo i18next strukturu i ključeve za množinu."
+        },
+        "selectLanguages": {
+          "title": "Odaberite jezike",
+          "description": "Birajte između 52 jezika. Prije plaćanja vidite transparentnu cijenu na temelju veličine i složenosti vaše datoteke."
+        },
+        "downloadTranslations": {
+          "title": "Preuzmi",
+          "description": "Platite jednom putem Stripea. Vraćamo ZIP koji zrcali locales/'{lang}'/ uz očuvane placeholder-e s dvostrukim vitičastim zagradama i _one/_other ključeve."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo cijena uživo",
+      "title": "Transparentni kalkulator cijena",
+      "description": "Točno vidite koliko ćete platiti prije učitavanja. Konačna ponuda izračunava se nakon učitavanja na temelju složenosti datoteka i odabranih jezika.",
+      "uploadStep": {
+        "title": "1. Učitaj datoteku",
+        "dropzone": "Ovdje ispustite JSON datoteku",
+        "clickToBrowse": "ili kliknite za pregled",
+        "formatNote": "i18next namespace JSON (locales/**). Maks. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Odaberite jezike",
+        "selectedCount": "Odabrano {selected} od {total} jezika"
+      },
+      "estimateStep": {
+        "title": "3. Vaša procjena",
+        "languagesSelected": "Odabrani jezici",
+        "finalPriceNote": "Konačna cijena izračunava se nakon učitavanja datoteke na stranici naplate",
+        "oneTimePayment": "Jednokratno plaćanje",
+        "noSubscription": "Bez pretplate"
+      }
+    },
+    "features": {
+      "title": "Izrađeno za i18next developere",
+      "description": "Namjenski izrađeno za i18next JSON namespaceove, placeholder-e s dvostrukim vitičastim zagradama i pluralne ključeve—nije generički alat za prevođenje.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Podrška za namespaceove",
+          "description": "Održava common.json, auth.json i ugniježđene namespaceove usklađenima kroz svaki ciljni locale u vašem ZIP-u."
+        },
+        "placeholderSafety": {
+          "title": "Sigurnost za '{{placeholder}}'",
+          "description": "Očuva i18next interpolation tokene poput '{{name}}' i '{{count}}' točno—bez pokvarenih stringova nakon prijevoda."
+        },
+        "pluralKeys": {
+          "title": "Rukovanje pluralnim ključevima (_one/_other)",
+          "description": "Rukuje i18next-style pluralnim podjelama poput key_one i key_other kako bi gramatika ostala ispravna po jeziku."
+        },
+        "readyOutput": {
+          "title": "Spreman izlaz (namespace ZIP)",
+          "description": "Preuzmite locales/ stablo spremno za i18next.init() ili react-i18next—iste putanje, prevedene vrijednosti."
+        },
+        "parallel": {
+          "title": "Paralelno prevođenje",
+          "description": "Svi jezici prevode se istovremeno. Većina zadataka završi za manje od 5 minuta."
+        },
+        "oneTimePayment": {
+          "title": "Jednokratno plaćanje",
+          "description": "Bez pretplata, bez mjesečnih naknada. Platite jednom po zadatku, preuzmite zauvijek."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kako se i18next JSON uklapa",
+      "description": "i18next projekti često dijele stringove po namespaceu pod locales/'{lang}'/. LocalePack generira istu strukturu za svaki jezik koji odaberete.",
+      "folderTitle": "Struktura mape locales/",
+      "usageTitle": "Korištenje i18next.t()",
+      "infoCards": {
+        "runtime": "Runtime API",
+        "config": "Konfiguracijska datoteka",
+        "placeholders": "Placeholder-i",
+        "plurals": "Množina"
+      }
+    },
+    "comparison": {
+      "title": "Zašto ne koristiti generičke alate?",
+      "description": "Alati za prevođenje opće namjene često pokvare i18next namespaceove, placeholder-e s dvostrukim vitičastim zagradama i _one/_other pluralne konvencije.",
+      "rows": {
+        "setupTime": "Vrijeme postavljanja",
+        "costTransparency": "Transparentnost troškova",
+        "nestedJson": "Podrška za namespace JSON",
+        "icuSafety": "Sigurnost za '{{placeholder}}' i množinu",
+        "speed": "Brzina (52 jezika)",
+        "bestFor": "Najbolje za"
+      },
+      "values": {
+        "twoMinutes": "2 minute",
+        "hoursPerLanguage": "Sati po jeziku",
+        "thirtyMinutes": "30+ minuta",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Tjedni",
+        "hours": "Sati",
+        "i18nextApps": "i18next i React aplikacije",
+        "smallProjects": "Mali projekti",
+        "enterpriseCms": "Enterprise CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Povjerenje i18next developera",
+      "quotes": {
+        "quote1": {
+          "text": "Naša mapa locales/en narasla je na 12 jezika u jednom poslijepodnevu. '{{variables}}' i plural ključevi vratili su se netaknuti.",
+          "author": "Alex R.",
+          "role": "Full-stack developer, SaaS aplikacija"
+        },
+        "quote2": {
+          "text": "Napokon pipeline koji poštuje namespaceove. ZIP se spušta ravno u naš repo—bez ručnog spajanja.",
+          "author": "Lisa M.",
+          "role": "Frontend inženjer"
+        },
+        "quote3": {
+          "text": "Transparentne cijene su me osvojile. Vidio sam procjenu prije nego što sam uploadao i jedan common.json.",
+          "author": "Dev J.",
+          "role": "Suradnik na open sourceu"
+        }
+      },
+      "stats": {
+        "localesSupported": "Podržani jezici",
+        "placeholderPluralSafe": "Mustache-stil i sigurno za plurale",
+        "namespaceZip": "Namespace ZIP"
+      }
+    },
+    "faq": {
+      "title": "Često postavljana pitanja",
+      "description": "Sve što trebate znati o LocalePacku za i18next.",
+      "browserLinksTitle": "Dostupno i za proširenja preglednika:",
+      "items": {
+        "namespaces": {
+          "question": "Kako rukujete i18next namespaceovima?",
+          "answer": "Uploadajte JSON koji odgovara vašem rasporedu locales/'{lang}'/—jedna datoteka po namespaceu (npr. common.json, auth.json) ili objedinjeni export. U izlaznom ZIP-u čuvamo nazive datoteka i strukturu mapa kako bi ih i18next mogao učitavati na isti način kao i danas."
+        },
+        "plurals": {
+          "question": "Podržavate li i18next plural ključeve (_one / _other)?",
+          "answer": "Da. Prevodi se key_one, key_other i povezani sufiksi kao uparene cjeline kako bi gramatike ostale ispravne. Složena pluralna pravila po jeziku rješavaju se u model passu, a mi validiramo da se skupovi sufiksa i dalje podudaraju nakon prijevoda."
+        },
+        "placeholders": {
+          "question": "Jesu li placeholderi s dvostrukim vitičastim zagradama sačuvani?",
+          "answer": "Apsolutno. Interpolacijski tokeni poput '{{name}}', '{{count}}' i HTML-slični omotači koje ugrađujete u stringove zadržavaju se byte-for-byte tamo gdje trebaju stajati u prevedenom tekstu."
+        },
+        "pricing": {
+          "question": "Kako se izračunava cijena?",
+          "answer": "Cijena se temelji na minimalnoj naknadi od $9.99 plus trošak po jeziku koji se skalira s brojem tokena u vašoj datoteci. Veće ili složenije datoteke (više namespaceova, dugi stringovi) mogu koštati nešto više. Točnu cijenu vidite nakon uploada datoteke."
+        },
+        "translationTime": {
+          "question": "Koliko traje prijevod?",
+          "answer": "Većina poslova završi za manje od 5 minuta. Sve jezike obrađujemo paralelno koristeći GPT-5. Prioritetni poslovi obrađuju se ispred reda i obično završe za 1–2 minute."
+        },
+        "outputFormat": {
+          "question": "Koji je izlazni format?",
+          "answer": "Dobivate ZIP s locales/'{lang}'/** koji zrcali vaše namespaceove—na primjer locales/de/common.json pored locales/en/common.json. Ubacite mapu u svoj projekt ili u spremište CI artefakata."
+        },
+        "reactI18next": {
+          "question": "Radi li ovo s react-i18next?",
+          "answer": "Da. react-i18next koristi iste JSON resurse. Sve dok vaši izvorni fajlovi prate namespaceove koje prosljeđujete u useTranslation('ns'), naš izlaz ostaje kompatibilan s I18nextProviderom i backend pluginovima."
+        },
+        "browserExtensions": {
+          "question": "Podržavate li i proširenja preglednika?",
+          "answer": "Da! LocalePack također podržava format messages.json za proširenja Chromea, Firefoxa, Edgea, Opere i Safarija, uz potpunu zaštitu placeholdera i ZIP izlaz u _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Spremni poslati svoju i18next aplikaciju globalno?",
+      "description": "Platite jednom • Preuzmite ZIP s namespaceom • Isporučite globalno"
+    },
+    "exampleModal": {
+      "title": "Primjer izlaza",
+      "description": "Pogledajte kako LocalePack pretvara i18next namespace JSON u locale datoteke spremne za upotrebu.",
+      "inputLabel": "Ulaz",
+      "outputLabel": "Izlaz",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Struktura izlaznih datoteka",
+      "outputNote": "Raspakirajte u korijen projekta. Svaka putanja locales/'{lang}'/ odgovara vašem rasporedu uploada."
+    }
+  },
+  "reactI18next": {
+    "hero": {
+      "badge": "Namjenski izrađeno za react-i18next",
+      "title": "AI lokalizacija za",
+      "titleHighlight": "react-i18next aplikacije",
+      "description": "Učitajte svoje namespace JSON datoteke, odaberite ciljne jezike, platite jednom i preuzmite locale datoteke spremne za useTranslation().",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' i sigurno za množinu",
+        "formats": "Kompatibilno s useTranslation()",
+        "pricing": "Transparentne cijene"
+      },
+      "codePreview": {
+        "source": "Izvor (engleski)",
+        "output": "Njemački (izlaz)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kako funkcionira",
+      "description": "Tri jednostavna koraka za lokalizaciju vašeg react-i18next projekta. Učitajte namespace JSON, platite jednom i preuzmite datoteke spremne za I18nextProvider.",
+      "steps": {
+        "upload": {
+          "title": "Učitajte namespace JSON",
+          "description": "Ubacite svoje locales/ namespace datoteke (npr. locales/en/common.json). Automatski prepoznajemo '{{placeholders}}' i _one/_other ključeve za množinu."
+        },
+        "selectLanguages": {
+          "title": "Odaberite jezike",
+          "description": "Birajte između 52 jezika. Prije plaćanja vidite transparentnu cijenu na temelju veličine i složenosti vaše datoteke."
+        },
+        "downloadTranslations": {
+          "title": "Preuzmi",
+          "description": "Platite jednom putem Stripea. Dobijte locales/ ZIP spreman za prosljeđivanje u I18nextProvider—ista struktura namespaceova, prevedene vrijednosti."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo cijena uživo",
+      "title": "Transparentni kalkulator cijena",
+      "description": "Točno vidite koliko ćete platiti prije učitavanja. Konačna ponuda izračunava se nakon učitavanja na temelju složenosti datoteka i odabranih jezika.",
+      "uploadStep": {
+        "title": "1. Učitaj datoteku",
+        "dropzone": "Ovdje ispustite JSON datoteku",
+        "clickToBrowse": "ili kliknite za pregled",
+        "formatNote": "react-i18next namespace JSON (locales/**). Maks. 500 KB."
+      },
+      "languageStep": {
+        "title": "2. Odaberite jezike",
+        "selectedCount": "Odabrano {selected} od {total} jezika"
+      },
+      "estimateStep": {
+        "title": "3. Vaša procjena",
+        "languagesSelected": "Odabrani jezici",
+        "finalPriceNote": "Konačna cijena izračunava se nakon učitavanja datoteke na stranici naplate",
+        "oneTimePayment": "Jednokratno plaćanje",
+        "noSubscription": "Bez pretplate"
+      }
+    },
+    "features": {
+      "title": "Izrađeno za react-i18next developere",
+      "description": "Namjenski izrađeno za useTranslation(), I18nextProvider i namespace JSON—nije generički alat za prevođenje.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Podrška za namespace u useTranslation()",
+          "description": "Održava common.json, auth.json i sve namespaceove usklađenima u svim lokalima kako bi useTranslation('ns') radio bez promjena."
+        },
+        "placeholderSafety": {
+          "title": "Sigurnost za '{{placeholder}}'",
+          "description": "Čuva interpolacijske tokene poput '{{name}}' i '{{count}}' bajt-po-bajt—bez pokvarenih stringova u vašim React komponentama."
+        },
+        "pluralKeys": {
+          "title": "Rukovanje pluralnim ključevima (_one/_other)",
+          "description": "Rukuje react-i18next pluralnim podjelama poput key_one i key_other kako bi gramatika ostala ispravna u svim ciljnim jezicima."
+        },
+        "readyOutput": {
+          "title": "Spremno za I18nextProvider",
+          "description": "Preuzmite locales/ ZIP s istom strukturom mapa—ubacite ga u svoj repo i proslijedite ga izravno u I18nextProvider."
+        },
+        "parallel": {
+          "title": "Paralelno prevođenje",
+          "description": "Svi jezici prevode se istovremeno. Većina zadataka završi za manje od 5 minuta."
+        },
+        "oneTimePayment": {
+          "title": "Jednokratno plaćanje",
+          "description": "Bez pretplata, bez mjesečnih naknada. Platite jednom po zadatku, preuzmite zauvijek."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kako se react-i18next JSON uklapa",
+      "description": "react-i18next učitava datoteke lokalizacije putem I18nextProvider. LocalePack generira sve namespace datoteke u istoj strukturi koju vaša aplikacija već očekuje.",
+      "folderTitle": "Struktura mape locales/",
+      "usageTitle": "Korištenje useTranslation() hooka",
+      "infoCards": {
+        "runtime": "Hook API",
+        "config": "I18nextProvider",
+        "placeholders": "Placeholder-i",
+        "plurals": "Množina"
+      }
+    },
+    "comparison": {
+      "title": "Zašto ne koristiti generičke alate?",
+      "description": "Generički alati za prevođenje kvare useTranslation() namespace JSON, placeholder-e s dvostrukim vitičastim zagradama i _one/_other pluralne konvencije.",
+      "rows": {
+        "setupTime": "Vrijeme postavljanja",
+        "costTransparency": "Transparentnost troškova",
+        "nestedJson": "Podrška za namespace JSON",
+        "icuSafety": "Sigurnost za '{{placeholder}}' i množinu",
+        "speed": "Brzina (52 jezika)",
+        "bestFor": "Najbolje za"
+      },
+      "values": {
+        "twoMinutes": "2 minute",
+        "hoursPerLanguage": "Sati po jeziku",
+        "thirtyMinutes": "30+ minuta",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Tjedni",
+        "hours": "Sati",
+        "i18nextApps": "react-i18next aplikacije",
+        "smallProjects": "Mali projekti",
+        "enterpriseCms": "Enterprise CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Povjerenje react-i18next developera",
+      "quotes": {
+        "quote1": {
+          "text": "Naša React aplikacija prešla je s isključivo engleskog na 12 jezika u jednom poslijepodnevu. useTranslation() namespaceovi ostali su netaknuti.",
+          "author": "Sam K.",
+          "role": "React programer, SaaS startup"
+        },
+        "quote2": {
+          "text": "I18nextProvider je jednostavno radio nakon što sam ubacio ZIP. Bez ručnog spajanja, bez pokvarenih '{{variables}}'.",
+          "author": "Priya M.",
+          "role": "Frontend inženjer"
+        },
+        "quote3": {
+          "text": "Vidio sam procjenu cijene prije nego što sam učitao ijednu datoteku. Upravo ono što mi je trebalo za jednokratni posao lokalizacije.",
+          "author": "Chris D.",
+          "role": "Samostalni React programer"
+        }
+      },
+      "stats": {
+        "localesSupported": "Podržani jezici",
+        "placeholderPluralSafe": "'{{placeholder}}' i sigurno za množinu",
+        "namespaceZip": "Namespace ZIP"
+      }
+    },
+    "faq": {
+      "title": "Često postavljana pitanja",
+      "description": "Sve što trebate znati o LocalePacku za react-i18next.",
+      "browserLinksTitle": "Dostupno i za proširenja preglednika:",
+      "items": {
+        "namespaces": {
+          "question": "Kako rukujete react-i18next namespaceovima?",
+          "answer": "Učitajte JSON koji odgovara vašem locales/'{lang}'/ rasporedu—jedna datoteka po namespaceu (npr. common.json, auth.json). U izlaznom ZIP-u čuvamo nazive datoteka i strukturu mapa, tako da useTranslation('common') i useTranslation('auth') rade bez ikakvih promjena."
+        },
+        "plurals": {
+          "question": "Podržavate li react-i18next ključeve za množinu (_one / _other)?",
+          "answer": "Da. Prevodi se key_one, key_other i povezani sufiksi kao uparene cjeline kako bi gramatike ostale valjane po jeziku. Skupovi sufiksa se provjeravaju nakon prijevoda."
+        },
+        "placeholders": {
+          "question": "Jesu li dvostruke vitičaste zagrade '{{placeholders}}' sačuvane?",
+          "answer": "Apsolutno. Interpolacijski tokeni poput '{{name}}', '{{count}}' i bilo koji omotači koje ugradite čuvaju se bajt-po-bajt u prevedenom izlazu—bez pokvarenog JSX-a nakon prijevoda."
+        },
+        "pricing": {
+          "question": "Kako se izračunava cijena?",
+          "answer": "Cijena se temelji na minimalnoj naknadi od $9.99 plus trošak po jeziku koji se skalira s brojem tokena u vašoj datoteci. Točnu cijenu vidite nakon učitavanja datoteke."
+        },
+        "translationTime": {
+          "question": "Koliko traje prijevod?",
+          "answer": "Većina poslova završi za manje od 5 minuta. Sve jezike obrađujemo paralelno koristeći GPT-5. Prioritetni poslovi obično završe za 1-2 minute."
+        },
+        "outputFormat": {
+          "question": "Koji je izlazni format?",
+          "answer": "Dobivate ZIP s locales/'{lang}'/** koji zrcali vaše namespaceove—na primjer locales/de/common.json pored locales/en/common.json. Ubacite ga u korijen projekta i proslijedite ga u I18nextProvider."
+        },
+        "reactI18next": {
+          "question": "Radi li ovo s useTranslation hookom?",
+          "answer": "Da. Izlazni ZIP čuva točnu strukturu namespaceova koju vaši useTranslation() pozivi očekuju. Samo ažurirajte konfiguraciju i18next resursa kako bi uključila nove locale mape."
+        },
+        "browserExtensions": {
+          "question": "Podržavate li i proširenja preglednika?",
+          "answer": "Da! LocalePack također podržava format messages.json za proširenja Chromea, Firefoxa, Edgea, Opere i Safarija, uz potpunu zaštitu placeholdera i ZIP izlaz u _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Spremni lansirati svoju react-i18next aplikaciju globalno?",
+      "description": "Platite jednom • Preuzmite ZIP s namespaceom • Isporučite globalno"
+    },
+    "exampleModal": {
+      "title": "Primjer izlaza",
+      "description": "Pogledajte kako LocalePack pretvara react-i18next namespace JSON u locale datoteke spremne za upotrebu.",
+      "inputLabel": "Ulaz",
+      "outputLabel": "Izlaz",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "Struktura izlaznih datoteka",
+      "outputNote": "Raspakirajte u korijenski direktorij projekta. Svaka putanja locales/'{lang}'/ odgovara rasporedu vašeg uploada—spremno za I18nextProvider."
+    }
+  },
+  "reactNative": {
+    "hero": {
+      "badge": "Namjenski izrađeno za React Native i18next",
+      "title": "AI lokalizacija za",
+      "titleHighlight": "React Native aplikacije",
+      "description": "Učitajte svoje i18next locale JSON datoteke, odaberite ciljne jezike, platite jednom i preuzmite prijevode spremne za mobilne uređaje za svoju React Native aplikaciju.",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' i sigurno za množinu",
+        "formats": "Locale paket spreman za mobilne uređaje",
+        "pricing": "Transparentne cijene"
+      },
+      "codePreview": {
+        "source": "Izvor (engleski)",
+        "output": "Španjolski (izlaz)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kako funkcionira",
+      "description": "Tri jednostavna koraka za lokalizaciju vaše React Native aplikacije. Učitajte i18next locale JSON, platite jednom i preuzmite prijevode spremne za react-native-localize.",
+      "steps": {
+        "upload": {
+          "title": "Učitajte locale JSON",
+          "description": "Ubacite svoje i18next locale datoteke (npr. locales/en.json ili locales/en/translation.json). Automatski otkrivamo '{{placeholders}}' i plural ključeve."
+        },
+        "selectLanguages": {
+          "title": "Odaberite jezike",
+          "description": "Birajte između 52 jezika. Prije plaćanja vidite transparentnu cijenu na temelju veličine i složenosti vaše datoteke."
+        },
+        "downloadTranslations": {
+          "title": "Preuzmi",
+          "description": "Platite jednom putem Stripea. Dobijte locale ZIP spreman za react-native-localize ili expo-localization—ista struktura, prevedene vrijednosti."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo cijena uživo",
+      "title": "Transparentni kalkulator cijena",
+      "description": "Točno vidite koliko ćete platiti prije učitavanja. Konačna ponuda izračunava se nakon učitavanja na temelju složenosti datoteka i odabranih jezika.",
+      "uploadStep": {
+        "title": "1. Učitaj datoteku",
+        "dropzone": "Ovdje ispustite JSON datoteku",
+        "clickToBrowse": "ili kliknite za pregled",
+        "formatNote": "i18next locale JSON za React Native. Maks. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Odaberite jezike",
+        "selectedCount": "Odabrano {selected} od {total} jezika"
+      },
+      "estimateStep": {
+        "title": "3. Vaša procjena",
+        "languagesSelected": "Odabrani jezici",
+        "finalPriceNote": "Konačna cijena izračunava se nakon učitavanja datoteke na stranici naplate",
+        "oneTimePayment": "Jednokratno plaćanje",
+        "noSubscription": "Bez pretplate"
+      }
+    },
+    "features": {
+      "title": "Izrađeno za React Native razvojne programere",
+      "description": "Namjenski izrađeno za i18next locale JSON na mobilnim uređajima—obrađuje '{{placeholders}}', ključeve za množinu i generira datoteke spremne za react-native-localize i Expo.",
+      "items": {
+        "namespaceSupport": {
+          "title": "Podrška za namespace i jednu datoteku",
+          "description": "Radi i s postavkama namespace-po-datoteci i s jedinstvenim translation.json paketima. Izlaz točno odražava ono što vaša aplikacija učitava u runtimeu."
+        },
+        "placeholderSafety": {
+          "title": "Sigurnost za '{{placeholder}}'",
+          "description": "Čuva interpolacijske tokene poput '{{name}}' i '{{count}}' bajt-po-bajt—bez pokvarenih stringova u vašim React Native komponentama."
+        },
+        "pluralKeys": {
+          "title": "Rukovanje pluralnim ključevima (_one/_other)",
+          "description": "Podržava i18next stil razdvajanja množine kako bi gramatika ostala ispravna u svim ciljnim jezicima u vašoj mobilnoj aplikaciji."
+        },
+        "readyOutput": {
+          "title": "Spremno za react-native-localize",
+          "description": "Preuzmite ZIP s lokalizacijama kompatibilan s react-native-localize, expo-localization i i18next—ista struktura datoteka, prevedene vrijednosti."
+        },
+        "parallel": {
+          "title": "Paralelno prevođenje",
+          "description": "Svi jezici prevode se istovremeno. Većina poslova završi za manje od 5 minuta—objavite mobilno izdanje na vrijeme."
+        },
+        "oneTimePayment": {
+          "title": "Jednokratno plaćanje",
+          "description": "Bez pretplata, bez mjesečnih naknada. Platite jednom po zadatku, preuzmite zauvijek."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kako se React Native i18next uklapaju",
+      "description": "React Native i18next projekti učitavaju locale JSON pri pokretanju putem i18next.init(). LocalePack generira sve locale datoteke u istoj strukturi kakvu vaša aplikacija već očekuje.",
+      "folderTitle": "Struktura mape locales/",
+      "usageTitle": "i18next.t() u React Nativeu",
+      "infoCards": {
+        "runtime": "Hook API",
+        "config": "i18next.init()",
+        "placeholders": "Placeholder-i",
+        "plurals": "Množina"
+      }
+    },
+    "comparison": {
+      "title": "Zašto ne koristiti generičke alate?",
+      "description": "Generički alati za prevođenje kvare i18next namespace JSON, placeholder-e s dvostrukim vitičastim zagradama i konvencije množine _one/_other koje očekuju React Native aplikacije.",
+      "rows": {
+        "setupTime": "Vrijeme postavljanja",
+        "costTransparency": "Transparentnost troškova",
+        "nestedJson": "Podrška za namespace JSON",
+        "icuSafety": "Sigurnost za '{{placeholder}}' i množinu",
+        "speed": "Brzina (52 jezika)",
+        "bestFor": "Najbolje za"
+      },
+      "values": {
+        "twoMinutes": "2 minute",
+        "hoursPerLanguage": "Sati po jeziku",
+        "thirtyMinutes": "30+ minuta",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Tjedni",
+        "hours": "Sati",
+        "i18nextApps": "React Native aplikacije",
+        "smallProjects": "Mali projekti",
+        "enterpriseCms": "Enterprise CMS"
+      }
+    },
+    "testimonials": {
+      "title": "React Native razvojni programeri mu vjeruju",
+      "quotes": {
+        "quote1": {
+          "text": "Naša React Native aplikacija isporučena je na 10 jezika u jednom poslijepodnevu. ZIP s lokalizacijama ubacili smo izravno u naš Expo projekt.",
+          "author": "Jordan T.",
+          "role": "React Native programer"
+        },
+        "quote2": {
+          "text": "react-native-localize prepoznao je prevedene datoteke bez ikakvih promjena konfiguracije. '{{variables}}' i plural ključevi vratili su se netaknuti.",
+          "author": "Mei L.",
+          "role": "Inženjer za mobilne aplikacije"
+        },
+        "quote3": {
+          "text": "Model naplate jednokratno savršen je za indie izdanja aplikacija. Nije potrebna TMS pretplata za jednokratni posao lokalizacije.",
+          "author": "Alex R.",
+          "role": "Neovisni programer mobilnih aplikacija"
+        }
+      },
+      "stats": {
+        "localesSupported": "Podržani jezici",
+        "placeholderPluralSafe": "'{{placeholder}}' i sigurno za množinu",
+        "namespaceZip": "ZIP spreman za mobilne uređaje"
+      }
+    },
+    "faq": {
+      "title": "Često postavljana pitanja",
+      "description": "Sve što trebate znati o LocalePacku za React Native i18next.",
+      "browserLinksTitle": "Dostupno i za proširenja preglednika:",
+      "items": {
+        "namespaces": {
+          "question": "Koje rasporede datoteka za React Native i18next podržavate?",
+          "answer": "Podržavamo i raspored s jednom datotekom (locales/en.json) i raspored s namespaceom po datoteci (locales/en/translation.json, locales/en/common.json). Izlaz točno odražava strukturu vašeg izvora."
+        },
+        "plurals": {
+          "question": "Podržavate li i18next plural ključeve (_one / _other) za mobilne aplikacije?",
+          "answer": "Da. Prevodi se key_one, key_other i povezani sufiksi kao uparene cjeline kako bi gramatika ostala ispravna za svaki ciljni jezik na koji vaša aplikacija izlazi."
+        },
+        "placeholders": {
+          "question": "Ostaju li '{{placeholders}}' sačuvani u React Native stringovima?",
+          "answer": "Apsolutno. Tokeni za interpolaciju poput '{{name}}', '{{count}}' i bilo koji prilagođeni tokeni zadržavaju se bajt-po-bajt u svim prevedenim datotekama—bez pokvarenih stringova u runtimeu."
+        },
+        "pricing": {
+          "question": "Kako se izračunava cijena?",
+          "answer": "Cijena se temelji na minimalnoj naknadi od $9.99 plus trošak po jeziku koji se skalira s brojem tokena u vašoj datoteci. Točnu cijenu vidite nakon učitavanja datoteke."
+        },
+        "translationTime": {
+          "question": "Koliko traje prijevod?",
+          "answer": "Većina poslova završi za manje od 5 minuta. Sve jezike obrađujemo paralelno koristeći GPT-5—dovoljno brzo da se uklopi u vaš release pipeline."
+        },
+        "outputFormat": {
+          "question": "Koji je izlazni format?",
+          "answer": "Dobivate ZIP s locale datotekama u istoj strukturi kao vaš izvor. Ubacite ga u projekt i učitajte putem i18next.init() uz react-native-localize ili expo-localization."
+        },
+        "reactI18next": {
+          "question": "Radi li ovo s Expo-om?",
+          "answer": "Da. Izlazne locale datoteke su običan JSON kompatibilan s expo-localization i i18next. Nisu potrebni native moduli—radi i s Expo Go i s bare workflowom."
+        },
+        "browserExtensions": {
+          "question": "Podržavate li i proširenja preglednika?",
+          "answer": "Da! LocalePack također podržava format messages.json za proširenja Chromea, Firefoxa, Edgea, Opere i Safarija, uz potpunu zaštitu placeholdera i ZIP izlaz u _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Spremni isporučiti svoju React Native aplikaciju globalno?",
+      "description": "Platite jednom • Preuzmite ZIP s lokalizacijama • Isporuka na iOS-u i Androidu"
+    },
+    "exampleModal": {
+      "title": "Primjer izlaza",
+      "description": "Pogledajte kako LocalePack pretvara React Native i18next locale JSON u datoteke prijevoda spremne za upotrebu.",
+      "inputLabel": "Ulaz",
+      "outputLabel": "Izlaz",
+      "inputFile": "locales/en/translation.json",
+      "outputFile": "locales/es/translation.json",
+      "outputStructure": "Struktura izlaznih datoteka",
+      "outputNote": "Raspakirajte u korijenski direktorij projekta. Svaka putanja locales/'{lang}'/ spremna je za i18next.init() uz react-native-localize."
+    }
+  },
+  "vue": {
+    "hero": {
+      "badge": "Namjenski izrađeno za vue-i18n",
+      "title": "AI lokalizacija za",
+      "titleHighlight": "Vue.js aplikacije",
+      "description": "Učitajte svoj vue-i18n JSON ili YAML, odaberite ciljne jezike, platite jednokratno i preuzmite gotove datoteke lokalizacije spremne za upotrebu.",
+      "trustBullets": {
+        "icuSafe": "Podržava plurale s okomitom crtom i zamjenske oznake '{name}'",
+        "formats": "vue-i18n JSON i YAML",
+        "pricing": "Transparentne cijene"
+      },
+      "codePreview": {
+        "source": "Izvor (engleski)",
+        "output": "Njemački (izlaz)"
+      }
+    },
+    "howItWorks": {
+      "title": "Kako funkcionira",
+      "description": "Tri jednostavna koraka za lokalizaciju vašeg Vue.js projekta. Prijevodi se pokreću nakon plaćanja — stavljamo zadatke u red i generiramo datoteke lokalizacije u nekoliko minuta.",
+      "steps": {
+        "upload": {
+          "title": "Učitajte datoteku lokalizacije",
+          "description": "Povucite svoju vue-i18n JSON ili YAML datoteku (npr. locales/en.json). Automatski prepoznajemo plurale s okomitom crtom i tokene '{placeholder}'."
+        },
+        "selectLanguages": {
+          "title": "Odaberite jezike",
+          "description": "Birajte između 52 jezika. Prije plaćanja vidite transparentnu cijenu na temelju veličine i složenosti vaše datoteke."
+        },
+        "downloadTranslations": {
+          "title": "Preuzmi",
+          "description": "Platite jednokratno putem Stripea. Vraćamo datoteke lokalizacije s očuvanim pluralima odvojenima okomitom crtom i zamjenskim oznakama '{variable}'."
+        }
+      }
+    },
+    "pricing": {
+      "badge": "Demo cijena uživo",
+      "title": "Transparentni kalkulator cijena",
+      "description": "Točno vidite koliko ćete platiti prije učitavanja. Konačna ponuda izračunava se nakon učitavanja na temelju složenosti datoteka i odabranih jezika.",
+      "uploadStep": {
+        "title": "1. Učitaj datoteku",
+        "dropzone": "Ovdje ispustite JSON ili YAML",
+        "clickToBrowse": "ili kliknite za pregled",
+        "formatNote": "vue-i18n datoteke lokalizacije (JSON ili YAML). Maks. 500KB."
+      },
+      "languageStep": {
+        "title": "2. Odaberite jezike",
+        "selectedCount": "Odabrano {selected} od {total} jezika"
+      },
+      "estimateStep": {
+        "title": "3. Vaša procjena",
+        "languagesSelected": "Odabrani jezici",
+        "finalPriceNote": "Konačna cijena izračunava se nakon učitavanja datoteke na stranici naplate",
+        "oneTimePayment": "Jednokratno plaćanje",
+        "noSubscription": "Bez pretplate"
+      }
+    },
+    "features": {
+      "title": "Izrađeno za vue-i18n developere",
+      "description": "Namjenski izrađeno za vue-i18n plurale s okomitom crtom, tokene '{placeholder}' i ugniježđene objekte poruka — nije generički alat za prevođenje.",
+      "items": {
+        "pluralPipes": {
+          "title": "Rukovanje pluralima s okomitom crtom",
+          "description": "Ispravno obrađuje vue-i18n plurale odvojene okomitom crtom poput \"car | cars\" i \"no items | one item | '{n}' items\" prema ciljnom jeziku."
+        },
+        "placeholderSafety": {
+          "title": "Sigurnost za '{placeholder}'",
+          "description": "Očuva vue-i18n tokene za interpolaciju poput '{name}', '{count}' i imenovano formatiranje točno — bez pokvarenih stringova nakon prijevoda."
+        },
+        "jsonYaml": {
+          "title": "Podrška za JSON i YAML",
+          "description": "Učitajte JSON ili YAML datoteke lokalizacije. Prepoznajemo format i vraćamo prijevode u istom formatu u kojem ste ih učitali."
+        },
+        "readyOutput": {
+          "title": "Spreman izlaz",
+          "description": "Preuzmite datoteke lokalizacije spremne za vue-i18n createI18n()—ista struktura, prevedene vrijednosti, samo ubacite u svoj projekt."
+        },
+        "parallel": {
+          "title": "Paralelno prevođenje",
+          "description": "Svi jezici prevode se istovremeno. Većina zadataka završi za manje od 5 minuta."
+        },
+        "oneTimePayment": {
+          "title": "Jednokratno plaćanje",
+          "description": "Bez pretplata, bez mjesečnih naknada. Platite jednom po zadatku, preuzmite zauvijek."
+        }
+      }
+    },
+    "codeExample": {
+      "title": "Kako se vue-i18n datoteke lokalizacije uklapaju zajedno",
+      "description": "vue-i18n projekti čuvaju poruke lokalizacije u JSON ili YAML datotekama pod locales/. LocalePack generira istu strukturu za svaki jezik koji odaberete.",
+      "folderTitle": "Struktura mape locales/",
+      "usageTitle": "Upotreba $t() u predlošcima",
+      "infoCards": {
+        "runtime": "API predložaka",
+        "config": "Konfiguracija",
+        "placeholders": "Placeholder-i",
+        "plurals": "Množina"
+      }
+    },
+    "comparison": {
+      "title": "Zašto ne koristiti generičke alate?",
+      "description": "Alati za prevođenje opće namjene često pokvare vue-i18n pipe plurale, tokene '{placeholder}' i ugniježđene strukture poruka.",
+      "rows": {
+        "setupTime": "Vrijeme postavljanja",
+        "costTransparency": "Transparentnost troškova",
+        "nestedJson": "Podrška za ugniježđeni JSON/YAML",
+        "pluralSafety": "Sigurnost za '{placeholder}' i množinu",
+        "speed": "Brzina (52 jezika)",
+        "bestFor": "Najbolje za"
+      },
+      "values": {
+        "twoMinutes": "2 minute",
+        "hoursPerLanguage": "Sati po jeziku",
+        "thirtyMinutes": "30+ minuta",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Tjedni",
+        "hours": "Sati",
+        "vueApps": "Vue.js i Nuxt aplikacije",
+        "smallProjects": "Mali projekti",
+        "enterpriseCms": "Enterprise CMS"
+      }
+    },
+    "testimonials": {
+      "title": "Vjeruju nam Vue.js developeri",
+      "quotes": {
+        "quote1": {
+          "text": "Naša Vue aplikacija prešla je s samo engleskog na 12 jezika u jednom poslijepodnevu. Pipe plurali i '{name}' placeholderi vratili su se netaknuti.",
+          "author": "Marco S.",
+          "role": "Full-stack programer, Vue SPA"
+        },
+        "quote2": {
+          "text": "Napokon alat koji razumije vue-i18n format. Izlaz je završio izravno u našoj locales/ mapi—bez ručnog popravljanja.",
+          "author": "Claire D.",
+          "role": "Frontend inženjer, Nuxt aplikacija"
+        },
+        "quote3": {
+          "text": "Transparentne cijene su me osvojile. Vidio sam procjenu prije nego što sam prenio i jednu datoteku lokalizacije.",
+          "author": "Jin K.",
+          "role": "Suradnik na open sourceu"
+        }
+      },
+      "stats": {
+        "localesSupported": "Podržani jezici",
+        "placeholderPluralSafe": "Sigurno za zamjenske vrijednosti i množinu",
+        "readyOutput": "Spreman izlaz"
+      }
+    },
+    "faq": {
+      "title": "Često postavljana pitanja",
+      "description": "Sve što trebate znati o LocalePacku za vue-i18n.",
+      "browserLinksTitle": "Dostupno i za proširenja preglednika:",
+      "items": {
+        "plurals": {
+          "question": "Kako rukujete vue-i18n množinama odvojenima znakom |?",
+          "answer": "Parsamo i prevodimo svaki oblik množine odvojen znakom | (npr. \"car | cars\" ili \"no items | one item | '{n}' items\") kao uparene cjeline kako bi gramatika ostala ispravna. Složena pravila množine po jeziku obrađuju se u prolazu modela."
+        },
+        "placeholders": {
+          "question": "Jesu li tokeni '{placeholder}' sačuvani?",
+          "answer": "Apsolutno. Tokeni interpolacije poput '{name}', '{count}' i povezane poruke lokalizacije (@:key) zadržavaju se bajt-po-bajt tamo gdje trebaju stajati u prevedenom tekstu."
+        },
+        "yaml": {
+          "question": "Podržavate li YAML datoteke lokalizacije?",
+          "answer": "Da. Učitajte JSON ili YAML—format prepoznajemo automatski. Izlaz se vraća u istom formatu koji ste učitali kako biste ga mogli odmah ubaciti u svoj projekt."
+        },
+        "pricing": {
+          "question": "Kako se izračunava cijena?",
+          "answer": "Cijena se temelji na minimalnoj naknadi od 9,99 USD plus trošku po jeziku koji se skalira s brojem tokena u vašoj datoteci. Veće ili složenije datoteke mogu koštati nešto više. Točnu cijenu vidite nakon učitavanja datoteke."
+        },
+        "translationTime": {
+          "question": "Koliko traje prijevod?",
+          "answer": "Većina poslova završi za manje od 5 minuta. Sve jezike obrađujemo paralelno koristeći GPT-5. Prioritetni poslovi obrađuju se ispred reda i obično završe za 1–2 minute."
+        },
+        "outputFormat": {
+          "question": "Koji je izlazni format?",
+          "answer": "Dobivate datoteke lokalizacije koje odgovaraju formatu učitavanja (JSON ili YAML). Svaka datoteka je potpuni prijevod spreman za konfiguraciju vue-i18n createI18n()."
+        },
+        "nuxt": {
+          "question": "Radi li ovo s Nuxt i18n?",
+          "answer": "Da. Nuxt i18n koristi vue-i18n u pozadini. Dok god vaše izvorne datoteke slijede format poruka vue-i18n, naš je izlaz u potpunosti kompatibilan s konfiguracijom modula @nuxtjs/i18n."
+        },
+        "browserExtensions": {
+          "question": "Podržavate li i proširenja preglednika?",
+          "answer": "Da! LocalePack također podržava format messages.json za proširenja Chromea, Firefoxa, Edgea, Opere i Safarija, uz potpunu zaštitu placeholdera i ZIP izlaz u _locales/."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Spremni lansirati svoju Vue.js aplikaciju globalno?",
+      "description": "Platite jednom • Preuzmite locale datoteke • Lansirajte globalno"
+    },
+    "exampleModal": {
+      "title": "Primjer izlaza",
+      "description": "Pogledajte kako LocalePack pretvara vue-i18n datoteke lokalizacije u prijevode spremne za upotrebu.",
+      "inputLabel": "Ulaz",
+      "outputLabel": "Izlaz",
+      "inputFile": "locales/en.json",
+      "outputFile": "locales/de.json",
+      "outputStructure": "Struktura izlaznih datoteka",
+      "outputNote": "Ubacite datoteke lokalizacije u direktorij locales/ vašeg projekta. Svaka datoteka odgovara strukturi koju ste učitali."
+    }
+  },
+  "browserTech": {
+    "title": "Kako radi i18n proširenja {browserName}",
+    "folderStructureLabel": "Struktura mape _locales/",
+    "runtimeApiLabel": "Runtime API",
+    "exampleCallLabel": "Primjer poziva",
+    "requiredInManifestLabel": "Obavezno u manifestu"
+  },
+  "browserConfig": {
+    "chrome": {
+      "extensionTerm": "Chrome proširenja",
+      "extensionTermSingular": "Chrome proširenje",
+      "storeName": "Chrome web-trgovina",
+      "badge": "Namjenski izrađeno za Chrome proširenja",
+      "heroHighlight": "Chrome proširenja",
+      "bestFor": "Chrome proširenja",
+      "formatNote": "Samo format Chrome ekstenzije. Maks. 500 KB.",
+      "testimonialQuote": "Napokon alat koji razumije format Chrome proširenja. Nema više popravljanja pokvarenih placeholdera nakon prijevoda.",
+      "techSection": {
+        "formatNote": "Chrome proširenja deklariraju \"default_locale\" u manifest.json kako bi omogućila i18n. Preglednik zatim u vrijeme izvođenja čita lokalizirane nizove iz _locales/{locale}/messages.json. Svaki ključ ima polje \"message\", opcionalno polje \"description\" za kontekst i opcionalna polja \"placeholders\" za dinamičke vrijednosti — sve to LocalePack izvorno podržava.",
+        "storeNote": "Chrome web-trgovina automatski prikazuje naziv i opis vašeg proširenja na jeziku posjetitelja kada _locales/ sadrži mapu za njihov jezik.",
+        "blogLink": {
+          "label": "Saznajte više o formatu _locales →"
+        }
+      }
+    },
+    "firefox": {
+      "extensionTerm": "Firefox dodaci",
+      "extensionTermSingular": "Firefox dodatak",
+      "storeName": "Firefox dodaci (AMO)",
+      "badge": "Namjenski izrađeno za Firefox dodatke",
+      "heroHighlight": "Firefox dodaci",
+      "bestFor": "Firefox dodaci",
+      "formatNote": "Samo Firefox WebExtension format. Maks. 500KB.",
+      "testimonialQuote": "Napokon alat koji razumije format Firefox dodataka. Nema više popravljanja pokvarenih placeholdera nakon prijevoda.",
+      "techSection": {
+        "formatNote": "Firefox WebExtensions koriste isti messages.json format u _locales/. Polje \"default_locale\" u manifest.json obavezno je kad god postoji direktorij _locales/ — njegovo izostavljanje uzrokuje odbijanje dodatka. API browser.i18n čita lokalizirane nizove u vrijeme izvođenja, uz potpunu podršku za zamjenu $PLACEHOLDER$.",
+        "storeNote": "AMO (addons.mozilla.org) prikazuje naziv i opis vašeg dodatka na jeziku recenzenta kada je prisutan _locales/. Dosljedni prijevodi u svim lokalizacijama poboljšavaju stopu odobravanja u trgovini.",
+        "blogLink": {
+          "label": "Detaljni vodič kroz Firefox i18n →"
+        }
+      }
+    },
+    "edge": {
+      "extensionTerm": "Edge proširenja",
+      "extensionTermSingular": "Edge proširenje",
+      "storeName": "Microsoft Edge dodaci",
+      "badge": "Namjenski izrađeno za Edge proširenja",
+      "heroHighlight": "Edge proširenja",
+      "bestFor": "Edge proširenja",
+      "formatNote": "Samo format Edge proširenja. Maks. 500KB.",
+      "testimonialQuote": "Napokon alat koji razumije format Edge proširenja. Nema više popravljanja pokvarenih placeholdera nakon prijevoda.",
+      "techSection": {
+        "formatNote": "Microsoft Edge proširenja koriste identičan Chromium i18n format — istu strukturu _locales/{locale}/messages.json kao Chrome. Ako vaše proširenje već cilja Chrome, LocalePack izlaz radi za Edge bez ikakvih izmjena.",
+        "chromiumCompatNote": "Edge je izgrađen na Chromiumu. Svaki _locales ZIP koji radi za Chrome radit će za Edge bez izmjena.",
+        "storeNote": "Trgovina Microsoft Edge dodaci čita _locales/ kako bi korisnicima koji pregledavaju trgovinu na svom jeziku prikazala lokalizirane nazive i opise proširenja.",
+        "blogLink": {
+          "label": "Saznajte Chromium i18n format →"
+        }
+      }
+    },
+    "opera": {
+      "extensionTerm": "Opera proširenja",
+      "extensionTermSingular": "Opera proširenje",
+      "storeName": "Opera dodaci",
+      "badge": "Namjenski izrađeno za Opera proširenja",
+      "heroHighlight": "Opera proširenja",
+      "bestFor": "Opera proširenja",
+      "formatNote": "Samo format Opera proširenja. Maks. 500KB.",
+      "testimonialQuote": "Napokon alat koji razumije format Opera proširenja. Nema više popravljanja pokvarenih placeholdera nakon prijevoda.",
+      "techSection": {
+        "formatNote": "Opera proširenja izgrađena su na Chromium WebExtension platformi — s istom strukturom _locales/{locale}/messages.json kao Chrome. chrome.i18n API dostupan je u Operi bez izmjena, a LocalePackov ZIP izlaz kompatibilan je po principu „drop-in“.",
+        "chromiumCompatNote": "Opera je izgrađena na Chromiumu. Svaki _locales ZIP koji radi za Chrome radit će za Operu bez izmjena.",
+        "storeNote": "Trgovina Opera Addons opslužuje korisnike u mnogim lokalizacijama. Potpuna mapa _locales/ značajno poboljšava vidljivost korisnicima koji ne govore engleski.",
+        "blogLink": {
+          "label": "Saznajte Chromium i18n format →"
+        }
+      }
+    },
+    "safari": {
+      "extensionTerm": "Safari proširenja",
+      "extensionTermSingular": "Safari proširenje",
+      "storeName": "App Store (Safari proširenja)",
+      "badge": "Namjenski izrađeno za Safari proširenja",
+      "heroHighlight": "Safari proširenja",
+      "bestFor": "Safari proširenja",
+      "formatNote": "Samo Safari WebExtension format. Maks. 500KB.",
+      "testimonialQuote": "Napokon alat koji razumije format Safari proširenja. Nema više popravljanja pokvarenih placeholdera nakon prijevoda.",
+      "techSection": {
+        "formatNote": "Safari Web Extensions koriste isti WebExtension format kao Chrome i Firefox — identičnu strukturu _locales/{locale}/messages.json. Apple je usvojio standardni format kako bi olakšao portanje postojećih proširenja. browser.i18n API dostupan je u Safari Web Extensions, a LocalePackov izlaz u potpunosti je kompatibilan.",
+        "storeNote": "Mac App Store i iOS App Store prikazuju lokalizirani naziv i opis vašeg proširenja kada _locales/ sadrži korisnikov jezik. App Store Connect poštuje kodove lokalizacije u vašoj mapi _locales/.",
+        "blogLink": {
+          "label": "Napomene o i18n za Safari Web Extensions →"
+        }
+      }
+    },
+    "nextjs": {
+      "extensionTerm": "Next.js aplikacije",
+      "extensionTermSingular": "Next.js aplikacija",
+      "storeName": "Vercel / vlastiti hosting",
+      "badge": "Namjenski izrađeno za next-intl i react-i18next",
+      "heroHighlight": "Next.js aplikacije",
+      "bestFor": "Next.js / React i18n",
+      "formatNote": "next-intl, react-i18next, i18next, jednostavni JSON. Maks. 500KB.",
+      "testimonialQuote": "Učitali smo naš next-intl messages.json i za nekoliko minuta dobili savršeno strukturirane datoteke lokalizacije.",
+      "techSection": {
+        "formatNote": "Next.js i18n koristi ugniježđene JSON datoteke pod messages/ ili locales/. LocalePack automatski prepoznaje formate next-intl, react-i18next i i18next, čuva placeholdere '{variable}' i '{{variable}}' te obrađuje ICU plural poruke.",
+        "storeNote": "Objavite datoteke lokalizacije u svoj direktorij messages/ ili public/locales/. next-intl prema zadanim postavkama čita iz messages/{locale}.json.",
+        "blogLink": {
+          "label": "Razumijte format messages.json →"
+        }
+      }
+    }
+  },
+  "breadcrumbs": {
+    "home": "Početna",
+    "guides": "Vodiči",
+    "successCases": "Primjeri uspjeha",
+    "browserLabels": {
+      "chrome": "Chrome proširenja",
+      "firefox": "Firefox dodaci",
+      "edge": "Edge proširenja",
+      "safari": "Safari proširenja",
+      "opera": "Opera proširenja",
+      "nextjs": "Next.js aplikacije",
+      "i18next": "i18next JSON lokalizacija",
+      "vue": "Vue.js aplikacije",
+      "react-i18next": "react-i18next lokalizacija",
+      "react-native": "React Native lokalizacija"
+    }
+  },
+  "privacy": {
+    "title": "Pravila privatnosti"
+  },
+  "terms": {
+    "title": "Uvjeti korištenja"
+  },
+  "support": {
+    "title": "Kontaktirajte podršku",
+    "backToHome": "Natrag na početnu",
+    "messageSent": "Poruka je poslana!",
+    "messageSentDesc": "Javit ćemo vam se što je prije moguće.",
+    "sendAnother": "Pošalji još jednu poruku",
+    "cardDesc": "Imate pitanje ili problem? Tu smo da pomognemo.",
+    "nameLabel": "Naziv",
+    "nameOptional": "(neobavezno)",
+    "namePlaceholder": "Vaše ime",
+    "emailLabel": "E-pošta",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "Molimo unesite valjanu e-mail adresu",
+    "orderIdLabel": "ID narudžbe",
+    "orderIdPlaceholder": "npr., abc123-def456",
+    "orderIdHelp": "Ako se vaš upit odnosi na određenu narudžbu, navedite ID narudžbe",
+    "messageLabel": "Poruka",
+    "messagePlaceholder": "Opišite svoj problem ili pitanje...",
+    "recaptchaRequired": "Molimo dovršite reCAPTCHA provjeru.",
+    "sending": "Slanje...",
+    "sendButton": "Pošalji poruku",
+    "directEmailText": "Možete nam se također izravno javiti e-poštom na"
+  },
+  "auth": {
+    "signInTitle": "Prijavite se na svoj račun",
+    "signUpTitle": "Izradite svoj račun",
+    "emailLabel": "E-pošta",
+    "emailPlaceholder": "Unesite svoju e-poštu",
+    "passwordLabel": "Lozinka",
+    "passwordPlaceholder": "Unesite svoju lozinku",
+    "loading": "Učitavanje...",
+    "signInButton": "Prijava",
+    "signUpButton": "Registracija",
+    "orContinueWith": "Ili nastavite s",
+    "newToPlatform": "Novi ste na našoj platformi?",
+    "alreadyHaveAccount": "Već imate račun?",
+    "createAccount": "Izradite račun",
+    "signInToExisting": "Prijavite se na postojeći račun",
+    "errors": {
+      "authRequired": "Potrebna je autentifikacija",
+      "invalidCredentials": "Nevažeća e-pošta ili lozinka. Pokušajte ponovno.",
+      "signUpFailed": "Izrada računa nije uspjela. Pokušajte ponovno.",
+      "googleSignInFailed": "Prijava putem Googlea nije uspjela. Pokušajte ponovno.",
+      "generic": "Došlo je do pogreške. Pokušajte ponovno.",
+      "passwordSameAsCurrent": "Nova lozinka mora se razlikovati od trenutačne lozinke.",
+      "passwordMismatch": "Nova lozinka i lozinka za potvrdu se ne podudaraju.",
+      "updatePasswordFailed": "Ažuriranje lozinke nije uspjelo.",
+      "incorrectPasswordDelete": "Neispravna lozinka. Brisanje računa nije uspjelo.",
+      "deleteAccountFailed": "Brisanje računa nije uspjelo. Pokušajte ponovno.",
+      "updateAccountFailed": "Ažuriranje računa nije uspjelo."
+    },
+    "success": {
+      "passwordUpdated": "Lozinka je uspješno ažurirana.",
+      "accountUpdated": "Račun je uspješno ažuriran."
+    }
+  },
+  "dashboard": {
+    "copyToClipboard": "Kopiraj u međuspremnik",
+    "loading": "Učitavanje...",
+    "getStarted": "Započnite"
+  },
+  "storeListing": {
+    "hero": {
+      "badge": "Prijevod unosa u Chrome web-trgovini",
+      "title": "Prevedite svoj",
+      "titleHighlight": "unos u Chrome web-trgovini",
+      "description": "Unesite naziv proširenja, kratki opis i opis u trgovini. Dobijte prijevode za 52 lokalizacije u ZIP-u spremnom za učitavanje.",
+      "tryItNow": "Isprobajte odmah",
+      "trustBullets": {
+        "cwsReady": "Izlaz spreman za CWS",
+        "charLimits": "Ograničenja znakova su primijenjena",
+        "transparentPricing": "Transparentne cijene"
+      },
+      "codePreview": {
+        "source": "Izvor (engleski)",
+        "output": "Njemački (izlaz)"
+      },
+      "localesBadge": "52 lokalizacije"
+    },
+    "howItWorks": {
+      "title": "Kako funkcionira",
+      "description": "Tri jednostavna koraka za lokalizaciju vašeg unosa u Chrome web-trgovini. Nije potrebno učitavanje datoteka — samo upišite tekst unosa.",
+      "steps": {
+        "enterListing": {
+          "title": "Unesite svoj unos",
+          "description": "Ispunite 3 polja: Naziv proširenja (75 znakova), Kratki opis (132 znaka) i Opis u trgovini (16.000 znakova). Ograničenja znakova provjeravamo u stvarnom vremenu."
+        },
+        "selectLanguages": {
+          "title": "Odaberite jezike i pogledajte cijenu",
+          "description": "Odaberite između 52 jezika. Prije plaćanja vidite transparentnu cijenu na temelju duljine teksta."
+        },
+        "downloadZip": {
+          "title": "Preuzmite ZIP",
+          "description": "Platite jednom putem Stripea. Generiramo datoteke _locales/'{lang}'/messages.json s ključevima appName, shortDesc i storeDesc — zapakirane u ZIP."
+        }
+      }
+    },
+    "features": {
+      "title": "Izrađeno za CWS izdavače",
+      "description": "Namjenski izrađeno za prijevod unosa u Chrome web-trgovini. Nije generički alat za prevođenje.",
+      "items": {
+        "cwsFormatAware": {
+          "title": "Svjesno CWS formata",
+          "description": "Izrađeno posebno za polja unosa u Chrome web-trgovini: Naziv proširenja (75 znakova), Kratki opis (132 znaka) i Opis u trgovini (16.000 znakova)."
+        },
+        "charLimitEnforcement": {
+          "title": "Provedba ograničenja broja znakova",
+          "description": "Svaki prijevod provjerava se prema CWS ograničenjima znakova po polju i po jeziku. Nije potrebna ručna provjera."
+        },
+        "marketingQuality": {
+          "title": "Prijevodi marketinške kvalitete",
+          "description": "AI je prilagođen marketinškim tekstovima — prirodni, uvjerljivi prijevodi koji čuvaju emojije, formatiranje i nazive brendova."
+        },
+        "zipExport": {
+          "title": "ZIP izvoz + skripta za automatizaciju",
+          "description": "Preuzmite ZIP sa strukturom _locales/'{lang}'/messages.json plus skriptom za automatizaciju za masovni prijenos na CWS Dashboard."
+        },
+        "parallelProcessing": {
+          "title": "Paralelna obrada",
+          "description": "Svih 52 jezika prevodi se istovremeno. Većina zadataka završi za manje od 5 minuta."
+        },
+        "oneTimePayment": {
+          "title": "Jednokratno plaćanje",
+          "description": "Bez pretplata, bez mjesečnih naknada. Platite jednom po zadatku, preuzmite zauvijek."
+        }
+      }
+    },
+    "comparison": {
+      "title": "Zašto ne prevesti ručno?",
+      "description": "52 jezika × 3 polja = 156 pojedinačnih prijevoda. LocalePack to odradi za nekoliko minuta.",
+      "rows": {
+        "setupTime": "Vrijeme postavljanja",
+        "charLimitEnforcement": "Provedba ograničenja broja znakova",
+        "cwsFormatOutput": "Izlaz u CWS formatu",
+        "automationScript": "Uključena skripta za automatizaciju",
+        "speed": "Brzina (52 jezika)",
+        "bestFor": "Najbolje za"
+      },
+      "values": {
+        "twoMinutes": "2 minute",
+        "hoursPerLanguage": "Sati po jeziku",
+        "thirtyMinutes": "30+ minuta",
+        "lessThanFiveMin": "< 5 min",
+        "weeks": "Tjedni",
+        "hours": "Sati",
+        "cwsListings": "CWS oglasi",
+        "oneToTwoLanguages": "1-2 jezika",
+        "enterpriseWebApps": "Enterprise web aplikacije"
+      }
+    },
+    "faq": {
+      "title": "Često postavljana pitanja",
+      "description": "Sve što trebate znati o prijevodu CWS oglasa.",
+      "crossLinksTitle": "Također dostupno:",
+      "crossLinks": {
+        "chromeExtension": "Chrome proširenje",
+        "nextjs": "Next.js"
+      },
+      "items": {
+        "differenceVsExtension": {
+          "question": "Koja je razlika između ovoga i prijevoda putem Chrome proširenja?",
+          "answer": "Modul Chrome proširenja prevodi vašu datoteku messages.json unutar proširenja (UI stringove). Ovaj modul prevodi vaš oglas na Chrome Web Storeu — naziv, kratki opis i puni opis trgovine koji korisnici vide na stranici trgovine. Oba proizvode isti _locales/ ZIP format."
+        },
+        "charLimits": {
+          "question": "Koja su ograničenja broja znakova?",
+          "answer": "Naziv proširenja: maks. 75 znakova, Kratki opis: maks. 132 znaka, Opis trgovine: maks. 16.000 znakova. Ta se ograničenja provode po jeziku — osiguravamo da svaki prijevod stane unutar CWS ograničenja."
+        },
+        "uploadTranslations": {
+          "question": "Kako prenijeti prijevode na Chrome Web Store?",
+          "answer": "Vaš ZIP uključuje skriptu za automatizaciju (automate.js). Otvorite CWS Developer Dashboard → karticu Store Listing, zalijepite skriptu u DevTools konzolu, odaberite mapu _locales i ona automatski ispuni sve jezike. Uključen je vodič korak po korak."
+        },
+        "storeDescManifest": {
+          "question": "Što se događa sa storeDesc u manifest.json?",
+          "answer": "Ključ storeDesc se NE koristi u manifest.json — služi samo za CWS Dashboard. Vaš manifest.json referencira appName i shortDesc putem rezerviranih mjesta __MSG_appName__ i __MSG_shortDesc__. Opis trgovine prenosi se zasebno putem CWS sučelja."
+        },
+        "pricing": {
+          "question": "Kako se izračunava cijena?",
+          "answer": "Cijena se temelji na minimalnoj naknadi od 9,99 USD plus trošku po jeziku koji se skalira s brojem tokena u vašem tekstu. Dulji opisi trgovine = veće cijene. Točnu cijenu vidite prije plaćanja."
+        },
+        "emojiFormatting": {
+          "question": "Jesu li emoji i formatiranje sačuvani?",
+          "answer": "Da. Naša AI točno čuva emoji znakove (🔥, ⭐ itd.), prijelome redaka, grafičke oznake, numerirane popise i nazive brendova onako kako ste ih napisali. Prevodi se samo tekst koji je moguće prevesti."
+        },
+        "supportedLanguages": {
+          "question": "Koji su jezici podržani?",
+          "answer": "Podržavamo svih 52 lokaliteta Chrome Web Storea: njemački, francuski, španjolski, japanski, korejski, kineski (pojednostavljeni i tradicionalni), arapski, hindski, ruski i mnoge druge. Svaki lokalitet koristi ispravan CWS kod lokaliteta."
+        },
+        "inExtensionStrings": {
+          "question": "Mogu li također prevesti i stringove unutar proširenja?",
+          "answer": "Da! Upotrijebite naš modul Chrome proširenja za prijevod svoje datoteke messages.json za UI stringove unutar proširenja. Oba modula proizvode isti ZIP format _locales/, pa možete kombinirati izlaze."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "Povjerenje CWS izdavača",
+      "quotes": {
+        "quote1": {
+          "text": "Ručno prevođenje mog CWS oglasa za 20 jezika oduzelo mi je cijeli dan. LocalePack je odradio svih 52 za manje od 5 minuta.",
+          "author": "Alex R.",
+          "role": "Indie developer, proširenje Tab Manager"
+        },
+        "quote2": {
+          "text": "Sama automatizacijska skripta uštedjela mi je sate klikanja kroz CWS Dashboard preklopnik jezika. Potpuna prekretnica.",
+          "author": "Priya M.",
+          "role": "Izdavač proširenja"
+        },
+        "quote3": {
+          "text": "Ograničenja broja znakova u prevedenom tekstu uvijek su bila glavobolja. LocalePack to rješava automatski — nema više skraćenih opisa u trgovini.",
+          "author": "Jonas K.",
+          "role": "Agencija za Chrome proširenja"
+        }
+      },
+      "stats": {
+        "localesSupported": "Podržani jezici",
+        "fieldsPerLocale": "Polja po lokalitetu",
+        "readyToUpload": "Spremno za učitavanje"
+      }
+    },
+    "finalCta": {
+      "title": "Spremni lokalizirati svoj oglas na Chrome Web Storeu?",
+      "description": "Platite jednom • Preuzmite ZIP • Učitajte u CWS za nekoliko sekundi",
+      "tryLocalePack": "Isprobajte LocalePack"
+    },
+    "codeExample": {
+      "title": "Kako funkcionira i18n za CWS oglas",
+      "descriptionPart1": "Chrome Web Store koristi istu",
+      "descriptionPart2": "strukturu mapa kao i i18n unutar proširenja. Naziv vašeg oglasa i kratki opis referenciraju se u",
+      "descriptionPart3": "putem",
+      "descriptionPart4": "placeholdera, dok se puni opis u trgovini učitava izravno u CWS Dashboard.",
+      "folderStructureLabel": "Struktura mape _locales/",
+      "messagesJsonLabel": "messages.json (po lokalitetu)",
+      "manifestJsonLabel": "manifest.json",
+      "charLimits": {
+        "appName": "appName",
+        "shortDesc": "shortDesc",
+        "storeDesc": "storeDesc",
+        "appNameLimit": "maks. 75 znakova",
+        "shortDescLimit": "maks. 132 znaka",
+        "storeDescLimit": "maks. 16.000 znakova"
+      },
+      "footerNote": "Chrome Web Store automatski prikazuje naziv vašeg proširenja i kratki opis na jeziku posjetitelja. Opis u trgovini mora se učitati po jeziku putem CWS Dashboarda — LocalePack uključuje automatizacijsku skriptu koja to odradi za nekoliko sekundi."
+    }
+  },
+  "storeListingEstimator": {
+    "badge": "Demo cijena uživo",
+    "title": "Transparentni kalkulator cijena",
+    "description": "Unesite tekst oglasa, odaberite jezike i prije plaćanja pogledajte cijenu.",
+    "enterListingTitle": "1. Unesite svoj oglas",
+    "selectLanguagesTitle": "2. Odaberite jezike",
+    "estimateTitle": "3. Vaša procjena",
+    "extensionNameLabel": "Naziv proširenja",
+    "shortDescLabel": "Kratki opis",
+    "storeDescLabel": "Opis u trgovini",
+    "extensionNamePlaceholder": "npr. Tamni način rada",
+    "shortDescPlaceholder": "npr. Uključite tamni način rada jednim klikom.",
+    "storeDescPlaceholder": "Puni opis u trgovini...",
+    "fieldsNote": "3 polja → prevedeno na sve odabrane jezike",
+    "fields": "Polja",
+    "fieldsValue": "3 (naziv, kratko, puno)",
+    "finalPriceNote": "Konačna cijena izračunava se nakon slanja na stranici naplate",
+    "selectedCount": "Odabrano {selected} od {total} jezika",
+    "languagesSelected": "Odabrani jezici",
+    "oneTimePaymentNote": "Jednokratno plaćanje • Bez pretplate"
+  },
+  "server": {
+    "error": {
+      "ORDER_NOT_FOUND": "Narudžba nije pronađena",
+      "FILE_REQUIRED": "Datoteka je obavezna",
+      "FILE_NOT_UPLOADED": "Najprije prenesite datoteku",
+      "FILE_UPLOAD_FAILED": "Učitavanje datoteke nije uspjelo. Pokušajte ponovno.",
+      "INVALID_LANGUAGES": "Molimo odaberite barem jedan ciljni jezik",
+      "PRICE_MISMATCH": "Cijena se promijenila. Molimo osvježite stranicu i pokušajte ponovno.",
+      "ZIP_NOT_READY": "Vaš ZIP još nije spreman. Molimo pričekajte.",
+      "ORDER_RETRY_AFTER_DOWNLOAD": "Narudžbu nije moguće ponovno pokušati nakon preuzimanja",
+      "ORDER_ALREADY_PAID": "Ova narudžba je već plaćena",
+      "ORDER_ALREADY_REFUNDED": "Ova narudžba je već refundirana",
+      "NO_PAYMENT_RECORD": "Narudžba nema zapis o plaćanju",
+      "INVALID_ORDER_STATUS": "Narudžba nije u potrebnom statusu za ovu radnju",
+      "STRIPE_SESSION_NOT_FOUND": "Za ovu narudžbu nije pronađena plaćena sesija plaćanja",
+      "RECAPTCHA_REQUIRED": "Potrebna je reCAPTCHA provjera",
+      "RECAPTCHA_FAILED": "reCAPTCHA provjera nije uspjela",
+      "TOKEN_NOT_AUTHORIZED": "Nemate ovlaštenje za pristup ovoj narudžbi",
+      "INVALID_TOKEN": "Nevažeći ili istekao token sesije",
+      "ADMIN_KEY_NOT_CONFIGURED": "Administratorski pristup nije konfiguriran",
+      "INVALID_ADMIN_KEY": "Nevažeće administratorske vjerodajnice",
+      "MISSING_STRIPE_SIGNATURE": "Nedostaje potpis plaćanja",
+      "MISSING_RAW_BODY": "Nevažeći zahtjev za plaćanje",
+      "WEBHOOK_PROCESSING_FAILED": "Obrada plaćanja nije uspjela",
+      "UNKNOWN": "Došlo je do neočekivane pogreške. Molimo pokušajte ponovno."
+    }
+  }
+}

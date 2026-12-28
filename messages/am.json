@@ -1,0 +1,1912 @@
+{
+  "metadata": {
+    "title": "LocalePack - ለChrome ኤክስቴንሽኖች በAI የሚደረግ አካባቢያዊ ትርጉም",
+    "description": "የእርስዎን የመነሻ messages.json ይስቀሉ፣ ቋንቋዎችን ይምረጡ፣ አንድ ጊዜ ይክፈሉ፣ እና ለመላክ ዝግጁ የሆነ _locales ZIP ያውርዱ። ለChrome ኤክስቴንሽኖች በተለይ የተገነባ።"
+  },
+  "common": {
+    "cookieConsent": {
+      "links": {
+        "privacyPolicy": "የግላዊነት ፖሊሲ",
+        "cookiePolicy": "የኩኪ ፖሊሲ"
+      },
+      "consentModal": {
+        "title": "ኩኪዎችን እንጠቀማለን",
+        "description": "የእርስዎን የአሰሳ ልምድ ለማሻሻል እና የጣቢያ ትራፊክን ለመተንተን ኩኪዎችን እንጠቀማለን። \"ሁሉንም ተቀበል\" በመጫን ኩኪዎችን ለመጠቀም የእኛን ፈቃድ ትሰጣላችሁ።",
+        "acceptAllBtn": "ሁሉንም ተቀበል",
+        "acceptNecessaryBtn": "ሁሉንም አትቀበል",
+        "showPreferencesBtn": "ምርጫዎችን አስተዳድር"
+      },
+      "preferencesModal": {
+        "title": "የኩኪ ምርጫዎች",
+        "acceptAllBtn": "ሁሉንም ተቀበል",
+        "acceptNecessaryBtn": "ሁሉንም አትቀበል",
+        "savePreferencesBtn": "ምርጫዎችን አስቀምጥ",
+        "closeIconLabel": "ዝጋ",
+        "sections": {
+          "usage": {
+            "title": "የኩኪ አጠቃቀም",
+            "description": "የድህረ ገጹን መሠረታዊ ተግባራት ለማረጋገጥ እና የመስመር ላይ ተሞክሮዎን ለማሻሻል ኩኪዎችን እንጠቀማለን። በፈለጉት ጊዜ ለእያንዳንዱ ምድብ መስማማት (opt-in) ወይም መከልከል (opt-out) መምረጥ ይችላሉ።"
+          },
+          "necessary": {
+            "title": "በጣም አስፈላጊ ኩኪዎች",
+            "description": "እነዚህ ኩኪዎች ድህረ ገጻችን በትክክል እንዲሰራ አስፈላጊ ናቸው። እነዚህ ኩኪዎች ከሌሉ ድህረ ገጹ በትክክል አይሰራም።"
+          },
+          "analytics": {
+            "title": "የትንታኔ ኩኪዎች",
+            "description": "እነዚህ ኩኪዎች ጎብኚዎች ከድህረ ጣቢያችን ጋር እንዴት እንደሚገናኙ ለመረዳት ይረዱናል፣ መረጃን በGoogle Analytics በኩል በማንነት ሳይገለጥ በመሰብሰብ እና በመሪፖርት በማድረግ።"
+          }
+        }
+      }
+    },
+    "brandName": "LocalePack",
+    "tryItNow": "አሁን ይሞክሩት",
+    "seeExample": "ምሳሌ ይመልከቱ",
+    "continueToCheckout": "ወደ ክፍያ ይቀጥሉ",
+    "tryLocalePack": "LocalePack ይሞክሩ",
+    "learnMore": "ተጨማሪ ይወቁ",
+    "all": "ሁሉም",
+    "clear": "አጥፋ",
+    "searchLanguages": "ቋንቋዎችን ይፈልጉ...",
+    "localesCount": "{count} አካባቢያዊ ቋንቋዎች",
+    "privacyLink": "ግላዊነት",
+    "termsLink": "ውሎች",
+    "supportLink": "ድጋፍ",
+    "blogLink": "መመሪያዎች",
+    "devGuidesLink": "የዴቭ መመሪያዎች",
+    "successCasesLink": "የስኬት ምሳሌዎች",
+    "browserDropdown": "የአሳሽ ኤክስቴንሽን",
+    "chromeLink": "Chrome",
+    "firefoxLink": "Firefox",
+    "edgeLink": "Edge",
+    "operaLink": "ኦፔራ",
+    "safariLink": "ሳፋሪ",
+    "nextjsLink": "Next.js",
+    "i18nextLink": "i18next",
+    "vueLink": "Vue.js",
+    "reactLink": "React",
+    "reactNativeLink": "React Native",
+    "frontEndDropdown": "ፊት-መጨረሻ",
+    "cwsListingLink": "የCWS ዝርዝር",
+    "menuOpen": "ምናሌ ክፈት",
+    "menuClose": "ምናሌ ዝጋ",
+    "mainNavLabel": "ዋና አሰሳ",
+    "mobileNavLabel": "የሞባይል አሰሳ",
+    "toggleTheme": "ገጽታ ቀይር",
+    "noLanguageFound": "ምንም ቋንቋ አልተገኘም።",
+    "statusLink": "ሁኔታ",
+    "copyright": "© {year} LocalePack. መብቶቹ ሁሉ የተጠበቁ ናቸው።",
+    "translatedWith": "ይህ ፕሮጀክት በዚህ ተተርጉሟል",
+    "selectLanguage": "ቋንቋ ይምረጡ",
+    "localeLabels": {
+      "en": "እንግሊዝኛ"
+    }
+  },
+  "hero": {
+    "badge": "ለChrome ኤክስቴንሽኖች በተለይ የተሰራ",
+    "title": "AI አካባቢያዊ ማድረግ ለ",
+    "titleHighlight": "የChrome ቅጥያዎች",
+    "description": "የመነሻ መልዕክቶችዎን messages.json ይስቀሉ፣ የመድረሻ ቋንቋዎችን ይምረጡ፣ አንድ ጊዜ ይክፈሉ፣ እና ለመላክ ዝግጁ የሆነ _locales ZIP ያውርዱ።",
+    "trustBullets": {
+      "placeholderSafe": "ፕሌስሆልደር-ደህንነቱ የተጠበቀ ትርጉሞች",
+      "browserCompliant": "ከ{browserName} messages.json ጋር ተስማሚ",
+      "transparentPricing": "ግልጽ ዋጋ አወጣጥ"
+    },
+    "codePreview": {
+      "source": "የመነሻ ቋንቋ (ምሳሌ)",
+      "output": "ጀርመንኛ (ውጤት)"
+    }
+  },
+  "howItWorks": {
+    "title": "እንዴት እንደሚሰራ",
+    "description": "የ{extensionTermSingular}ዎን ለማካባቢያዊ ማድረግ ሶስት ቀላል እርምጃዎች። ትርጉሞች ከክፍያ በኋላ ይጀምራሉ—ስራዎችን እንሰርዛለን እና በጥቂት ደቂቃዎች ውስጥ ZIP እንፈጥራለን።",
+    "steps": {
+      "upload": {
+        "title": "ስቀል",
+        "description": "የመነሻ messages.json ፋይልዎን ያኑሩ። ወዲያውኑ እንተነትነዋለን እና የ{extensionTermSingular} ቅርጸትን እናረጋግጣለን።"
+      },
+      "selectLanguages": {
+        "title": "ቋንቋዎችን ይምረጡ እና ዋጋን ይመልከቱ",
+        "description": "ከ52 ቋንቋዎች ይምረጡ። ከመክፈልዎ በፊት በፋይልዎ መጠን ላይ የተመሰረተ ግልጽ ዋጋ ይመልከቱ።"
+      },
+      "downloadZip": {
+        "title": "ZIP ያውርዱ",
+        "description": "በStripe በኩል አንድ ጊዜ ይክፈሉ። ሁሉንም _locales/'{'lang'}'/messages.json ፋይሎች እንፈጥራለን እና ወደ ZIP እንጠቅማቸዋለን።"
+      }
+    }
+  },
+  "pricing": {
+    "badge": "የቀጥታ ዋጋ ማሳያ",
+    "title": "ግልጽ የዋጋ ግምት መለኪያ",
+    "description": "ከመስቀልዎ በፊት ትክክለኛውን የሚከፍሉትን ይመልከቱ። የመጨረሻ ጥቅስ ከመስቀል በኋላ በሕብረቁምፊ ርዝመት እና በተመረጡ ቋንቋዎች መሠረት ይታሰባል።",
+    "uploadStep": {
+      "title": "1. ፋይል ስቀል",
+      "dropzone": "messages.json እዚህ ጣል",
+      "clickToBrowse": "ወይም ለመፈለግ ይጫኑ",
+      "formatNote": "የChrome ኤክስቴንሽን ፎርማት ብቻ። ከፍተኛው 500KB።"
+    },
+    "languageStep": {
+      "title": "2. ቋንቋዎችን ምረጥ",
+      "selectedCount": "ከ{total} ቋንቋዎች ውስጥ {selected} ተመርጠዋል"
+    },
+    "estimateStep": {
+      "title": "3. ግምትህ",
+      "languagesSelected": "የተመረጡ ቋንቋዎች",
+      "finalPriceNote": "የመጨረሻ ዋጋ በመክፈያ ገጽ ላይ ፋይሉ ከተሰቀለ በኋላ ይታሰባል",
+      "oneTimePayment": "አንድ ጊዜ ክፍያ",
+      "noSubscription": "ምንም ዓይነት ምዝገባ የለም"
+    }
+  },
+  "features": {
+    "title": "ለዴቨሎፐሮች የተሰራ",
+    "description": "ለ{extensionTermSingular} ሎኬል ፎርማት በተለይ የተሰራ። አጠቃላይ የትርጉም መሣሪያ አይደለም።",
+    "items": {
+      "chromeFormat": {
+        "title": "የ{browserName} ፎርማትን የሚያውቅ",
+        "description": "ለ{extensionTermSingular} messages.json መዋቅር በተለይ የተገነባ፣ message, description እና placeholders ድጋፍ ያለው።"
+      },
+      "placeholderProtection": {
+        "title": "የPlaceholder ጥበቃ",
+        "description": "$PLACEHOLDER$ ስነ-ስርዓትን እንደሆነ በትክክል ይጠብቃል። ተለዋዋጮችህ በሁሉም ቋንቋዎች ላይ ሳይቀየሩ ይቆያሉ።"
+      },
+      "descriptionContext": {
+        "title": "የመግለጫ አውድ",
+        "description": "የdescription መስኮችህን እናነባለን እና ለበለጠ ትክክለኛ የAI ትርጉሞች እንደ አውድ ምልክቶች እንጠቀማቸዋለን።"
+      },
+      "zipExport": {
+        "title": "ZIP ለማውጣት ዝግጁ",
+        "description": "ትክክለኛውን _locales/'{'lang'}'/messages.json የአቃፊ መዋቅር ያለው ZIP አውርድ። ወደ ኤክስቴንሽንህ ውስጥ ጣለው።"
+      },
+      "parallelProcessing": {
+        "title": "ትይዩ ሂደት",
+        "description": "ሁሉም ቋንቋዎች በአንድ ጊዜ ይተረጎማሉ። አብዛኛዎቹ ስራዎች ከ5 ደቂቃ በታች ይጠናቀቃሉ።"
+      },
+      "oneTimePayment": {
+        "title": "አንድ ጊዜ ክፍያ",
+        "description": "ምንም ምዝገባ የለም፣ ምንም ወርሃዊ ክፍያ የለም። ለእያንዳንዱ ስራ አንድ ጊዜ ክፈል፣ ለዘላለም አውርድ።"
+      }
+    }
+  },
+  "comparison": {
+    "title": "ለምን አጠቃላይ መሣሪያዎችን ብቻ አትጠቀም?",
+    "description": "አጠቃላይ የትርጉም መሣሪያዎች የ{extensionTermSingular} ፎርማትን አያስተውሉም።",
+    "columns": {
+      "localePack": "LocalePack",
+      "manualTranslation": "በእጅ ትርጉም",
+      "genericTms": "አጠቃላይ TMS"
+    },
+    "rows": {
+      "setupTime": "የማዋቀር ጊዜ",
+      "costTransparency": "የዋጋ ግልጽነት",
+      "formatSafety": "የ{browserName} ፎርማት ደህንነት",
+      "placeholderProtection": "የPlaceholder ጥበቃ",
+      "speed": "ፍጥነት (52 ቋንቋዎች)",
+      "bestFor": "ለማን ይመች"
+    },
+    "values": {
+      "twoMinutes": "2 ደቂቃ",
+      "hoursPerLanguage": "በእያንዳንዱ ቋንቋ ሰዓታት",
+      "thirtyMinutes": "30+ ደቂቃ",
+      "lessThanFiveMin": "< 5 ደቂቃ",
+      "weeks": "ሳምንታት",
+      "hours": "ሰዓታት",
+      "chromeExtensions": "የChrome ቅጥያዎች",
+      "smallProjects": "ትናንሽ ፕሮጀክቶች",
+      "enterpriseWebApps": "የድርጅት ደረጃ የድር መተግበሪያዎች"
+    }
+  },
+  "notFound": {
+    "title": "ገጹ አልተገኘም",
+    "description": "የምትፈልጉት ገጽ ሊወገድ ይችላል፣ ስሙ ሊቀየር ይችላል፣ ወይም ለጊዜው ሊገኝ አይችልም።",
+    "backHome": "ወደ መነሻ ተመለስ"
+  },
+  "successCasesSection": {
+    "title": "የስኬት ምሳሌዎች",
+    "subtitle": "LocalePackን በመጠቀም እስከ 52 ቋንቋዎች ድረስ ዓለም አቀፍ ተመልካቾችን የደረሱ እውነተኛ ፕሮጀክቶች።",
+    "viewAll": "ሁሉንም የስኬት ምሳሌዎች ይመልከቱ"
+  },
+  "testimonials": {
+    "title": "በቅጥያ አበልጻጊዎች የታመነ",
+    "quotes": {
+      "quote1": {
+        "text": "አሰልቺ ሥራ ላይ ብዙ ሰዓታት አዳነኝ። messages.json ሰቀልኩ፣ በሚፈልገው ትክክለኛ ቅርጸት ፍጹም ትርጉሞችን መልሼ ተቀበልኩ።",
+        "author": "ሳራ ኬ.",
+        "role": "ኢንዲ ዴቭ፣ AdBlock ቅጥያ"
+      },
+      "quote2": {
+        "text": "በመጨረሻ Chrome ቅጥያ ቅርጸትን የሚረዳ መሣሪያ። ከትርጉም በኋላ የተሰበሩ ቦታ ያዢዎችን መጠገን አቁሜአለሁ።",
+        "author": "ማርከስ ቲ.",
+        "role": "የቅጥያ አስተዳዳሪ"
+      },
+      "quote3": {
+        "text": "ግልጽ ዋጋ አቀራረብ የሚያሳምን ነጥብ ነበር። ምንም ነገር ከመስቀል በፊት ትክክል ምን እንደምከፍል አውቄ ነበር።",
+        "author": "Dev J.",
+        "role": "የክፍት ምንጭ አስተዋጽኦ አበርካች"
+      }
+    },
+    "stats": {
+      "localesSupported": "የሚደገፉ ቋንቋ-ክልሎች",
+      "placeholderSafe": "ቦታ ያዢ-ደህንነቱ የተጠበቀ ውጤት",
+      "readyToShip": "ለመላክ ዝግጁ"
+    }
+  },
+  "faq": {
+    "title": "ተደጋጋሚ የሚጠየቁ ጥያቄዎች",
+    "description": "ስለ LocalePack ማወቅ የሚያስፈልግዎት ሁሉ።",
+    "items": {
+      "fileFormat": {
+        "question": "ምን ዓይነት የፋይል ቅርጸት ትደግፋላችሁ?",
+        "answer": "የ{extensionTermSingular} messages.json ቅርጸትን እንደግፋለን። በማንኛውም የምንጭ ቋንቋ ይስቀሉ—AI በራሱ ይለየዋል። እያንዳንዱ ፋይል የመልዕክት ቁልፎችን ከ 'message' ጋር፣ አማራጭ 'description' እና አማራጭ 'placeholders' መስኮች ሊያካትት ይገባል። ቅርጸቱን በስቀል ጊዜ እንረጋግጣለን እና የማይሰሩ ፋይሎችን እንከልክላለን።"
+      },
+      "placeholders": {
+        "question": "$PLACEHOLDER$ ያሉ ቦታ ያዢዎችን ትተረጉማላችሁ?",
+        "answer": "አይ—እንደነበሩ በትክክል እንጠብቃቸዋለን። AI የChrome ቦታ ያዢ ስነ-ልሳን ($PLACEHOLDER$) እንዲለይ እና በሁሉም ትርጉሞች ውስጥ ሳይነካ እንዲቆይ ተማርቷል። ዙሪያው ጽሑፍ ይተረጎማል ነገር ግን ቦታ ያዢዎች እንደነበሩ ይቆያሉ።"
+      },
+      "pricing": {
+        "question": "ዋጋ እንዴት ይተመናል?",
+        "answer": "ዋጋ በ$9.99 ዝቅተኛ ክፍያ ላይ ተመስርቶ እና ከፋይልዎ የቶክን ብዛት ጋር የሚመጣጠን በእያንዳንዱ ቋንቋ ወጪ ይተመናል። ትልቅ ፋይሎች = ከፍ ያለ ዋጋ። እንዲሁም ለሰልፉ መዝለል እና በ1 ሰዓት ውስጥ ለመጨረስ አማራጭ የPriority Processing (+$5) እናቀርባለን። ፋይልዎን ከሰቀሉ በኋላ ትክክለኛውን ዋጋ ታያላችሁ።"
+      },
+      "translationTime": {
+        "question": "ትርጉም ምን ያህል ጊዜ ይወስዳል?",
+        "answer": "አብዛኛዎቹ ሥራዎች ከ5 ደቂቃ በታች ይጠናቀቃሉ። GPT-5 በመጠቀም ሁሉንም ቋንቋዎች በትይዩ እንሰራለን። ቅድሚያ ያላቸው ሥራዎች ከተራ በፊት ይሰራሉ እና ብዙ ጊዜ በ1-2 ደቂቃ ውስጥ ይጠናቀቃሉ።"
+      },
+      "fileStorage": {
+        "question": "ፋይሎቼን ታከማቻላችሁ?",
+        "answer": "እንደገና እንዲያወርዷቸው የምንጭ ፋይልዎን እና የተፈጠሩ ትርጉሞችን ለ7 ቀናት እናከማቻለን። 7 ቀናት ካለፉ በኋላ ሁሉም ፋይሎች ለዘላለም ይሰረዛሉ። ከOpenAI የAPI አገልግሎት በስተቀር (ለትርጉም የሚያስፈልግ) ይዘትዎን ከሶስተኛ ወገኖች ጋር በፍጹም አንጋራም።"
+      },
+      "supportedLanguages": {
+        "question": "የሚደገፉ ቋንቋዎች ምንድን ናቸው?",
+        "answer": "ሁሉንም ዋና ዋና የ{storeName} ቋንቋዎችን የሚሸፍኑ 52 ሎኬሎችን እንደግፋለን፦ ጀርመንኛ፣ ፈረንሳይኛ፣ ስፓኒሽ፣ ጣሊያንኛ፣ ፖርቱጋልኛ (ብራዚል እና ፖርቱጋል)፣ ጃፓንኛ፣ ኮሪያኛ፣ ቻይንኛ (ቀላል እና ባህላዊ)፣ ዓረብኛ፣ ሂንዲ፣ ሩሲያኛ እና ሌሎችም ብዙ። እያንዳንዱ ሎኬል ትክክለኛውን የሎኬል ኮድ ይጠቀማል (ለምሳሌ፣ pt_BR, zh_CN)።"
+      },
+      "otherBrowsers": {
+        "question": "{browserName} በስተቀር ሌሎች አሳሾችን ትደግፋላችሁ?",
+        "answer": "አዎ! LocalePack ለሁሉም ዋና ዋና አሳሾች የቅጥያ አካባቢያዊ ማቀናበርን ይደግፋል። messages.json ቅርጸት በአሳሽ ቅጥያ መድረኮች መካከል የተጋራ ነው።"
+      }
+    },
+    "comingSoon": "በቅርቡ ይመጣል"
+  },
+  "finalCta": {
+    "title": "{extensionTermSingular}ዎን በዓለም አቀፍ ደረጃ ለመላክ ዝግጁ ነዎት?",
+    "description": "አንድ ጊዜ ይክፈሉ - ZIP ያውርዱ - በዓለም አቀፍ ደረጃ ይላኩ"
+  },
+  "exampleModal": {
+    "title": "የምሳሌ ውጤት",
+    "description": "LocalePack የእርስዎን የመነሻ messages.json እንዴት ለመላክ ዝግጁ የሆነ ZIP እንደሚያደርገው ይመልከቱ።",
+    "input": "ግቤት",
+    "output": "ውጤት",
+    "inputFile": "messages.json (መነሻ)",
+    "outputFile": "de/messages.json (ጀርመንኛ)",
+    "zipStructure": "የZIP ፋይል መዋቅር",
+    "zipInstruction": "የZIP ውስጥ ይዘቶችን በቀጥታ ወደ የእርስዎ ኤክስቴንሽን ሩት ያውጡ። የ_locales ፎልደር ለመጠቀም ዝግጁ ነው።",
+    "moreFolders": "... ({count} ተጨማሪ ፎልደሮች)"
+  },
+  "checkout": {
+    "title": "ክፍያ",
+    "description": "ምን መተርጎም እንደሚፈልጉ ይምረጡ",
+    "tabExtension": "የአሳሽ ኤክስቴንሽን",
+    "tabStoreListing": "የመደብር ዝርዝር",
+    "backToHome": "ወደ መነሻ ተመለስ",
+    "orderType": {
+      "label": "የትዕዛዝ አይነት",
+      "browser": "የአሳሽ ኤክስቴንሽን",
+      "nextjs": "Next.js (next-intl)",
+      "i18next": "i18next / React Native",
+      "vue": "Vue (vue-i18n)"
+    },
+    "fileUpload": {
+      "dragAndDrop": "messages.json እዚህ ይጎትቱና ይጣሉ ወይም ለመፈለግ ጠቅ ያድርጉ",
+      "dragAndDropMultiple": "የnamespace .json ፋይሎችዎን እዚህ ይጎትቱና ይጣሉ ወይም ለመፈለግ ጠቅ ያድርጉ",
+      "dragAndDropVue": "የlocale ፋይልዎን (.json ወይም .yaml) እዚህ ይጎትቱና ይጣሉ ወይም ለመፈለግ ጠቅ ያድርጉ",
+      "dropHere": "ፋይልዎን እዚህ ይጣሉ...",
+      "accepted": "ተቀባይነት ያላቸው፡ .json ፋይሎች እስከ 50MB",
+      "acceptedMultiple": "ተቀባይነት ያላቸው፡ ብዙ .json namespace ፋይሎች (ለምሳሌ common.json, auth.json)",
+      "acceptedVue": "ተቀባይነት ያላቸው፡ .json ወይም .yaml locale ፋይሎች እስከ 50MB",
+      "uploading": "በመስቀል ላይ...",
+      "processing": "ፋይሉን በማስኬድ ላይ...",
+      "success": "{fileName} - {tokenCount} ቶከኖች ተገኝተዋል",
+      "clickToReupload": "ሌላ ፋይል ለመስቀል ጠቅ ያድርጉ ወይም ይጎትቱ",
+      "clickToRetry": "እንደገና ለመሞከር ጠቅ ያድርጉ ወይም ይጎትቱ",
+      "retry": "መስቀልን እንደገና ይሞክሩ",
+      "errorInvalidJson": "እባክዎ .json ፋይል ይስቀሉ",
+      "errorFileTooLarge": "የፋይሉ መጠን ከ50MB በታች መሆን አለበት",
+      "errorInvalidFormat": "የማይሰራ የJSON ቅርጸት",
+      "errorUploadFailed": "ፋይሉን መስቀል አልተሳካም። እባክዎ እንደገና ይሞክሩ።",
+      "errorValidationFailed": "ፋይልዎ የማረጋገጫ ስህተቶች አሉት፦",
+      "restoring": "ትዕዛዝዎን በመመለስ ላይ...",
+      "restorationFailed": "የቀድሞ ትዕዛዝዎን መመለስ አልተቻለም። እባክዎ ፋይልዎን እንደገና ይስቀሉ።",
+      "sessionError": "ከሰርቨሩ ጋር መገናኘት አልተሳካም። እባክዎ እንደገና ይሞክሩ ወይም ገጹን ያድሱ።"
+    },
+    "sourceLanguage": {
+      "label": "የመነሻ ቋንቋ",
+      "placeholder": "የመነሻ ቋንቋ ይምረጡ",
+      "autoDetected": "(በAI በራስ-ሰር ተለይቷል)"
+    },
+    "extensionName": {
+      "label": "የኤክስቴንሽን ስም (አማራጭ)",
+      "projectLabel": "የፕሮጀክት ስም (አማራጭ)",
+      "placeholder": "የእኔ ኤክስቴንሽን",
+      "projectPlaceholder": "የእኔ የፕሮጀክት ስም",
+      "translateCheckbox": "የኤክስቴንሽን ስም ተርጉም",
+      "projectTranslateCheckbox": "የፕሮጀክት ስም ተርጉም"
+    },
+    "targetLanguages": {
+      "title": "የመድረሻ ቋንቋዎች",
+      "selectedCount": "ተመርጧል፡ {selected}/{total}",
+      "selectAll": "ሁሉንም ምረጥ",
+      "deselectAll": "ሁሉንም አትምረጥ",
+      "minRequired": "እባክዎ ቢያንስ አንድ የመድረሻ ቋንቋ ይምረጡ"
+    },
+    "priority": {
+      "label": "ቅድሚያ ሂደት +$5.00",
+      "description": "ትርጉሞችዎ በፍጥነት ይሰራሉ (በ1 ሰዓት ውስጥ)"
+    },
+    "priceSummary": {
+      "title": "የዋጋ ማጠቃለያ",
+      "tokensDetected": "የተገኙ ቶከኖች",
+      "languagesSelected": "የተመረጡ ቋንቋዎች",
+      "pricePerLanguage": "ዋጋ በእያንዳንዱ ቋንቋ",
+      "priorityProcessing": "ቅድሚያ ሂደት",
+      "total": "ጠቅላላ"
+    },
+    "payment": {
+      "emailLabel": "ለትዕዛዝ ማረጋገጫ ኢሜይል",
+      "emailPlaceholder": "you@example.com",
+      "emailHelp": "የማውረድ ሊንክዎን እና የትዕዛዝ ዝማኔዎችን ወደዚህ ኢሜይል እንልካለን",
+      "emailError": "እባክዎ ትክክለኛ የኢሜይል አድራሻ ያስገቡ",
+      "payButton": "በStripe ይክፈሉ",
+      "payButtonWithPrice": "በStripe ይክፈሉ - ${price}",
+      "uploadFirst": "ለመቀጠል ፋይል ይስቀሉ",
+      "redirecting": "ወደ Stripe በመምራት ላይ...",
+      "errorPriceMismatch": "ዋጋው ተቀይሯል። እባክዎ ያድሱ እና እንደገና ይሞክሩ።",
+      "errorNoOrder": "ምንም ትዕዛዝ አልተገኘም። እባክዎ መጀመሪያ ፋይል ይስቀሉ።",
+      "errorInvalidOrder": "ልክ ያልሆነ ትዕዛዝ። እባክዎ እንደገና ይሞክሩ።",
+      "errorAlreadyPaid": "ይህ ትዕዛዝ አስቀድሞ ተከፍሏል።",
+      "errorCheckoutFailed": "የመክፈያ ሂደትን ማከናወን አልተሳካም። እባክዎ እንደገና ይሞክሩ።",
+      "retry": "ክፍያን እንደገና ይሞክሩ"
+    },
+    "detectedFormat": {
+      "label": "የተለየ ቅርጸት",
+      "chrome": "የChrome ቅጥያ",
+      "next-intl": "next-intl",
+      "react-i18next": "react-i18next",
+      "i18next": "i18next",
+      "simple-json": "ቀላል JSON",
+      "vue-i18n": "Vue i18n"
+    },
+    "icuWarning": {
+      "title": "የICU ብዙ ቁጥር መልዕክቶች ተገኝተዋል",
+      "description": "$5 የውስብስብነት ክፍያ ተካትቷል — የICU ሰነድ አገባብ በሁሉም ትርጉሞች ውስጥ ይጠበቃል።"
+    },
+    "outputStructure": {
+      "title": "የውጤት መዋቅር",
+      "singleFile": "በእያንዳንዱ ሎኬል አንድ ፋይል",
+      "singleFileDesc": "{locale}.json — ወደ messages/ አቃፊ ያስገቡ",
+      "localeFolders": "የሎኬል አቃፊዎች",
+      "localeFoldersDesc": "{locale}/messages.json"
+    },
+    "reuploadDialog": {
+      "title": "የአሁኑን ፋይል መተካት ይፈልጋሉ?",
+      "description": "አስቀድሞ የተሰቀለ ፋይል አለዎት። አዲስ ፋይል መስቀል የአሁኑን ይተካል እና ትዕዛዝዎን ዳግም ያስጀምራል።",
+      "cancel": "ሰርዝ",
+      "replace": "ፋይል ተካ"
+    },
+    "storeListing": {
+      "extensionNameLabel": "የቅጥያ ስም",
+      "extensionNamePlaceholder": "ለምሳሌ፡ ለChrome ዳርክ ሞድ",
+      "extensionNameHelper": "በChrome Web Store እና በአሳሽ መሣሪያ አሞሌ ላይ ይታያል",
+      "shortDescLabel": "አጭር መግለጫ",
+      "shortDescPlaceholder": "ለምሳሌ፡ በአንድ ጠቅታ ለChrome አሳሽ ዳርክ ሞድን አብራ።",
+      "shortDescHelper": "በፍለጋ ውጤቶች ውስጥ ከቅጥያው ስም በታች ይታያል",
+      "storeDescLabel": "የመደብር መግለጫ",
+      "storeDescPlaceholder": "በChrome Web Store ዝርዝር ገጽ ላይ እንደሚታይ የቅጥያዎ ሙሉ መግለጫ...",
+      "storeDescHelper": "በቅጥያዎ የመደብር ገጽ ላይ የሚታየው ሙሉ የዝርዝር መግለጫ",
+      "estimatingPrice": "ዋጋ በመገመት ላይ...",
+      "downloadScriptText": "የራስ-ሰር ስክሪፕትን እዚህ ያውርዱ።",
+      "readHowToUsePrefix": "እንዴት እንደሚጠቀሙበት ያንብቡ",
+      "readHowToUseLinkText": "ከታች"
+    }
+  },
+  "checkoutSuccess": {
+    "title": "ክፍያ ተሳክቷል",
+    "heading": "ክፍያ ተሳክቷል!",
+    "description": "ክፍያዎ በተሳካ ሁኔታ ተከናውኗል። ወደ ትዕዛዝዎ በመመለስ ላይ...",
+    "redirectingTo": "ወደ የትዕዛዝ ገጽ በመመለስ ላይ...",
+    "manualRedirect": "በራስ-ሰር ካልተመለሱ፣ እዚህ ጠቅ ያድርጉ"
+  },
+  "checkoutCancel": {
+    "title": "ክፍያ ተሰርዟል",
+    "heading": "ክፍያ ተሰርዟል",
+    "description": "ክፍያዎ ተሰርዟል። በመለያዎ ላይ ምንም ክፍያ አልተደረገም።",
+    "returnToCheckout": "ወደ መክፈያ ተመለስ",
+    "settingsPreserved": "የፋይልዎ እና የቋንቋ ምርጫዎች ተጠብቀዋል።"
+  },
+  "order": {
+    "title": "የትዕዛዝ ሁኔታ",
+    "description": "የትርጉም ሂደትዎን ይከታተሉ እና localepack ያውርዱ",
+    "backToHome": "ወደ መነሻ ተመለስ",
+    "status": {
+      "loading": "የትዕዛዝ ሁኔታ በመጫን ላይ...",
+      "inProgress": {
+        "title": "ትርጉም በሂደት ላይ",
+        "subtitle": "ቅጥያዎን ወደ ብዙ ቋንቋዎች እየተረጎምን ነው"
+      },
+      "preparingZip": {
+        "title": "ZIP በማዘጋጀት ላይ...",
+        "subtitle": "ትንሽ ቀርቷል! ትርጉሞችዎን በመጠቅለል ላይ ነን"
+      },
+      "complete": {
+        "title": "ትርጉም ተጠናቋል!",
+        "subtitle": "localepack ለማውረድ ዝግጁ ነው"
+      },
+      "failed": {
+        "title": "ትርጉም አልተሳካም",
+        "subtitle": "በትዕዛዝዎ ላይ አንድ ነገር ተሳስቷል",
+        "message": "በትርጉም ትዕዛዝዎ ላይ አንድ ነገር ተሳስቷል። ከታች ትርጉሙን እንደገና መሞከር ይችላሉ።",
+        "retry": "ትርጉምን እንደገና ሞክር",
+        "retrying": "እንደገና በመሞከር ላይ...",
+        "retryError": "እንደገና መሞከር አልተሳካም። እባክዎ ቆይተው እንደገና ይሞክሩ።"
+      },
+      "canceled": {
+        "title": "ትዕዛዝ ተሰርዟል",
+        "subtitle": "ይህ ትዕዛዝ ተሰርዟል",
+        "message": "ይህ የትርጉም ትዕዛዝ ተሰርዟል። ይህ ስህተት መሆኑን ካመኑ እባክዎ ድጋፍን ያነጋግሩ።"
+      }
+    },
+    "progress": {
+      "count": "{completed} ከ {total} ቋንቋዎች ተጠናቀዋል"
+    },
+    "languages": {
+      "title": "የቋንቋ ሂደት"
+    },
+    "download": {
+      "preparing": "ZIP በማዘጋጀት ላይ...",
+      "button": "localepack.zip አውርድ",
+      "downloading": "በማውረድ ላይ...",
+      "error": "ማውረድ አልተሳካም። እባክዎ እንደገና ይሞክሩ።",
+      "zipContains": {
+        "title": "ZIP የሚያካትተው:",
+        "files": "• {count} የቋንቋ ፋይሎች በ _locales/ መዋቅር ውስጥ",
+        "ready": "• ለ Chrome Web Store ማቅረብ ዝግጁ"
+      }
+    },
+    "info": {
+      "canClose": {
+        "title": "ይህን ገጽ መዝጋት እና በኋላ መመለስ ይችላሉ",
+        "description": "ትርጉሞችዎ ሲዘጋጁ እኛም በኢሜይል እናሳውቅዎታለን።"
+      }
+    },
+    "orderUrl": {
+      "label": "የትዕዛዝዎ URL:"
+    },
+    "error": {
+      "title": "የግንኙነት ስህተት",
+      "retry": "እንደገና ሞክር"
+    }
+  },
+  "nextjs": {
+    "hero": {
+      "badge": "ለ Next.js i18n በተለይ የተሰራ",
+      "title": "AI አካባቢያዊ ማድረግ ለ",
+      "titleHighlight": "የNext.js መተግበሪያዎች",
+      "description": "የ JSON ትርጉም ፋይልዎን ይስቀሉ፣ የመድረሻ ቋንቋዎችን ይምረጡ፣ አንድ ጊዜ ይክፈሉ እና ለመጠቀም ዝግጁ የ locale ፋይሎችን ያውርዱ።",
+      "trustBullets": {
+        "icuSafe": "ICU እና placeholder-ደህንነት ያለው",
+        "formats": "next-intl / react-i18next",
+        "pricing": "ግልጽ ዋጋ አወጣጥ"
+      },
+      "codePreview": {
+        "source": "መነሻ (እንግሊዝኛ)",
+        "output": "ጀርመንኛ (ውጤት)"
+      }
+    },
+    "howItWorks": {
+      "title": "እንዴት እንደሚሰራ",
+      "description": "የNext.js መተግበሪያዎን ለአካባቢያዊ ቋንቋ ለማድረግ ሶስት ቀላል እርምጃዎች። ትርጉሞች ከክፍያ በኋላ ይከናወናሉ—ስራዎችን በተራ እናስቀምጣለን እና ፋይሎቹን በጥቂት ደቂቃዎች ውስጥ እንፈጥራለን።",
+      "steps": {
+        "upload": {
+          "title": "ስቀል",
+          "description": "የJSON ትርጉም ፋይልዎን (next-intl, react-i18next, ወይም ቀላል JSON) ያኑሩ። ቅርጸቱን በራስ-ሰር እንለይታለን።"
+        },
+        "selectLanguages": {
+          "title": "ቋንቋዎችን ይምረጡ እና ዋጋን ይመልከቱ",
+          "description": "ከ52 ቋንቋዎች ይምረጡ። ከመክፈልዎ በፊት በፋይልዎ መጠን እና ውስብስብነት ላይ የተመሠረተ ግልጽ ዋጋ ይመልከቱ።"
+        },
+        "downloadTranslations": {
+          "title": "ትርጉሞችን አውርድ",
+          "description": "በStripe አንድ ጊዜ ይክፈሉ። የተደራረበ መዋቅርዎን፣ የICU መልዕክቶችን እና ቦታ ያዢዎችን በመጠበቅ የlocale ፋይሎችን እንፈጥራለን።"
+        }
+      }
+    },
+    "pricing": {
+      "badge": "የቀጥታ ዋጋ ማሳያ",
+      "title": "ግልጽ የዋጋ ግምት መለኪያ",
+      "description": "ከመስቀል በፊት ትክክል ምን እንደምትከፍል በግልጽ ተመልከት። የመጨረሻ ዋጋ ጥቅስ ከመስቀል በኋላ በፋይሉ ውስብስብነት እና በመረጥካቸው ቋንቋዎች መሠረት ይታሰባል።",
+      "uploadStep": {
+        "title": "1. ፋይል ስቀል",
+        "dropzone": "የJSON ፋይልን እዚህ ጣል",
+        "clickToBrowse": "ወይም ለመፈለግ ይጫኑ",
+        "formatNote": "next-intl, react-i18next, ወይም ጠፍጣፋ JSON። ከፍተኛው 500KB።"
+      },
+      "languageStep": {
+        "title": "2. ቋንቋዎችን ምረጥ",
+        "selectedCount": "ከ{total} ቋንቋዎች ውስጥ {selected} ተመርጠዋል"
+      },
+      "estimateStep": {
+        "title": "3. ግምትህ",
+        "languagesSelected": "የተመረጡ ቋንቋዎች",
+        "finalPriceNote": "የመጨረሻ ዋጋ በመክፈያ ገጽ ላይ ፋይሉ ከተሰቀለ በኋላ ይታሰባል",
+        "oneTimePayment": "አንድ ጊዜ ክፍያ",
+        "noSubscription": "ምንም ዓይነት ምዝገባ የለም"
+      }
+    },
+    "features": {
+      "title": "ለNext.js ገንቢዎች የተገነባ",
+      "description": "ለNext.js i18n የትርጉም ፋይሎች በተለይ የተሰራ። አጠቃላይ የትርጉም መሳሪያ አይደለም።",
+      "items": {
+        "multiFormat": {
+          "title": "ባለብዙ ቅርጸት ድጋፍ",
+          "description": "next-intl, react-i18next, i18next እና ቀላል ጠፍጣፋ JSON ይደግፋል። በመስቀል ጊዜ ቅርጸትዎን በራስ-ሰር እንለይታለን።"
+        },
+        "icuSafety": {
+          "title": "የICU መልዕክት ደህንነት",
+          "description": "እንደ '{count, plural, one {# item} other {# items}}' ያሉ የICU plural/select ስነ-አገባብን በሁሉም ትርጉሞች ላይ ይጠብቃል።"
+        },
+        "nestedJson": {
+          "title": "የተደራረበ JSON የሚያውቅ",
+          "description": "በጣም ጥልቅ የተደራረቡ የJSON መዋቅሮችን ያስተናግዳል። የnamespace ተዋረድዎ በውጤት ፋይሎች ውስጥ በትክክል ይጠበቃል።"
+        },
+        "readyOutput": {
+          "title": "ለመጠቀም ዝግጁ ውጤት",
+          "description": "በእያንዳንዱ locale የተተረጎመ የJSON ፋይሎችን ያውርዱ። ወደ messages/ ወይም locales/ አቃፊዎ ያስገቡና ያቅርቡ።"
+        },
+        "parallel": {
+          "title": "ትይዩ ሂደት",
+          "description": "ሁሉም ቋንቋዎች በአንድ ጊዜ ይተረጎማሉ። አብዛኛዎቹ ስራዎች ከ5 ደቂቃ በታች ይጠናቀቃሉ።"
+        },
+        "oneTimePayment": {
+          "title": "አንድ ጊዜ ክፍያ",
+          "description": "ምንም ምዝገባ የለም፣ ምንም ወርሃዊ ክፍያ የለም። ለእያንዳንዱ ስራ አንድ ጊዜ ክፈል፣ ለዘላለም አውርድ።"
+        }
+      }
+    },
+    "codeExample": {
+      "title": "የNext.js i18n እንዴት እንደሚሰራ",
+      "description": "next-intl ወይም react-i18next የሚጠቀሙ የNext.js መተግበሪያዎች ትርጉሞችን በእያንዳንዱ locale የJSON ፋይሎች ውስጥ ያከማቻሉ። LocalePack ከምንጭ ፋይልዎ ሁሉንም ይፈጥራል።",
+      "folderTitle": "messages/ የአቃፊ መዋቅር",
+      "usageTitle": "next-intl አጠቃቀም",
+      "infoCards": {
+        "runtime": "የRuntime API",
+        "config": "የConfig ፋይል",
+        "placeholders": "ቦታ ያዢዎች",
+        "plurals": "ብዙ ቁጥር"
+      }
+    },
+    "comparison": {
+      "title": "ለምን አጠቃላይ መሣሪያዎችን ብቻ አትጠቀም?",
+      "description": "አጠቃላይ ዓላማ ያላቸው የትርጉም መሣሪያዎች የNext.js i18n ቅርጸትን፣ የICU መልዕክቶችን ወይም የተደራረቡ የJSON መዋቅሮችን አያስተውሉም።",
+      "rows": {
+        "setupTime": "የማዋቀር ጊዜ",
+        "costTransparency": "የዋጋ ግልጽነት",
+        "nestedJson": "የተደራረበ የJSON ድጋፍ",
+        "icuSafety": "የICU መልዕክት ደህንነት",
+        "speed": "ፍጥነት (52 ቋንቋዎች)",
+        "bestFor": "ለማን ይመች"
+      },
+      "values": {
+        "twoMinutes": "2 ደቂቃ",
+        "hoursPerLanguage": "በእያንዳንዱ ቋንቋ ሰዓታት",
+        "thirtyMinutes": "30+ ደቂቃ",
+        "lessThanFiveMin": "< 5 ደቂቃ",
+        "weeks": "ሳምንታት",
+        "hours": "ሰዓታት",
+        "nextjsApps": "የNext.js መተግበሪያዎች",
+        "smallProjects": "ትናንሽ ፕሮጀክቶች",
+        "enterpriseCms": "የድርጅት CMS"
+      }
+    },
+    "testimonials": {
+      "title": "በNext.js አበልጻጊዎች የታመነ",
+      "quotes": {
+        "quote1": {
+          "text": "ብዙ ቀናት ሥራ አዳነኝ። የእኔን next-intl JSON ሰቀልሁ፣ ከዚያም የICU ብዙ ቁጥሮች ሳይበላሹ በትክክል የተዋቀሩ ትርጉሞችን መልሶ ሰጠኝ።",
+          "author": "Alex R.",
+          "role": "ፉል-ስታክ አበልጻጊ፣ SaaS መተግበሪያ"
+        },
+        "quote2": {
+          "text": "በመጨረሻ የተደራረበ JSON የሚያስተውል እና የICU መልዕክቶቼን የማያበላሽ መሣሪያ። ውጤቱ በቀጥታ ወደ messages/ አቃፊዬ ይገባል።",
+          "author": "Lisa M.",
+          "role": "Next.js አበልጻጊ"
+        },
+        "quote3": {
+          "text": "ግልጽ ዋጋ አቀራረብ የሚያሳምን ነጥብ ነበር። ምንም ነገር ከመስቀል በፊት ትክክል ምን እንደምከፍል አውቄ ነበር።",
+          "author": "Dev J.",
+          "role": "የክፍት ምንጭ አስተዋጽኦ አበርካች"
+        }
+      },
+      "stats": {
+        "localesSupported": "የሚደገፉ ቋንቋ-ክልሎች",
+        "icuSafe": "ICU-ደህንነቱ የተጠበቀ ውጤት",
+        "readyToShip": "ለመላክ ዝግጁ"
+      }
+    },
+    "faq": {
+      "title": "ተደጋጋሚ የሚጠየቁ ጥያቄዎች",
+      "description": "ስለ Next.js የLocalePack ማወቅ የሚያስፈልግዎ ሁሉ።",
+      "browserLinksTitle": "ለአሳሽ ቅጥያዎችም ይገኛል፦",
+      "items": {
+        "formats": {
+          "question": "ምን ዓይነት የi18n ቅርጸቶችን ትደግፋላችሁ?",
+          "answer": "next-intl፣ react-i18next፣ i18next እና ቀላል ጠፍጣፋ JSON ቁልፍ-እሴት ፋይሎችን እንደግፋለን። በማንኛውም የመነሻ ቋንቋ ይስቀሉ—AI የፎርማቱን እና የመነሻ ቋንቋውን በራስ-ሰር ያስታውቃል። በስቀል ጊዜ የፋይሉን መዋቅር እንመርምራለን እና ልክ ያልሆኑ ፋይሎችን እንከልክላለን።"
+        },
+        "icuPlurals": {
+          "question": "የICU ብዛት (plural) እና select መልዕክቶችን ታስተናግዳላችሁ?",
+          "answer": "አዎ—የICU መልዕክት ፎርማትን ሙሉ በሙሉ እንደግፋለን። እንደ '{count, plural, one {# item} other {# items}}' ያሉ የብዛት ህጎች የICU ሲንታክስ እንደተጠበቀ በትክክል ይተረጎማሉ። ምንም እንዳይሰበር ለማረጋገጥ ከትርጉም በኋላ መዋቅሩን እንመርምራለን።"
+        },
+        "nestedJson": {
+          "question": "ስለ ውስጥ-ውስጥ (nested) JSON መዋቅሮች ምን ይሆናል?",
+          "answer": "በማንኛውም ጥልቀት ያሉ በጣም ጥልቅ የnested JSON ኦብጀክቶችን እንችላለን። የnamespace ተዋረድዎ በውጤቱ ውስጥ በትክክል እንደነበረ ይጠበቃል። ቁልፎች ፈጽሞ አይተረጎሙም—የመጨረሻ የሕብረቁምፊ እሴቶች ብቻ ናቸው የሚተረጎሙት።"
+        },
+        "placeholders": {
+          "question": "እንደ '{name}' እና '{{variable}}' ያሉ ቦታ ያዢዎችን ታጠብቃላችሁ?",
+          "answer": "በእርግጥ። የፎርማትዎን placeholder ሲንታክስ እንለይታለን (ለ next-intl '{name}'፣ ለ react-i18next '{{name}}') እና በሁሉም ትርጉሞች ውስጥ እንዳለ በትክክል እንጠብቃቸዋለን።"
+        },
+        "pricing": {
+          "question": "ዋጋ እንዴት ይተመናል?",
+          "answer": "ዋጋ በ$9.99 ዝቅተኛ ክፍያ ላይ ተመስርቶ እና ከፋይልዎ የtoken ብዛት ጋር የሚመጣጠን በእያንዳንዱ ቋንቋ ወጪ ይጨምራል። ትልቅ ወይም ውስብስብ ፋይሎች (ICU መልዕክቶች፣ ጥልቅ ንብረት) ትንሽ ተጨማሪ ሊያስከፍሉ ይችላሉ። ፋይልዎን ካስቀሉ በኋላ ትክክለኛውን ዋጋ ያያሉ።"
+        },
+        "translationTime": {
+          "question": "ትርጉም ምን ያህል ጊዜ ይወስዳል?",
+          "answer": "አብዛኛዎቹ ሥራዎች ከ5 ደቂቃ በታች ይጠናቀቃሉ። GPT-5 በመጠቀም ሁሉንም ቋንቋዎች በትይዩ እንሰራለን። ቅድሚያ ያላቸው ሥራዎች ከተራ በፊት ይሰራሉ እና ብዙ ጊዜ በ1-2 ደቂቃ ውስጥ ይጠናቀቃሉ።"
+        },
+        "outputFormat": {
+          "question": "የውጤት ቅርጸት ምንድነው?",
+          "answer": "በእያንዳንዱ locale አንድ JSON ፋይል ያገኛሉ (ለምሳሌ፣ de.json፣ fr.json፣ ja.json) ከመነሻ ፋይልዎ ጋር በትክክል ተመሳሳይ የnested መዋቅር ያለው። ወደ messages/ ወይም locales/ አቃፊዎ ውስጥ ያስገቡአቸው እና ለመጠቀም ዝግጁ ይሆናሉ።"
+        },
+        "browserExtensions": {
+          "question": "የአሳሽ ኤክስቴንሽኖችንም ትደግፋላችሁ?",
+          "answer": "አዎ! LocalePack እንዲሁም የChrome, Firefox, Edge, Opera, እና Safari ኤክስቴንሽን messages.json ቅርጸትን በሙሉ የፕሌስሆልደር ጥበቃ እና _locales/ ዚፕ ውጤት ጋር ይደግፋል።"
+        }
+      }
+    },
+    "finalCta": {
+      "title": "የNext.js መተግበሪያዎን በዓለም አቀፍ ደረጃ ለመላክ ዝግጁ ነዎት?",
+      "description": "አንድ ጊዜ ይክፈሉ • የlocale ፋይሎችን ያውርዱ • በዓለም አቀፍ ደረጃ ይላኩ"
+    },
+    "exampleModal": {
+      "title": "የምሳሌ ውጤት",
+      "description": "LocalePack የNext.js i18n JSON ወደ ለመጠቀም ዝግጁ የlocale ፋይሎች እንዴት እንደሚቀይረው ይመልከቱ።",
+      "inputLabel": "ግቤት",
+      "outputLabel": "ውጤት",
+      "inputFile": "messages/en.json",
+      "outputFile": "messages/de.json",
+      "outputStructure": "የውጤት ፋይል መዋቅር",
+      "outputNote": "የJSON ፋይሎቹን ወደ messages/ አቃፊዎ ውስጥ ያስገቡ። እያንዳንዱ ፋይል ትክክለኛውን የnested መዋቅርዎን ይጠብቃል።"
+    }
+  },
+  "i18next": {
+    "hero": {
+      "badge": "ለ i18next በተለይ የተገነባ",
+      "title": "AI አካባቢያዊ ማድረግ ለ",
+      "titleHighlight": "የi18next መተግበሪያዎች",
+      "description": "የnamespace JSON ፋይሎችዎን ይስቀሉ፣ የመድረሻ ቋንቋዎችን ይምረጡ፣ አንድ ጊዜ ይክፈሉ እና ለመጠቀም ዝግጁ የlocales ZIP ያውርዱ።",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' እና ብዙ-ቁጥር ደህንነቱ የተጠበቀ",
+        "formats": "ብዙ namespace ዎች",
+        "pricing": "ግልጽ ዋጋ አወጣጥ"
+      },
+      "codePreview": {
+        "source": "መነሻ (እንግሊዝኛ)",
+        "output": "ጀርመንኛ (ውጤት)"
+      }
+    },
+    "howItWorks": {
+      "title": "እንዴት እንደሚሰራ",
+      "description": "የi18next ፕሮጀክትዎን ለማካባበር ሶስት ቀላል እርምጃዎች። ትርጉሞች ከክፍያ በኋላ ይሄዳሉ—ሥራዎችን በተራ እናስቀምጣለን እና የnamespace ፋይሎችን በደቂቃዎች ውስጥ እንፈጥራለን።",
+      "steps": {
+        "upload": {
+          "title": "የnamespace ፋይሎችን ይስቀሉ",
+          "description": "የJSON namespaces ያስገቡ (ለምሳሌ locales/en/common.json)። የi18next መዋቅርን እና የplural ቁልፎችን በራስ-ሰር እንለይታለን።"
+        },
+        "selectLanguages": {
+          "title": "ቋንቋዎችን ይምረጡ",
+          "description": "ከ52 ቋንቋዎች ይምረጡ። ከመክፈልዎ በፊት በፋይልዎ መጠን እና ውስብስብነት ላይ የተመሠረተ ግልጽ ዋጋ ይመልከቱ።"
+        },
+        "downloadTranslations": {
+          "title": "አውርድ",
+          "description": "በStripe አንድ ጊዜ ክፈል። የlocales/'{lang}'/ መዋቅርን የሚያንጸባርቅ ZIP እንመልሳለን፣ ድርብ-ቅንፍ ቦታ ያዢዎች እና _one/_other ቁልፎች እንደነበሩ ተጠብቀው ይቀራሉ።"
+        }
+      }
+    },
+    "pricing": {
+      "badge": "የቀጥታ ዋጋ ማሳያ",
+      "title": "ግልጽ የዋጋ ግምት መለኪያ",
+      "description": "ከመስቀል በፊት ትክክል ምን እንደምትከፍል በግልጽ ተመልከት። የመጨረሻ ዋጋ ጥቅስ ከመስቀል በኋላ በፋይሉ ውስብስብነት እና በመረጥካቸው ቋንቋዎች መሠረት ይታሰባል።",
+      "uploadStep": {
+        "title": "1. ፋይል ስቀል",
+        "dropzone": "የJSON ፋይልን እዚህ ጣል",
+        "clickToBrowse": "ወይም ለመፈለግ ይጫኑ",
+        "formatNote": "የi18next namespace JSON (locales/**)። ከፍተኛ 500KB።"
+      },
+      "languageStep": {
+        "title": "2. ቋንቋዎችን ምረጥ",
+        "selectedCount": "ከ{total} ቋንቋዎች ውስጥ {selected} ተመርጠዋል"
+      },
+      "estimateStep": {
+        "title": "3. ግምትህ",
+        "languagesSelected": "የተመረጡ ቋንቋዎች",
+        "finalPriceNote": "የመጨረሻ ዋጋ በመክፈያ ገጽ ላይ ፋይሉ ከተሰቀለ በኋላ ይታሰባል",
+        "oneTimePayment": "አንድ ጊዜ ክፍያ",
+        "noSubscription": "ምንም ዓይነት ምዝገባ የለም"
+      }
+    },
+    "features": {
+      "title": "ለi18next ገንቢዎች የተገነባ",
+      "description": "ለi18next JSON namespaces፣ ድርብ-ቅንፍ ቦታ ያዢዎች እና plural ቁልፎች በተለይ የተሰራ—አጠቃላይ የትርጉም መሣሪያ አይደለም።",
+      "items": {
+        "namespaceSupport": {
+          "title": "የNamespace ድጋፍ",
+          "description": "common.json፣ auth.json እና የተደረደሩ  namespaces በZIP ውስጥ በእያንዳንዱ የመድረሻ ሎኬል ላይ ተመጣጥነው እንዲቆዩ ያደርጋል።"
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' ደህንነት",
+          "description": "እንደ '{{name}}' እና '{{count}}' ያሉ የi18next interpolation tokens በትክክል እንደነበሩ ይጠብቃል—ከትርጉም በኋላ የተሰበሩ ሐረጎች አይኖሩም።"
+        },
+        "pluralKeys": {
+          "title": "የብዙ ቁልፎች አስተናጋጅነት (_one/_other)",
+          "description": "እንደ key_one እና key_other ያሉ የi18next ቅጥ የplural መከፋፈሎችን ያስተናግዳል ስለዚህ ሰዋሰው በእያንዳንዱ ቋንቋ ትክክል ይቆያል።"
+        },
+        "readyOutput": {
+          "title": "ዝግጁ ውጤት (namespace ZIP)",
+          "description": "ለi18next.init() ወይም react-i18next ዝግጁ የሆነ locales/ ዛፍ አውርድ—ተመሳሳይ መንገዶች፣ የተተረጎመ እሴቶች።"
+        },
+        "parallel": {
+          "title": "ትይዩ ትርጉም",
+          "description": "ሁሉም ቋንቋዎች በአንድ ጊዜ ይተረጎማሉ። አብዛኛዎቹ ስራዎች ከ5 ደቂቃ በታች ይጠናቀቃሉ።"
+        },
+        "oneTimePayment": {
+          "title": "አንድ ጊዜ ክፍያ",
+          "description": "ምንም ምዝገባ የለም፣ ምንም ወርሃዊ ክፍያ የለም። ለእያንዳንዱ ስራ አንድ ጊዜ ክፈል፣ ለዘላለም አውርድ።"
+        }
+      }
+    },
+    "codeExample": {
+      "title": "የi18next JSON እንዴት እንደሚጣመር",
+      "description": "የi18next ፕሮጀክቶች ብዙ ጊዜ ሐረጎችን በnamespace መሠረት በlocales/'{lang}'/ ስር ይከፋፍላሉ። LocalePack ለምትመርጣቸው ሁሉም ቋንቋዎች ተመሳሳይ መዋቅር ይፈጥራል።",
+      "folderTitle": "locales/ የፎልደር መዋቅር",
+      "usageTitle": "የi18next.t() አጠቃቀም",
+      "infoCards": {
+        "runtime": "የRuntime API",
+        "config": "የConfig ፋይል",
+        "placeholders": "ቦታ ያዢዎች",
+        "plurals": "ብዙ ቁጥር"
+      }
+    },
+    "comparison": {
+      "title": "ለምን አጠቃላይ መሣሪያዎችን ብቻ አትጠቀም?",
+      "description": "አጠቃላይ የትርጉም መሣሪያዎች ብዙ ጊዜ የi18next namespacesን፣ ድርብ-ቅንፍ ቦታ ያዢዎችን እና _one/_other የplural ልማዶችን ያበላሻሉ።",
+      "rows": {
+        "setupTime": "የማዋቀር ጊዜ",
+        "costTransparency": "የዋጋ ግልጽነት",
+        "nestedJson": "የ namespace JSON ድጋፍ",
+        "icuSafety": "'{{placeholder}}' እና የብዙ ቁጥር ደህንነት",
+        "speed": "ፍጥነት (52 ቋንቋዎች)",
+        "bestFor": "ለማን ይመች"
+      },
+      "values": {
+        "twoMinutes": "2 ደቂቃ",
+        "hoursPerLanguage": "በእያንዳንዱ ቋንቋ ሰዓታት",
+        "thirtyMinutes": "30+ ደቂቃ",
+        "lessThanFiveMin": "< 5 ደቂቃ",
+        "weeks": "ሳምንታት",
+        "hours": "ሰዓታት",
+        "i18nextApps": "i18next እና React መተግበሪያዎች",
+        "smallProjects": "ትናንሽ ፕሮጀክቶች",
+        "enterpriseCms": "የድርጅት CMS"
+      }
+    },
+    "testimonials": {
+      "title": "በi18next አበልጻጊዎች የታመነ",
+      "quotes": {
+        "quote1": {
+          "text": "የእኛ locales/en ፎልደር በአንድ ከሰዓት በኋላ ወደ 12 ቋንቋዎች ተስፋፋ። '{{variables}}' እና የብዛት ቁልፎች ሳይቀየሩ ተመልሰው መጡ።",
+          "author": "Alex R.",
+          "role": "ፉል-ስታክ አበልጻጊ፣ SaaS መተግበሪያ"
+        },
+        "quote2": {
+          "text": "በመጨረሻ ኔምስፔሶችን የሚያከብር ፓይፕላይን። ZIP ቀጥታ ወደ ሪፖችን ይገባል—በእጅ ማዋሃድ የለም።",
+          "author": "Lisa M.",
+          "role": "የፊት-ገጽ መሐንዲስ"
+        },
+        "quote3": {
+          "text": "ግልጽ ዋጋ አስማማኝ አደረገኝ። አንድ common.json እንኳ ከመስቀል በፊት ግምቱን አየሁ።",
+          "author": "Dev J.",
+          "role": "የክፍት ምንጭ አስተዋጽኦ አበርካች"
+        }
+      },
+      "stats": {
+        "localesSupported": "የሚደገፉ ቋንቋ-ክልሎች",
+        "placeholderPluralSafe": "Mustache-style እና የብዛት-ደህንነት",
+        "namespaceZip": "የኔምስፔስ ዚፕ"
+      }
+    },
+    "faq": {
+      "title": "ተደጋጋሚ የሚጠየቁ ጥያቄዎች",
+      "description": "ስለ i18next የLocalePack ማወቅ ያለብዎት ሁሉ።",
+      "browserLinksTitle": "ለአሳሽ ቅጥያዎችም ይገኛል፦",
+      "items": {
+        "namespaces": {
+          "question": "የi18next ኔምስፔሶችን እንዴት ታስተናግዳላችሁ?",
+          "answer": "ከlocales/'{lang}'/ አቀማመጥዎ ጋር የሚዛመድ JSON ይስቀሉ—በኔምስፔስ አንድ ፋይል (ለምሳሌ common.json, auth.json) ወይም የተጠቃለለ ኤክስፖርት። በውጤት ZIP ውስጥ የፋይል ስሞችን እና የፎልደር መዋቅርን እንጠብቃለን ስለዚህ i18next እንደ ዛሬው በተመሳሳይ መንገድ ሊጭናቸው ይችላል።"
+        },
+        "plurals": {
+          "question": "የi18next የብዛት ቁልፎችን (_one / _other) ትደግፋላችሁ?",
+          "answer": "አዎ። key_one, key_other እና ተዛማጅ ቅጥያዎችን እንደ ጥንድ ክፍሎች እንተርጉማለን ስለዚህ ሰዋሰው ትክክለኛ ይቆያል። በእያንዳንዱ ቋንቋ ያሉ ውስብስብ የብዛት ህጎች በሞዴል ፓስ ውስጥ ይታከማሉ፣ እና ከትርጉም በኋላ የቅጥያ ስብስቦች እንደገና መስመር ላይ መሆናቸውን እናረጋግጣለን።"
+        },
+        "placeholders": {
+          "question": "ድርብ-ቅንፍ ፕሌስሆልደሮች ይጠበቃሉ?",
+          "answer": "በእርግጥ። እንደ '{{name}}', '{{count}}' ያሉ የኢንተርፖሌሽን ቶክኖች እና በስትሪንጎች ውስጥ የምታካትቷቸው እንደ HTML ያሉ መጠቅለያዎች በትክክል በሚገባቸው ቦታ ባይት-በ-ባይት ይጠበቃሉ።"
+        },
+        "pricing": {
+          "question": "ዋጋ እንዴት ይተመናል?",
+          "answer": "ዋጋ በ$9.99 ዝቅተኛ ክፍያ ላይ ተመስርቶ እና ከፋይልዎ የቶክን ብዛት ጋር የሚመጣጠን በእያንዳንዱ ቋንቋ ወጪ ይታሰባል። ትልቅ ወይም ይበልጥ ውስብስብ ፋይሎች (ብዙ ኔምስፔሶች፣ ረጅም ስትሪንጎች) ትንሽ ተጨማሪ ሊያስከፍሉ ይችላሉ። ፋይልዎን ከሰቀሉ በኋላ ትክክለኛውን ዋጋ ታያላችሁ።"
+        },
+        "translationTime": {
+          "question": "ትርጉም ምን ያህል ጊዜ ይወስዳል?",
+          "answer": "አብዛኛዎቹ ሥራዎች ከ5 ደቂቃ በታች ይጠናቀቃሉ። GPT-5 በመጠቀም ሁሉንም ቋንቋዎች በትይዩ እንሰራለን። ቅድሚያ ያላቸው ሥራዎች ከተራ በፊት ይሰራሉ እና ብዙ ጊዜ በ1-2 ደቂቃ ውስጥ ይጠናቀቃሉ።"
+        },
+        "outputFormat": {
+          "question": "የውጤት ቅርጸት ምንድነው?",
+          "answer": "ከnamespace መዋቅርዎ ጋር ተመሳሳይ የሆነ locales/'{lang}'/** የሚያንጸባርቅ ZIP ያገኛሉ—ለምሳሌ locales/en/common.json አጠገብ locales/de/common.json። አቃፊውን ወደ ፕሮጀክትዎ ወይም ወደ CI artifact store ያስገቡ።"
+        },
+        "reactI18next": {
+          "question": "ይህ ከ react-i18next ጋር ይሰራል?",
+          "answer": "አዎ። react-i18next ተመሳሳይ የJSON ሀብቶችን ይጠቀማል። የምንጭ ፋይሎችዎ useTranslation('ns') ላይ የሚያስተላልፉትን namespaces እስከተከተሉ ድረስ፣ ውጤታችን ከ I18nextProvider እና backend plugins ጋር ተስማሚ ይቆያል።"
+        },
+        "browserExtensions": {
+          "question": "የአሳሽ ኤክስቴንሽኖችንም ትደግፋላችሁ?",
+          "answer": "አዎ! LocalePack እንዲሁም የChrome, Firefox, Edge, Opera, እና Safari ኤክስቴንሽን messages.json ቅርጸትን በሙሉ የፕሌስሆልደር ጥበቃ እና _locales/ ዚፕ ውጤት ጋር ይደግፋል።"
+        }
+      }
+    },
+    "finalCta": {
+      "title": "የእርስዎን i18next መተግበሪያ በዓለም አቀፍ ደረጃ ለመላክ ዝግጁ ነዎት?",
+      "description": "አንድ ጊዜ ክፈል • namespace ZIP አውርድ • በዓለም አቀፍ ደረጃ ላክ"
+    },
+    "exampleModal": {
+      "title": "የምሳሌ ውጤት",
+      "description": "LocalePack የi18next namespace JSONን ወደ ለመጠቀም ዝግጁ የlocale ፋይሎች እንዴት እንደሚቀይር ይመልከቱ።",
+      "inputLabel": "ግቤት",
+      "outputLabel": "ውጤት",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "የውጤት ፋይል መዋቅር",
+      "outputNote": "ወደ ፕሮጀክትዎ ሥር ማውጫ ውስጥ አውጥተው ያስገቡ። እያንዳንዱ locales/'{lang}'/ መንገድ ከሰቀሉት አቀማመጥ ጋር ይዛመዳል።"
+    }
+  },
+  "reactI18next": {
+    "hero": {
+      "badge": "ለ react-i18next በተለይ የተሰራ",
+      "title": "AI አካባቢያዊ ማድረግ ለ",
+      "titleHighlight": "react-i18next መተግበሪያዎች",
+      "description": "የnamespace JSON ፋይሎችዎን ይስቀሉ፣ የመድረሻ ቋንቋዎችን ይምረጡ፣ አንድ ጊዜ ይክፈሉ፣ እና useTranslation() ላይ ለመጠቀም ዝግጁ የlocale ፋይሎችን ያውርዱ።",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' እና ብዙ-ቁጥር ደህንነቱ የተጠበቀ",
+        "formats": "useTranslation() ጋር ተስማሚ",
+        "pricing": "ግልጽ ዋጋ አወጣጥ"
+      },
+      "codePreview": {
+        "source": "መነሻ (እንግሊዝኛ)",
+        "output": "ጀርመንኛ (ውጤት)"
+      }
+    },
+    "howItWorks": {
+      "title": "እንዴት እንደሚሰራ",
+      "description": "የreact-i18next ፕሮጀክትዎን ለመተርጎም ሶስት ቀላል እርምጃዎች። namespace JSON ይስቀሉ፣ አንድ ጊዜ ይክፈሉ፣ እና ለ I18nextProvider ዝግጁ ፋይሎችን ያውርዱ።",
+      "steps": {
+        "upload": {
+          "title": "namespace JSON ይስቀሉ",
+          "description": "የእርስዎን locales/ namespace ፋይሎች (ለምሳሌ locales/en/common.json) ያስገቡ። '{{placeholders}}' እና _one/_other የብዛት ቁልፎችን በራስ-ሰር እንለያለን።"
+        },
+        "selectLanguages": {
+          "title": "ቋንቋዎችን ይምረጡ",
+          "description": "ከ52 ቋንቋዎች ይምረጡ። ከመክፈልዎ በፊት በፋይልዎ መጠን እና ውስብስብነት ላይ የተመሠረተ ግልጽ ዋጋ ይመልከቱ።"
+        },
+        "downloadTranslations": {
+          "title": "አውርድ",
+          "description": "በStripe በኩል አንድ ጊዜ ይክፈሉ። ለ I18nextProvider ለማስተላለፍ ዝግጁ የlocales/ ZIP ያግኙ—ተመሳሳይ የnamespace መዋቅር፣ የተተረጎሙ እሴቶች።"
+        }
+      }
+    },
+    "pricing": {
+      "badge": "የቀጥታ ዋጋ ማሳያ",
+      "title": "ግልጽ የዋጋ ግምት መለኪያ",
+      "description": "ከመስቀል በፊት ትክክል ምን እንደምትከፍል በግልጽ ተመልከት። የመጨረሻ ዋጋ ጥቅስ ከመስቀል በኋላ በፋይሉ ውስብስብነት እና በመረጥካቸው ቋንቋዎች መሠረት ይታሰባል።",
+      "uploadStep": {
+        "title": "1. ፋይል ስቀል",
+        "dropzone": "የJSON ፋይልን እዚህ ጣል",
+        "clickToBrowse": "ወይም ለመፈለግ ይጫኑ",
+        "formatNote": "react-i18next namespace JSON (locales/**). ከፍተኛው 500KB።"
+      },
+      "languageStep": {
+        "title": "2. ቋንቋዎችን ምረጥ",
+        "selectedCount": "ከ{total} ቋንቋዎች ውስጥ {selected} ተመርጠዋል"
+      },
+      "estimateStep": {
+        "title": "3. ግምትህ",
+        "languagesSelected": "የተመረጡ ቋንቋዎች",
+        "finalPriceNote": "የመጨረሻ ዋጋ በመክፈያ ገጽ ላይ ፋይሉ ከተሰቀለ በኋላ ይታሰባል",
+        "oneTimePayment": "አንድ ጊዜ ክፍያ",
+        "noSubscription": "ምንም ዓይነት ምዝገባ የለም"
+      }
+    },
+    "features": {
+      "title": "ለ react-i18next አበልጻጊዎች የተገነባ",
+      "description": "ለ useTranslation(), I18nextProvider እና namespace JSON በተለይ የተነደፈ—አጠቃላይ የትርጉም መሣሪያ አይደለም።",
+      "items": {
+        "namespaceSupport": {
+          "title": "useTranslation() የ namespace ድጋፍ",
+          "description": "common.json, auth.json እና ሁሉንም namespaces በእያንዳንዱ locale ላይ ተመሳሳይ እንዲሆኑ ያስቀምጣል ስለዚህ useTranslation('ns') ምንም ለውጥ ሳይፈልግ ይሰራል።"
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' ደህንነት",
+          "description": "እንደ '{{name}}' እና '{{count}}' ያሉ የ interpolation ቶከኖችን በ byte-for-byte ይጠብቃል—በ React ኮምፖነንቶችዎ ውስጥ የተሰበሩ ስትሪንጎች አይኖሩም።"
+        },
+        "pluralKeys": {
+          "title": "የብዙ ቁልፎች አስተናጋጅነት (_one/_other)",
+          "description": "እንደ key_one እና key_other ያሉ የ react-i18next የብዙ ቁልፍ መከፋፈሎችን ያስተናግዳል ስለዚህ ሰዋሰው በሁሉም የመድረሻ ቋንቋዎች ላይ ትክክል ይቆያል።"
+        },
+        "readyOutput": {
+          "title": "ለ I18nextProvider ዝግጁ",
+          "description": "ተመሳሳይ የፎልደር መዋቅር ያለው locales/ ZIP ያውርዱ—ወደ ሪፖዎ ያስገቡት እና ቀጥታ ለ I18nextProvider ያስተላልፉት።"
+        },
+        "parallel": {
+          "title": "ትይዩ ትርጉም",
+          "description": "ሁሉም ቋንቋዎች በአንድ ጊዜ ይተረጎማሉ። አብዛኛዎቹ ስራዎች ከ5 ደቂቃ በታች ይጠናቀቃሉ።"
+        },
+        "oneTimePayment": {
+          "title": "አንድ ጊዜ ክፍያ",
+          "description": "ምንም ምዝገባ የለም፣ ምንም ወርሃዊ ክፍያ የለም። ለእያንዳንዱ ስራ አንድ ጊዜ ክፈል፣ ለዘላለም አውርድ።"
+        }
+      }
+    },
+    "codeExample": {
+      "title": "react-i18next JSON እንዴት እንደሚጣጣም",
+      "description": "react-i18next የ locale ፋይሎችን በ I18nextProvider በኩል ይጫናል። LocalePack መተግበሪያዎ አስቀድሞ የሚጠብቀውን መዋቅር በመከተል ሁሉንም የ namespace ፋይሎች ይፈጥራል።",
+      "folderTitle": "locales/ የፎልደር መዋቅር",
+      "usageTitle": "useTranslation() hook አጠቃቀም",
+      "infoCards": {
+        "runtime": "ሁክ API",
+        "config": "I18nextProvider",
+        "placeholders": "ቦታ ያዢዎች",
+        "plurals": "ብዙ ቁጥር"
+      }
+    },
+    "comparison": {
+      "title": "ለምን አጠቃላይ መሣሪያዎችን ብቻ አትጠቀም?",
+      "description": "አጠቃላይ የትርጉም መሣሪያዎች useTranslation() የ namespace JSON, ድርብ-ቅንፍ ቦታ ያዢዎችን እና _one/_other የብዙ ቁጥር ልማዶችን ያበላሻሉ።",
+      "rows": {
+        "setupTime": "የማዋቀር ጊዜ",
+        "costTransparency": "የዋጋ ግልጽነት",
+        "nestedJson": "የ namespace JSON ድጋፍ",
+        "icuSafety": "'{{placeholder}}' እና የብዙ ቁጥር ደህንነት",
+        "speed": "ፍጥነት (52 ቋንቋዎች)",
+        "bestFor": "ለማን ይመች"
+      },
+      "values": {
+        "twoMinutes": "2 ደቂቃ",
+        "hoursPerLanguage": "በእያንዳንዱ ቋንቋ ሰዓታት",
+        "thirtyMinutes": "30+ ደቂቃ",
+        "lessThanFiveMin": "< 5 ደቂቃ",
+        "weeks": "ሳምንታት",
+        "hours": "ሰዓታት",
+        "i18nextApps": "react-i18next መተግበሪያዎች",
+        "smallProjects": "ትናንሽ ፕሮጀክቶች",
+        "enterpriseCms": "የድርጅት CMS"
+      }
+    },
+    "testimonials": {
+      "title": "በreact-i18next ገንቢዎች የታመነ",
+      "quotes": {
+        "quote1": {
+          "text": "የእኛ React መተግበሪያ ከእንግሊዝኛ ብቻ ወደ 12 ቋንቋዎች በአንድ ከሰዓት በኋላ ተለወጠ። useTranslation() ኔምስፔስ እንደነበሩ ተመለሱ።",
+          "author": "ሳም ኬ.",
+          "role": "React ገንቢ፣ SaaS ስታርትአፕ"
+        },
+        "quote2": {
+          "text": "I18nextProvider ዚፕን ካስገባሁ በኋላ በቀጥታ ሰራ። በእጅ ማዋሃድ የለም፣ የተሰበሩ '{{variables}}' የሉም።",
+          "author": "ፕሪያ ኤም.",
+          "role": "የፊት-ገጽ መሐንዲስ"
+        },
+        "quote3": {
+          "text": "አንድ ፋይል እንኳ ከመስቀል በፊት የዋጋ ግምትን አየሁ። ለአንድ ጊዜ የአካባቢያዊ ትርጉም ስራ የፈለግሁት ትክክል ይህ ነበር።",
+          "author": "ክሪስ ዲ.",
+          "role": "ነፃ ሙያ ያለው React ገንቢ"
+        }
+      },
+      "stats": {
+        "localesSupported": "የሚደገፉ ቋንቋ-ክልሎች",
+        "placeholderPluralSafe": "'{{placeholder}}' እና ብዙ-ቁጥር ደህንነቱ የተጠበቀ",
+        "namespaceZip": "የኔምስፔስ ዚፕ"
+      }
+    },
+    "faq": {
+      "title": "ተደጋጋሚ የሚጠየቁ ጥያቄዎች",
+      "description": "ስለ react-i18next የLocalePack ማወቅ የሚያስፈልግዎት ሁሉ።",
+      "browserLinksTitle": "ለአሳሽ ቅጥያዎችም ይገኛል፦",
+      "items": {
+        "namespaces": {
+          "question": "react-i18next ኔምስፔሶችን እንዴት ታስተናግዳላችሁ?",
+          "answer": "ከ locales/'{lang}'/ አቀማመጥዎ ጋር የሚዛመድ JSON ይስቀሉ—ለእያንዳንዱ ኔምስፔስ አንድ ፋይል (ለምሳሌ common.json, auth.json)። በውጤት ዚፕ ውስጥ የፋይል ስሞችን እና የአቃፊ መዋቅርን እንጠብቃለን ስለዚህ useTranslation('common') እና useTranslation('auth') ምንም ለውጥ ሳያስፈልጋቸው ይሰራሉ።"
+        },
+        "plurals": {
+          "question": "react-i18next የብዙ-ቁጥር ቁልፎችን (_one / _other) ትደግፋላችሁ?",
+          "answer": "አዎ። key_one, key_other እና ተዛማጅ ቅጥያዎችን እንደ ጥንድ ክፍሎች እንተርጉማለን ስለዚህ ሰዋሰዎች በእያንዳንዱ ቋንቋ ትክክለኛ ይቆያሉ። የቅጥያ ስብስቦቹ ከትርጉም በኋላ ይረጋገጣሉ።"
+        },
+        "placeholders": {
+          "question": "ድርብ-ቅንፍ '{{placeholders}}' ይጠበቃሉ?",
+          "answer": "በፍጹም። እንደ '{{name}}', '{{count}}' ያሉ የኢንተርፖሌሽን ቶከኖች እና የምታካትቷቸው ማንኛውም መሸፈኛዎች በተተረጎመው ውጤት ውስጥ ቃል-በ-ቃል ይጠበቃሉ—ከትርጉም በኋላ የተሰበረ JSX አይኖርም።"
+        },
+        "pricing": {
+          "question": "ዋጋ እንዴት ይተመናል?",
+          "answer": "ዋጋ በ$9.99 ዝቅተኛ ክፍያ እና በቋንቋ-በ-ቋንቋ ወጪ ላይ ይመሰረታል፣ ይህም ከፋይልዎ የቶከን ብዛት ጋር ይመጣጠናል። ፋይልዎን ካስገቡ በኋላ ትክክለኛውን ዋጋ ያያሉ።"
+        },
+        "translationTime": {
+          "question": "ትርጉም ምን ያህል ጊዜ ይወስዳል?",
+          "answer": "አብዛኛዎቹ ስራዎች ከ5 ደቂቃ በታች ይጠናቀቃሉ። ሁሉንም ቋንቋዎች በGPT-5 በመጠቀም በትይዩ እናስኬዳለን። ቅድሚያ ያላቸው ስራዎች ብዙ ጊዜ በ1-2 ደቂቃ ውስጥ ይጠናቀቃሉ።"
+        },
+        "outputFormat": {
+          "question": "የውጤት ቅርጸት ምንድነው?",
+          "answer": "ኔምስፔሶችዎን የሚያንጸባርቅ locales/'{lang}'/** ያለው ዚፕ ታገኛላችሁ—ለምሳሌ locales/de/common.json ከ locales/en/common.json አጠገብ። ወደ ፕሮጀክትዎ ሩት ያስገቡት እና ለ I18nextProvider ያስተላልፉት።"
+        },
+        "reactI18next": {
+          "question": "ይህ ከ useTranslation ሁክ ጋር ይሰራል?",
+          "answer": "አዎ። የውጤት ዚፕ የ useTranslation() ጥሪዎችዎ የሚጠብቁትን ትክክለኛ የኔምስፔስ መዋቅር ይጠብቃል። አዲሶቹን የሎኬል አቃፊዎች እንዲካተቱ የ i18next resources ኮንፊግዎን ብቻ ያዘምኑ።"
+        },
+        "browserExtensions": {
+          "question": "የአሳሽ ኤክስቴንሽኖችንም ትደግፋላችሁ?",
+          "answer": "አዎ! LocalePack እንዲሁም የChrome, Firefox, Edge, Opera, እና Safari ኤክስቴንሽን messages.json ቅርጸትን በሙሉ የፕሌስሆልደር ጥበቃ እና _locales/ ዚፕ ውጤት ጋር ይደግፋል።"
+        }
+      }
+    },
+    "finalCta": {
+      "title": "የእርስዎን react-i18next መተግበሪያ ዓለም አቀፍ ለመላክ ዝግጁ ነዎት?",
+      "description": "አንድ ጊዜ ክፈል • namespace ZIP አውርድ • በዓለም አቀፍ ደረጃ ላክ"
+    },
+    "exampleModal": {
+      "title": "የምሳሌ ውጤት",
+      "description": "LocalePack የreact-i18next ኔምስፔስ ያለውን JSON ወደ ለመጠቀም ዝግጁ የሆኑ የቋንቋ ፋይሎች እንዴት እንደሚቀይር ይመልከቱ።",
+      "inputLabel": "ግቤት",
+      "outputLabel": "ውጤት",
+      "inputFile": "locales/en/common.json",
+      "outputFile": "locales/de/common.json",
+      "outputStructure": "የውጤት ፋይል መዋቅር",
+      "outputNote": "ወደ ፕሮጀክትዎ ሩት ውስጥ ይክፈቱ (unzip)። እያንዳንዱ locales/'{lang}'/ መንገድ ከሰቀሉት አቀማመጥ ጋር ይዛመዳል—ለ I18nextProvider ዝግጁ ነው።"
+    }
+  },
+  "reactNative": {
+    "hero": {
+      "badge": "ለ React Native i18next በተለይ የተሰራ",
+      "title": "AI አካባቢያዊ ማድረግ ለ",
+      "titleHighlight": "React Native መተግበሪያዎች",
+      "description": "የእርስዎን i18next የቋንቋ አካባቢ (locale) JSON ፋይሎች ይስቀሉ፣ የመድረሻ ቋንቋዎችን ይምረጡ፣ አንድ ጊዜ ይክፈሉ፣ እና ለ React Native መተግበሪያዎ ሞባይል-ዝግጁ ትርጉሞችን ያውርዱ።",
+      "trustBullets": {
+        "icuSafe": "'{{placeholder}}' እና ብዙ-ቁጥር ደህንነቱ የተጠበቀ",
+        "formats": "ለሞባይል ዝግጁ የlocale ጥቅል",
+        "pricing": "ግልጽ ዋጋ አወጣጥ"
+      },
+      "codePreview": {
+        "source": "መነሻ (እንግሊዝኛ)",
+        "output": "ስፓኒሽ (ውጤት)"
+      }
+    },
+    "howItWorks": {
+      "title": "እንዴት እንደሚሰራ",
+      "description": "የ React Native መተግበሪያዎን ለመካተት ሶስት ቀላል እርምጃዎች። i18next የlocale JSON ይስቀሉ፣ አንድ ጊዜ ይክፈሉ፣ እና ለ react-native-localize ዝግጁ የሆኑ ትርጉሞችን ያውርዱ።",
+      "steps": {
+        "upload": {
+          "title": "locale JSON ይስቀሉ",
+          "description": "የእርስዎን i18next የlocale ፋይሎች (ለምሳሌ locales/en.json ወይም locales/en/translation.json) ያኑሩ። '{{placeholders}}' እና የብዛት (plural) ቁልፎችን በራስ-ሰር እንለያለን።"
+        },
+        "selectLanguages": {
+          "title": "ቋንቋዎችን ይምረጡ",
+          "description": "ከ52 ቋንቋዎች ይምረጡ። ከመክፈልዎ በፊት በፋይልዎ መጠን እና ውስብስብነት ላይ የተመሠረተ ግልጽ ዋጋ ይመልከቱ።"
+        },
+        "downloadTranslations": {
+          "title": "አውርድ",
+          "description": "በ Stripe በኩል አንድ ጊዜ ይክፈሉ። ለ react-native-localize ወይም expo-localization ዝግጁ የሆነ የlocale ZIP ያግኙ—ተመሳሳይ መዋቅር፣ የተተረጎሙ እሴቶች።"
+        }
+      }
+    },
+    "pricing": {
+      "badge": "የቀጥታ ዋጋ ማሳያ",
+      "title": "ግልጽ የዋጋ ግምት መለኪያ",
+      "description": "ከመስቀል በፊት ትክክል ምን እንደምትከፍል በግልጽ ተመልከት። የመጨረሻ ዋጋ ጥቅስ ከመስቀል በኋላ በፋይሉ ውስብስብነት እና በመረጥካቸው ቋንቋዎች መሠረት ይታሰባል።",
+      "uploadStep": {
+        "title": "1. ፋይል ስቀል",
+        "dropzone": "የJSON ፋይልን እዚህ ጣል",
+        "clickToBrowse": "ወይም ለመፈለግ ይጫኑ",
+        "formatNote": "ለ React Native የ i18next locale JSON። ከፍተኛው 500KB።"
+      },
+      "languageStep": {
+        "title": "2. ቋንቋዎችን ምረጥ",
+        "selectedCount": "ከ{total} ቋንቋዎች ውስጥ {selected} ተመርጠዋል"
+      },
+      "estimateStep": {
+        "title": "3. ግምትህ",
+        "languagesSelected": "የተመረጡ ቋንቋዎች",
+        "finalPriceNote": "የመጨረሻ ዋጋ በመክፈያ ገጽ ላይ ፋይሉ ከተሰቀለ በኋላ ይታሰባል",
+        "oneTimePayment": "አንድ ጊዜ ክፍያ",
+        "noSubscription": "ምንም ዓይነት ምዝገባ የለም"
+      }
+    },
+    "features": {
+      "title": "ለ React Native አበልጻጊዎች የተገነባ",
+      "description": "ለሞባይል ላይ ያለ i18next የአካባቢ ቋንቋ JSON በተለይ የተነደፈ—'{{placeholders}}'፣ የብዛት ቁልፎችን ያስተናግዳል፣ እና ለ react-native-localize እና Expo ዝግጁ ፋይሎችን ይወጣል።",
+      "items": {
+        "namespaceSupport": {
+          "title": "Namespace እና ነጠላ-ፋይል ድጋፍ",
+          "description": "በእያንዳንዱ ፋይል አንድ namespace የሚጠቀሙ አቀማመጦችንም እና ነጠላ translation.json ጥቅሎችንም ይደግፋል። ውጤቱ መተግበሪያዎ በ runtime ላይ በትክክል የሚጫነውን ያንጸባርቃል።"
+        },
+        "placeholderSafety": {
+          "title": "'{{placeholder}}' ደህንነት",
+          "description": "እንደ '{{name}}' እና '{{count}}' ያሉ የinterpolation ቶክኖችን ባይት-በ-ባይት ይጠብቃል—በ React Native ኮምፖነንቶችዎ ውስጥ የተሰበሩ ሕብረቁምፊዎች አይኖሩም።"
+        },
+        "pluralKeys": {
+          "title": "የብዙ ቁልፎች አስተናጋጅነት (_one/_other)",
+          "description": "ሰዋሰው በሞባይል መተግበሪያዎ ውስጥ በሁሉም የመድረሻ ቋንቋዎች ትክክል እንዲቆይ የ i18next አይነት የብዛት መከፋፈሎችን ያስተናግዳል።"
+        },
+        "readyOutput": {
+          "title": "ለ react-native-localize ዝግጁ",
+          "description": "ከ react-native-localize፣ expo-localization እና i18next ጋር ተስማሚ የሆነ የአካባቢ ቋንቋ ZIP ያውርዱ—ተመሳሳይ የፋይል መዋቅር፣ የተተረጎሙ እሴቶች።"
+        },
+        "parallel": {
+          "title": "ትይዩ ትርጉም",
+          "description": "ሁሉም ቋንቋዎች በአንድ ጊዜ ይተረጎማሉ። አብዛኛዎቹ ስራዎች ከ 5 ደቂቃ በታች ይጠናቀቃሉ—የሞባይል ልቀትዎን በጊዜው ያቅርቡ።"
+        },
+        "oneTimePayment": {
+          "title": "አንድ ጊዜ ክፍያ",
+          "description": "ምንም ምዝገባ የለም፣ ምንም ወርሃዊ ክፍያ የለም። ለእያንዳንዱ ስራ አንድ ጊዜ ክፈል፣ ለዘላለም አውርድ።"
+        }
+      }
+    },
+    "codeExample": {
+      "title": "React Native i18next እንዴት እንደሚሰራ በአንድነት",
+      "description": "React Native i18next ፕሮጀክቶች በ i18next.init() በኩል በመጀመሪያ ሲጀምሩ የአካባቢ ቋንቋ JSON ይጫናሉ። LocalePack መተግበሪያዎ አስቀድሞ የሚጠብቀውን ተመሳሳይ መዋቅር ውስጥ ሁሉንም የአካባቢ ቋንቋ ፋይሎች ያመነጫል።",
+      "folderTitle": "locales/ የፎልደር መዋቅር",
+      "usageTitle": "i18next.t() በ React Native ውስጥ",
+      "infoCards": {
+        "runtime": "ሁክ API",
+        "config": "i18next.init()",
+        "placeholders": "ቦታ ያዢዎች",
+        "plurals": "ብዙ ቁጥር"
+      }
+    },
+    "comparison": {
+      "title": "ለምን አጠቃላይ መሣሪያዎችን ብቻ አትጠቀም?",
+      "description": "አጠቃላይ የትርጉም መሳሪያዎች የ i18next namespace JSON፣ ድርብ-ቅንፍ ቦታ ያዢዎችን፣ እና React Native መተግበሪያዎች የሚጠብቁትን _one/_other የብዛት ልማዶች ያበላሻሉ።",
+      "rows": {
+        "setupTime": "የማዋቀር ጊዜ",
+        "costTransparency": "የዋጋ ግልጽነት",
+        "nestedJson": "የ namespace JSON ድጋፍ",
+        "icuSafety": "'{{placeholder}}' እና የብዙ ቁጥር ደህንነት",
+        "speed": "ፍጥነት (52 ቋንቋዎች)",
+        "bestFor": "ለማን ይመች"
+      },
+      "values": {
+        "twoMinutes": "2 ደቂቃ",
+        "hoursPerLanguage": "በእያንዳንዱ ቋንቋ ሰዓታት",
+        "thirtyMinutes": "30+ ደቂቃ",
+        "lessThanFiveMin": "< 5 ደቂቃ",
+        "weeks": "ሳምንታት",
+        "hours": "ሰዓታት",
+        "i18nextApps": "React Native መተግበሪያዎች",
+        "smallProjects": "ትናንሽ ፕሮጀክቶች",
+        "enterpriseCms": "የድርጅት CMS"
+      }
+    },
+    "testimonials": {
+      "title": "በ React Native አበልጻጊዎች የታመነ",
+      "quotes": {
+        "quote1": {
+          "text": "የእኛ React Native መተግበሪያ በአንድ ከሰዓት በኋላ በ10 ቋንቋዎች ተለቀቀ። የlocale ZIP በቀጥታ ወደ የእኛ Expo ፕሮጀክት ገባ።",
+          "author": "Jordan T.",
+          "role": "React Native አበልጻጊ"
+        },
+        "quote2": {
+          "text": "react-native-localize የተተረጎሙትን ፋይሎች ያለ ምንም የኮንፊግ ለውጥ አነሳ። '{{variables}}' እና የብዛት ቁልፎች ሳይቀየሩ ተመለሱ።",
+          "author": "Mei L.",
+          "role": "የሞባይል ኢንጂነር"
+        },
+        "quote3": {
+          "text": "አንድ ጊዜ ብቻ የሚከፈል ዋጋ ለኢንዲ መተግበሪያ ልቀቶች በጣም ተስማሚ ነው። ለአንድ ጊዜ የአካባቢያዊ ትርጉም ስራ የTMS ምዝገባ አያስፈልግም።",
+          "author": "Alex R.",
+          "role": "ኢንዲ የሞባይል አበልጻጊ"
+        }
+      },
+      "stats": {
+        "localesSupported": "የሚደገፉ ቋንቋ-ክልሎች",
+        "placeholderPluralSafe": "'{{placeholder}}' እና ብዙ-ቁጥር ደህንነቱ የተጠበቀ",
+        "namespaceZip": "ለሞባይል ዝግጁ ZIP"
+      }
+    },
+    "faq": {
+      "title": "ተደጋጋሚ የሚጠየቁ ጥያቄዎች",
+      "description": "ስለ React Native i18next የLocalePack ማወቅ ያለብዎት ሁሉ።",
+      "browserLinksTitle": "ለአሳሽ ቅጥያዎችም ይገኛል፦",
+      "items": {
+        "namespaces": {
+          "question": "ምን ዓይነት የReact Native i18next የፋይል አቀማመጦችን ትደግፋላችሁ?",
+          "answer": "እኛ ሁለቱንም ነጠላ-ፋይል (locales/en.json) እና በኔምስፔስ-በፋይል አቀማመጥ (locales/en/translation.json, locales/en/common.json) እንደግፋለን። ውጤቱ የምንጭ መዋቅርዎን በትክክል ይመስላል።"
+        },
+        "plurals": {
+          "question": "ለሞባይል i18next የብዛት ቁልፎችን (_one / _other) ትደግፋላችሁ?",
+          "answer": "አዎ። key_one, key_other እና ተዛማጅ ቅጥያዎችን እንደ ጥንድ ክፍሎች እንተረጉማለን ስለዚህ ሰዋሰው መተግበሪያዎ ወደሚለቀቅባቸው ሁሉም የመዳረሻ ቋንቋዎች ትክክለኛ ይቆያል።"
+        },
+        "placeholders": {
+          "question": "በReact Native ስትሪንጎች '{{placeholders}}' ይጠበቃሉ?",
+          "answer": "በፍጹም። እንደ '{{name}}', '{{count}}' ያሉ የኢንተርፖሌሽን ቶከኖች እና ማንኛውም ብጁ ቶከኖች በሁሉም የተተረጎሙ ፋይሎች ባይት-በ-ባይት ይጠበቃሉ—በራንታይም የሚሰበሩ ስትሪንጎች የሉም።"
+        },
+        "pricing": {
+          "question": "ዋጋ እንዴት ይተመናል?",
+          "answer": "ዋጋ በ$9.99 ዝቅተኛ ክፍያ እና በቋንቋ-በ-ቋንቋ ወጪ ላይ ይመሰረታል፣ ይህም ከፋይልዎ የቶከን ብዛት ጋር ይመጣጠናል። ፋይልዎን ካስገቡ በኋላ ትክክለኛውን ዋጋ ያያሉ።"
+        },
+        "translationTime": {
+          "question": "ትርጉም ምን ያህል ጊዜ ይወስዳል?",
+          "answer": "አብዛኛዎቹ ስራዎች ከ5 ደቂቃ በታች ይጠናቀቃሉ። GPT-5 በመጠቀም ሁሉንም ቋንቋዎች በትይዩ እናስኬዳለን—በልቀት ፓይፕላይንዎ ውስጥ ለመግባት በቂ ፈጣን ነው።"
+        },
+        "outputFormat": {
+          "question": "የውጤት ቅርጸት ምንድነው?",
+          "answer": "ከምንጭዎ ጋር ተመሳሳይ መዋቅር ያላቸው የlocale ፋይሎች ያሉበት ZIP ያገኛሉ። ወደ ፕሮጀክትዎ ያስገቡት እና react-native-localize ወይም expo-localization ጋር በi18next.init() በኩል ይጫኑት።"
+        },
+        "reactI18next": {
+          "question": "ይህ ከExpo ጋር ይሰራል?",
+          "answer": "አዎ። የውጤት locale ፋይሎች expo-localization እና i18next ጋር የሚስማማ ቀላል JSON ናቸው። የኔቲቭ ሞጁሎች አያስፈልጉም—ከExpo Go እና ከbare workflow ሁለቱም ጋር ይሰራል።"
+        },
+        "browserExtensions": {
+          "question": "የአሳሽ ኤክስቴንሽኖችንም ትደግፋላችሁ?",
+          "answer": "አዎ! LocalePack እንዲሁም የChrome, Firefox, Edge, Opera, እና Safari ኤክስቴንሽን messages.json ቅርጸትን በሙሉ የፕሌስሆልደር ጥበቃ እና _locales/ ዚፕ ውጤት ጋር ይደግፋል።"
+        }
+      }
+    },
+    "finalCta": {
+      "title": "የReact Native መተግበሪያዎን በዓለም አቀፍ ደረጃ ለመልቀቅ ዝግጁ ነዎት?",
+      "description": "አንድ ጊዜ ክፈል • locale ZIP አውርድ • በiOS እና Android ላይ አስለቅቅ"
+    },
+    "exampleModal": {
+      "title": "የምሳሌ ውጤት",
+      "description": "LocalePack የReact Native i18next locale JSON እንዴት ወደ ለመጠቀም ዝግጁ የትርጉም ፋይሎች እንደሚቀይረው ይመልከቱ።",
+      "inputLabel": "ግቤት",
+      "outputLabel": "ውጤት",
+      "inputFile": "locales/en/translation.json",
+      "outputFile": "locales/es/translation.json",
+      "outputStructure": "የውጤት ፋይል መዋቅር",
+      "outputNote": "ወደ የፕሮጀክትዎ ሩት ይፈቱት። እያንዳንዱ locales/'{lang}'/ መንገድ ከ react-native-localize ጋር ለ i18next.init() ዝግጁ ነው።"
+    }
+  },
+  "vue": {
+    "hero": {
+      "badge": "ለ vue-i18n በተለይ የተሰራ",
+      "title": "AI አካባቢያዊ ማድረግ ለ",
+      "titleHighlight": "Vue.js መተግበሪያዎች",
+      "description": "የእርስዎን vue-i18n JSON ወይም YAML ይስቀሉ፣ የመድረሻ ቋንቋዎችን ይምረጡ፣ አንድ ጊዜ ይክፈሉ፣ እና ለመጠቀም ዝግጁ የሆኑ የሎኬል ፋይሎችን ያውርዱ።",
+      "trustBullets": {
+        "icuSafe": "የ pipe ብዙ-ቁጥር ቅርጾችን እና '{name}' ቦታ-ያዥ ምልክቶችን",
+        "formats": "vue-i18n JSON እና YAML",
+        "pricing": "ግልጽ ዋጋ አወጣጥ"
+      },
+      "codePreview": {
+        "source": "መነሻ (እንግሊዝኛ)",
+        "output": "ጀርመንኛ (ውጤት)"
+      }
+    },
+    "howItWorks": {
+      "title": "እንዴት እንደሚሰራ",
+      "description": "የእርስዎን Vue.js ፕሮጀክት ለመካተት ሶስት ቀላል እርምጃዎች። ትርጉሞች ከክፍያ በኋላ ይሰራሉ—ስራዎችን በተራ እናስቀምጣለን እና በደቂቃዎች ውስጥ የሎኬል ፋይሎችን እንፈጥራለን።",
+      "steps": {
+        "upload": {
+          "title": "የሎኬል ፋይል ይስቀሉ",
+          "description": "የእርስዎን vue-i18n JSON ወይም YAML ፋይል (ለምሳሌ locales/en.json) ያኑሩ። የ pipe ብዙ-ቁጥር ቅርጾችን እና '{placeholder}' ቶክኖችን በራስ-ሰር እንለያለን።"
+        },
+        "selectLanguages": {
+          "title": "ቋንቋዎችን ይምረጡ",
+          "description": "ከ52 ቋንቋዎች ይምረጡ። ከመክፈልዎ በፊት በፋይልዎ መጠን እና ውስብስብነት ላይ የተመሠረተ ግልጽ ዋጋ ይመልከቱ።"
+        },
+        "downloadTranslations": {
+          "title": "አውርድ",
+          "description": "በ Stripe በኩል አንድ ጊዜ ይክፈሉ። የ pipe በመለያየት የተለዩ ብዙ-ቁጥር ቅርጾች እና '{variable}' ቦታ-ያዥ ምልክቶች እንዲጠበቁ ተደርገው የተመለሱ የሎኬል ፋይሎችን እንመልሳለን።"
+        }
+      }
+    },
+    "pricing": {
+      "badge": "የቀጥታ ዋጋ ማሳያ",
+      "title": "ግልጽ የዋጋ ግምት መለኪያ",
+      "description": "ከመስቀል በፊት ትክክል ምን እንደምትከፍል በግልጽ ተመልከት። የመጨረሻ ዋጋ ጥቅስ ከመስቀል በኋላ በፋይሉ ውስብስብነት እና በመረጥካቸው ቋንቋዎች መሠረት ይታሰባል።",
+      "uploadStep": {
+        "title": "1. ፋይል ስቀል",
+        "dropzone": "JSON ወይም YAML እዚህ ያኑሩ",
+        "clickToBrowse": "ወይም ለመፈለግ ይጫኑ",
+        "formatNote": "vue-i18n የሎኬል ፋይሎች (JSON ወይም YAML)። ከፍተኛው 500KB።"
+      },
+      "languageStep": {
+        "title": "2. ቋንቋዎችን ምረጥ",
+        "selectedCount": "ከ{total} ቋንቋዎች ውስጥ {selected} ተመርጠዋል"
+      },
+      "estimateStep": {
+        "title": "3. ግምትህ",
+        "languagesSelected": "የተመረጡ ቋንቋዎች",
+        "finalPriceNote": "የመጨረሻ ዋጋ በመክፈያ ገጽ ላይ ፋይሉ ከተሰቀለ በኋላ ይታሰባል",
+        "oneTimePayment": "አንድ ጊዜ ክፍያ",
+        "noSubscription": "ምንም ዓይነት ምዝገባ የለም"
+      }
+    },
+    "features": {
+      "title": "ለ vue-i18n ገንቢዎች የተሰራ",
+      "description": "ለ vue-i18n የ pipe ብዙ-ቁጥር ቅርጾች፣ '{placeholder}' ቶክኖች እና የተደረጉ የመልዕክት ነገሮች በተለይ የተሰራ—አጠቃላይ የትርጉም መሣሪያ አይደለም።",
+      "items": {
+        "pluralPipes": {
+          "title": "የ pipe ብዙ-ቁጥር አስተናጋጅነት",
+          "description": "እንደ \"car | cars\" እና \"no items | one item | '{n}' items\" ያሉ የ vue-i18n በ pipe የተለዩ ብዙ-ቁጥር ቅርጾችን በመድረሻ ቋንቋ መሠረት በትክክል ያስተናግዳል።"
+        },
+        "placeholderSafety": {
+          "title": "'{placeholder}' ደህንነት",
+          "description": "እንደ '{name}'፣ '{count}' እና በስም የተጠራ ቅርጸ-ቅንብር ያሉ የ vue-i18n የመተካት ቶክኖችን በትክክል ይጠብቃል—ከትርጉም በኋላ የተሰበሩ ሕብረቁምፊዎች አይኖሩም።"
+        },
+        "jsonYaml": {
+          "title": "JSON እና YAML ድጋፍ",
+          "description": "JSON ወይም YAML የሎኬል ፋይሎችን ይስቀሉ። ቅርጸቱን እንለያለን እና ትርጉሞችን በስቀሉት ተመሳሳይ ቅርጽ እንመልሳለን።"
+        },
+        "readyOutput": {
+          "title": "ዝግጁ ውጤት",
+          "description": "ለ vue-i18n የ createI18n() ዝግጁ የሆኑ የሎኬል ፋይሎችን ያውርዱ—ተመሳሳይ መዋቅር፣ የተተረጎሙ እሴቶች፣ በፕሮጀክትዎ ውስጥ በቀጥታ ያስገቡ።"
+        },
+        "parallel": {
+          "title": "ትይዩ ትርጉም",
+          "description": "ሁሉም ቋንቋዎች በአንድ ጊዜ ይተረጎማሉ። አብዛኛዎቹ ስራዎች ከ5 ደቂቃ በታች ይጠናቀቃሉ።"
+        },
+        "oneTimePayment": {
+          "title": "አንድ ጊዜ ክፍያ",
+          "description": "ምንም ምዝገባ የለም፣ ምንም ወርሃዊ ክፍያ የለም። ለእያንዳንዱ ስራ አንድ ጊዜ ክፈል፣ ለዘላለም አውርድ።"
+        }
+      }
+    },
+    "codeExample": {
+      "title": "የ vue-i18n ሎኬል ፋይሎች እንዴት እንደሚጣጣሙ",
+      "description": "የ vue-i18n ፕሮጀክቶች የሎኬል መልዕክቶችን በ locales/ ስር ባሉ የ JSON ወይም YAML ፋይሎች ውስጥ ያስቀምጣሉ። LocalePack ለምትመርጡት እያንዳንዱ ቋንቋ ተመሳሳይ መዋቅር ይፈጥራል።",
+      "folderTitle": "locales/ የፎልደር መዋቅር",
+      "usageTitle": "በቴምፕሌቶች ውስጥ የ $t() አጠቃቀም",
+      "infoCards": {
+        "runtime": "የቴምፕሌት API",
+        "config": "ኮንፊግ",
+        "placeholders": "ቦታ ያዢዎች",
+        "plurals": "ብዙ ቁጥር"
+      }
+    },
+    "comparison": {
+      "title": "ለምን አጠቃላይ መሣሪያዎችን ብቻ አትጠቀም?",
+      "description": "አጠቃላይ የትርጉም መሳሪያዎች ብዙ ጊዜ የ vue-i18n የ pipe ብዙ-ቁጥር (plurals)፣ '{placeholder}' ቶክኖችን እና የተደራረቡ የመልዕክት መዋቅሮችን ያበላሻሉ።",
+      "rows": {
+        "setupTime": "የማዋቀር ጊዜ",
+        "costTransparency": "የዋጋ ግልጽነት",
+        "nestedJson": "የተደራረቡ JSON/YAML ድጋፍ",
+        "pluralSafety": "'{placeholder}' እና የብዙ-ቁጥር ደህንነት",
+        "speed": "ፍጥነት (52 ቋንቋዎች)",
+        "bestFor": "ለማን ይመች"
+      },
+      "values": {
+        "twoMinutes": "2 ደቂቃ",
+        "hoursPerLanguage": "በእያንዳንዱ ቋንቋ ሰዓታት",
+        "thirtyMinutes": "30+ ደቂቃ",
+        "lessThanFiveMin": "< 5 ደቂቃ",
+        "weeks": "ሳምንታት",
+        "hours": "ሰዓታት",
+        "vueApps": "Vue.js እና Nuxt መተግበሪያዎች",
+        "smallProjects": "ትናንሽ ፕሮጀክቶች",
+        "enterpriseCms": "የድርጅት CMS"
+      }
+    },
+    "testimonials": {
+      "title": "በ Vue.js ዴቨሎፐሮች የታመነ",
+      "quotes": {
+        "quote1": {
+          "text": "የእኛ የ Vue መተግበሪያ ከእንግሊዝኛ ብቻ ወደ 12 ቋንቋዎች በአንድ ከሰዓት በኋላ ተለወጠ። የ pipe ብዙ-ቁጥር እና '{name}' ፕሌስሆልደሮች ሳይቀየሩ ተመልሰው መጡ።",
+          "author": "ማርኮ ኤስ.",
+          "role": "ፉል-ስታክ ዴቨሎፐር፣ Vue SPA"
+        },
+        "quote2": {
+          "text": "በመጨረሻ የ vue-i18n ፎርማትን የሚረዳ መሳሪያ። ውጤቱ በቀጥታ ወደ እኛ locales/ ፎልደር ገባ—ምንም እጅ ማስተካከል አልፈለገም።",
+          "author": "ክሌር ዲ.",
+          "role": "ፍሮንትኤንድ ኢንጂነር፣ Nuxt መተግበሪያ"
+        },
+        "quote3": {
+          "text": "ግልጽ ዋጋ አቀራረብ አሳመነኝ። አንድም የሎኬል ፋይል ከመስቀል በፊት ግምቱን አየሁ።",
+          "author": "ጂን ኬ.",
+          "role": "የክፍት ምንጭ አስተዋጽኦ አበርካች"
+        }
+      },
+      "stats": {
+        "localesSupported": "የሚደገፉ ቋንቋ-ክልሎች",
+        "placeholderPluralSafe": "ፕሌስሆልደር እና ብዙ-ቁጥር ደህንነቱ የተጠበቀ",
+        "readyOutput": "ዝግጁ ውጤት"
+      }
+    },
+    "faq": {
+      "title": "ተደጋጋሚ የሚጠየቁ ጥያቄዎች",
+      "description": "ስለ vue-i18n የLocalePack ማወቅ ያለብዎት ሁሉ።",
+      "browserLinksTitle": "ለአሳሽ ቅጥያዎችም ይገኛል፦",
+      "items": {
+        "plurals": {
+          "question": "የvue-i18n ፓይፕ ብዙ-ቁጥር ቅጾችን እንዴት ታስተናግዳላችሁ?",
+          "answer": "በፓይፕ የተለዩ እያንዳንዱን የብዙ-ቁጥር ቅጽ (ለምሳሌ \"car | cars\" ወይም \"no items | one item | '{n}' items\") እንተነትና እንተርጉማለን እንደ ተጣመሩ ክፍሎች ስለዚህ ሰዋሰው ትክክለኛ እንዲቆይ። በእያንዳንዱ ቋንቋ ያሉ ውስብስብ የብዙ-ቁጥር ህጎች በሞዴል ሂደት ውስጥ ይታሰባሉ።"
+        },
+        "placeholders": {
+          "question": "የ'{placeholder}' ቶከኖች ይጠበቃሉ?",
+          "answer": "በእርግጥ። እንደ '{name}', '{count}', እና የተገናኙ የሎኬል መልዕክቶች (@:key) ያሉ የኢንተርፖሌሽን ቶከኖች በተተረጎመው ጽሑፍ ውስጥ መታየት ባለባቸው ቦታ በባይት-በ-ባይት ይጠበቃሉ።"
+        },
+        "yaml": {
+          "question": "የYAML ሎኬል ፋይሎችን ትደግፋላችሁ?",
+          "answer": "አዎ። JSON ወይም YAML ይስቀሉ—ቅርጸቱን በራስ-ሰር እናስታውቃለን። ውጤቱ የሚመለሰው በስቀሉት ተመሳሳይ ቅርጸት ነው ስለዚህ በቀጥታ ወደ ፕሮጀክትዎ ማስገባት ይችላሉ።"
+        },
+        "pricing": {
+          "question": "ዋጋ እንዴት ይተመናል?",
+          "answer": "ዋጋ በ$9.99 ዝቅተኛ ክፍያ እና በቋንቋ-በ-ቋንቋ የሚከፈል ክፍያ ላይ የተመሰረተ ነው፣ ይህም ከፋይልዎ የቶከን ብዛት ጋር ይመጣጠናል። ትልቅ ወይም ውስብስብ ፋይሎች ትንሽ ተጨማሪ ሊያስከፍሉ ይችላሉ። ፋይልዎን ካስቀሉ በኋላ ትክክለኛውን ዋጋ ያያሉ።"
+        },
+        "translationTime": {
+          "question": "ትርጉም ምን ያህል ጊዜ ይወስዳል?",
+          "answer": "አብዛኛዎቹ ሥራዎች ከ5 ደቂቃ በታች ይጠናቀቃሉ። GPT-5 በመጠቀም ሁሉንም ቋንቋዎች በትይዩ እንሰራለን። ቅድሚያ ያላቸው ሥራዎች ከተራ በፊት ይሰራሉ እና ብዙ ጊዜ በ1-2 ደቂቃ ውስጥ ይጠናቀቃሉ።"
+        },
+        "outputFormat": {
+          "question": "የውጤት ቅርጸት ምንድነው?",
+          "answer": "ከስቀሉት ቅርጸት (JSON ወይም YAML) ጋር የሚዛመዱ የሎኬል ፋይሎችን ያገኛሉ። እያንዳንዱ ፋይል ለvue-i18n የcreateI18n() ኮንፊግሬሽን ዝግጁ የሆነ ሙሉ ትርጉም ነው።"
+        },
+        "nuxt": {
+          "question": "ይህ ከNuxt i18n ጋር ይሰራል?",
+          "answer": "አዎ። Nuxt i18n በውስጡ vue-i18n ይጠቀማል። የምንጭ ፋይሎችዎ የvue-i18n መልዕክት ቅርጸትን እስከተከተሉ ድረስ፣ ውጤታችን ከ@nuxtjs/i18n ሞጁል ኮንፊግሬሽን ጋር ሙሉ በሙሉ ተስማሚ ነው።"
+        },
+        "browserExtensions": {
+          "question": "የአሳሽ ኤክስቴንሽኖችንም ትደግፋላችሁ?",
+          "answer": "አዎ! LocalePack እንዲሁም የChrome, Firefox, Edge, Opera, እና Safari ኤክስቴንሽን messages.json ቅርጸትን በሙሉ የፕሌስሆልደር ጥበቃ እና _locales/ ዚፕ ውጤት ጋር ይደግፋል።"
+        }
+      }
+    },
+    "finalCta": {
+      "title": "የVue.js መተግበሪያዎን በዓለም አቀፍ ደረጃ ለመላክ ዝግጁ ነዎት?",
+      "description": "አንድ ጊዜ ይክፈሉ • የlocale ፋይሎችን ያውርዱ • በዓለም አቀፍ ደረጃ ይላኩ"
+    },
+    "exampleModal": {
+      "title": "የምሳሌ ውጤት",
+      "description": "LocalePack የvue-i18n ሎኬል ፋይሎችን ወደ ለመጠቀም ዝግጁ ትርጉሞች እንዴት እንደሚቀይር ይመልከቱ።",
+      "inputLabel": "ግቤት",
+      "outputLabel": "ውጤት",
+      "inputFile": "locales/en.json",
+      "outputFile": "locales/de.json",
+      "outputStructure": "የውጤት ፋይል መዋቅር",
+      "outputNote": "የሎኬል ፋይሎችን ወደ ፕሮጀክትዎ locales/ ዳይሬክተሪ ያስገቡ። እያንዳንዱ ፋይል ከስቀሉት መዋቅር ጋር ይዛመዳል።"
+    }
+  },
+  "browserTech": {
+    "title": "የ{browserName} ኤክስቴንሽን i18n እንዴት እንደሚሰራ",
+    "folderStructureLabel": "_locales/ የፎልደር መዋቅር",
+    "runtimeApiLabel": "የRuntime API",
+    "exampleCallLabel": "የጥሪ ምሳሌ",
+    "requiredInManifestLabel": "በmanifest ውስጥ የሚያስፈልግ"
+  },
+  "browserConfig": {
+    "chrome": {
+      "extensionTerm": "የChrome ቅጥያዎች",
+      "extensionTermSingular": "የChrome ቅጥያ",
+      "storeName": "Chrome የድር መደብር",
+      "badge": "ለChrome ኤክስቴንሽኖች በተለይ የተሰራ",
+      "heroHighlight": "የChrome ቅጥያዎች",
+      "bestFor": "የChrome ቅጥያዎች",
+      "formatNote": "የChrome ኤክስቴንሽን ፎርማት ብቻ። ከፍተኛው 500KB።",
+      "testimonialQuote": "በመጨረሻ Chrome ቅጥያ ቅርጸትን የሚረዳ መሣሪያ። ከትርጉም በኋላ የተሰበሩ ቦታ ያዢዎችን መጠገን አቁሜአለሁ።",
+      "techSection": {
+        "formatNote": "Chrome ኤክስቴንሽኖች i18n ለማንቃት በ manifest.json ውስጥ \"default_locale\" ያስታውቃሉ። ከዚያ በኋላ አሳሹ በስራ ላይ ሲሆን የአካባቢ ቋንቋ ስትሪንጎችን ከ _locales/{locale}/messages.json ያነባል። እያንዳንዱ ቁልፍ \"message\" መስክ አለው፣ ለአውድ አማራጭ \"description\" እና ለተለዋዋጭ እሴቶች አማራጭ \"placeholders\" አሉት — እነዚህን ሁሉ LocalePack በተፈጥሮ ይደግፋል።",
+        "storeNote": "Chrome Web Store በ _locales/ ውስጥ የእነሱ ቋንቋ ፎልደር ሲኖር የኤክስቴንሽንዎን ስም እና መግለጫ በጎብኚው አካባቢ ቋንቋ በራስ-ሰር ያሳያል።",
+        "blogLink": {
+          "label": "የ _locales ቅርጸትን ይማሩ →"
+        }
+      }
+    },
+    "firefox": {
+      "extensionTerm": "Firefox አድ-ኦኖች",
+      "extensionTermSingular": "Firefox አድ-ኦን",
+      "storeName": "የFirefox ተጨማሪዎች (AMO)",
+      "badge": "ለ Firefox አድ-ኦኖች በተለይ የተሰራ",
+      "heroHighlight": "Firefox አድ-ኦኖች",
+      "bestFor": "Firefox አድ-ኦኖች",
+      "formatNote": "Firefox WebExtension ቅርጸት ብቻ። ከፍተኛው 500KB።",
+      "testimonialQuote": "በመጨረሻ የ Firefox አድ-ኦን ቅርጸትን የሚረዳ መሣሪያ ተገኘ። ከትርጉም በኋላ የተሰበሩ ፕሌስሆልደሮችን መጠገን አብቅቷል።",
+      "techSection": {
+        "formatNote": "Firefox WebExtensions በ _locales/ ስር ተመሳሳይ messages.json ቅርጸት ይጠቀማሉ። _locales/ ዳይሬክተሪ በሚኖርበት ጊዜ በ manifest.json ውስጥ \"default_locale\" መስክ መኖሩ አስፈላጊ ነው — ካልተካተተ አድ-ኦኑ ይተባበራል (ይከለከላል)። browser.i18n API የአካባቢ ቋንቋ ስትሪንጎችን በስራ ላይ ሲሆን ያነባል፣ እና $PLACEHOLDER$ መተካትን ሙሉ በሙሉ ይደግፋል።",
+        "storeNote": "AMO (addons.mozilla.org) _locales/ ሲኖር የአድ-ኦንዎን ስም እና መግለጫ በገምጋሚው አካባቢ ቋንቋ ያሳያል። በሁሉም አካባቢ ቋንቋዎች ላይ ተመጣጣኝ ትርጉሞች የመደብር ማጽደቅ መጠንን ያሻሽላሉ።",
+        "blogLink": {
+          "label": "Firefox i18n ጥልቅ ትንታኔ →"
+        }
+      }
+    },
+    "edge": {
+      "extensionTerm": "Edge ኤክስቴንሽኖች",
+      "extensionTermSingular": "Edge ኤክስቴንሽን",
+      "storeName": "የMicrosoft Edge ተጨማሪዎች",
+      "badge": "ለ Edge ኤክስቴንሽኖች በተለይ የተሰራ",
+      "heroHighlight": "Edge ኤክስቴንሽኖች",
+      "bestFor": "Edge ኤክስቴንሽኖች",
+      "formatNote": "Edge ኤክስቴንሽን ቅርጸት ብቻ። ከፍተኛው 500KB።",
+      "testimonialQuote": "በመጨረሻ የ Edge ኤክስቴንሽን ቅርጸትን የሚረዳ መሣሪያ ተገኘ። ከትርጉም በኋላ የተሰበሩ ፕሌስሆልደሮችን መጠገን አብቅቷል።",
+      "techSection": {
+        "formatNote": "Microsoft Edge ኤክስቴንሽኖች ተመሳሳይ የ Chromium i18n ቅርጸት ይጠቀማሉ — ከ Chrome ጋር ተመሳሳይ የ _locales/{locale}/messages.json መዋቅር። ኤክስቴንሽንዎ አስቀድሞ Chrome ን ካሳለፈ እና ካነጣጠረ ከሆነ፣ LocalePack ውጤት ለ Edge ምንም ማሻሻያ ሳይፈልግ ይሰራል።",
+        "chromiumCompatNote": "Edge በ Chromium ላይ የተገነባ ነው። ለ Chrome የሚሰራ ማንኛውም _locales ZIP ለ Edge እንደሆነ ይሰራል።",
+        "storeNote": "የ Microsoft Edge Add-ons መደብር ተጠቃሚዎች መደብሩን በእነሱ ቋንቋ ሲያስሱ የተተረጎመ የኤክስቴንሽን ስሞችን እና መግለጫዎችን ለማሳየት _locales/ ያነባል።",
+        "blogLink": {
+          "label": "የ Chromium i18n ቅርጸትን ይማሩ →"
+        }
+      }
+    },
+    "opera": {
+      "extensionTerm": "Opera ኤክስቴንሽኖች",
+      "extensionTermSingular": "Opera ኤክስቴንሽን",
+      "storeName": "የOpera ተጨማሪዎች",
+      "badge": "ለ Opera ኤክስቴንሽኖች በተለይ የተሰራ",
+      "heroHighlight": "Opera ኤክስቴንሽኖች",
+      "bestFor": "Opera ኤክስቴንሽኖች",
+      "formatNote": "Opera ኤክስቴንሽን ቅርጸት ብቻ። ከፍተኛው 500KB።",
+      "testimonialQuote": "በመጨረሻ የ Opera ኤክስቴንሽን ቅርጸትን የሚረዳ መሣሪያ ተገኘ። ከትርጉም በኋላ የተሰበሩ ፕሌስሆልደሮችን መጠገን አብቅቷል።",
+      "techSection": {
+        "formatNote": "Opera ኤክስቴንሽኖች በ Chromium WebExtension መድረክ ላይ የተገነቡ ናቸው — ከ Chrome ጋር ተመሳሳይ የ _locales/{locale}/messages.json መዋቅር አላቸው። chrome.i18n API በ Opera ላይ ምንም ማሻሻያ ሳይፈልግ ይገኛል፣ እና LocalePack የሚያመነጨው ZIP ውጤት በቀጥታ ተኳሃኝ ነው።",
+        "chromiumCompatNote": "Opera በ Chromium ላይ የተገነባ ነው። ለ Chrome የሚሰራ ማንኛውም _locales ZIP ለ Opera እንደሆነ ይሰራል።",
+        "storeNote": "የ Opera Addons መደብር በብዙ ቋንቋዎች ያሉ ተጠቃሚዎችን ያገለግላል። ሙሉ የ _locales/ አቃፊ ለእንግሊዝኛ ያልሆኑ ተናጋሪ ተጠቃሚዎች የመገኘት እድልን በእጅጉ ያሻሽላል።",
+        "blogLink": {
+          "label": "የ Chromium i18n ቅርጸትን ይማሩ →"
+        }
+      }
+    },
+    "safari": {
+      "extensionTerm": "Safari ኤክስቴንሽኖች",
+      "extensionTermSingular": "Safari ኤክስቴንሽን",
+      "storeName": "የመተግበሪያ መደብር (የSafari ቅጥያዎች)",
+      "badge": "ለ Safari ኤክስቴንሽኖች በተለይ የተሰራ",
+      "heroHighlight": "Safari ኤክስቴንሽኖች",
+      "bestFor": "Safari ኤክስቴንሽኖች",
+      "formatNote": "Safari WebExtension ቅርጸት ብቻ። ከፍተኛው 500KB።",
+      "testimonialQuote": "በመጨረሻ Safari ኤክስቴንሽን ቅርጸትን የሚገባ መሣሪያ አገኘን። ከትርጉም በኋላ የተሰበሩ ቦታ-ያዢዎችን መጠገን አበቃ።",
+      "techSection": {
+        "formatNote": "Safari Web Extensions ከ Chrome እና Firefox ጋር ተመሳሳይ የ WebExtension ቅርጸት ይጠቀማሉ — ተመሳሳይ የ _locales/{locale}/messages.json መዋቅር። Apple ነባር ኤክስቴንሽኖችን በቀላሉ ለመፖርት እንዲቻል መደበኛውን ቅርጸት ተቀብሏል። browser.i18n API በ Safari Web Extensions ውስጥ ይገኛል፣ እና LocalePack ውጤቱ ሙሉ በሙሉ ተኳሃኝ ነው።",
+        "storeNote": "Mac App Store እና iOS App Store የተጠቃሚውን ቋንቋ _locales/ ሲያካትት የኤክስቴንሽንዎን በአካባቢ ቋንቋ የተተረጎመ ስም እና መግለጫ ያሳያሉ። App Store Connect በ _locales/ አቃፊዎ ውስጥ ያሉ የ locale ኮዶችን ያከብራል።",
+        "blogLink": {
+          "label": "Safari Web Extensions i18n ማስታወሻዎች →"
+        }
+      }
+    },
+    "nextjs": {
+      "extensionTerm": "የNext.js መተግበሪያዎች",
+      "extensionTermSingular": "Next.js መተግበሪያ",
+      "storeName": "Vercel / በራስ ማስተናገድ",
+      "badge": "ለ next-intl & react-i18next በተለይ የተሰራ",
+      "heroHighlight": "የNext.js መተግበሪያዎች",
+      "bestFor": "Next.js / React i18n",
+      "formatNote": "next-intl, react-i18next, i18next, ቀላል JSON። ከፍተኛው 500KB።",
+      "testimonialQuote": "የእኛን next-intl messages.json ሰቀልን እና በጥቂት ደቂቃዎች ውስጥ በትክክል የተዋቀሩ የ locale ፋይሎችን መልሰን አገኘን።",
+      "techSection": {
+        "formatNote": "Next.js i18n በ messages/ ወይም locales/ ስር ያሉ የተደራረቡ JSON ፋይሎችን ይጠቀማል። LocalePack የ next-intl, react-i18next, እና i18next ቅርጸቶችን በራስ-ሰር ይለያል፣ '{variable}' እና '{{variable}}' ቦታ-ያዢዎችን ይጠብቃል፣ እና ICU የብዛት መልዕክቶችን ያስተናግዳል።",
+        "storeNote": "የ locale ፋይሎችን ወደ messages/ ወይም public/locales/ ዳይሬክተሪዎ ያስቀምጡ። next-intl በነባሪ ከ messages/{locale}.json ያነባል።",
+        "blogLink": {
+          "label": "የ messages.json ቅርጸትን ይረዱ →"
+        }
+      }
+    }
+  },
+  "breadcrumbs": {
+    "home": "መነሻ",
+    "guides": "መመሪያዎች",
+    "successCases": "የስኬት ምሳሌዎች",
+    "browserLabels": {
+      "chrome": "Chrome ኤክስቴንሽኖች",
+      "firefox": "Firefox አድ-ኦኖች",
+      "edge": "Edge ኤክስቴንሽኖች",
+      "safari": "Safari ኤክስቴንሽኖች",
+      "opera": "Opera ኤክስቴንሽኖች",
+      "nextjs": "Next.js መተግበሪያዎች",
+      "i18next": "i18next JSON አካባቢያዊ ትርጉም",
+      "vue": "Vue.js መተግበሪያዎች",
+      "react-i18next": "react-i18next አካባቢያዊ ትርጉም",
+      "react-native": "React Native አካባቢያዊ ትርጉም"
+    }
+  },
+  "privacy": {
+    "title": "የግላዊነት ፖሊሲ"
+  },
+  "terms": {
+    "title": "የአገልግሎት ውሎች"
+  },
+  "support": {
+    "title": "ድጋፍን ያነጋግሩ",
+    "backToHome": "ወደ መነሻ ተመለስ",
+    "messageSent": "መልዕክት ተልኳል!",
+    "messageSentDesc": "በተቻለ ፍጥነት እንመለስልዎታለን።",
+    "sendAnother": "ሌላ መልዕክት ላክ",
+    "cardDesc": "ጥያቄ ወይም ችግኝ አለዎት? ለመርዳት እዚህ ነን።",
+    "nameLabel": "ስም",
+    "nameOptional": "(አማራጭ)",
+    "namePlaceholder": "ስምዎ",
+    "emailLabel": "ኢሜይል",
+    "emailPlaceholder": "you@example.com",
+    "emailError": "እባክዎ ትክክለኛ የኢሜይል አድራሻ ያስገቡ",
+    "orderIdLabel": "የትዕዛዝ መለያ",
+    "orderIdPlaceholder": "ለምሳሌ፣ abc123-def456",
+    "orderIdHelp": "ጥያቄዎ ከተወሰነ ትዕዛዝ ጋር የተያያዘ ከሆነ፣ እባክዎ የትዕዛዝ መለያውን ያካትቱ",
+    "messageLabel": "መልዕክት",
+    "messagePlaceholder": "ችግኝዎን ወይም ጥያቄዎን ይግለጹ...",
+    "recaptchaRequired": "እባክዎ የreCAPTCHA ማረጋገጫውን ያጠናቅቁ።",
+    "sending": "በመላክ ላይ...",
+    "sendButton": "መልዕክት ላክ",
+    "directEmailText": "እንዲሁም በቀጥታ በኢሜይል ሊያነጋግሩን ይችላሉ በ"
+  },
+  "auth": {
+    "signInTitle": "ወደ መለያዎ ይግቡ",
+    "signUpTitle": "መለያዎን ይፍጠሩ",
+    "emailLabel": "ኢሜይል",
+    "emailPlaceholder": "ኢሜይልዎን ያስገቡ",
+    "passwordLabel": "የይለፍ ቃል",
+    "passwordPlaceholder": "የይለፍ ቃልዎን ያስገቡ",
+    "loading": "በመጫን ላይ...",
+    "signInButton": "ግባ",
+    "signUpButton": "ይመዝገቡ",
+    "orContinueWith": "ወይም ቀጥሉ በ",
+    "newToPlatform": "በመድረካችን አዲስ ነዎት?",
+    "alreadyHaveAccount": "አስቀድሞ መለያ አለዎት?",
+    "createAccount": "መለያ ይፍጠሩ",
+    "signInToExisting": "ወደ ነባር መለያ ይግቡ",
+    "errors": {
+      "authRequired": "ማረጋገጫ ያስፈልጋል",
+      "invalidCredentials": "ልክ ያልሆነ ኢሜይል ወይም የይለፍ ቃል። እባክዎ እንደገና ይሞክሩ።",
+      "signUpFailed": "መለያ መፍጠር አልተሳካም። እባክዎ እንደገና ይሞክሩ።",
+      "googleSignInFailed": "በGoogle መግባት አልተሳካም። እባክዎ እንደገና ይሞክሩ።",
+      "generic": "ስህተት ተከስቷል። እባክዎ እንደገና ይሞክሩ።",
+      "passwordSameAsCurrent": "አዲሱ የይለፍ ቃል ከአሁኑ የይለፍ ቃል የተለየ መሆን አለበት።",
+      "passwordMismatch": "አዲሱ የይለፍ ቃል እና የማረጋገጫ የይለፍ ቃል አይዛመዱም።",
+      "updatePasswordFailed": "የይለፍ ቃል ማዘመን አልተሳካም።",
+      "incorrectPasswordDelete": "የተሳሳተ የይለፍ ቃል። መለያ መሰረዝ አልተሳካም።",
+      "deleteAccountFailed": "መለያን መሰረዝ አልተሳካም። እባክዎ እንደገና ይሞክሩ።",
+      "updateAccountFailed": "መለያን ማዘመን አልተሳካም።"
+    },
+    "success": {
+      "passwordUpdated": "የይለፍ ቃል በተሳካ ሁኔታ ተዘምኗል።",
+      "accountUpdated": "መለያ በተሳካ ሁኔታ ተዘምኗል።"
+    }
+  },
+  "dashboard": {
+    "copyToClipboard": "ወደ ቅንጥብ ሰሌዳ ቅዳ",
+    "loading": "በመጫን ላይ...",
+    "getStarted": "ጀምር"
+  },
+  "storeListing": {
+    "hero": {
+      "badge": "የChrome Web Store ዝርዝር ትርጉም",
+      "title": "የእርስዎን ተርጉሙ",
+      "titleHighlight": "የChrome Web Store ዝርዝር",
+      "description": "የኤክስቴንሽንዎን ስም፣ አጭር መግለጫ እና የሱቅ መግለጫ ያስገቡ። ለ52 ሎኬሎች ትርጉሞችን በለቀቅ ለመጫን ዝግጁ በሆነ ZIP ያግኙ።",
+      "tryItNow": "አሁን ይሞክሩት",
+      "trustBullets": {
+        "cwsReady": "ለCWS ዝግጁ ውጤት",
+        "charLimits": "የቁምፊ ገደቦች ተግባራዊ ይደረጋሉ",
+        "transparentPricing": "ግልጽ ዋጋ አወጣጥ"
+      },
+      "codePreview": {
+        "source": "መነሻ (እንግሊዝኛ)",
+        "output": "ጀርመንኛ (ውጤት)"
+      },
+      "localesBadge": "52 ሎኬሎች"
+    },
+    "howItWorks": {
+      "title": "እንዴት እንደሚሰራ",
+      "description": "የChrome Web Store ዝርዝርዎን ለመካተት ሶስት ቀላል እርምጃዎች። ፋይል መስቀል አያስፈልግም — የዝርዝር ጽሑፍዎን ብቻ ይጻፉ።",
+      "steps": {
+        "enterListing": {
+          "title": "ዝርዝርዎን ያስገቡ",
+          "description": "3 መስኮችን ይሙሉ፦ የኤክስቴንሽን ስም (75 ቁምፊዎች)፣ አጭር መግለጫ (132 ቁምፊዎች) እና የሱቅ መግለጫ (16,000 ቁምፊዎች)። የቁምፊ ገደቦችን በቀጥታ እናረጋግጣለን።"
+        },
+        "selectLanguages": {
+          "title": "ቋንቋዎችን ይምረጡ እና ዋጋን ይመልከቱ",
+          "description": "ከ52 ቋንቋዎች ይምረጡ። ከመክፈልዎ በፊት በጽሑፍዎ ርዝመት ላይ የተመሠረተ ግልጽ ዋጋ ይመልከቱ።"
+        },
+        "downloadZip": {
+          "title": "ZIP ያውርዱ",
+          "description": "በStripe አንድ ጊዜ ይክፈሉ። _locales/'{lang}'/messages.json ፋይሎችን ከappName፣ shortDesc እና storeDesc ቁልፎች ጋር እንፈጥራለን — በZIP ውስጥ ተጠቅልለው ይመጣሉ።"
+        }
+      }
+    },
+    "features": {
+      "title": "ለCWS አታሚዎች የተገነባ",
+      "description": "ለChrome Web Store ዝርዝር ትርጉም በተለይ የተሰራ። አጠቃላይ የትርጉም መሣሪያ አይደለም።",
+      "items": {
+        "cwsFormatAware": {
+          "title": "የCWS ቅርጸትን የሚያውቅ",
+          "description": "በተለይ ለChrome Web Store ዝርዝር መስኮች የተገነባ፦ የኤክስቴንሽን ስም (75 ቁምፊዎች)፣ አጭር መግለጫ (132 ቁምፊዎች) እና የሱቅ መግለጫ (16,000 ቁምፊዎች)።"
+        },
+        "charLimitEnforcement": {
+          "title": "የቁምፊ ገደብ ማስፈጸም",
+          "description": "እያንዳንዱ ትርጉም በCWS የቁምፊ ገደቦች መሠረት በመስክ እና በቋንቋ ይረጋገጣል። በእጅ መፈተሽ አያስፈልግም።"
+        },
+        "marketingQuality": {
+          "title": "የማርኬቲንግ ጥራት ያላቸው ትርጉሞች",
+          "description": "AI ለማርኬቲንግ ጽሑፍ ተስተካክሏል — ኢሞጂ፣ ቅርጸት እና የብራንድ ስሞችን በመጠበቅ ተፈጥሯዊ እና አሳማኝ ትርጉሞችን ይሰጣል።"
+        },
+        "zipExport": {
+          "title": "ZIP ወደ ውጭ መላክ + አውቶሜሽን ስክሪፕት",
+          "description": "_locales/'{lang}'/messages.json መዋቅር እና ወደ CWS Dashboard በጅምላ ለመስቀል የሚረዳ አውቶሜሽን ስክሪፕት ያካተተ ZIP ያውርዱ።"
+        },
+        "parallelProcessing": {
+          "title": "ትይዩ ሂደት",
+          "description": "52 ቋንቋዎቹ ሁሉ በአንድ ጊዜ ይተረጎማሉ። አብዛኛዎቹ ስራዎች ከ5 ደቂቃ በታች ውስጥ ይጠናቀቃሉ።"
+        },
+        "oneTimePayment": {
+          "title": "አንድ ጊዜ ክፍያ",
+          "description": "ምንም ምዝገባ የለም፣ ምንም ወርሃዊ ክፍያ የለም። ለእያንዳንዱ ስራ አንድ ጊዜ ክፈል፣ ለዘላለም አውርድ።"
+        }
+      }
+    },
+    "comparison": {
+      "title": "ለምን በእጅ አትተረጉሙ?",
+      "description": "52 ቋንቋዎች × 3 መስኮች = 156 የተለያዩ ትርጉሞች። LocalePack ይህን በጥቂት ደቂቃዎች ውስጥ ያደርገዋል።",
+      "rows": {
+        "setupTime": "የማዋቀር ጊዜ",
+        "charLimitEnforcement": "የቁምፊ ገደብ ማስፈጸም",
+        "cwsFormatOutput": "የCWS ቅርጸት ውጤት",
+        "automationScript": "የአውቶሜሽን ስክሪፕት ተካትቷል",
+        "speed": "ፍጥነት (52 ቋንቋዎች)",
+        "bestFor": "ለማን ይመች"
+      },
+      "values": {
+        "twoMinutes": "2 ደቂቃ",
+        "hoursPerLanguage": "በእያንዳንዱ ቋንቋ ሰዓታት",
+        "thirtyMinutes": "30+ ደቂቃ",
+        "lessThanFiveMin": "< 5 ደቂቃ",
+        "weeks": "ሳምንታት",
+        "hours": "ሰዓታት",
+        "cwsListings": "የCWS ዝርዝሮች",
+        "oneToTwoLanguages": "1-2 ቋንቋዎች",
+        "enterpriseWebApps": "የድርጅት ደረጃ የድር መተግበሪያዎች"
+      }
+    },
+    "faq": {
+      "title": "ተደጋጋሚ የሚጠየቁ ጥያቄዎች",
+      "description": "ስለ CWS ዝርዝር ትርጉም ማወቅ የሚያስፈልግዎት ሁሉ።",
+      "crossLinksTitle": "እንዲሁም ይገኛል፦",
+      "crossLinks": {
+        "chromeExtension": "የChrome ኤክስቴንሽን",
+        "nextjs": "Next.js"
+      },
+      "items": {
+        "differenceVsExtension": {
+          "question": "ይህ ከChrome ኤክስቴንሽን ትርጉም ጋር ምን ልዩነት አለው?",
+          "answer": "የChrome ኤክስቴንሽን ሞጁል በኤክስቴንሽኑ ውስጥ ያለውን messages.json ፋይል (የUI ጽሑፎች) ይተረጎማል። ይህ ሞጁል ደግሞ የChrome Web Store ዝርዝርዎን — ተጠቃሚዎች በሱቅ ገጹ ላይ የሚያዩትን ስም፣ አጭር መግለጫ እና ሙሉ የሱቅ መግለጫ — ይተረጎማል። ሁለቱም ተመሳሳይ የ_locales/ ZIP ቅርጸት ያመነጫሉ።"
+        },
+        "charLimits": {
+          "question": "የቁምፊ ገደቦች ምንድን ናቸው?",
+          "answer": "የኤክስቴንሽን ስም፦ ከፍተኛው 75 ቁምፊዎች፣ አጭር መግለጫ፦ ከፍተኛው 132 ቁምፊዎች፣ የሱቅ መግለጫ፦ ከፍተኛው 16,000 ቁምፊዎች። እነዚህ ገደቦች በእያንዳንዱ ቋንቋ ይተገበራሉ — እያንዳንዱ ትርጉም በCWS ገደቦች ውስጥ እንዲገባ እናረጋግጣለን።"
+        },
+        "uploadTranslations": {
+          "question": "ትርጉሞችን ወደ Chrome Web Store እንዴት እሰቅላለሁ?",
+          "answer": "የእርስዎ ZIP የአውቶሜሽን ስክሪፕት (automate.js) ያካትታል። የCWS Developer Dashboard → Store Listing ታብ ይክፈቱ፣ ስክሪፕቱን በDevTools console ውስጥ ይለጥፉ፣ _locales ፎልደሩን ይምረጡ፣ እና ሁሉንም ቋንቋዎች በራስ-ሰር ይሞላል። ደረጃ-በ-ደረጃ መመሪያ ተካትቷል።"
+        },
+        "storeDescManifest": {
+          "question": "storeDesc በmanifest.json ውስጥ ምን ይሆናል?",
+          "answer": "storeDesc ቁልፍ በmanifest.json ውስጥ አይጠቀምም — ለCWS Dashboard ብቻ ነው። የእርስዎ manifest.json በ__MSG_appName__ እና __MSG_shortDesc__ ቦታ ያዢዎች appName እና shortDesc ይጠቅሳል። የሱቅ መግለጫው በCWS UI በኩል በተለይ ይሰቀላል።"
+        },
+        "pricing": {
+          "question": "ዋጋ እንዴት ይተመናል?",
+          "answer": "ዋጋ በ$9.99 ዝቅተኛ ክፍያ እና በቋንቋ በተጨማሪ ወጪ ላይ ይመሰረታል፤ ይህም ከጽሑፍዎ የtoken ብዛት ጋር በመመጣጠን ይጨምራል። ረዘም ያሉ የሱቅ መግለጫዎች = ከፍ ያለ ዋጋ። ከመክፈልዎ በፊት ትክክለኛውን ዋጋ ያያሉ።"
+        },
+        "emojiFormatting": {
+          "question": "ኢሞጂ እና ቅርጸት ይጠበቃሉ?",
+          "answer": "አዎ። የእኛ AI ኢሞጂ ቁምፊዎችን (🔥, ⭐, ወዘተ)፣ የመስመር መቋረጦችን፣ የነጥብ ዝርዝሮችን፣ ቁጥር የተሰጣቸው ዝርዝሮችን እና የብራንድ ስሞችን እርስዎ እንደጻፉት በትክክል ይጠብቃል። የሚተረጎም ጽሑፍ ብቻ ይቀየራል።"
+        },
+        "supportedLanguages": {
+          "question": "የሚደገፉ ቋንቋዎች ምንድን ናቸው?",
+          "answer": "ሁሉንም 52 የChrome Web Store አካባቢያዊ ቋንቋዎች (locales) እንደግፋለን፦ ጀርመንኛ፣ ፈረንሳይኛ፣ ስፓኒሽ፣ ጃፓንኛ፣ ኮሪያኛ፣ ቻይንኛ (ቀላል እና ባህላዊ)፣ ዓረብኛ፣ ሂንዲ፣ ሩሲያኛ እና ሌሎች ብዙ። እያንዳንዱ locale ትክክለኛውን የCWS locale ኮድ ይጠቀማል።"
+        },
+        "inExtensionStrings": {
+          "question": "በኤክስቴንሽኑ ውስጥ ያሉ ስትሪንጎቼንም መተርጎም እችላለሁ?",
+          "answer": "አዎ! በኤክስቴንሽኑ ውስጥ ያሉ የUI ስትሪንጎችን ለመተርጎም የእኛን Chrome ኤክስቴንሽን ሞጁል ተጠቀሙ እና የmessages.json ፋይልዎን ይተርጉሙ። ሁለቱም ሞጁሎች ተመሳሳይ የ_locales/ ZIP ፎርማት ያመነጫሉ፣ ስለዚህ ውጤቶቹን ማቀናጀት ይችላሉ።"
+        }
+      }
+    },
+    "testimonials": {
+      "title": "በCWS አታሚዎች የታመነ",
+      "quotes": {
+        "quote1": {
+          "text": "የCWS ሊስቲንጌን ለ20 ቋንቋዎች በእጅ መተርጎም አንድ ሙሉ ቀን ወሰደብኝ። LocalePack 52ቱን ሁሉ ከ5 ደቂቃ በታች አጠናቀቀ።",
+          "author": "Alex R.",
+          "role": "ነፃ ዴቭ፣ Tab Manager ኤክስቴንሽን"
+        },
+        "quote2": {
+          "text": "የአውቶሜሽን ስክሪፕቱ ብቻ በCWS Dashboard የቋንቋ መቀየሪያው ላይ በመጫን መካከል የሚያሳልፉ ሰዓታትን አዳነኝ። በእውነት ጨዋታ ቀያሪ ነው።",
+          "author": "ፕሪያ ኤም.",
+          "role": "የኤክስቴንሽን አታሚ"
+        },
+        "quote3": {
+          "text": "በተተረጎመ ጽሑፍ ላይ ያሉ የቁምፊ ገደቦች ሁልጊዜ ራስ ምታት ነበሩ። LocalePack ይህን በራሱ ያስተናግዳል — ከእንግዲህ የተቆረጡ የሱቅ መግለጫዎች የሉም።",
+          "author": "Jonas K.",
+          "role": "የChrome ኤክስቴንሽን ኤጀንሲ"
+        }
+      },
+      "stats": {
+        "localesSupported": "የሚደገፉ ቋንቋ-ክልሎች",
+        "fieldsPerLocale": "በእያንዳንዱ locale መስኮች",
+        "readyToUpload": "ለመስቀል ዝግጁ"
+      }
+    },
+    "finalCta": {
+      "title": "የChrome Web Store ሊስቲንግዎን ለአካባቢ ማስማማት ለመጀመር ዝግጁ ነዎት?",
+      "description": "አንድ ጊዜ ይክፈሉ • ZIP ያውርዱ • በሰከንዶች ውስጥ ወደ CWS ይስቀሉ",
+      "tryLocalePack": "LocalePack ይሞክሩ"
+    },
+    "codeExample": {
+      "title": "የCWS ሊስቲንግ i18n እንዴት እንደሚሰራ",
+      "descriptionPart1": "Chrome Web Store ተመሳሳይ",
+      "descriptionPart2": "የአቃፊ መዋቅርን እንደ በኤክስቴንሽን ውስጥ ያለ i18n ይጠቀማል። የሊስቲንግዎ ስም እና አጭር መግለጫ በ",
+      "descriptionPart3": "በኩል",
+      "descriptionPart4": "ቦታ-ያዢዎች (placeholders) ይጠቀማሉ፣ ሙሉ የሱቅ መግለጫው ግን በቀጥታ ወደ CWS Dashboard ይሰቀላል።",
+      "folderStructureLabel": "_locales/ የፎልደር መዋቅር",
+      "messagesJsonLabel": "messages.json (በእያንዳንዱ locale)",
+      "manifestJsonLabel": "manifest.json",
+      "charLimits": {
+        "appName": "appName",
+        "shortDesc": "shortDesc",
+        "storeDesc": "storeDesc",
+        "appNameLimit": "ከፍተኛው 75 ቁምፊዎች",
+        "shortDescLimit": "ከፍተኛው 132 ቁምፊዎች",
+        "storeDescLimit": "ከፍተኛው 16,000 ቁምፊዎች"
+      },
+      "footerNote": "Chrome Web Store የኤክስቴንሽንዎን ስም እና አጭር መግለጫ በጎብኚው አካባቢያዊ ቋንቋ (locale) በራስ-ሰር ያሳያል። የሱቅ መግለጫው ግን በእያንዳንዱ ቋንቋ በCWS Dashboard በኩል መስቀል ያስፈልጋል — LocalePack ይህን በሰከንዶች ውስጥ ለማድረግ የአውቶሜሽን ስክሪፕት ያካትታል።"
+    }
+  },
+  "storeListingEstimator": {
+    "badge": "የቀጥታ ዋጋ ማሳያ",
+    "title": "ግልጽ የዋጋ ግምት መለኪያ",
+    "description": "የሊስቲንግ ጽሑፍዎን ያስገቡ፣ ቋንቋዎችን ይምረጡ፣ ከመክፈልዎ በፊትም ዋጋውን ይመልከቱ።",
+    "enterListingTitle": "1. ሊስቲንግዎን ያስገቡ",
+    "selectLanguagesTitle": "2. ቋንቋዎችን ምረጥ",
+    "estimateTitle": "3. ግምትህ",
+    "extensionNameLabel": "የቅጥያ ስም",
+    "shortDescLabel": "አጭር መግለጫ",
+    "storeDescLabel": "የመደብር መግለጫ",
+    "extensionNamePlaceholder": "ለምሳሌ፡ ጨለማ ሁነታ",
+    "shortDescPlaceholder": "ለምሳሌ፡ በአንድ ጠቅታ ጨለማ ሁነታን አብራ።",
+    "storeDescPlaceholder": "ሙሉ የመደብር መግለጫ...",
+    "fieldsNote": "3 መስኮች → ወደ ሁሉም የተመረጡ ቋንቋዎች ይተረጎማሉ",
+    "fields": "መስኮች",
+    "fieldsValue": "3 (ስም፣ አጭር፣ ሙሉ)",
+    "finalPriceNote": "የመጨረሻ ዋጋ በመክፈያ ገጽ ላይ ካስገቡ በኋላ ይታሰባል",
+    "selectedCount": "ከ{total} ቋንቋዎች ውስጥ {selected} ተመርጠዋል",
+    "languagesSelected": "የተመረጡ ቋንቋዎች",
+    "oneTimePaymentNote": "አንድ ጊዜ ክፍያ • ምዝገባ የለም"
+  },
+  "server": {
+    "error": {
+      "ORDER_NOT_FOUND": "ትዕዛዝ አልተገኘም",
+      "FILE_REQUIRED": "ፋይል ያስፈልጋል",
+      "FILE_NOT_UPLOADED": "እባክዎ መጀመሪያ ፋይል ይስቀሉ",
+      "FILE_UPLOAD_FAILED": "ፋይሉን መስቀል አልተሳካም። እባክዎ እንደገና ይሞክሩ።",
+      "INVALID_LANGUAGES": "እባክዎ ቢያንስ አንድ የመድረሻ ቋንቋ ይምረጡ",
+      "PRICE_MISMATCH": "ዋጋው ተቀይሯል። እባክዎ ያድሱ እና እንደገና ይሞክሩ።",
+      "ZIP_NOT_READY": "የእርስዎ ZIP ገና አልተዘጋጀም። እባክዎ ይጠብቁ።",
+      "ORDER_RETRY_AFTER_DOWNLOAD": "ከማውረድ በኋላ ትዕዛዙን እንደገና መሞከር አይቻልም",
+      "ORDER_ALREADY_PAID": "ይህ ትዕዛዝ አስቀድሞ ተከፍሏል",
+      "ORDER_ALREADY_REFUNDED": "ይህ ትዕዛዝ አስቀድሞ ተመላሽ ተደርጓል",
+      "NO_PAYMENT_RECORD": "ትዕዛዙ የክፍያ መዝገብ የለውም",
+      "INVALID_ORDER_STATUS": "ትዕዛዙ ለዚህ እርምጃ የሚያስፈልገው ሁኔታ ላይ አይደለም",
+      "STRIPE_SESSION_NOT_FOUND": "ለዚህ ትዕዛዝ የተከፈለ የክፍያ ሴሽን አልተገኘም",
+      "RECAPTCHA_REQUIRED": "የreCAPTCHA ማረጋገጫ ያስፈልጋል",
+      "RECAPTCHA_FAILED": "የreCAPTCHA ማረጋገጫ አልተሳካም",
+      "TOKEN_NOT_AUTHORIZED": "ይህን ትዕዛዝ ለመድረስ ፈቃድ የለዎትም",
+      "INVALID_TOKEN": "ልክ ያልሆነ ወይም ጊዜው ያለፈ የሴሽን ቶክን",
+      "ADMIN_KEY_NOT_CONFIGURED": "የአስተዳዳሪ መዳረሻ አልተዋቀረም",
+      "INVALID_ADMIN_KEY": "ልክ ያልሆኑ የአስተዳዳሪ ማረጋገጫ መረጃዎች",
+      "MISSING_STRIPE_SIGNATURE": "የክፍያ ፊርማ ጠፍቷል",
+      "MISSING_RAW_BODY": "ልክ ያልሆነ የክፍያ ጥያቄ",
+      "WEBHOOK_PROCESSING_FAILED": "የክፍያ ሂደት አልተሳካም",
+      "UNKNOWN": "ያልተጠበቀ ስህተት ተከስቷል። እባክዎ እንደገና ይሞክሩ።"
+    }
+  }
+}
